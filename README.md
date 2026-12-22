@@ -11,10 +11,11 @@ The original Japanese ROM is kept untouched.
 - **Text translation:** **100% complete** — `3,933 / 3,933` entries (`Msg/jp` and `Msg/kn`), validator `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tag typos; 0 long-line warnings).
 - **Dialogue layout & spacing:** Full ROM-wide reflow (`≤ 16` cells/line, `≤ 2` lines/page), fullwidth word-spacing fix for `LD937721.DAT`, and `NameTbl_*` ≤ 8-byte nameplate softlock fix (`STORY: 0 LONG, 0 TALL`; `NPC: 0 LONG, 0 TALL`).
 - **Graphics (Phase 1 & 2 — 32 graphic archives patched):**
-  - Cleaned-up English **SPEED CARD BATTLE: CARD HERO** title screen (`TITLE.z`, verified live in DeSmuME).
+  - Spotless English **SPEED CARD BATTLE: CARD HERO** title screen (`TITLE.z`, restored clean background behind logo, verified live in DeSmuME).
   - 4 English battle banners (`FIRST TURN`, `2ND TURN`, `SUCCESS!`, `FAILED!`).
   - All **24 English Chapter & Tournament Title Cards** (`BG/Chapter_1.z` .. `Chapter_10.z`, `Chapter_11_1.z` .. `Chapter_11_14.z`).
   - English Birthday screen labels (`BIRTHDAY.z`: `月`/`日` → `M`/`D`) and Chapter Clear banner (`Clear.z`: `手にいれたカード` → `CARDS OBTAINED`).
+- **Emulator verification:** Cold-boot, New Game onboarding, Save Data creation, cold-boot Save Load, Main Menu, Options, and Chapter 1 Story verified live in DeSmuME.
 - **BPS patch:** `Card Hero (English).bps` — round-trip verified against the untouched Japanese ROM.
 
 ### Checksums (SHA-256)
@@ -22,8 +23,8 @@ The original Japanese ROM is kept untouched.
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (required base ROM) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).bps` | 60,032,407 | `8f18723df34ab246c4216fc188cc1659b2d8f0a3807e7fb94a66b444ee53c772` |
-| `Card Hero (English).nds` (patched output) | 67,108,864 | `491e37c9ef9006919a74b59a4c52f5c9333a89dc250cf56eb0ea2d25c8854c50` |
+| `Card Hero (English).bps` | 60,032,279 | `73e419aa7d34b2e43846d72cb4611338515b9a3d83df4de16f473f66b3a05950` |
+| `Card Hero (English).nds` (patched output) | 67,108,864 | `987f0a6378dfc5a8b1eeb96236e1cb2abd35b96a24809e0dc5a794fdfa06f006` |
 
 ### How to apply the patch
 
@@ -48,7 +49,7 @@ Both the "kanji" and "hiragana" reading modes are patched to show English.
 
 ## Known limitations
 
-- **Secondary baked-in graphics** (the name-entry kana keyboard, date labels `月` / `日`, and some secondary UI/pack labels) remain Japanese. You can keep the default player name (`Satoru`) during name entry.
+- **Secondary baked-in graphics** (the name-entry kana keyboard, story bottom-screen watermark, and some secondary UI/pack labels) remain Japanese. You can keep the default player name (`Satoru`) during name entry.
 - Wireless / Wi-Fi network flows and a full end-to-end story playthrough have not been manually verified (Chapter 1 and title/menu/save flows were spot-checked in DeSmuME).
 
 ## Requirements

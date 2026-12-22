@@ -1,6 +1,6 @@
 # Handoff — Card Hero English Translation Patch
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## TL;DR
 
@@ -16,23 +16,21 @@ The English text translation is **complete** and the patch builds cleanly:
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (original, untouched) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).nds` | 67,108,864 | `491e37c9ef9006919a74b59a4c52f5c9333a89dc250cf56eb0ea2d25c8854c50` |
-| `Card Hero (English).bps` | 60,032,407 | `8f18723df34ab246c4216fc188cc1659b2d8f0a3807e7fb94a66b444ee53c772` |
+| `Card Hero (English).nds` | 67,108,864 | `987f0a6378dfc5a8b1eeb96236e1cb2abd35b96a24809e0dc5a794fdfa06f006` |
+| `Card Hero (English).bps` | 60,032,279 | `73e419aa7d34b2e43846d72cb4611338515b9a3d83df4de16f473f66b3a05950` |
 
 The `.bps` was round-trip verified by `tools/make_bps.py`.
 
 ## Verification status
 
 - `python tools/validate.py` → `Translated entries: 3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved fullwidth `ｌ` engine tag typos; zero missing keys, tag mismatches, placeholder mismatches, leftover visible Japanese, or long-line warnings).
-- `python tools/build_rom.py --out "Card Hero (English).nds"` → built 67,108,864 bytes, changed 690 message files.
+- `python tools/build_rom.py --out "Card Hero (English).nds"` → built 67,108,864 bytes, changed 690 message files, patched 32 graphic archives.
 - `python tools/make_bps.py ...` → round-trip verified.
 - All translation text is CP932-encodable.
-- DeSmuME spot checks after the latest build (see `work/shot_audit*.png`):
+- DeSmuME live verification after the latest build (see `work/saveload_test/` & `work/emu_audit/`):
 
-  - Boot / title screen shows **Touch Start!** and loads the English menu UI (`0p`, `What should I do?`, `Story`, `Options`).
-  - Name entry, birthday entry, and reading-mode selection screens render English (baked kana keyboard and `月` / `日` graphics remain Japanese by design).
-  - Reading-mode help boxes, the name-confirmation message, and save/suspend dialogs were reflowed after screenshots showed clipping/overlap.
-  - The emulator session was closed after the spot checks; no full playthrough has been done.
+  - Spotless English **SPEED CARD BATTLE: CARD HERO** title screen, fresh Save Data creation, Name Entry, Birthday (`M`/`D`), Reading Mode, Final Confirm, and cold-boot Save Load into Main Menu (`0p`, `What should I do?`, `Story`, `Options`) verified end-to-end.
+  - Options screen (`My Data`, `Deck Inbox`, `Edit Name`, `Settings`) and Chapter 1 opening (`Reporter` TV cutscene, Mom, and English Chapter 1 Title Card) verified live with zero clipping or overflow.
 
 ## Commands
 

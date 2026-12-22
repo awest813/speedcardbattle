@@ -2,7 +2,7 @@
 My Data
 
 === userdata_menu_02
-Decks Received
+Deck Inbox
 
 === userdata_menu_03
 Password
@@ -11,7 +11,7 @@ Password
 Mail
 
 === userdata_menu_05
-Change Name
+Edit Name
 
 === userdata_menu_06
 Settings
@@ -49,16 +49,13 @@ Profile
 
 === userdata_msg_01
 <f satoru_n><f3d 0 satoru_01><f3d_ri 0><f3d_wa><s 0>
-Here you can
-check
-and
-change your data.
+Check or change
+your data here.
 
 === userdata_haruka_01
 <f haruka_n><f3d 0 haruka_01><f3d_ri 0><f3d_wa><s 0>
-This is how
-<pl>
-looks right now!
+Here's <pl>'s
+stats right now!
 
 === receive_00
 Decks from
@@ -78,10 +75,8 @@ protect any decks
 you care about.
 
 === receive_01
-Prevent this deck
-from
-being
-overwritten?
+Protect this deck
+from overwrites?
 
 === receive_02
 %s
@@ -90,8 +85,7 @@ from overwrites.
 
 === receive_03
 Allow this deck
-to
-be overwritten?
+to be overwritten?
 
 === receive_04
 %s
@@ -108,8 +102,7 @@ was cleared.
 
 === rename_00
 You can change
-your
-name.
+your name.
 
 === rename_01
 Name saved.
@@ -170,8 +163,7 @@ Settings changed.
 
 === option_14
 All your data
-will
-be lost.
+will be lost.
 Is that okay?
 
 === option_15
@@ -198,9 +190,8 @@ Save the changed
 settings?
 
 === option_msg
-You can change
-the
-game settings.
+Change your game
+settings here.
 
 === nameentry_00
 <f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
@@ -213,22 +204,18 @@ birthday?<l_l><color 0>
 
 === nameentry_02
 <f3d 0 satoru_01><f3d_i 0><s 0><f satoru_n>
-I'm <color 1><pl><color 0>...
-right? You can
-change it later!
+<color 1><pl><color 0>, OK?
+Change anytime!
 
 === nameentry_02_sub
-Name : %s
-Birthday :
-%d/%d
-Messages :
-%s
+Name: %s
+Bday: %d/%d
+Text: %s
 
 === nameentry_03
 <f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
-How should we
-read
-the messages?<l_l><color 0>
+Choose your
+text mode.<l_l><color 0>
 
 === nameentry_03_item1
 Kanji
@@ -237,19 +224,12 @@ Kanji
 Hiragana
 
 === nameentry_03_info1
-Easy-to-read
-kanji
-mode. Harder
-kanji
-appear now and
-then.
+Standard English
+text mode.
 
 === nameentry_03_info2
-Choose this to
-read
-gentle text all
-in
-hiragana!
+Alternate English
+text mode.
 
 === deckname_00
 Deck name

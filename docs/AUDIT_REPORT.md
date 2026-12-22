@@ -273,3 +273,16 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `491e37c9ef9006919a74b59a4c52f5c9333a89dc250cf56eb0ea2d25c8854c50` (`690` message files + `32` graphic patches; spotless restored title background behind English logo).
   - `Card Hero (English).bps`: `60,032,407` bytes, SHA-256 `8f18723df34ab246c4216fc188cc1659b2d8f0a3807e7fb94a66b444ee53c772` (round-trip verified).
+
+## 18. Full-Game Audit, Onboarding/Options UI Polish & Live Save/Load Verification (2026-12-22)
+
+- **Static ROM-wide audit:** Confirmed `3,933/3,933` translated entries, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags), `NameTbl > 8B: 0`, `Placeholder mismatches (%d/%s): 0`, `CP932 errors: 0`, `STORY: 0 LONG, 0 TALL`, `NPC: 0 LONG, 0 TALL`.
+- **Live DeSmuME onboarding, save/load, and Options UI fixes (`translations/en/user_data.txt`):**
+  - Tightened `nameentry_03_info1` / `nameentry_03_info2` (was clipping at line 4 in the 3-line reading-mode box) and `nameentry_03` to 2 lines.
+  - Tightened `nameentry_02` (was scrolling line 1 off-screen) to 2 lines (`<color 1><pl><color 0>, OK?\nChange anytime!`) and `nameentry_02_sub` to 3 clean lines (`Name: %s\nBday: %d/%d\nText: %s`).
+  - Tightened `userdata_msg_01`, `userdata_haruka_01`, `option_msg`, `rename_00`, `receive_01/03`, and `option_14`.
+  - Shortened overflowing Options menu button `userdata_menu_02` (`Decks Received` → `Deck Inbox`) and tightened `userdata_menu_05` (`Change Name` → `Edit Name`).
+- **Live DeSmuME end-to-end verification:** Verified spotless Title Screen, fresh Save Data creation, Name Entry, Birthday (`M`/`D`), Reading Mode, Final Confirm, cold-boot Save Load into Main Menu, Options screen, and Chapter 1 Story opening (`Reporter`, Mom, and English Chapter 1 Title Card).
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `987f0a6378dfc5a8b1eeb96236e1cb2abd35b96a24809e0dc5a794fdfa06f006` (`690` message files + `32` graphic patches).
+  - `Card Hero (English).bps`: `60,032,279` bytes, SHA-256 `73e419aa7d34b2e43846d72cb4611338515b9a3d83df4de16f473f66b3a05950` (round-trip verified).
