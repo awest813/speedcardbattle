@@ -298,3 +298,13 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `29b84832582d009ac4c3c61f8e314609712df6e3514442472e441d95e9a06ad6` (`690` message files + `32` graphic patches).
   - `Card Hero (English).bps`: `60,030,741` bytes, SHA-256 `7b5e70262f27eda51265b5cc3454eb7de6585fb03b80248ded7d33bd329cd7b7` (round-trip verified).
+
+## 20. Thorough Multi-Stage DeSmuME Live Verification (2026-12-22)
+
+- **Live visual bugs caught & fixed via DeSmuME (`work/thorough_test/`):**
+  - **My Data Profile overlap (`translations/en/designation.txt`):** Live capture revealed `[Designation]` and `[Player Name]` share the same horizontal row on the Profile card, with only ~9 character cells before the player's name (`Apprentice Battler` overlapped `Satoru`). Tightened all 61 designations to ≤ 8 chars (`Rookie`, `Team Ace`, `CardHero`, etc.) and re-verified live (`s3_01_mydata_fixed.png`: clean separation between `Rookie` and `Satoru`).
+  - **Settings toggle overflow (`translations/en/user_data.txt`):** Live capture revealed `Headphones` (10 chars) spilled past both edges of the 8-char green toggle button. Shortened `option_11` to `Headset` (7 chars) and re-verified both top and scrolled bottom of Settings live (`s3_02_settings_top.png`, `s3_03_settings_bottom.png`: `Kanji`/`Hiragana`, `Normal`/`Fast`, `Speaker`/`Headset`, `BGM`, `SE`, `Mic Test`, `Save Data`/`Erase Data` all fit cleanly).
+- **Screens verified live in DeSmuME:** Title Screen, Main Menu, Options (`My Data`, `Deck Inbox`, `Edit Name`, `Settings` top & bottom), Deck Inbox dialog, Story Select, Chapter 1 TV cutscene, Mom dialogue, English Chapter 1 Title Card (`What's Card Hero? / Speed Battle Arc`), classroom dialogue, and Haruka card CG — zero clipping, zero overlap, zero softlocks.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `4c4a4fa97c473d608e2282006f4640c0558694a82502a98c764c3d395f331c9d` (`690` message files + `32` graphic patches).
+  - `Card Hero (English).bps`: `60,024,845` bytes, SHA-256 `dc1f1630582e4a3198dc33efb2e8a4be0db7320d91e58cde1af95606ac658575` (round-trip verified).

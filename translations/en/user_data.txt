@@ -153,7 +153,7 @@ Fast
 Speaker
 
 === option_11
-Headphones
+Headset
 
 === option_12
 Erase Data

@@ -1,182 +1,182 @@
 === designation_00
-Connection Trouble
+Link Err
 
 === designation_01
-Apprentice Battler
+Rookie
 
 === designation_02
-Apprentice Battler
+Rookie
 
 === designation_03
-Scouting Members
+Scouting
 
 === designation_04
-Rookie Battler
+Newcomer
 
 === designation_05
-Team's Trump Card
+Team Ace
 
 === designation_06
-Jr. in Training
+Jr.Pro
 
 === designation_07
-Skill No. 1?
+Skill #1
 
 === designation_08
-Nationals Entrant
+Finalist
 
 === designation_09
-National Champion
+NatChamp
 
 === designation_10
-Phantom Challenger
+Phantom?
 
 === designation_11
-1st Tourney Win
+1st Win!
 
 === designation_12
-2-Time Champion!
+2x Champ
 
 === designation_13
-Rising Hero
+Rising
 
 === designation_14
-Tournament Killer
+Cup Ace
 
 === designation_15
-5-Time Champion!
+5x Champ
 
 === designation_16
-Wave of the Future
+Next Gen
 
 === designation_17
-Iron-Wall Hero
+IronWall
 
 === designation_18
-Tournament King
+Cup King
 
 === designation_19
-Razor Sharp
+Razor
 
 === designation_20
-10-Time Champion!
+10xChamp
 
 === designation_21
-Invincible Hero
+No Loss
 
 === designation_22
-Unstoppable
+Unstopp.
 
 === designation_23
-Tournament King
+Cup King
 
 === designation_24
-Card Hero
+CardHero
 
 === designation_25
-Better Than Adults
+Pro Kid
 
 === designation_26
-Master Technician
+Mastered
 
 === designation_27
-Unending Streak?
+On Fire!
 
 === designation_28
-Everyone's Stunned
+Stunner
 
 === designation_29
-Pretty Amazing
+Amazing!
 
 === designation_30
-20-Time Champion!
+20xChamp
 
 === designation_31
-Back to Basics
+Basics
 
 === designation_32
-Always Cheerful
+Cheerful
 
 === designation_33
-Thanks for Playing
+Thanks!
 
 === designation_34
-2 Moves IRL!
+2 Moves!
 
 === designation_35
-That Evolved Guy
+Evolved
 
 === designation_36
-Undefeated Champ
+Unbeaten
 
 === designation_37
-Seeking Rivals
+Rivals?
 
 === designation_38
-Card Fiend
+Card Nut
 
 === designation_39
-Full of Spirit
+Spirited
 
 === designation_40
-30 Championships!
+30xChamp
 
 === designation_41
-Legendary Hero
+Legend
 
 === designation_42
-King of Kings
+Top King
 
 === designation_43
-This Is Fun!
+So Fun!
 
 === designation_44
-Never Loses
+Flawless
 
 === designation_45
-Card King
+CardKing
 
 === designation_46
-Hero of Rumors
+Rumored
 
 === designation_47
-Hard Worker
+Worker
 
 === designation_48
-Card Evangelist
+Preacher
 
 === designation_49
-Devs Are Shocked!
+DevShock
 
 === designation_50
-40 Championships?
+40xChamp
 
 === designation_51
-Card Boss
+CardBoss
 
 === designation_52
-Loves Bones.
+Bones!
 
 === designation_53
-Go Easy on Me
+Go Easy
 
 === designation_54
-Loves Battling
+Fighter
 
 === designation_55
-Quite the Fighter
+Veteran
 
 === designation_56
-Regular Customer
+Regular
 
 === designation_57
-King of Manatots
+ManaKing
 
 === designation_58
-Pretty Cool, Huh?
+I'm Cool
 
 === designation_59
-Made It This Far!
+Made It!
 
 === designation_60
-Card Hero
+CardHero
