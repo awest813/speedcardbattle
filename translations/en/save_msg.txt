@@ -17,14 +17,10 @@ for now.
 
 === save_msg_ok_suspend
 　
-Please turn off
-the power.
-Next time, choose
-
-"Resume Suspended"
-
-to pick up where
-you left off.
+Turn off power.
+Next time, pick
+"Resume Save"
+to continue.
 　
 
 === save_msg_write_clear
@@ -63,59 +59,45 @@ the DS Card.
 
 === save_msg_suspend_start
 　
-To resume where
-you left off,
+To continue,
 choose
-
-"Resume Suspended"
-
+"Resume Save".
 　
 
 === save_msg_suspend_delete
 　
-Your "Suspended
-Data"
-　
+Suspended Data
 will be lost!
-　
-Is that okay...?
+Is that okay?
 　
 
 === save_button_suspend
-Resume Suspended
+Resume Save
 
 === save_button_gamestart
-Start from the Menu
+Start from Menu
 
 === save_story_suspend
-Suspend for now
+Suspend Story
 
 === save_story_return
-Return to Menu
+Quit to Menu
 
 === save_story_continue
 Continue Story
 
 === save_msg_suspend_end
 　
-The story will
-be saved.
-
-
-After saving,
-turn off the power.
-Is that okay?
+Save story and
+turn off power?
 　
 
 === save_msg_return_end
 　
-Force-quit the
-story and return
-to the menu?
-
-*Progress made in
-this chapter will
-be lost!
+Quit story to
+the menu?
+*Chapter progress
+will be lost!
 　
 
 === save_msg_read_error

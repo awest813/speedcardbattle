@@ -1,12 +1,8 @@
 === wifi_msg_select_opp
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Battle people
-who
-have
-<color 1>rarity 8<color 0> cards
-in
-their deck?
+Allow <color 1>rarity 8<color 0>
+cards in decks?
 
 === wifi_msg_matching
 <f3d 0 usami_n><f3d_i 0><f3d_wa>

@@ -5,41 +5,30 @@ will you play?
 
 === story_dw_open4
 Center Mall and
-the shop
-are now open.
+Shop are open!
 
 === story_dw_open5
-Wireless and
-Wi-Fi
-are now open.
+Wireless & Wi-Fi
+are now open!
 
 === story_dw_next
 Move on to the
 next chapter?
 
 === story_dw_cleared
-Cards that
-appear
-in the story
-won't be
-obtained
-this time.
-Is that okay?
+Story cards won't
+be gained on
+replay. OK?
 
 === story_dw_cleared9
 You won't get a
-new Master even
-if you replay.
-Is
-that okay?
+new Master on
+replay. OK?
 
 === story_dw_nodeck
 %s's deck
-does not
-contain
-%s.
-You cannot
-enter.
+lacks %s.
+Cannot enter.
 
 === story_clear_etc
 etc.
@@ -138,7 +127,7 @@ Center Mall Trial
 Next Chapter
 
 === story_bt_menu
-Return to Menu
+Back to Menu
 
 === story_clear_05
 <bgm 82 slow><color 2><center><s 0>Good work out

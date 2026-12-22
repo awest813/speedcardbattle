@@ -23,19 +23,19 @@ Jr. in Training
 Skill No. 1?
 
 === designation_08
-National Tournament Entrant
+Nationals Entrant
 
 === designation_09
 National Champion
 
 === designation_10
-Aiming for Phantom Master
+Phantom Challenger
 
 === designation_11
-First Tournament Win
+1st Tourney Win
 
 === designation_12
-Second Championship!
+2-Time Champion!
 
 === designation_13
 Rising Hero
@@ -44,7 +44,7 @@ Rising Hero
 Tournament Killer
 
 === designation_15
-Fifth Championship!
+5-Time Champion!
 
 === designation_16
 Wave of the Future
@@ -59,7 +59,7 @@ Tournament King
 Razor Sharp
 
 === designation_20
-Astonishing 10-Time Champ
+10-Time Champion!
 
 === designation_21
 Invincible Hero
@@ -80,7 +80,7 @@ Better Than Adults
 Master Technician
 
 === designation_27
-How Long Can They Win?
+Unending Streak?
 
 === designation_28
 Everyone's Stunned
@@ -89,10 +89,10 @@ Everyone's Stunned
 Pretty Amazing
 
 === designation_30
-Shocking 20-Time Champ
+20-Time Champion!
 
 === designation_31
-Never Forgets the Basics
+Back to Basics
 
 === designation_32
 Always Cheerful
@@ -101,13 +101,13 @@ Always Cheerful
 Thanks for Playing
 
 === designation_34
-Two Moves in Real Life
+2 Moves IRL!
 
 === designation_35
 That Evolved Guy
 
 === designation_36
-Undefeated Champion
+Undefeated Champ
 
 === designation_37
 Seeking Rivals
@@ -143,10 +143,10 @@ Hero of Rumors
 Hard Worker
 
 === designation_48
-Practically a Preacher
+Card Evangelist
 
 === designation_49
-Even the Devs Are Shocked
+Devs Are Shocked!
 
 === designation_50
 40 Championships?
@@ -170,13 +170,13 @@ Quite the Fighter
 Regular Customer
 
 === designation_57
-King of the Manatots
+King of Manatots
 
 === designation_58
-I'm Amazing, Right?
+Pretty Cool, Huh?
 
 === designation_59
-I Made It This Far!
+Made It This Far!
 
 === designation_60
 Card Hero

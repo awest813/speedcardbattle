@@ -19,34 +19,27 @@ Choose an Assist
 Super.
 
 === dlg_lvuppena
-Take a Penalty
-and
+Take Penalty and
 level up?
 
 === dlg_lvupsuperpena
-Take a Penalty
-and
-use a Super Card?
+Take Penalty and
+use Super Card?
 
 === dlg_lvassignpena
-Take a Penalty
-and
-assist the Level
-Up?
+Take Penalty to
+assist Level Up?
 
 === dlg_lvassignsuperpena
-Take a Penalty
-and
-choose an Assist
-Super?
+Take Penalty for
+Assist Super?
 
 === dlg_rotation
 Which way do you
 want to rotate?
 
 === dlg_search
-Which type of
-card
+Which card type
 do you want?
 
 === dlg_refresh
@@ -67,9 +60,7 @@ Is this okay?
 
 === dlg_turnover_ch
 Turn Over!
-The side with
-more
-HP wins.
+Higher HP wins.
 
 === dlg_turnover_sp
 Turn Over!
@@ -104,13 +95,11 @@ Who will it be?
 
 === dlg_ppt
 Which monster
-becomes
-a Manatot?
+becomes Manatot?
 
 === dlg_ppk
 Which Master's
-stone
-do you increase?
+stone to raise?
 
 === dlg_hel
 Which monster
@@ -134,27 +123,22 @@ on?
 
 === dlg_ymy
 Which Master's
-stone
-do you take?
+stone to take?
 
 === dlg_ggr
-Which monster's
-level
-do you lower?
+Lower which
+monster's level?
 
 === dlg_dgr
-Which monster's
-level
-do you raise?
+Raise which
+monster's level?
 
 === dlg_chm
 Who do you taunt?
 
 === dlg_tlp
-Which monsters do
-you
-swap positions
-with?
+Swap positions
+with whom?
 
 === dlg_ltn
 Who do you heal?
@@ -172,8 +156,7 @@ Who do you taunt?
 
 === dlg_kst
 Which Master's
-stone
-do you reduce?
+stone to reduce?
 
 === dlg_yuw1
 Which monster
@@ -188,11 +171,8 @@ Which Master
 do you protect?
 
 === dlg_mig2
-Choose the
-monster
-that will take
-the
-hit.
+Pick a monster
+to take the hit.
 
 === dlg_hen1
 Which monster
@@ -216,17 +196,12 @@ Which Spartas
 do you use it on?
 
 === dlg_shc1
-Which monster do
-you
-remove from the
-field?
+Remove which
+monster?
 
 === dlg_shc2
-Choose the
-monster
-to
-bring onto the
-field.
+Bring which
+monster in?
 
 === dlg_pena
 Take a Penalty.
@@ -269,7 +244,7 @@ Deck
 Make Card
 
 === bmenu_partnerchg
-Let the CPU play
+CPU Auto-Play
 
 === bmenu_condition
 Win/Lose
@@ -279,29 +254,22 @@ Conditions
 Give Up
 
 === bmenu_suspend
-Suspend for now
+Suspend
 
 === bmenu_end
-Return to Battle
+Resume
 
 === bmenu_makecard_confirm
-Your Master's HP
-drops
-by 1. Is that
-okay?
+Master HP drops
+by 1. OK?
 
 === bmenu_giveup_confirm
 Really give up?
 
 === bmenu_suspend_confirm
-The battle will
-be
-saved.
-
-After saving, you
-must turn
-off the power. Is
-that okay?
+Save battle and
+turn off power?
+Is that okay?
 
 === bmenu_condition_win_head
 Win Conditions
@@ -310,25 +278,18 @@ Win Conditions
 Lose Conditions
 
 === btl_wifi_msg_001
-Time is up.
-The CPU will take
-over
-for this turn.
+Time's up! CPU
+takes this turn.
 
 === btl_wifi_msg_002
 Connection lost.
-The opponent's
-CPU
-will continue the
-battle.
+CPU will finish
+the battle.
 
 === bmenu_partnerchg_talk
 <f satoru_n>
 This is rough...
-let me leave
-it to the CPU
-and
-see.<w 180>
+I'll let CPU try!<w 180>
 
 === btl_fuseji
 ?????

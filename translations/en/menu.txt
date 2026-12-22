@@ -116,13 +116,13 @@ Trade
 Settings
 
 === menu_bar_rename
-Change Name
+Edit Name
 
 === menu_bar_password
 Password
 
 === menu_bar_receivedeck
-Decks Received
+Deck Inbox
 
 === menu_bar_nameentry
 Name Entry

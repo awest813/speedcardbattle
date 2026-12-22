@@ -1,37 +1,27 @@
 === shop_msg_sell_first
 <f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
-Put the cards
-you want to sell
-in the Maruhige
-Box below.
+Drop cards to
+sell in the Box!
 
 === shop_msg_sell
 <f tencho_n>
-Put the cards
-you want to sell
-in the Maruhige
-Box below.
+Drop cards to
+sell in the Box!
 
 === shop_msg_regi_sell
 <f tencho_n>
-When you've
-picked all the
-cards, touch the
-Maruhige Box.
+Done picking?
+Touch the Box!
 
 === shop_msg_ask_sell
 <f tencho_n>
-Sell these
-cards? Touch any
-card you don't
-want to sell!
+Sell these? Tap
+cards to remove!
 
 === shop_msg_deck_sell
 <f tencho_n>
-Return cards you
-don't want to
-sell to the deck
-icon.
+Put kept cards
+on Deck icon.
 
 === shop_msg_other_sell
 <f tencho_n>
@@ -41,36 +31,29 @@ to sell?
 === shop_msg_price
 <f tencho_n>
 "%s"...
-I'll buy it for
-<color 1>%dp<color 0>.
+Buy for <color 1>%dp<color 0>.
 
 === shop_msg_no_sell
 <f tencho_n>
-That's more than
-I can buy at
-once... sorry...
+Too many cards
+at once, sorry!
 
 === shop_msg_no_sell_deck
 <f tencho_n>
-Cards used in a
-deck can't be
-sold.
+Deck cards
+can't be sold.
 
 === shop_msg_no_sell_num
 <f tencho_n>
-Looks like
-you're down to 0
-of that card.
+You have 0 of
+that card left.
 
 === shop_msg_rev_sell
 <f tencho_n>
-Return cards you
-don't want to
-sell to the
-middle file.
+Put kept cards
+in middle file.
 
 === shop_sell_dw_00
-There are cards
-in the Maruhige
-Box. Go back
-without selling?
+Cards in Box!
+Leave without
+selling?

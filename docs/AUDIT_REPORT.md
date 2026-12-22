@@ -286,3 +286,15 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `987f0a6378dfc5a8b1eeb96236e1cb2abd35b96a24809e0dc5a794fdfa06f006` (`690` message files + `32` graphic patches).
   - `Card Hero (English).bps`: `60,032,279` bytes, SHA-256 `73e419aa7d34b2e43846d72cb4611338515b9a3d83df4de16f473f66b3a05950` (round-trip verified).
+
+## 19. Deep UI Edge-Case, Inline-Tag & Graphics Integrity Audit (2026-12-22)
+
+- **Menu/button/header overflow sweep (18 files polished):**
+  - **Core UI (`menu.txt`, `save_msg.txt`, `story_select.txt`, `battle_msg.txt`, `deck.txt`):** Shortened overflowing header/button labels (`menu_bar_receivedeck` → `Deck Inbox`, `menu_bar_rename` → `Edit Name`, `save_button_suspend` → `Resume Save`, `bmenu_partnerchg` → `CPU Auto-Play`, `bmenu_suspend` → `Suspend`, `bmenu_end` → `Resume`, `dedit_menu_02..06` → `Sort Cards` / `Clear Deck` / `Auto-Build` / `Fill Rest` / `Undo`); tightened tall 5–7 line save/suspend, battle, deck, and story-select dialog windows (`story_dw_cleared` 7L→3L, `bmenu_suspend_confirm` 7L→3L, `save_msg_ok_suspend` 6L→4L, etc.) to match JP box heights.
+  - **Maruhige Shop & Trade (`shop.txt`, `shop_root.txt`, `shop_buy.txt`, `shop_sell.txt`, `shop_single.txt`, `trade.txt`):** Reflowed all `<f tencho_n>` portrait dialogue boxes from 3–4 lines down to crisp 2-line boxes so line 1 never scrolls off-screen.
+  - **Wireless, Wi-Fi & Designations (`wireless.txt`, `wifi.txt`, `wifi_free.txt`, `wifi_friend.txt`, `wifi_root.txt`, `designation.txt`):** Reflowed all `<f usami_n>` portrait boxes to 2 lines (including `wifi_msg_select_opp` 6L→2L), synced `"Decks Received"` → `"Deck Inbox"` in `wifi_root.txt`, and tightened all 20–27 character player designations to ≤ 18 chars.
+- **Inline tag-spacing & typo sweep:** Caught and fixed 5 rendered spacing glitches caused by inline animation/color tags (`ctr_billy.txt` `is<wf...>a`, `ctr_kazuma.txt` `work<f3d...>today~`, `ctr_tameo.txt` `I did it<f3d...>I did`, `ctr_hiirachan.txt` double space around `<f3d...>`, and `mail_msg.txt` `FrontBackMagicSuper`).
+- **ROM graphics archive verification:** Decompressed and validated all 31 unique patched `.z` archives (32 patches) inside `Card Hero (English).nds` — `0` decompression or NITRO header errors.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `29b84832582d009ac4c3c61f8e314609712df6e3514442472e441d95e9a06ad6` (`690` message files + `32` graphic patches).
+  - `Card Hero (English).bps`: `60,030,741` bytes, SHA-256 `7b5e70262f27eda51265b5cc3454eb7de6585fb03b80248ded7d33bd329cd7b7` (round-trip verified).

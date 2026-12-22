@@ -1,48 +1,36 @@
 === rule_help_speed
-A deck of 10
-monster
-cards
-and 4 magic
-cards.
+10 monsters and
+4 magic cards.
 A fast, exciting
-monster battle.
+monster battle!
 
 === rule_help_jr
-20 cards and 5
-Master HP.
-A deeper rule
-set!
+20 cards and
+5 Master HP.
+A deeper rule!
 Your own avatar
-stands on the
-field.
+joins the field.
 
 === rule_help_sr
-20 cards and 5
-Master HP.
-The full-scale
-rule set!
-Masters can
-attack
-and
-use skills too.
+20 cards and
+5 Master HP.
+Full-scale rules!
+Masters attack
+and use skills.
 
 === rule_help_pro
-30 cards and 10
-Master HP.
-The ultimate rule
-set!
-You can even use
-the
-forbidden Make
-Card...
+30 cards and
+10 Master HP.
+Ultimate rules!
+Even forbidden
+Make Card works.
 
 === dedit_select_rule
 Choose a rule.
 
 === dedit_select_deck
-Choose the deck
-to
-edit.
+Choose a deck
+to edit.
 
 === dedit_clr
 Really clear it?
@@ -52,13 +40,11 @@ Cleared deck %d.
 
 === dedit_not_clr
 That deck cannot
-be
-cleared.
+be cleared.
 
 === dedit_copy_full
 Your deck slots
-are
-full.
+are full.
 
 === dedit_copy_end
 Copied to deck
@@ -71,27 +57,25 @@ Deck Edit Menu
 Change Master
 
 === dedit_menu_02
-Rearrange Cards
+Sort Cards
 
 === dedit_menu_03
-Empty the Deck
+Clear Deck
 
 === dedit_menu_04
-Auto-Build All
+Auto-Build
 
 === dedit_menu_05
-Auto-Finish
+Fill Rest
 
 === dedit_menu_06
-Undo Changes
+Undo
 
 === dedit_menu_08
 Back
 
 === dedit_decksort_00
-How should they
-be
-sorted?
+Sort cards how?
 
 === dedit_decksort_01
 Front>Back>M>S
@@ -118,8 +102,7 @@ Empty the deck?
 Deck emptied.
 
 === dedit_recall_00
-Undo the changes
-to
+Undo changes to
 this deck?
 
 === dedit_recall_01
@@ -142,9 +125,8 @@ Shall I build a
 deck?
 
 === dedit_omakase_10
-Shall I finish
-the
-deck?
+Finish building
+this deck?
 
 === dedit_master_00
 Which Master?
@@ -159,20 +141,16 @@ Save the deck?
 Deck saved.
 
 === dedit_save_02
-Quit editing
-without
-saving the deck?
+Quit without
+saving deck?
 
 === dedit_select_use_deck
-Choose the deck
-to
-use in battle.
+Choose a deck
+for battle.
 
 === dedit_select_opp_deck
-Choose the deck
-your opponent
-will
-use.
+Pick opponent's
+deck.
 
 === dedit_ask_edit
 Edit this deck?

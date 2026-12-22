@@ -2,9 +2,7 @@
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Which rule do
-you
-want to battle
-with?
+you want?
 
 === wifi_msg_exchange
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -15,8 +13,7 @@ Exchanging data
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Waiting for the
-other
-player to choose
+other player...
 
 === wifi_msg_end
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -55,8 +52,7 @@ Please wait a
 moment.
 
 === wifi_dw_friend_max
-Your friend list
-is
+Friend list is
 full.
 
 === wifi_dw_friend_none

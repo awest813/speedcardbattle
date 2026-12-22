@@ -136,7 +136,7 @@ from her!<k><p>
 <f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
 <f3d 1 satoru_n><f3d_tl 1>
 <f satoru_n><f3d_wa>Well then, good
-work<f3d_o 0><f3d_i 1>today~<wf 30><k><p>
+work <f3d_o 0><f3d_i 1>today~<wf 30><k><p>
 <f kazuma_n><f3d_wa>What do you
 think she<k><p>
 wrote!?<k><p>

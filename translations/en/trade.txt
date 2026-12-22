@@ -1,7 +1,6 @@
 === trade_00
-The other player
-is
-choosing.
+Other player is
+choosing...
 
 === trade_01
 Trade on these
@@ -12,18 +11,14 @@ From %s!
 
 === trade_03
 Negotiations
-broke
-down...
+broke down...
 
 === trade_04
-The trade did not
-happen.
+Trade cancelled.
 
 === trade_05
-Cards you
-couldn't
-carry
-were bought by
+Extra cards were
+bought by
 Maruhige Shop.
 
 === trade_06

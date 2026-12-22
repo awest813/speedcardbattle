@@ -6,49 +6,37 @@ Choose a mode.
 === wifi_msg_select_friend_battle
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Which friend do
-you
-want to battle?
+Battle which
+friend?
 
 === wifi_msg_select_friend_trade
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Which friend do
-you
-want to trade
-with?
+Trade with which
+friend?
 
 === wifi_msg_select_friend_recipe
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Which friend do
-you
-want
-to swap recipes
-with?
+Swap recipes
+with who?
 
 === wifi_msg_search_friend_battle
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Looking for
-friends
-who
-want to <color 1>battle<color 0>
+Finding friends
+for <color 1>battle<color 0>...
 
 === wifi_msg_search_friend_trade
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Looking for
-friends
-who
-want to <color 1>trade<color 0>
+Finding friends
+for <color 1>trade<color 0>...
 
 === wifi_msg_search_friend_recipe
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Looking for
-friends
-who want
+Finding friends
 to <color 1>swap recipes<color 0>
 
 === wifi_msg_found_friend
@@ -112,10 +100,8 @@ Let the match
 begin.
 
 === wifi_dw_voice
-Start the trade
-with
-voice chat
-%s.
+Start trade with
+voice chat %s.
 
 === wifi_dw_voice_enable
 on

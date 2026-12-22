@@ -1,10 +1,8 @@
 === wls_msg_top
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Please choose a
-wireless
-communication
-method.
+Choose a
+wireless mode.
 
 === wls_msg_recruit
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -15,9 +13,8 @@ battlers to join
 === wls_msg_search
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Looking for
-battlers
-recruiting
+Searching for
+open battles...
 
 === wls_msg_join
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -35,16 +32,13 @@ this battler?
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Battler found!
-Connect with
-this
-battler?
+Connect now?
 
 === wls_msg_select_parent
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Waiting for the
-other
-player to choose
+other player...
 
 === wls_msg_trans_data
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -77,31 +71,24 @@ exchanged.
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Which mode do
-you
-want to play?
+you want?
 
 === wls_msg_rule
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
 Which rule do
-you
-want to battle
-with?
+you want?
 
 === wls_msg_error
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Communication
-with
-the
-other player was
-lost.
+Connection with
+opponent lost.
 
 === wls_msg_error2
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-Communication
-was
+Connection was
 lost.
 
 === wls_msg_push_ok
@@ -113,9 +100,8 @@ continue.
 === wls_msg_opp_cut
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
 <f usami_n>
-The other player
-is
-disconnecting
+Other player is
+disconnecting...
 
 === wls_msg_end
 <f3d 0 usami_n><f3d_i 0><f3d_wa>
@@ -142,12 +128,9 @@ There were no new
 recipes.
 
 === wls_dw_friend_many
-Your friend list
-is
-full.
-Could not add to
-the
-list.
+Friend list is
+full. Could not
+add friend.
 
 === wls_dw_error
 A communication

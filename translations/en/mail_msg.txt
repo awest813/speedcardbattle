@@ -290,7 +290,7 @@ like
 　　　the bottom screen
 　　　file.
 
-　　<color 1>Front<color 6>Back<color 2>Magic<color 4>Super<color 0>
+　<color 1>Front <color 6>Back <color 2>Magic <color 4>Super<color 0>
 
 Move cards by
 <color 1>sliding<color 0>!

@@ -1,35 +1,27 @@
 === shop_msg_single_first
 <f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
-Here's today's
-lineup! See
-anything you
-want?
+Today's lineup!
+See anything?
 
 === shop_msg_single
 <f tencho_n>
 A bit pricey,
-but only the
-rarest cards!
+but rare cards!
 
 === shop_msg_regi_card
 <f tencho_n>
-When you've
-picked all the
-cards, touch the
-cart.
+Done picking?
+Touch the cart!
 
 === shop_msg_ask_card
 <f tencho_n>
-Buy these cards?
-Touch any card
-you don't want!
+Buy these? Tap
+cards to remove!
 
 === shop_msg_rev_card
 <f tencho_n>
-Return cards you
-don't want to
-the Maruhige
-mark.
+Put kept cards
+on Shop mark.
 
 === shop_msg_card
 <f tencho_n>
@@ -46,8 +38,7 @@ them!
 
 === shop_msg_card_info_03
 You can't carry
-any more of that
-card...
+more of this...
 
 === shop_msg_other_card
 <f tencho_n>
@@ -56,18 +47,15 @@ you want?
 
 === shop_msg_not_buy
 <f tencho_n>
-That's more than
-I can sell at
-once... sorry...
+Too many cards
+at once, sorry!
 
 === shop_msg_no_single
 <f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
-Single cards are
-sold out. Check
-back later.
+Singles sold
+out. Come back!
 
 === shop_single_dw_00
-There are cards
-in the cart. Go
-back without
+Cards in cart!
+Leave without
 buying?

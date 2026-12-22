@@ -266,7 +266,7 @@ do...<k><p>
 No need for
 thanks, y'see...<k><p>
 Because Yamada
-is<wf 40><f3d_o 0><f3d_i 1>a star...<k><p>
+is <wf 40><f3d_o 0><f3d_i 1>a star...<k><p>
 <f satoru_n><f3d_wa>Thank you very
 much!<k><p>
 

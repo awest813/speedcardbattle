@@ -145,7 +145,7 @@ Download failed.
 === wifi_dw_download_deck_ok
 You got %s!
 Check it under
-"Decks Received"
+"Deck Inbox"
 in "Options".
 
 === wifi_dw_download_recipe_ok
