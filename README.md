@@ -8,13 +8,26 @@ The original Japanese ROM is kept untouched.
 
 ## Current status
 
-- **Text translation:** complete — `3933 / 3933` entries, validator `PROBLEMS: 0`.
-- **Built ROM:** `Card Hero (English).nds` (64 MiB, both `Msg/jp` and `Msg/kn` patched).
-- **BPS patch:** `Card Hero (English).bps` (round-trip verified).
-- **Boot smoke test:** boots in DeSmuME; title, main menu, name entry, reading-mode help, and save dialogs are in English.
-- **Open quality task:** long-line reflow in story/UI boxes. See `docs/AUDIT_REPORT.md` for counts and the priority list, and `docs/PLAYTEST_CHECKLIST.md` for the manual QA checklist.
+- **Text translation:** **100% complete** — `3,933 / 3,933` entries (`Msg/jp` and `Msg/kn`), validator `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tag typos; 0 long-line warnings).
+- **Dialogue layout & spacing:** Full ROM-wide reflow (`≤ 16` cells/line, `≤ 2` lines/page), fullwidth word-spacing fix for `LD937721.DAT`, and `NameTbl_*` ≤ 8-byte nameplate softlock fix (`STORY: 0 LONG, 0 TALL`; `NPC: 0 LONG, 0 TALL`).
+- **Graphics (Tier 1):** English **SPEED CARD BATTLE: CARD HERO** title screen (`TITLE.z`, verified live in DeSmuME) and English battle banners (`FIRST TURN`, `2ND TURN`, `SUCCESS!`, `FAILED!`).
+- **BPS patch:** `Card Hero (English).bps` — round-trip verified against the untouched Japanese ROM.
 
-See [`HANDOFF.md`](HANDOFF.md) for the full handoff notes, commands, and source quirks.
+### Checksums (SHA-256)
+
+| File | Size (bytes) | SHA-256 |
+|---|---:|---|
+| `Kousoku Card Battle - Card Hero (Japan).nds` (required base ROM) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
+| `Card Hero (English).bps` | 57,385,795 | `5dbdf5ef745325d53fcebc8404a5d18569cefd7cfbaa23c953da9300818eee7` |
+| `Card Hero (English).nds` (patched output) | 67,108,864 | `d9862d3fb433c7ac895016e7aed8d5997625d19809e5e1fd2a8864fcce7287c9` |
+
+### How to apply the patch
+
+1. Obtain your own clean dump of `Kousoku Card Battle - Card Hero (Japan).nds` matching the SHA-256 above.
+2. Open any BPS patcher (e.g. **Floating IPS / FLIPS**, **beat**, or **RomPatcher.js**).
+3. Select `Card Hero (English).bps` as the patch and your Japanese `.nds` as the base ROM, then save the patched `.nds`.
+
+See [`HANDOFF.md`](HANDOFF.md) and [`docs/AUDIT_REPORT.md`](docs/AUDIT_REPORT.md) for full details.
 
 ## What is translated
 
@@ -31,16 +44,8 @@ Both the "kanji" and "hiragana" reading modes are patched to show English.
 
 ## Known limitations
 
-- **Baked-in graphics text** (title logo, some button/label sprites, the name
-  entry keyboard, and date labels `月` / `日`) is stored as tile graphics rather
-  than message text and remains Japanese.
-- The name-entry keyboard still uses kana; you can keep the default name.
-- Many translated lines are longer than the actual text boxes and still need a
-  layout/reflow pass (see `docs/AUDIT_REPORT.md`). `validate.py` only warns on
-  lines over ~30 visible characters, so a clean `PROBLEMS: 0` is not a full
-  layout guarantee.
-- Wireless / Wi-Fi network flows and a full story playthrough have not been
-  manually verified.
+- **Secondary baked-in graphics** (the name-entry kana keyboard, date labels `月` / `日`, and some secondary UI/pack labels) remain Japanese. You can keep the default player name (`Satoru`) during name entry.
+- Wireless / Wi-Fi network flows and a full end-to-end story playthrough have not been manually verified (Chapter 1 and title/menu/save flows were spot-checked in DeSmuME).
 
 ## Requirements
 

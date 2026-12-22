@@ -239,3 +239,17 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `c89144d18a1a5a8ec5a57185a896dd71d1a508e40f6108427ec2dd7aea792bd4` (`690` message files patched, `3933/3933` entries).
   - `Card Hero (English).bps`: `29,783,957` bytes, SHA-256 `cfd6c8cac49fc45e85886bad421d826771dd567e61c15b10a6e4b3dc4bc7d9e9` (round-trip verified).
+
+## 15. Tier 1 English Graphics Pipeline (2026-12-21)
+
+- **Built `tools/patch_gfx.py`** (wired into `tools/build_rom.py`) to unpack/repack LZ10 `.z` archives and re-encode 4bpp/8bpp NITRO `NCGR` + `NCLR` graphics from `assets/en/*.png`.
+- **Patched Tier 1 graphics:**
+  - **Title Screen (`TITLE.z`):** Replaced both `title_bg.NCGR/NCLR` (256×192 8bpp) and `title_logo.NCGR/NCLR` (256×128 8bpp) with our generated English **SPEED CARD BATTLE: CARD HERO** logo, and cleared `title_shine.NCGR` so no Japanese shimmer ghost appears. Verified live in DeSmuME (`work/en_title_full.png`).
+  - **4 Japanese Battle Banners (`BGFx/*.z`):** Generated native arcade pixel-art replacements (`tools/gen_banners.py`) matching `USER TURN` / `WIN!` / `DRAW!`:
+    - `BGFx/AttackFirst.z` (`センコウ` → `FIRST TURN`)
+    - `BGFx/BeUpLast.z` (`コウコウ` → `2ND TURN`)
+    - `BGFx/Success.z` (`セイコウ` → `SUCCESS!`)
+    - `BGFx/Failure.z` (`シッパイ` → `FAILED!`)
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `d9862d3fb433c7ac895016e7aed8d5997625d19809e5e1fd2a8864fcce7287c9` (`690` message files + `6` graphic patches).
+  - `Card Hero (English).bps`: `57,385,795` bytes, SHA-256 `5dbdf5ef745325d53fcebc8404a5d18569cefd7cfbaa23c953da9300818eee7` (round-trip verified).

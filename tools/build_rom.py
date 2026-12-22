@@ -20,6 +20,8 @@ from pathlib import Path
 
 import ndspy.rom
 
+from patch_gfx import ASSETS_DIR, patch_rom_graphics
+
 ROOT = Path(__file__).resolve().parent.parent
 ORIGINAL_ROM = ROOT / "Kousoku Card Battle - Card Hero (Japan).nds"
 WORK = ROOT / "work"
@@ -160,6 +162,8 @@ def build(lang_dir: Path, out_rom: Path, verbose: bool = True) -> None:
                 rom.setFileByName(f"Msg/{lang}/{jp_path.name}", new_data)
                 changed_files += 1
 
+    patched_gfx = patch_rom_graphics(rom, ASSETS_DIR, verbose=verbose)
+
     data = rom.save()
     if len(data) > TARGET_SIZE:
         raise SystemExit(f"Built ROM too large: {len(data)} > {TARGET_SIZE}")
@@ -169,6 +173,7 @@ def build(lang_dir: Path, out_rom: Path, verbose: bool = True) -> None:
     if verbose:
         print(
             f"Built {out_rom} ({len(data)} bytes), changed {changed_files} message files, "
+            f"patched {patched_gfx} graphic archives, "
             f"translated {translated_keys}/{total_keys} entries "
             f"({translated_keys * 100.0 / total_keys:.1f}%)."
         )

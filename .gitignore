@@ -1,6 +1,7 @@
 # ROMs & generated patch binaries (copyrighted / build artifacts)
 *.nds
 *.bps
+*.zip
 *.sav
 *.dsv
 *.dst
