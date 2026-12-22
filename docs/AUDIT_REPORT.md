@@ -253,3 +253,14 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `d9862d3fb433c7ac895016e7aed8d5997625d19809e5e1fd2a8864fcce7287c9` (`690` message files + `6` graphic patches).
   - `Card Hero (English).bps`: `57,385,795` bytes, SHA-256 `5dbdf5ef745325d53fcebc8404a5d18569cefd7cfbaa23c953da9300818eee7` (round-trip verified).
+
+## 16. Title Logo Cleanup & Phase 2 English Graphics (2026-12-21)
+
+- **Title Logo cleanup (`TITLE.z`):** Removed upper-left/upper-right JP blue frame peeks and the old `TM` smudge on the red monster without touching its white teeth; boosted color vibrancy and sharpness on both `title_bg.png` and `title_logo.png`.
+- **Phase 2 graphics (`tools/gen_phase2.py` + `tools/patch_gfx.py` — 32 total graphic archives patched):**
+  - **All 24 Chapter & Tournament Title Cards** (`BG/Chapter_1.z` .. `Chapter_10.z`, `BG/Chapter_11_1.z` .. `Chapter_11_14.z`): Generated crisp 256×80 4bpp English hex banners color-coded by Arc (Speed=orange, Junior=green, Senior=blue, Pro=crimson) and reset `NSCR` palette bits to `0`. Round-trip verified (`work/gfx_phase2/verify_ch1.png`).
+  - **`BIRTHDAY.z`:** Replaced baked-in `月`/`日` tiles with crisp bright-white `M`/`D` glyphs (`work/gfx_phase2/verify_birthday2.png`).
+  - **`Clear.z`:** Replaced `手にいれたカード` with centered `CARDS OBTAINED` in the exact navy-blue cyan-bordered box (`work/gfx_phase2/verify_clear2.png`).
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `257c6b0b4799339bf104359e8cb86f747d7b44b55518f4a5f4ab909b2063be44` (`690` message files + `32` graphic patches).
+  - `Card Hero (English).bps`: `60,041,560` bytes, SHA-256 `51c13b2045d081738bf886a16c69d24b2af3f905c9653106bb5cec7ad33a275a` (round-trip verified).
