@@ -1,15 +1,11 @@
 === c_bat_hlp_178
-The graveyard of
-monsters defeated and
-buried in battle. From
-that graveyard, groans
-are heard night after
-night. Those with
-regrets on the
-battlefield try to
-revive. Now call them
-forth... to fight
-together again.
+A graveyard of monsters
+fallen in battle. Night
+after night, groans
+rise from the earth as
+regretful souls seek to
+revive. Call them forth
+now... to fight again!
 
 === c_alias_hlp_178
 Souls Returning to

@@ -1,16 +1,12 @@
 === c_bat_hlp_141
 The great shaman
-Shamula, all mystery.
-The smoke from the soul-
-censer in her hand
-distorts creatures'
-spatial awareness,
-leaving them in a
-different place when
-they notice. This
-phenomenon later came to
-be called
-teleportation...
+Shamula, shrouded in
+mystery. Smoke from her
+soul-censer distorts
+spatial sense, leaving
+foes elsewhere before
+they notice--later
+called teleportation...
 
 === c_alias_hlp_141
 Human or Demon?

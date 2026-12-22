@@ -1,15 +1,12 @@
 === c_bat_hlp_193
-The heavenly maiden who
-governs the cycle of
-life, death, and
-rebirth, Sophias. Filled
-with the spirit of love,
-she was granted the
-power of 'Rebirth' from
-heaven. The forbidden
-power to return a
-wounded fighter to the
-state before it acted...
+Sophias, the heavenly
+maiden who governs life
+and rebirth. Filled
+with love, heaven gave
+her 'Rebirth'--a
+forbidden power that
+returns a wounded ally
+to its prior state...
 
 === c_alias_hlp_193
 Goddess of Life

@@ -1,15 +1,13 @@
 === c_bat_hlp_208
-Any object is said to
-gain a spirit after long
-years. Rings of years
-beyond counting: well
-over a thousand years
-old, Orint is no
-exception. Deep
-intellect was carved
-into its trunk along
-with its rings, and a
-will was born.
+Any object gains a
+spirit after long
+years. Well over a
+thousand years old,
+Orint is no exception.
+Deep intellect was
+carved into its trunk
+with its rings, giving
+birth to a will.
 
 === c_alias_hlp_208
 Great Rings of Time
