@@ -1,0 +1,2148 @@
+=== mail_haruka_name
+Haruka
+
+=== mail_ichijo_name
+Ichijo
+
+=== mail_tokita_name
+Tokita
+
+=== mail_makoto_name
+Makoto
+
+=== mail_kiriwo_name
+Kiriwo
+
+=== mail_usami_name
+Center Mall
+
+=== mail_blend_name
+Blend-kun
+
+=== mail_kurama_name
+Kurama
+
+=== mail_ika_name
+Ika
+
+=== mail_kazuma_name
+Kazuma
+
+=== mail_kiyomi_name
+Kiyomi
+
+=== mail_komai_name
+Komai
+
+=== mail_nantendo_name
+Nantendo
+
+=== mail_mother_name
+Mom
+
+=== mail_himawari_name
+Himawari Park PR
+Dept.
+
+=== mail_cafe_name
+Ikukan Project
+
+=== mail_boso_name
+Boso Pro-Wrestling
+Office
+
+=== mail_morning_title
+To <pl>
+
+=== mail_morning_text
+　
+<pl>, it's Mom.
+
+Did you make it to
+school on time?
+
+I wanted to record
+that TV show for
+you, but...
+
+Dad was recording
+something else.
+
+I'm sure there'll
+be a rerun!
+
+Have fun all day
+today too!
+　
+
+=== mail_spd_1_title
+Extra battle notes
+
+=== mail_spd_1_text
+　
+To <pl>
+
+Here are my notes
+with a few extra
+tips added!
+
+●Winning & Losing
+
+　<color 1>KO 5 enemy
+　monsters first!<color 0>
+<color 1>　Fill your Stone
+　Gauge & you lose!
+
+　*1 KO = 1 stone
+　*Start w/ 1 stone
+<color 0>
+●Deck Cards
+
+　Monsters　<color 1>10<color 0>
+　Magic　　 <color 1>4<color 0>
+
+　*Max <color 1>2<color 0> per card!
+
+●To start...
+
+　<color 1>Shuffled<color 0> at start
+　<color 1>Coin toss<color 0> picks
+　who goes first!
+
+That's about it!
+
+Gotta thank
+Ichijo-senpai
+later!
+　
+
+=== mail_spd_2_title
+Speed Battle tips!
+
+=== mail_spd_2_text
+　
+Ichijo-senpai gave
+us more great tips,
+remember?
+
+I wrote them all
+up for you!
+
+●Level Up
+<color 1>
+　A KO'ing monster
+　can spend 1 stone
+　to Level Up!
+
+　*Fully heals HP
+　*Max LV varies by
+　 monster
+<color 0>
+●Stones
+<color 1>
+　Used stones refresh
+　on your next turn!
+<color 0>
+●Card Details
+<color 1>
+　Hold L or R and
+　touch a card!
+　*L/R flips pages
+
+　<color 0><color 1>Y Button<color 0> works too!
+<color 0>
+Pretty thoughtful,
+huh?
+
+As a bonus, take
+this card!
+
+It's Beyond!
+From the Shop
+Owner!
+
+He told me to keep
+it as a gift!
+
+Lucky me!
+
+I figured <pl>
+would use it better
+than me...
+
+Wait, max 2 per
+card in a deck!
+
+Guess it's useless!
+
+<color 7>
+　　　Touch the
+　　　card!
+　　　　↓↓　　
+
+=== mail_deck_1_title
+[Important] Deck
+edit
+1!
+
+=== mail_deck_1_text
+　
+Let me explain
+the deck select
+screen.
+
+First, look at this
+screen!
+
+The top screen shows
+the contents of the
+deck
+currently selected
+below!
+　<color 1>
+①"MAX"
+
+　The highest rarity
+　of any card
+　in this deck.
+
+　*If a deck of all
+　"1"s
+　　has even one "5",
+　　this shows "5"!
+<color 3>
+②"TOTAL"
+
+　The sum of the
+　rarities
+　of all cards in the
+　deck.
+
+　*Battling a friend?
+　　Try picking this
+　　number
+　　and building decks
+　　to match!
+<color 4>
+③How many of each type
+　are in this deck.
+　
+　From the top:
+<color 1>
+　　"Front"<color 6>
+　　"Back"<color 2>
+　　"Magic"<color 4>
+　　"Super"
+<color 2>
+④Bottom screen buttons
+
+　"Name" = rename
+　deck.
+　"Copy" = copy to
+　last
+　row.
+　"Clear" = delete
+　deck.
+<color 0>
+Continued in the
+next
+mail!
+　　
+
+=== mail_deck_2_title
+[Important] Deck
+edit
+2!
+
+=== mail_deck_2_text
+　
+This is the deck
+edit
+screen!
+
+
+Now look at this
+screen!
+
+<color 1>Top screen<color 0>　is the
+deck
+　　　　　　you're
+　　　　　　editing.
+
+<color 1>Bottom screen<color 0>　is
+like
+　　　　　　a file of
+　　　　　　the cards
+　　　　　　you own.
+
+
+　<color 5>① means you're editing
+　　　this row right
+　　　now!
+
+　<color 1>Touch the ② arrows to
+　　　choose which row
+　　　to
+　　　edit on the top
+　　　screen.
+
+　<color 6>The ③ buttons switch
+　　　the bottom screen
+　　　file.
+
+　　<color 1>Front<color 6>Back<color 2>Magic<color 4>Super<color 0>
+
+Move cards by
+<color 1>sliding<color 0>!
+<color 1>Quick taps<color 0> work too.
+
+Play around with it
+and get the hang of
+it!
+
+Oh, right!
+
+You can edit decks
+right
+before a battle, but
+you
+can also go anytime
+from
+the <color 1>Menu<color 0>!
+
+Remember that.
+
+See ya!
+　
+
+=== mail_collection_title
+[Important]
+Collection!
+
+=== mail_collection_text
+Hey there!
+
+Let me explain how
+to
+read
+the <color 1>Collection
+screen<color 0>.
+
+You can reach it
+from the <color 1>Menu<color 0>!
+
+<color 5>
+Look at ①!
+
+　This shows the
+　card's
+　"rarity"!
+
+　The more lights are
+　on,
+　the "rarer" the
+　card...
+　meaning it's scarce
+　and precious.
+<color 6>
+Look at ②!
+
+　This shows the
+　card's
+　"usage level"!
+
+　The more you use it
+　in battle, the
+　closer
+　this meter gets to
+　MAX.
+
+　When it hits MAX,
+　the card gets a
+　crown.
+　And when that
+　happens...
+
+　Who knows... maybe
+　something nice
+　might
+　happen...!?
+<color 0>
+
+　On the Collection
+　screen,
+　selecting a card
+　shows
+　a 3D model of the
+　monster
+　on the top
+　screen...
+
+　Press the <color 1>A Button<color 0>
+　then
+　to see something
+　cool!
+　Give it a try!
+　
+
+Oh, right!
+Haruka told me
+everything!
+
+You gave up on
+starting
+a club once, but
+you're
+forming it after
+all!
+You're really
+entering
+the National
+Tournament!?
+Something about a
+rival...
+
+You're seeing the
+teacher
+again tomorrow,
+right?
+Hope you get the OK
+this time!
+　
+
+=== mail_info_title
+Greetings
+
+=== mail_info_text
+　
+Dear <pl>,
+
+Hello!
+
+Please excuse this
+sudden message.
+
+We are Nantendo Co.,
+Ltd.,
+the developers of
+Card Hero.
+
+Thank you for
+starting Card Hero!
+
+Your Play Terminal
+sent us your
+information,
+
+so we are writing
+to you this way.
+
+
+If we have any news
+for you in the
+future,
+we will send it here
+by mail. Thank you.
+
+<color 7>
+A present awaits you
+too,
+so look forward to
+it!
+<color 0>
+
+That is all for now.
+
+Please keep enjoying
+Nantendo!
+　
+
+=== mail_spa_title
+A card for you
+
+=== mail_spa_text
+　
+Yo!
+
+Take good care of
+the Bomzo I gave
+you!
+
+I'm a generous guy,
+so here's one more
+card.
+
+
+Here.
+
+It's Spartas.
+Perfect for you,
+right?
+　
+
+=== mail_spa_stop_title
+Discontinued!
+
+=== mail_spa_stop_text
+　
+<pl>!
+
+I just heard a
+shocking
+rumor!
+
+Apparently, <color 1>Spartas<color 0>
+has been
+<color 1>discontinued<color 0>!
+
+The reason, they
+say,
+is
+"it's just too
+useless"...
+What a surprise.
+
+Spartas has always
+been
+treated rather
+poorly,
+but now that
+production
+has stopped, its
+value
+should really go up!
+
+I'm glad I kept it
+safe
+and didn't give it
+away...
+
+Well then!
+　
+
+=== mail_menu_title
+[Important] Battle
+menu!
+
+=== mail_menu_text
+　
+Hello, <pl>.
+
+Thank you for always
+using Center Mall.
+
+Let me explain the
+menu
+that START opens
+during battle.
+
+　↓↓↓↓↓
+
+<color 6>[Give Up]<color 0>
+
+You can abandon the
+battle.
+<color 1>
+*However, if you
+give
+up,
+　the points you'd
+　earn
+　that match become
+　0.
+
+*A loss also goes
+　on your record.
+<color 0>
+<color 6>[Leave to CPU]<color 0>
+
+You can temporarily
+pass
+the baton to the
+"CPU",
+the computer.
+
+(From when you pick
+this
+　command until End
+　Turn,
+　the CPU plays for
+　you.)
+<color 1>
+*But use it even
+once
+　in a battle makes
+　your
+　"Solo Battle Bonus"
+　for that match 0.
+
+<color 6>[Suspend]<color 0>
+
+Pauses the battle
+and
+turns off the power.
+<color 1>
+*Turn the power back
+on
+　to resume the
+　battle
+　right where you
+　left
+　off.<color 0>
+
+That's all for the
+menu.
+Please keep enjoying
+Center Mall!
+　
+
+=== mail_blend_title
+Blend-kun
+
+=== mail_blend_text
+　
+
+I am Blend-kun.
+
+
+I am at Maruhige
+Shop.
+
+
+Combine cards
+
+
+to make new cards.
+
+
+Please insert the 3
+cards
+
+
+listed in the
+recipe.
+
+
+
+The numbers show
+
+
+how many of that
+card
+
+
+you have in your
+collection,
+
+
+and how many you'll
+have
+
+
+after blending.
+
+
+
+If no number
+appears,
+
+
+the card is either
+in a
+deck
+
+
+or you don't own it.
+
+
+
+Recipes grow over
+time.
+
+
+Please come visit!
+　
+
+=== mail_new1_title
+New series on sale!
+
+=== mail_new1_text
+　
+<pl>!
+
+Big news!
+
+A new Booster Pack
+series
+has been released!
+
+The name of series 3
+is...
+
+　↓↓↓↓↓
+
+"<color 1>Fantasy Road<color 0>"!!!
+
+It's packed with
+monsters
+for advanced
+players!
+
+Hurry to Maruhige
+Shop!
+I'll save my points
+and go buy some too!
+　
+
+Oh, right!
+About Kiriwo
+Nasuka...
+
+That's who you said
+you'd beat at the
+National Tournament,
+right?
+
+He was on TV again
+the other day!
+
+He might be picked
+as
+this year's
+Battler of the Year!
+
+He really is
+amazing!
+I only saw a bit of
+his match, but he
+beat
+tough-looking adults
+in glasses, one by
+one.
+　
+It was a little
+scary...
+　
+The reporter's
+comment,
+"He's better than
+adults,"
+was so ordinary
+I just had to
+laugh...
+
+Let's work hard
+so we don't lose
+either!
+
+Well then, excuse
+me!
+　
+
+=== mail_annai_title
+The invitation's
+here!
+
+=== mail_annai_text
+　
+<pl>!
+
+The National
+Tournament
+invitation arrived!
+Wanna talk at our
+usual park?
+
+See ya!
+Later!
+　
+
+=== mail_stone_title
+Stones in Junior
+Rule
+
+=== mail_stone_text
+　
+This is about what I
+said
+I'd mail you during
+that battle earlier.
+
+Let's talk stones
+in Junior Rule.
+<color 1>
+HP your Master loses
+can be used as
+stones,
+so a pinch could
+become
+a chance to come
+back!
+<color 0>
+That's what we
+covered
+during the battle.
+
+
+Actually, there was
+one more thing I
+wanted
+to tell you.
+<color 1>
+It's about how many
+stones
+come back when
+a monster falls.
+<color 0>
+In Junior Rule,
+the stones you get
+back are
+
+"<color 1>the fallen
+monster's
+level<color 0>"
+
+in number.
+
+A <color 1>Lv. 1<color 0> monster
+returns <color 1>1<color 0>.
+A <color 1>Lv. 2<color 0> monster
+returns <color 1>2<color 0>.
+
+......
+
+And so on.
+
+It hurts when a
+high-level
+monster falls, but
+you get
+that many stones
+back...
+<color 1>
+So a pinch really
+might
+become your chance!
+
+That's the idea!
+<color 0>
+Remember it well!
+See ya!
+　
+
+=== mail_kiai_title
+About Focus
+
+=== mail_kiai_text
+　
+Oh, right!
+
+One more important
+thing
+I should tell you.
+<color 1>
+A monster that uses
+"Focus":
+
+-Damage taken drops
+by 1
+　for a short time
+-Power goes up by 1
+　for a short time
+<color 0>
+So far, so good.
+
+But
+
+the power boost is
+for
+"<color 1>normal attacks<color 0>"
+only.
+
+Monsters attack two
+ways:
+"<color 1>normal attacks<color 0>" and
+"<color 6>special moves<color 0>"...
+
+<color 1>① Top: "normal attack"<color 0>
+<color 6>② Bottom: "special move"<color 0>
+
+Got it!
+
+Normal attacks are
+marked
+with a "<color 1>!<color 0>", so
+you'll
+spot them right
+away.
+
+That's all!
+Did that make sense?
+　
+See ya!
+　
+
+=== mail_new2_title
+Another new series!
+
+=== mail_new2_text
+　
+<pl>!
+
+Huge news!
+
+Another new Booster
+Pack
+series has been
+added!
+
+Series 4... its name
+is
+
+　↓↓↓↓↓
+
+"<color 1>Last Imperial<color 0>"!!!
+
+I don't really get
+the meaning, but it
+sounds so cool!
+
+What cards are
+inside...?
+Just imagining it
+is exciting!
+
+Rumor has it, some
+cards
+are banned from
+Speed battles!
+
+Oh, and! And also!
+
+They've apparently
+started
+selling something
+called
+"<color 1>Single Cards<color 0>"!
+
+They cost a bit
+more,
+but you can pick and
+buy
+the exact rare card
+you want!
+
+By the way, the
+stock
+of
+Single Cards changes
+with
+the Shop Owner's
+mood...
+
+Aaah!
+I can't just sit
+here!
+
+I'm off to Maruhige
+Shop
+right now!
+You should hurry
+too,
+<pl>!
+　
+
+=== mail_koma_title
+It's Komai!
+
+=== mail_koma_text
+　
+Hey there!
+It's me, Komai!
+
+Are you making good
+use
+of the Polis Spinner
+I gave you?
+
+I told you Polis
+Spinner
+can act twice, but
+actually,
+there are several
+ways
+to use those two
+actions...
+<color 1>
+-Attack twice in a
+row
+-Attack, then fall
+back<color 0>
+
+You probably noticed
+those pretty
+quickly...
+
+But there's one more
+surprising tactic!
+
+It's...
+
+<color 1>-Focus, then attack!<color 0>
+
+Did you know?
+
+Touch Polis Spinner
+and
+
+the "<color 1>Focus<color 0>" command
+
+appears. If you
+didn't know,
+give it a try next
+time.
+
+Honestly, I kept
+quiet
+because I thought
+you'd
+discover it yourself
+while battling, and
+that
+would be better for
+you...
+
+But I heard you're
+entering
+the National
+Tournament...
+
+So I thought, if
+anything
+I know can help you,
+I should tell you!
+
+
+I'm rooting for you,
+<pl>!
+Hope you can win it
+all!
+
+If possible, I'd be
+happy
+if you won the title
+with my Polis
+Spinner!
+
+Hahaha!
+See ya!
+　
+
+=== mail_bento_title
+Your lunch
+
+=== mail_bento_text
+　
+<pl>, it's Mom.
+
+Your lunch...
+have you finished it
+already?
+
+I made tonkatsu
+for today's lunch.
+
+I just had a feeling
+tonkatsu was the way
+to go.
+
+I wonder why.
+
+Anyway,
+the reason I'm
+mailing you...
+
+I forgot to pack the
+sauce!
+
+I know better than
+anyone
+how hard it is to
+eat
+tonkatsu without
+sauce...
+
+I'm so sorry.
+
+I hope one of your
+friends
+brought their own
+sauce...
+
+Well then!
+
+I'm off to gardening
+class
+this afternoon.
+
+I'll be back by
+evening.
+　
+
+=== mail_map_title
+Map
+
+=== mail_map_text
+　
+Hey, <pl>!
+
+
+I'm sending you a
+map
+to my house.
+
+Come visit with
+Haruka!
+
+See ya!
+　
+
+=== mail_letter_1_title
+To Haruka
+
+=== mail_letter_1_text
+　
+To Haruka!
+
+It's me!
+Kazuma!
+
+Sorry for the sudden
+mail!
+
+I got this address
+from
+one of the friends
+you were with the
+other day!
+
+Well, I kinda forced
+him to tell me...
+
+Hehe.
+
+I'll write my
+address,
+so let's start
+writing
+right away!
+
+3-chome 3-3-8　
+
+Kazuma Suoh
+
+That's me!
+
+I'll be waiting!
+Please write back!
+
+P.S.
+I love you!
+　
+
+=== mail_letter_2_title
+!!!!!
+
+=== mail_letter_2_text
+　
+That last mail was a
+mistake!
+
+Delete it, OK!?
+Delete it right now,
+OK!?
+
+Got it!?
+　
+
+=== mail_mas_b_title
+Black Master
+
+=== mail_mas_b_text
+　
+Dear <pl>,
+
+Thank you for always
+playing Card Hero!
+
+You seem to be
+working
+very hard with White
+Master!
+
+In recognition of
+that effort...
+
+we present you the
+other Master!
+
+<color 1>Black Master<color 0> is
+charming too!
+Please give it a
+try!
+
+Please keep enjoying
+Card Hero!
+　
+
+=== mail_mas_w_title
+White Master
+
+=== mail_mas_w_text
+　
+Dear <pl>,
+
+Thank you for always
+playing Card Hero!
+
+You seem to be
+working
+very hard with Black
+Master!
+
+In recognition of
+that effort...
+
+we present you the
+other Master!
+
+<color 1>White Master<color 0> is
+charming too!
+Please give it a
+try!
+
+Please keep enjoying
+Card Hero!
+　
+
+=== mail_last_title
+To <pl>
+
+=== mail_last_text
+　
+<pl>,
+
+Congratulations!
+
+
+I hear you defeated
+Master X
+and obtained the
+phantom Master!
+
+It feels like ages
+ago
+that I gave you
+those 3 Spartas
+cards...
+
+Does it feel like a
+story
+has come to an end,
+leaving you a bit
+dazed...?
+
+I'm sure you know,
+<pl>,
+but if you feel like
+"it's all over", it
+isn't.
+
+The world of Card
+Hero
+goes on endlessly.
+
+And
+
+it spreads on and
+on.
+
+
+Collect every card.
+
+Train your favorite
+cards
+to the max.
+
+Aim for the
+strongest
+deck.
+
+Win with the weakest
+deck.
+
+
+Each of you can set
+your own goals
+and find your own
+way
+to have fun.
+
+
+What will you do,
+<pl>?
+
+As for me, I hope
+you'll
+cherish the
+one-of-a-kind
+
+"deck of your very
+own"
+
+that only you can
+have.
+
+
+Well then!
+Come battle me
+again!
+　
+
+=== mail_evening_title
+A new game
+
+=== mail_evening_text
+　
+<pl>, it's Mom.
+
+Hey, <pl>!
+
+Mom bought a new
+game
+today!
+
+Hehehe.
+
+Pretty unusual,
+right?
+
+
+It's called Card
+Hero.
+
+They had a special
+on
+TV
+earlier and it
+looked
+fun,
+so I just had to buy
+it.
+
+It looks hard,
+but it's actually
+easy
+once you try it!
+
+Want to give it a
+go?
+
+
+By the way, that TV
+special
+turns out it was a
+rerun.
+
+It's probably the
+show
+you missed the other
+morning.
+
+This time I made
+sure
+to record it for
+you,
+so don't worry!
+
+Well then!
+Come home safe!
+　
+Dad's coming home
+early
+tonight too, so
+maybe
+the three of us
+could
+go
+get some Chinese
+food?
+　
+
+=== mail_simu_title
+Simulator installed!
+
+=== mail_simu_text
+Dear <pl>,
+
+Thank you for always
+using Center Mall.
+
+We have an
+announcement
+for you.
+
+Center Mall has
+installed
+a new facility:
+
+the "<color 1>Simulator<color 0>".
+
+
+It lets you simulate
+battles
+against the CPU,
+pitting
+your own decks
+against
+each other, or
+against
+a friend's deck.
+
+Fighting your own
+deck
+to test its strength
+should be great
+training!
+
+<color 1>
+*However, battles
+here
+　are not recorded.
+　Also, post-battle
+　points
+　won't include the
+　"Base Bonus", so
+　please
+　keep that in mind.
+<color 0>
+Finally, let me
+explain
+<color 1>Make Card<color 0> once more,
+just in case.
+<color 1>
+Make Card is
+
+a forbidden
+technique:
+sacrifice "1" of
+your
+Master's own HP
+
+to draw 1 card.
+
+<color 0>
+It's in the <color 6>menu
+screen<color 0>
+opened with START,
+so please be
+careful.
+
+
+That's all for the
+news!
+
+Please keep enjoying
+Center Mall!
+
+=== mail_kurama_title
+Memento: all 14
+events!
+
+=== mail_kurama_text
+　
+<pl>.
+
+Congratulations on
+clearing
+all 14 Kurama Club
+events.
+
+As promised,
+here's a memento.
+
+It's a super-rare
+<color 1>alternate-art<color 0> card.
+
+Why this card, you
+ask...?
+
+For a moment, I saw
+your brave figure,
+cutting
+down enemy after
+enemy,
+overlap with this
+monster...
+
+It was the rarest
+card
+in my collection,
+but it belongs with
+you.
+
+Keep coming to our
+events.
+
+Keep striving to
+become
+a true <color 1>Card Hero<color 0>.
+　
+
+=== mail_birthday_title
+Happy Birthday
+
+=== mail_birthday_text
+　<color 7>
+<pl>
+
+Happy birthday!
+
+
+I'm giving <pl>
+
+a super special
+present!
+
+How did I get it,
+you
+ask!?
+
+That's a secret☆
+
+I hope you like
+it...
+　<color 0>
+
+=== mail_bozo_title
+Bomzo
+
+=== mail_bozo_text
+　
+Yo!
+
+Heard you've been
+training
+that Bomzo I gave
+you!
+Word's going around
+Center Mall!
+
+If you love it that
+much,
+maybe I'll give you
+my rare Bomzo too!
+
+I'm just too
+generous, huh.
+　
+Huh?
+Where'd I get it?
+
+Like I'd tell you.
+　
+
+=== mail_ika_title
+How's it squidding?
+
+=== mail_ika_text
+　
+My name is Ika.
+
+So you've been
+training
+your squid cards!
+I heard the rumors
+at Center Mall.
+
+To think you love
+squid
+that much...
+
+For you, I shall
+give
+this card.
+
+It's a precious
+one...
+but I don't mind.
+
+From today, you too
+are squid royalty.
+　
+
+=== mail_kiyomi_title
+Dear <pl>!
+
+=== mail_kiyomi_text
+　
+Here's a super-duper
+cute card!
+　
+
+=== mail_himawari_title
+★Ad: Himawari Hill
+Park
+
+=== mail_himawari_text
+　<color 4>
+So much fun!!
+Himawari Hill Park☆
+
+■Regular events
+　(every other day)
+
+　-Take a photo with
+　　Pan-ta-kun!!
+
+　　The park's idol,
+　　Pan-ta the panda!
+　　Get a photo
+　　together!
+　　(600 yen each)
+
+　-Nomura Grand
+　Circus!!
+
+　　Witness miracles!
+
+　　*In case of rain,
+　　　we must cancel.
+
+■Special stage
+
+　(Starring) Billy
+　Yamada
+
+　　Sponsor:
+　　Dominica Notebooks
+
+　　Enjoy a stage full
+　　of
+　　moody atmosphere☆
+
+
+So many fun events!!
+Come visit,
+everyone!!
+
+*Show this mail at
+the
+gate
+　for 2% off
+　admission!!
+　
+
+=== mail_cafe_title
+★Ad: I☆Ku☆Kan
+
+=== mail_cafe_text
+　<color 5>
+A new kind of comic
+cafe
+
+"I☆Ku☆Kan"
+
+We are the talk of
+the
+town,
+a new kind of comic
+cafe!
+
+With a full library
+and the latest
+facilities,
+we await you for
+a comfortable time.
+
+Please come visit
+us!
+
+*Show this mail at
+entry
+　for 2.5 minutes
+　free!
+　
+*We strictly refuse
+use
+　for sleeping over.
+　You may be asked to
+　leave
+　immediately, so
+　please
+　understand.
+　
+
+=== mail_boso_title
+★Ad: Boso
+Pro-Wrestling
+
+=== mail_boso_text
+　<color 3>
+★Boso Pro-Wrestling
+is here!★
+
+The laughing fight
+troupe
+"Boso Pro-Wrestling"
+comes to Monhiro
+Community Center!!!
+
+[Match Card]
+
+Mita Liger　VS　Taida
+Mask
+Daigakuimo Kobachi
+　VS　Entrance Exit
+Kira☆Khan　VS
+Michael Jimimaro
+
+Skanpin Ueyanagi　VS
+Great Shoshimin
+
+Opening act:
+Wariorosu
+
+
+Tickets: 1800 yen in
+advance
+
+Sponsor: Niban Bento
+　<color 0>
+
+=== mail_nin0_text
+　
+Dear <pl>,
+
+This is the Nantendo
+Prize Department.
+
+Thank you for always
+playing Card Hero.
+
+We hear you've been
+training your
+favorite card,
+<pl>.
+
+So Nantendo has
+a card gift for you!
+
+This card is an
+<color 1>alternate-art<color 0>
+version
+drawn by a Card Hero
+fan
+on the Nantendo
+staff.
+
+It's a
+<color 1>limited-edition<color 0>
+super-rare card!
+
+We hope this card
+makes
+Card Hero even more
+fun
+for you.
+
+Please keep enjoying
+Nantendo!
+　
+
+=== mail_nin1_text
+　
+Dear <pl>,
+
+This is the Nantendo
+Prize Department.
+
+Are you enjoying
+Card Hero?
+
+We hear you've been
+training lots of
+your favorite cards,
+<pl>.
+
+So Nantendo has
+a card gift for you!
+<color 1>
+This card is super
+rare!
+You can't pull it
+from Booster
+Packs!!!
+<color 0>
+The only way to get
+it
+is to make it with
+"<color 1>Blend-kun<color 0>"...!
+
+There should be new
+<color 1>recipes<color 0>, so please
+visit the card shop.
+
+We hope this card
+makes
+"Card Hero" even
+more
+fun
+for you.
+
+That is all.
+　
+
+=== mail_nin2_text
+　
+Dear <pl>,
+
+This is the Nantendo
+Prize Department.
+
+Thank you for always
+playing Card Hero.
+
+
+<pl>!
+<color 1>
+Congratulations on
+collecting every
+card!!!
+<color 0>
+To think you'd play
+that much...
+
+The whole staff is
+bursting with joy!
+
+With congratulations
+and gratitude...
+
+we present you
+this card!
+
+Please keep enjoying
+Nantendo!
+　
+
+=== mail_nin3_text
+　
+Dear <pl>,
+
+This is the Nantendo
+Prize Department.
+
+Thank you for always
+playing Card Hero.
+
+
+<pl>...
+
+
+At last...
+
+At last, you can
+obtain this card...
+
+To think someone
+would
+actually get this
+card...
+
+The whole staff is
+amazed.
+
+
+<pl>...
+
+Please keep enjoying
+Nantendo!
+　
+
+=== mail_nin4_text
+　
+Dear <pl>,
+
+This is the Nantendo
+Prize Department.
+
+Thank you for
+playing
+on Wi-Fi!
+
+To our precious
+customer,
+<pl>...
+
+we present this
+card!
+<color 1>
+Limited edition!
+A super-rare alt-art
+card!
+<color 0>
+Use this card to
+battle
+and trade with
+friends
+far away!
+
+Please keep enjoying
+Nantendo!
+　
+
+=== mail_nin0_title
+Gift: Papatott!
+
+=== mail_nin1_title
+Gift: Octoross!
+
+=== mail_nin2_title
+Gift: Death Sheep!
+
+=== mail_nin3_title
+Gift: Phantom!
+
+=== mail_nin4_title
+Gift: Noir!
+
+=== mail_nin5_title
+Gift: Byogle!
+
+=== mail_nin6_title
+Gift: Gigantas!
+
+=== mail_nin7_title
+Gift: Donga Donga!
+
+=== mail_nin8_title
+Gift: Messiah!
+
+=== mail_nin9_title
+Gift: Cordra!
+
+=== mail_nin10_title
+Gift: Ragapopple!
+
+=== mail_nin11_title
+Gift: Arapopple!
+
+=== mail_nin12_title
+Gift: Elspinner!
+
+=== mail_nin13_title
+Gift: Hollowdain!
+
+=== mail_nin14_title
+Gift: Valter!
+
+=== mail_nin15_title
+Gift: Shamula!
+
+=== mail_nin16_title
+Gift: Morgan!
+
+=== mail_nin17_title
+Gift: Phantom
+Mirror!
+
+=== mail_nin18_title
+Gift: Gospel Bell!
+
+=== mail_nin19_title
+Gift: Spartas
+Awakened!
+
+=== mail_nin20_title
+Limited gift:
+Manatott!
+
+=== mail_nin21_title
+Limited gift: Bomzo!
+
+=== mail_nin22_title
+Limited gift: Geira!
+
+=== mail_nin23_title
+Limited gift:
+Shinzanmaru!
+
+=== mail_nin24_title
+Limited gift: Gaoh
+Basara!
+
+=== mail_nin25_title
+Limited gift: Raffy!
+
+=== mail_nin26_title
+Congrats! Full
+collection!
+
+=== mail_nin27_title
+Kurama Club fully
+cleared!
+
+=== mail_nin28_title
+Limited gift:
+Beyond!
+
+=== mail_nin29_title
+Limited gift: Rouge!
+
+=== mail_nin30_title
+Limited gift:
+Yanbaru!
+
+=== mail_nin31_title
+Limited gift:
+Gantas!
+
+=== mail_nin32_title
+Limited gift: Fleur!
+
+=== mail_nin33_title
+Limited: Ghost
+Sheep!
+
+=== mail_nin34_title
+Limited gift: Jares!
+
+=== mail_nin35_title
+Limited gift: Jaret!
+
+=== mail_nin36_title
+Limited: Ash & Lolo!
+
+=== mail_nin37_title
+Limited gift:
+Citrus!
+
+=== mail_nin38_title
+Limited: True Hero
+Dain!
+
+=== mail_nin39_title
+Limited gift: Zeck!
+
+=== mail_nin40_title
+Limited gift: Pigmy!
+
+=== mail_nin41_title
+Limited gift:
+Latine!
+
+=== mail_nin42_title
+Limited: Sophias!
+
+=== mail_nin43_title
+Limited gift:
+Zombie!
+
+=== mail_nin44_title
+Limited gift: Janu!
+
+=== mail_nin45_title
+Limited gift: Fool!
+
+=== mail_nin46_title
+Limited gift:
+Assassin!
+
+=== mail_nin47_title
+Limited gift: Adora!
+
+=== mail_nin48_title
+Limited gift:
+Gungnir!
+
+=== mail_nin49_title
+Limited gift: Zeth!
+
+=== mail_nin50_title
+Limited gift:
+Oyakodake!
+
+=== mail_nin51_title
+Limited gift: Manx!
+
+=== mail_nin52_title
+Limited gift:
+Kamuro!
+
+=== mail_nin53_title
+Limited gift: Yummy!
+
+=== mail_nin54_title
+All cards at MAX
+usage!
+
+=== mail_test_title
+Test mail
+
+=== mail_test_name
+Programmer
+
+=== mail_test_text
+Display test
+
+=== mail_test2_title
+Test mail 2
+
+=== mail_test2_name
+Programmer 2
+
+=== mail_test2_text
+Line break test
+When breaking lines
+in a cell
+
+=== mail_test3_title
+At summer's end
+
+=== mail_test3_name
+a
+
+=== mail_test3_text
+b
+
+=== mail_msg_none
+<f satoru_n><f3d 0 satoru_01><f3d_i 0><f3d_wa><s 0>
+Looks like there's
+no new mail...
+
+=== mail_msg_new
+<f satoru_n><f3d 0 satoru_01><f3d_ri 0><f3d_wa><s 0>
+Oh!
+New mail just
+arrived!
+
+=== mail_dw_add_card
+You got the card
+attached to the
+mail!
+
+=== mail_dw_sell_card
+Cards you couldn't
+carry
+were bought by
+Maruhige Shop.
+
+=== mail_header_01
+Subject
+
+=== mail_header_02
+From
+
+=== mail_footer_01
+Card

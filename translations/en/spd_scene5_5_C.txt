@@ -1,0 +1,22 @@
+=== sc5_5_C_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n>A tie, huh.<k><p>
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+A tie is just
+like Ika, isn't<k><p>
+it.<k><p>
+<f satoru_n><bgm_silent 0 0>
+(I don't think
+it has anything<k><p>
+to<k><p>
+do with
+squid...)<k><p><bgm_silent 100 normal>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+One more time,
+please!<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n>I'll take you
+on!<k><p><bgm_stop normal>

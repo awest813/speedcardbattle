@@ -1,0 +1,443 @@
+# ctr_kiriwo.txt: 25 entries, 2059 Japanese chars
+
+=== ctr_kiriwo_greet_01
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>やあ、<pl>君<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>お！キリヲ<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>どう？調子は<k><p>
+<f satoru_n><f3d_wa>
+うん
+まあまあかな<k><p>
+<f kiriwo_n><f3d_wa>カードヒーロー楽しんでる？<k><p>
+<f satoru_n><f3d_wa>ああ！<k><p>
+<f kiriwo_n><f3d_wa>そうか！
+それはよかった！<k><p>
+
+=== ctr_kiriwo_greet_02
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>やあ、<pl>君<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>おっす<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 kiriwo_n><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 kiriwo_04><f3d_tl 5><f3d_p 5 2>
+<f kiriwo_n><f3d_wa>
+このあいださ…
+女子高生とバトルしたんだよ<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+女子高生っていうと…
+キヨミさんか<k><p>
+<f3d_o 0><f3d_i 3>
+<f kiriwo_n><f3d_wa>
+彼女がさ…<k>
+マッド・ダミーを見て
+かわいいって言うんだ<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>ははは<k><p>
+<f3d_o 3><f3d_i 5>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2>
+<f kiriwo_n><f3d_wa>
+というか彼女は
+何を見てもかわいいと言うんだよね<k><p>
+<f3d_o 4><f3d_i 0>
+<f satoru_n><f3d_wa>
+女子は何見ても
+すぐかわいいって言うからなぁ<k><p>
+<f kiriwo_n><f3d_wa>
+わからない…
+僕にはわからない<k><p>
+
+=== ctr_kiriwo_greet_03
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>やあ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 kiriwo_n><f3d_tl 2><f3d_p 2 2><f3d_i 2>
+<f3d 3 kiriwo_04><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+おっす<k><f3d_o 0><f3d_i 1>
+あれ？なんか疲れ気味？<k><p><f3d_o 2><f3d_i 3>
+<f kiriwo_n><f3d_wa>ちょっと睡眠不足なんだよね<k><p>
+<f3d_of 1><f3d_on 0>
+<f satoru_n><f3d_wa>
+かわいいの定義について
+考えてて眠れなかったのか？<k><p>
+<f kiriwo_n><f3d_wa>
+そうじゃないけどさ…<k>
+最近なかなか寝つけないんだ<k><p>
+<f satoru_n><f3d_wa>
+運動不足なんじゃないの？
+今度サイクリングでも行こうぜ<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_04><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f kiriwo_n><f3d_wa><f3d_o 0><f3d_i 1>え…<k><p>
+<f satoru_n><f3d_wa>ん？
+どした？<k><p><f3d_o 1><f3d_i 0>
+<f kiriwo_n><f3d_wa>いや…なんでもない<k><p>
+
+=== ctr_kiriwo_greet_04
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>やあ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+よぉ！<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kiriwo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+なぁなぁ
+前回、別れた後で思ったんだけど<k><p>
+もしかして自転車に乗ったことが
+ないとかだったりする？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_02><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_07><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+う…<wf 30><k><p>
+いや…<wf 30><f3d_o 0><f3d_i 1>正確には
+一度だけあるんだ<k><p>
+<f satoru_n><f3d_wa>たった１回…？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_07><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f kiriwo_n><f3d_wa>
+その時にさ…木に激突して
+自転車を大破させてしまったんだ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+えー！！！マジで！？<wf 20><k><f3d_o 2><f3d_i 3>
+意外と運動オンチなんだな！<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_02><f3d_tl 0><f3d_on 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+いや、ちがっ…<wf 40><k><p>
+違うんだよ、<f3d_o 0><f3d_i 1>ちょっと聞いてくれよ
+バトル終わったら話すよ<k><p>
+
+=== ctr_kiriwo_greet_05
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 kiriwo_n><f3d_tl 3><f3d_p 3 2>
+<f3d 4 kiriwo_04><f3d_tl 4><f3d_p 4 2>
+<f kiriwo_n><f3d_wa>やあ、元気？<k><p>
+<f satoru_n><f3d_wa>
+おう！<k><p><f3d_of 1><f3d_on 2>
+あのさー
+自転車が怖いって言ってたけど<k>
+倒れそうになったら
+地面に足をつけばいいんじゃない？<k><p>
+<f3d_o 0><f3d_i 3>
+<f kiriwo_n><f3d_wa>
+…いや、うん
+そうなんだけど<k><p>
+<f3d_of 2><f3d_on 1>
+<f satoru_n><f3d_wa>
+大丈夫だよ！
+お前なら乗れるって！<k><p>
+<f3d_o 3><f3d_i 4>
+<f kiriwo_n><f3d_wa>
+そうかなぁ…
+ちょっと考えておくよ<k><p>
+
+=== ctr_kiriwo_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kiriwo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>おっす…<k><p>
+<f kiriwo_n><f3d_wa>
+やあ！考えてくれた？
+ランコさん達と遊びに行く件<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+いや…その…なんていうか…<k>
+俺は…そういうのは…あんまり…<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_05><f3d_tl 1>
+<f kiriwo_n><f3d_wa><wf 20><f3d_o 0><f3d_i 1>ふふっ<k><p>
+<f satoru_n><f3d_wa>な、なんだよ<k><p>
+<f3d_o 1><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+いや、そう言うだろうと思って
+断っておいたよ<k><p>
+<f satoru_n><f3d_wa>
+そ、そっか…
+サンキュー<k><p>
+
+=== ctr_kiriwo_greet_07
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>やあ、調子はどう？<k><p>
+<f satoru_n><f3d_wa>
+へへっ
+まあまあかな<k><p>
+
+=== ctr_kiriwo_battle_start1
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+よし！始めよう！
+もちろん手加減なんて…<k><p>
+<f satoru_n><f3d_wa>ありえないからな！！！<k><p>
+
+=== ctr_kiriwo_battle_start2_win
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+…着実に腕をあげてるね
+<pl>君<k><p>
+<f satoru_n><f3d_wa>へへっ<k><p>
+
+=== ctr_kiriwo_battle_start2_lose
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>う…
+やっぱお前つえーな<k><p>
+<f kiriwo_n><f3d_wa>
+まだ１勝じゃないか
+これからだよ<k><p>
+
+=== ctr_kiriwo_battle_start3
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>…決勝戦だね<k><p>
+<f satoru_n><f3d_wa>全国大会を思い出すぜ…<k><p>
+
+=== ctr_kiriwo_battle_draw
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kiriwo_06><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>引き分けか…！<k><p>
+<f kiriwo_n><f3d_wa>
+驚いた…珍しいね<k><f3d_o 0><f3d_i 2>
+もう１回やり直そう！<k><p>
+
+=== ctr_kiriwo_battle_end_win
+<f3d 0 kiriwo_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>決まったぜ！<k><p>
+<f kiriwo_n><f3d_wa>参ったよ…<k><p>
+
+=== ctr_kiriwo_battle_end_lose
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>うっ…<k><p>
+<f kiriwo_n><f3d_wa>
+今回は僕の勝ちだ<k>
+悪いね<k><p>
+
+=== ctr_kiriwo_trade_start
+<f3d 0 kiriwo_03><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+そうだ！<k><p>
+よかったら
+カードをトレードしない？<k><p>
+僕の「%s」と<k>
+<pl>君の<k>
+「%s」で
+どうだろう<k><p>
+<f satoru_n><f3d_wa>トレードか<k><p>
+
+=== ctr_kiriwo_trade_please
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>どうする？<k><p>
+<f satoru_n><f3d_wa>どうしようかな…<k><p>
+
+=== ctr_kiriwo_trade_ok
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>ありがとう<k><p>
+<f satoru_n><f3d_wa>こちらこそ<k><p>
+
+=== ctr_kiriwo_trade_ng
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>残念だけどしかたない<k><p>
+<f satoru_n><f3d_wa>ごめんな…<k><p>
+
+=== ctr_kiriwo_byebye_01
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kiriwo_n><f3d_tl 2><f3d_p 2 2>
+<f kiriwo_n><f3d_wa>
+楽しかった
+また戦ってくれよな<k><p>
+<f satoru_n><f3d_wa>
+ああ…<wf 40>でも今度は
+バトル以外の話もしような<k><p><f3d_o 0><f3d_i 2>
+<f kiriwo_n><f3d_wa>え？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f satoru_n><f3d_wa>
+よく考えたら俺、お前のこと
+何も知らないな、と思って<k><p><f3d_o 0><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+僕のこときいたって
+そんなに面白くないと思うけど…<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+そんなことないって
+次また会えるのを楽しみにしてるぜ<k><p>
+
+=== ctr_kiriwo_byebye_02
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 kiriwo_04><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+マッド・ダミーが
+かわいいっていうのには<k>
+俺も同意しかねるけどさ<k><p><f3d_o 0><f3d_i 2>
+ラッフィーがかわいい
+っていうならわかるだろ？<k><p><f3d_o 1><f3d_i 3>
+<f kiriwo_n><f3d_wa>
+うーん…なんていうか…<k><p>
+「かわいい」の定義が
+あいまい過ぎて…<k><p>
+どこまでがかわいいのか<k>
+その範囲が
+よくわからないっていうか<k><p>
+<f satoru_n><f3d_wa>なんとなくでいいんじゃないの？<k><p>
+<f kiriwo_n><f3d_wa>なんとなく…？<k><p>
+<f satoru_n><f3d_wa>そんなもんでしょ<k><p>
+
+=== ctr_kiriwo_byebye_03
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_04><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 kiriwo_06><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 kiriwo_04><f3d_tl 5><f3d_p 5 2>
+<f satoru_n><f3d_wa>
+行こうぜ！
+サイクリング！<k><p>
+この時期、川沿い走ったら<f3d_o 1><f3d_i 2>
+最高だぜー！<k><p>
+<f kiriwo_n><f3d_wa><f3d_o 0><f3d_i 3>
+誘ってくれるのは嬉しいけど
+やめておくよ…<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>なんで？<k><p>
+<f3d_o 3><f3d_i 5>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2>
+<f kiriwo_n><f3d_wa>
+自転車には
+乗りたくないんだ…<k><p>
+<f3d_o 4><f3d_i 0>
+<f satoru_n><f3d_wa>
+え？
+どしてどして？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_02><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_04><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+だってあの構造はどう考えてもさ…<wf 40><k><f3d_o 0><f3d_i 1>
+いや…<wf 30><f3d_o 1><f3d_i 2>聞かなかったことにしてくれ<k><p>
+
+=== ctr_kiriwo_byebye_04
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kiriwo_02><f3d_tl 2><f3d_p 2 2>
+<f kiriwo_n><f3d_wa>
+君は考えたことないか？
+自転車の構造について<k><p>
+<f satoru_n><f3d_wa>構造ならある程度知ってるけど<k><p>
+<f3d_o 0><f3d_i 2>
+<f kiriwo_n><f3d_wa>怖くなったことない？<k><p>
+<f satoru_n><f3d_wa>どうして？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_06><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_07><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+初めて自転車を見た時
+直感的に<k><p>
+「この構造なら
+　走り続ければ安定する」<k><p>
+ということは理解できたんだ…<k><p>
+<f3d_o 0><f3d_i 1>
+でも
+いざ乗ってこぎ出そうとした時<k><p>
+<f3d_o 1><f3d_i 2>
+「止まったら倒れるんじゃないか」<k><p>
+という考えが一瞬頭をよぎったんだ<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+で、気をとられて木に激突か…<k>
+頭が良過ぎるのも大変だなぁ…<k><p>
+
+=== ctr_kiriwo_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kiriwo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kiriwo_06><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>自転車乗ってみる気になった？<k><p>
+<f kiriwo_n><f3d_wa>
+うん…
+やってみるよ…<k><p>
+そのかわりといっちゃなんだけど<wf 20><f3d_o 1><f3d_i 2>
+君も今度、僕につきあってくれよ？<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>え？…何？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+今度、遊びに行くんだ
+ランコさん達と<k><p>
+<f satoru_n><f3d_wa>え…！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_10><f3d_tr 2>
+<f kiriwo_n><f3d_wa>君も来てくれるよね？<k><p>
+<f satoru_n><f3d_wa><f3d_o 0><f3d_i 1>
+えっと…<wf 60><k><f3d_o 1><f3d_i 2>
+考えとく…<k><p>
+
+=== ctr_kiriwo_byebye_06
+<f3d 0 kiriwo_06><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+ランコさんの件あきらめたんだから
+サイクリングもあきらめてくれよ？<k><p>
+<f satoru_n><f3d_wa>
+ちぇっ
+しょうがねっか<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+そのかわり
+何か別のことをして遊ぼう<k><p>
+僕、あそこへ行ってみたいんだ<k><p><f3d_o 0><f3d_i 1>
+えっと…<wf 60><f3d_of 1><f3d_on 0>コミックカフェ<k><p>
+<f satoru_n><f3d_wa>え！<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+駅前に、すごくいい
+コミックカフェがあるって<k>
+ある人から教えてもらったんだ<k><p>
+<f satoru_n><f3d_wa>
+いいけど…なんか<k>
+キリヲと漫画喫茶って
+斬新な組み合わせだなぁ<k><p>
+
+=== ctr_kiriwo_byebye_07
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>また戦ってくれよな<k><p>
+<f satoru_n><f3d_wa>
+おう！
+だし、また遊ぼうぜ！<k><p>

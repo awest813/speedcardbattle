@@ -1,0 +1,16 @@
+=== c_bat_hlp_111
+A crimson warrior who
+lost a war with the gods
+and was transformed into
+a beast. A seal mark
+floats on his body.
+Anyone who touches his
+horns is burned not only
+in body but in heart by
+crimson hellfire,
+falling into temporary
+madness.
+
+=== c_alias_hlp_111
+Beast That Never
+Retreats

@@ -1,0 +1,292 @@
+=== userdata_menu_01
+My Data
+
+=== userdata_menu_02
+Decks Received
+
+=== userdata_menu_03
+Password
+
+=== userdata_menu_04
+Mail
+
+=== userdata_menu_05
+Change Name
+
+=== userdata_menu_06
+Settings
+
+=== userdata_dw_msg_01
+No received
+decks.
+
+=== userdata_dw_msg_02
+You have no mail.
+
+=== mydata_00
+Battle Data
+
+=== mydata_01
+Wins
+
+=== mydata_02
+Losses
+
+=== mydata_03
+Draws
+
+=== mydata_04
+Total
+
+=== mydata_05
+Link
+
+=== mydata_06
+Born %d/%d
+
+=== mydata_07
+Profile
+
+=== userdata_msg_01
+<f satoru_n><f3d 0 satoru_01><f3d_ri 0><f3d_wa><s 0>
+Here you can
+check
+and
+change your data.
+
+=== userdata_haruka_01
+<f haruka_n><f3d 0 haruka_01><f3d_ri 0><f3d_wa><s 0>
+This is how
+<pl>
+looks right now!
+
+=== receive_00
+Decks from
+opponents you
+battle
+over Wireless or
+Wi-Fi are saved
+here.
+
+When the list
+fills
+up, old decks
+are overwritten
+in
+order, so
+protect any decks
+you care about.
+
+=== receive_01
+Prevent this deck
+from
+being
+overwritten?
+
+=== receive_02
+%s
+is now protected
+from overwrites.
+
+=== receive_03
+Allow this deck
+to
+be overwritten?
+
+=== receive_04
+%s
+can now be
+overwritten.
+
+=== receive_05
+Really clear
+this?
+
+=== receive_06
+%s
+was cleared.
+
+=== rename_00
+You can change
+your
+name.
+
+=== rename_01
+Name saved.
+
+=== password_00
+Please enter a
+10-character
+hiragana
+password.
+
+=== password_01
+Password entered!
+
+=== password_02
+Wrong password.
+
+=== option_00
+Message
+
+=== option_01
+Text Speed
+
+=== option_02
+Sound
+
+=== option_03
+BGM
+
+=== option_04
+SE
+
+=== option_05
+Save Data
+
+=== option_06
+Kanji
+
+=== option_07
+Hiragana
+
+=== option_08
+Normal
+
+=== option_09
+Fast
+
+=== option_10
+Speaker
+
+=== option_11
+Headphones
+
+=== option_12
+Erase Data
+
+=== option_13
+Settings changed.
+
+=== option_14
+All your data
+will
+be lost.
+Is that okay?
+
+=== option_15
+Data erased.
+
+=== option_16
+Brightness
+
+=== option_17
+Normal
+
+=== option_18
+Bright
+
+=== option_19
+Really erase
+the data?
+
+=== option_20
+Mic Test
+
+=== option_21
+Save the changed
+settings?
+
+=== option_msg
+You can change
+the
+game settings.
+
+=== nameentry_00
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+What's your name?<l_l><color 0>
+
+=== nameentry_01
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+When's your
+birthday?<l_l><color 0>
+
+=== nameentry_02
+<f3d 0 satoru_01><f3d_i 0><s 0><f satoru_n>
+I'm <color 1><pl><color 0>...
+right? You can
+change it later!
+
+=== nameentry_02_sub
+Name : %s
+Birthday :
+%d/%d
+Messages :
+%s
+
+=== nameentry_03
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+How should we
+read
+the messages?<l_l><color 0>
+
+=== nameentry_03_item1
+Kanji
+
+=== nameentry_03_item2
+Hiragana
+
+=== nameentry_03_info1
+Easy-to-read
+kanji
+mode. Harder
+kanji
+appear now and
+then.
+
+=== nameentry_03_info2
+Choose this to
+read
+gentle text all
+in
+hiragana!
+
+=== deckname_00
+Deck name
+changed.
+
+=== mictest_00
+Speak into the
+mic!
+
+=== mictest_01
+ - Mic is not
+   responding.
+
+=== mictest_02
+ - Voice is too
+ quiet.
+   (It may not
+   register
+   well.)
+
+=== mictest_03
+ - Good volume
+ for
+   detecting
+   sound.
+
+=== mictest_04
+ - Plenty of
+ volume
+   for detecting
+   sound.
+
+=== mictest_05
+Preparing the
+mic.
+Please wait a
+bit.
+
+
+　

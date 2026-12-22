@@ -1,0 +1,62 @@
+# trade.txt: 20 entries, 155 Japanese chars
+
+=== trade_00
+相手の方が選択中です。
+
+=== trade_01
+この条件でトレードしますか？
+
+=== trade_02
+%sさんからです！
+
+=== trade_03
+交渉は決裂しました…。
+
+=== trade_04
+トレードは行われませんでした。
+
+=== trade_05
+持ちきれなかったカードは
+マルヒゲ屋が買い取りました。
+
+=== trade_06
+なにもありませんでした…。
+
+=== trade_07
+断られてしまいました…。
+
+=== trade_face_good_00
+やった！
+
+=== trade_face_good_01
+いいネ！
+
+=== trade_face_good_02
+バッチリ
+
+=== trade_face_good_03
+わーい
+
+=== trade_face_normal_00
+・・・・
+
+=== trade_face_normal_01
+ふ～ん
+
+=== trade_face_normal_02
+なるほど
+
+=== trade_face_normal_03
+ほほう
+
+=== trade_face_bad_00
+え～
+
+=== trade_face_bad_01
+しゅん…
+
+=== trade_face_bad_02
+もっと！
+
+=== trade_face_bad_03
+やめます

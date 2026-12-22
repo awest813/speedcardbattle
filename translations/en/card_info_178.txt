@@ -1,0 +1,16 @@
+=== c_bat_hlp_178
+The graveyard of
+monsters defeated and
+buried in battle. From
+that graveyard, groans
+are heard night after
+night. Those with
+regrets on the
+battlefield try to
+revive. Now call them
+forth... to fight
+together again.
+
+=== c_alias_hlp_178
+Souls Returning to
+Battle

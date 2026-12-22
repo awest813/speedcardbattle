@@ -1,0 +1,20 @@
+# jr_scene7_3_B.txt: 1 entries, 87 Japanese chars
+
+=== sc7_3_B_msg_01
+<f3d 0 tokita_01><f3d_i 0><f3d_tl 0>
+<f tokita_n><f3d_wa>おい！おいっ！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>はっ…！<k><p><bgm 118 veryslow>
+<f3d 0 tokita_01><f3d_i 0><f3d_tl 0>
+<f tokita_n><f3d_wa>お前、何立ったまま寝てんだよ！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0><se 26>
+<f satoru_n><f3d_wa>へっ！？
+俺、寝てた！？<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tokita_n><f3d_wa>
+おかしなヤツだな！
+さっさとバトル始めんぞ！<k><p>
+<f satoru_n><f3d_wa>
+お、おう！
+かかってこいよ！<k><p><bgm_stop normal>

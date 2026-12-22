@@ -1,0 +1,43 @@
+# spd_scene5_3_B.txt: 1 entries, 219 Japanese chars
+
+=== sc5_3_B_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 31>
+うっ…<k><p>
+<f3d 0 komai_01><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_n><f3d_tl 1>
+<f komai_n><f3d_wa>
+勝たせてもらったよ、悪いね<k><p>
+<f3d_of 0><f3d_on 1>
+ちょっと大人げなかったかな？<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+<pl>、大丈夫？
+いきなり負けてるし<k><p>
+<f satoru_n>
+余裕だよ…<k><p>
+<f haruka_n><f3d_wa>
+前衛と後衛<k>
+逆に置いちゃったり
+してるんじゃないの！？<k><p>
+<f satoru_n>
+<shake 10>うるせぇっ！<k><p>
+オーディエンスはだまってろ！<k><p>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+もう１回…
+もう１回お願いします！<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+君達のような若者を
+やっつけるのはしのびないけど<k><p>
+挑まれれば受けてたつよ！<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+それじゃ、再びバトルだ！
+デッキの準備はいいかい？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+よろしくお願いします！<k><p><bgm_stop normal>

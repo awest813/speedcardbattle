@@ -1,0 +1,22 @@
+# pro_scene10_3_B.txt: 1 entries, 72 Japanese chars
+
+=== sc10_3_B_msg_01
+<bgm 77 slow>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ま、負けた…<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>くっ…
+勝ってもコメントなしか<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ちぇっ<k>
+いいよいいよ
+また来ますよ<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>カンジ悪！
+さいなら～<k><p><bgm_stop normal>

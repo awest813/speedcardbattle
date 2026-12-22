@@ -1,0 +1,13 @@
+=== c_bat_hlp_183
+Unlike magic that lowers
+an enemy's raised level,
+this card is used
+predictively before the
+enemy levels up. It can
+also be used on
+yourself: you can no
+longer have your level
+lowered.
+
+=== c_alias_hlp_183
+Block the Enemy's Chance

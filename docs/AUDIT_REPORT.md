@@ -1,0 +1,241 @@
+# Translation Audit Report
+
+Date: 2026-12-21
+Scope: quick audit + polish pass before handoff. No gameplay logic or original ROM files were modified.
+
+## 1. Checks run
+
+- `python tools/validate.py` — key/order, hard tag sequence, placeholders, `<pl>`, leftover-Japanese warnings, line-length warnings.
+- Custom static audit over all `translations/en/*.txt`:
+  - CP932 encodability for every title
+  - duplicate keys, missing/extra keys
+  - remaining CJK/fullwidth characters outside tags
+  - Unicode punctuation inventory
+  - repeated words / common typo patterns
+  - proper-name consistency checks
+  - line-length distribution and top offenders
+- DeSmuME visual spot checks of the final ROM:
+  - title screen / main menu
+  - name-entry screens (name, birthday, reading mode / help boxes, confirmation)
+  - save-data creation and suspend/save progress overlays
+  - new-game story transition
+
+The DeSmuME checks are smoke tests, not a complete playthrough.
+
+## 2. Final validation status
+
+| Metric | Result |
+|---|---|
+| Entries translated | **3,933 / 3,933** |
+| `PROBLEMS` from validator | **0** |
+| `WARNINGS` from validator | **2,145** (line-length notices; see §5) |
+| CP932 encoding failures | 0 |
+| Missing/extra/reordered keys | 0 |
+| Hard-tag sequence mismatches | 0 |
+| Placeholder / `<pl>` mismatches | 0 |
+| Leftover Japanese outside tags | 0 |
+
+Note: 70 empty `card_info_XXX` source files have no `translations/en` counterpart; they contain no entries and require no translation. The ROM builder falls back to the empty original text.
+
+## 3. Fixes applied during the polish pass
+
+### 3.1 Leftover Japanese / punctuation
+
+- `pro_scene10_1_R.txt`: replaced the leftover kanji numerals `一`..`十` in the 10 Pro Rules remaining-win messages with `1`..`10` and fixed singular/plural (`1 more win`, `2 more wins`, ...).
+- `spd_scene2_1.txt`, `spd_scene2_3.txt`: replaced the two remaining fullwidth `？` in visible text with ASCII `?`.
+- Normalized Unicode punctuation to ASCII/conventional forms:
+  - 87 `…` (U+2026) ellipses → ASCII dots (e.g. `………` → `.........`), matching the style guide.
+  - 7 `・` (U+30FB) bullet characters in `mail_msg.txt` → `-`.
+  - 18 `※` (U+203B) note markers in `mail_msg.txt` / `save_msg.txt` → `*`.
+  - 2 Japanese square brackets `【】` in `mail_msg.txt` → `[]`.
+- Remaining non-ASCII symbols are intentional visual/layout characters:
+  - U+3000 fullwidth space padding from the source layout
+  - decorative/UI symbols: `★ ☆ ♪ × ○ ● ■ ① ② ③ ④ ↓ →`
+  - fullwidth `ｌ` inside preserved source tags (engine tag typo; must not be edited)
+
+### 3.2 Wording / naming / consistency
+
+- `ctr_mustafa.txt`: fixed repeated word `what I look like like this` → `what I look like in this outfit`.
+- `user_data.txt` and `ctr_global.txt`: `You have no received decks.` → `No received decks.`
+- `mail_msg.txt`: unified `Polispinner` → `Polis Spinner`, `Panta-kun` → `Pan-ta-kun`, `Panta the panda` → `Pan-ta the panda` to match `global.txt`, `ctr_haruka.txt` and `ctr_info.txt`.
+- `save_msg.txt`: shortened the suspended-save button label from `Continue from Suspended Data` to `Resume Suspended` and updated the two quoted references to avoid an over-wide UI label.
+
+### 3.3 Text-box layout fixes from DeSmuME screenshots
+
+The screenshots showed that the dialogue/name-entry and save-dialog boxes do **not** reliably auto-wrap English: long lines are clipped or overlap. The following screens were reflowed with shorter hard-wrapped lines:
+
+- `user_data.txt`
+  - `nameentry_02` (name confirmation)
+  - `nameentry_03_info1` / `nameentry_03_info2` (reading-mode help boxes — fixed overlapping lines)
+  - `mictest_00`..`mictest_05` (mic test messages)
+- `yesno.txt`
+  - `use_default` wrapped to two lines.
+- `save_msg.txt`
+  - all 21 save/erase/suspend/error messages reflowed for the small centered save overlay; save buttons kept short.
+- `menu.txt`
+  - all long `menu_msg_*` internal-monologue lines reflowed to fit the top dialogue box.
+- `ctr_global.txt`
+  - main battle-center prompts, rank-up messages, wait messages and trade prompts reflowed to shorter lines while preserving all tags/placeholders.
+
+## 4. Other checks
+
+- Shared-character / repeated-word scan: remaining hits are intentional (character names such as `Donga Donga`, laughter `Heh heh`, `Fo-fo-fo-fo`, stutters, `Mumble mumble mumble`).
+- Apostrophe/typo scan: no common misspellings found; contractions use straight ASCII apostrophes.
+- CP932 encodability: all files encode cleanly.
+- Unicode smart quotes / em dashes: none remain (U+2014 is not CP932-encodable and is rejected by the builder; use ASCII `--`).
+
+## 5. Remaining layout risk (main open issue)
+
+`tools/validate.py` treats line-length >30 as a warning only, so a clean `PROBLEMS: 0` does **not** mean every line fits its in-game box. The audit found:
+
+| Metric | Count |
+|---|---:|
+| Translated lines with >20 visible ASCII chars (custom count) | 7,442 |
+| Lines >22 chars | 5,885 |
+| Lines >24 chars | 4,435 |
+| Lines >26 chars | 3,480 |
+| Lines >30 chars (custom count) | 2,138 |
+| Entries containing at least one line >20 chars | 1,997 |
+| Entries containing at least one line >30 chars | 998 |
+| Longest single visible line | 68 chars |
+
+(Validator warning total is 2,145; the small difference from the custom >30 line count comes from fullwidth-space padding being expanded to two columns in the validator.)
+
+The narrow portrait/dialogue and save boxes observed in DeSmuME fit only about **18–20 ASCII characters per line**. Some other screens/message windows are wider (roughly 24–28), so a single global limit is too blunt; box-by-box verification is needed.
+
+### Top files by >30-character lines
+
+| File | Lines >30 | Notes |
+|---|---:|---|
+| `ctr_info.txt` | 111 | NPC profile/comment text; may use wider profile box |
+| `shop_open.txt` | 96 | Shop clerk dialogue |
+| `jr_scene6_2.txt` | 78 | Junior story scene |
+| `tournament_1.txt` | 75 | Tournament intro / rules explanation |
+| `tournament_2.txt` | 62 | Tournament dialogue |
+| `ctr_tameo.txt` | 58 | NPC dialogue |
+| `ctr_sensei.txt` | 54 | NPC dialogue |
+| `ctr_kiriwo.txt` | 45 | NPC dialogue |
+| `ctr_makoto.txt` | 44 | NPC dialogue |
+| `ctr_kyoto.txt` | 41 | NPC dialogue |
+| `mail_msg.txt` | 404 lines >20 | Mail viewer; many long lines, likely wider mail pane but should be confirmed |
+
+### Recommended reflow approach
+
+1. Pick a screen/category (start with story scenes and `ctr_*` dialogue; leave wide layout text such as `ctr_info`/mail until its box is measured).
+2. Hard-wrap each visible line at spaces to the box limit (typically 18–20 chars for narrow dialogue boxes; 24–28 for wide boxes).
+3. Keep control tags in their exact source order; only insert newlines at spaces in visible text. Do not break `<...>` tags.
+4. If wrapping makes a page taller than the window, split at a natural pause with `<p>` or `<k><p>` (soft tags are allowed to differ) and verify in DeSmuME.
+5. Re-run `python tools/validate.py` and sample screenshots after each batch.
+
+Do **not** assume the engine auto-wraps safely: screenshots showed plain clipping at the right edge and overlapping lines where extra wrapped lines exceeded box height.
+
+## 6. Known non-text / feature limitations
+
+- Baked-in graphics text is still Japanese: title logo, some button/label sprites, name-entry kana keyboard, and date labels `月` / `日`.
+- Name entry accepts the default name; the kana keyboard is unchanged.
+- Wireless / Wi-Fi / friend / trade network flows have not been manually tested.
+- No full story playthrough has been completed; story dialogue, battle UI, shop, mail and tournaments still need visual QA after reflow.
+- The `.bps` is large (~29.5 MB) because the final ROM is padded to 64 MiB; this is expected from the current builder.
+- `work/test_en.nds` and older `work/shot_*.png` files are scratch artifacts; the canonical outputs are in the repository root.
+
+## 7. Follow-up full reflow pass (2026-12-21)
+
+A dedicated tag-aware reflow pass was run across all remaining story, NPC, shop, tournament, UI, profile, mail, and network files (`174` files, `1,858+` entries modified), informed by empirical DeSmuME measurements:
+
+- **Font/box metrics observed in DeSmuME:**
+  - Non-space ASCII characters render at ~1 full-width cell (matching Japanese characters); ASCII spaces are narrow (~0.35 cell).
+  - Portrait dialogue boxes fit `<= 15.8` cell units (~16–20 ASCII characters) per line and **2 lines** tall.
+  - Interactive `<k>` dialogue chunks wrapping beyond 2 lines were paginated with `<k><p>` (preserving all hard tags and `<color 1>...<color 0>` spans).
+  - Non-`<k>` 2-line prompts (`story_msg_01`, `menu_msg_02`..`menu_msg_15`) were tightened to 2 lines so line 1 does not scroll off the top.
+  - All 24 chapter/tournament title buttons in `story_select.txt` were shortened to fit cleanly inside the single-line blue chapter button (verified in `work/final_1_story_select.png`).
+  - Edge-case unspaced lines (`ctr_mariko.txt`, `jr_scene8_8_A.txt`, `spd_scene1_1.txt`) were manually adjusted.
+
+### Before vs. After reflow metrics
+
+| Metric | Before reflow | After reflow |
+|---|---:|---:|
+| Validator `PROBLEMS` | 0 | **0** |
+| Validator `WARNINGS` | 2,145 | **5** (4 preserved `<f3d_tｌ>` tags + 1 `↓↓` mail diagram) |
+| CP932 encoding errors | 0 | **0** |
+| Lines >30 visible chars | 2,138 | **1** (`↓↓` mail diagram) |
+| Lines >26 visible chars | 3,480 | **3** |
+| Lines >24 visible chars | 4,435 | **14** |
+| Lines >22 visible chars | 5,885 | **501** (mostly `card_info_XXX`, `ctr_info`, `mail_msg`) |
+| Lines >20 visible chars | 7,442 | **1,152** (0 in story, `ctr_*` NPCs, `shop*`, `tournament*`) |
+
+Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c891719d1a52e4533a`) and `Card Hero (English).bps` (`a25abfc9942fb857c545d96d1d1a5e7584dbcdf32ad3a6f7aacfc700a8530786`) were rebuilt and round-trip verified. Full story, battle, and network playtesting remains pending.
+
+## 8. Dialogue word-spacing fix (2026-12-21)
+
+- **Root cause:** The dialogue-box font (`LD937721.DAT`) contains only 2-byte Shift-JIS glyphs (starting with `0x8140` / `U+3000`) and no 1-byte ASCII glyphs; the dialogue renderer skips/zero-advances ASCII `0x20`, causing dialogue words to run together (e.g., `WhatshouldIdo?`, `Whichstory`).
+- **Fix:** Updated `tools/build_rom.py` (`apply_dialogue_word_spaces`) to convert visible ASCII spaces outside `<...>` tags into `U+3000` (`0x8140`) for dialogue-box entries (detected via dialogue engine tags `<f `, `<f_nm`, `<f3d`, `<k>`, `<p>`, `<center>`, `<l_l>`, `<s `), while leaving `translations/en/*.txt` in standard ASCII and leaving UI buttons/menus/save boxes untouched.
+- **Re-reflow:** Adjusted dialogue line wrapping to **≤ 16 cells/line** (1.0 cell per char including `U+3000` spaces, 2 lines per page) across 168 files (1,256 entries) so every spaced dialogue line fits comfortably without clipping.
+- **Verified in DeSmuME:** Confirmed crisp word spacing on Main Menu, Options, and Story Select (`work/final_spaced_menu.png`, `work/final_spaced_story.png`).
+
+## 9. Chapter 1 softlock fix & full polish pass (2026-12-21)
+
+- **Critical softlock discovered & fixed (`NameTbl_*` > 8 bytes):** Bisect testing the `vw_02` TV cutscene against the original Japanese ROM revealed that `NameTbl_050 = 'Announcer'` (9 bytes) hard-freezes the nameplate renderer, while `'Reporter'` (8 bytes) works cleanly. Shortened all **17** `NameTbl_*` entries in `translations/en/global.txt` that exceeded 8 bytes or used fullwidth spaces (`NameTbl_010`/`034` `Vice Principal` → `V.Prin.`, `NameTbl_017` `Shop Owner` → `Owner`, `NameTbl_050` `Announcer` → `Reporter`, `NameTbl_020`/`040` → `Miyo`/`Misa`, `NameTbl_039`/`051`/`054`/`057`/`060`/`063`/`065`/`068`/`073`/`074`/`075` → ≤ 8 bytes). This prevents nameplate freezes across Chapter 1 (including Maruhige Shop) and later chapters.
+- **Full hand-polish of all 13 Chapter 1 files** (`spd_scene1_1.txt` .. `spd_scene1_12_B.txt`, 153 entries) plus Chapter 1 mails (`mail_morning_*`, `mail_spd_1_*`, `mail_spd_2_*`):
+  - Eliminated all orphan single-word pages, 3+ line `<k>` overflows, missing spaces around `<cd N>`, and bloated page counts.
+  - Strict Chapter 1 audit (expanding `<pl>` to 6 chars and every `<cd N>` to its actual English card name): **`CH1 STRICT ISSUES: 0`** (every dialogue line ≤ 16 cells, every page ≤ 2 lines).
+  - Verified live in DeSmuME (`work/ch1play_01_tv1.png`, `work/ch1play_03_room1.png`, `work/ch1r_01_room.png` .. `work/ch1r_15.png`): ROM passes through `vw_02` (`Reporter`), Satoru's room, Mom's dialogue, Chapter 1 title card, classroom, and Haruka's dialogue cleanly with crisp spacing and zero clipping.
+- **Final build:** `python tools/validate.py` → `3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags; 0 long-line warnings). Rebuilt `Card Hero (English).nds` (`680ed48e724ce6cf4acae3c70792024bfd9dd12f4b2066f97b9229d1fed4f416`) and round-trip verified `Card Hero (English).bps` (`37e26ba8d514b61c95daca3dce20ce725a57e0617cf1741702fad828bcf75a3a`).
+
+## 10. Chapter 2 full polish pass (2026-12-21)
+
+- **Full hand-polish of all 8 Chapter 2 files** (`spd_scene2_0_1.txt`, `spd_scene2_0_3.txt`, `spd_scene2_0_5.txt`, `spd_scene2_1.txt`, `spd_scene2_2.txt`, `spd_scene2_3.txt`, `spd_scene2_4_A.txt`, `spd_scene2_5.txt` — 34 entries):
+  - Fixed all `TALL(3+)` `<k>` overflows (converting bare `<k>` line breaks into `<k><p>` page breaks where needed), tightened all `LONG(>16)` lines (counting `<pl>` as 6 cells), eliminated awkward single-word orphan continuation pages, unified `mail` instead of `email` in `spd_scene2_0_1.txt`, and kept `Rouge` consistent.
+  - Preserved all hard tags verbatim and in order, including the argless `<shake>` tag in `sc2_4_A_msg_04`.
+  - Strict Chapter 2 audit: **`CH2 FILES: 8, CH2 LONG/TALL ISSUES: 0`** (every dialogue line ≤ 16 cells, every page ≤ 2 lines).
+  - Note: DeSmuME visual spot-checking for Chapter 2 has not yet been run.
+- **Final build:** `python tools/validate.py` → `3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags; 0 long-line warnings). Rebuilt `Card Hero (English).nds` (`67,108,864` bytes, SHA-256 `f8f092596d4468ebca149307254c971d59656559a22f302d088b483c7ae0d7d0`) and round-trip verified `Card Hero (English).bps` (`29,774,886` bytes, SHA-256 `14e2b73823c32f06defc9d4063af614f198b3275adee403bade30abcf2f6d2a9`).
+
+## 11. Chapter 3 full polish pass (2026-12-21)
+
+- **Full hand-polish of all 11 Chapter 3 files** (`spd_scene3_1.txt`, `spd_scene3_2.txt`, `spd_scene3_3_A.txt`, `spd_scene3_3_B.txt`, `spd_scene3_3_C.txt`, `spd_scene3_4.txt`, `spd_scene3_5.txt`, `spd_scene3_5_A.txt`, `spd_scene3_5_B.txt`, `spd_scene3_6.txt`, `spd_scene3_7.txt` — 45 entries):
+  - Fixed all 55 `TALL(3+)` `<k>` overflows by converting bare `<k>` breaks into `<k><p>` page breaks and tightening multi-line prompts.
+  - Verified exact `<cd N>` expansions (`<cd 1>` = `Beyond`, `<cd 6>` = `El Sol`, `<cd 8>` = `Bomzo`) and fixed the two lines that exceeded 16 cells once expanded (`sc3_2_msg_07` and `sc3_5_A_msg_03`), plus the missing space after `<cd 6>` in `sc3_2_msg_06`.
+  - Preserved all hard tags verbatim and in order (including `<f3d_Wa>` and repeated `<f3d_ro 0>` source quirks).
+  - Strict Chapter 3 audit: **`CH3 FILES: 11, CH3 LONG/TALL ISSUES: 0`** (every dialogue line ≤ 16 cells expanded, every page ≤ 2 lines).
+  - Note: DeSmuME visual spot-checking for Chapter 3 has not yet been run.
+- **Final build:** `python tools/validate.py` → `3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags; 0 long-line warnings). Rebuilt `Card Hero (English).nds` (`67,108,864` bytes, SHA-256 `39c4aaef77c31334e00c28c95b4280924527d34d0d2776467bd51bee1e43da62`) and round-trip verified `Card Hero (English).bps` (`29,775,297` bytes, SHA-256 `bea3c8df4db7a8c370659722d587b738654d35611ed017cc4a3e5abd5bc1f321`).
+
+## 12. Chapter 4 full polish pass (2026-12-21)
+
+- **Full hand-polish of all 7 Chapter 4 files** (`spd_scene4_1.txt`, `spd_scene4_2.txt`, `spd_scene4_3.txt`, `spd_scene4_4.txt`, `spd_scene4_5.txt`, `spd_scene4_6.txt`, `spd_scene4_7.txt` — 46 entries):
+  - Fixed all 64 `LONG/TALL` issues (including `first-to-two-wins` → `best-of-three` in `sc4_4_msg_04`, `TALL(7)` in `sc4_1_msg_04_02`, `TALL(6)` in `sc4_3_msg_02`, `sc4_2_msg_03`, and the 4-line dialogs `sc4_3_hlp_01` / `dedit_exit_dialog`).
+  - Preserved all hard tags verbatim and in order (including `<l>`, `<excmd lite_shop ...>`, `<excmd powanm_on ...>`, `<f3d_Wa>`).
+  - Strict Chapter 4 audit: **`CH4 FILES: 7, CH4 LONG/TALL ISSUES: 0`** (every dialogue line ≤ 16 cells, every page ≤ 2 lines).
+  - Note: DeSmuME visual spot-checking for Chapter 4 has not yet been run.
+- **Final build:** `python tools/validate.py` → `3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags; 0 long-line warnings). Rebuilt `Card Hero (English).nds` (`67,108,864` bytes, SHA-256 `1e4b45b911f38747a9c424eb91802ef0f4057fb2aa9d0d102baa51bd06655ea8`) and round-trip verified `Card Hero (English).bps` (`29,775,388` bytes, SHA-256 `4a6ca4885b4b8fe0b6371188afcb44b368eabc2782df02db1c5cbefefde66926`).
+
+## 13. Full-game dialogue polish pass (2026-12-21)
+
+- **Scope:** Ran a tag-preserving polish pass over all remaining dialogue files outside Ch. 1–4, `mail_msg.txt`, `story_select.txt`, `card_info*`, `global.txt`, `save_msg.txt`, `menu.txt`, `yesno.txt`, and `user_data.txt` (103 files changed):
+  - `bare-<k> -> <k><p>`: **855** fixes
+  - `wrapped > 16 cells`: **27** fixes
+  - `split remaining tall pages`: **150** fixes
+  - Plus **23** targeted manual line tightenings across `jr_scene8_8_A.txt`, `jr_scene8_5.txt`, `pro_scene10_1.txt`, `shop_open.txt`, and `ctr_*` (preserving all hard tags verbatim and in order).
+- **Final full-ROM audit:**
+  - `python tools/validate.py` → `Translated entries: 3933/3933`, `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags).
+  - `NameTbl > 8B: 0` (softlock-free).
+  - Story (`spd`/`jr`/`sr`/`pro`/`sub`/`tournament`): **`0 TALL(>=3)`**, `3 LONG(>16)` (inline-tagged/ellipses lines).
+  - NPC (41 `ctr_<character>.txt` files): **`3 TALL(>=3)`**, `12 LONG(>16)`.
+  - Wider UI/status overlays (`wifi_root.txt`, `battle_msg.txt`, `wireless.txt`, `ctr_global.txt`, `shop_sell/buy/single/root.txt`) and `mail_msg.txt` / `story_select.txt` were intentionally left unwrapped.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `0b70d6ef4c9f23b2d5cbf3d4df97b15f2934284865a44aef2521ef57f343c53f` (`690` message files patched, `3933/3933` entries).
+  - `Card Hero (English).bps`: `29,784,300` bytes, SHA-256 `cdecf03589b9260ddb05167c7b88e0645fd1ea3c799b6e08c263e480fac94a28` (round-trip verified).
+
+## 14. Quick final audit & zero-issue polish pass (2026-12-21)
+
+- **Caught & fixed:**
+  - Missing space after `<cd 15>` in `spd_scene5_2.txt` (`<cd 15>enters!` → `<cd 15> enters!<k><p>`), plus missing spaces in `ctr_tameo.txt` (`I wonI wonI won,` → `I won! I won!<k><p>\nI won, I tell\nya!!!<k><p>`).
+  - All remaining 3 Story `LONG(>16)` lines (`jr_scene8_8_A.txt`, `tournament_2.txt`) and all remaining 15 NPC `LONG(>16)` / `TALL(>=3)` lines (`ctr_ika.txt`, `ctr_kiyomi.txt`, `ctr_mariko.txt`, `ctr_mizutori.txt`, `ctr_panda.txt`, `ctr_piero.txt`, `ctr_racer.txt`, `ctr_ranko.txt`, `ctr_robo.txt`, `ctr_sensei.txt`, `ctr_usamimisa.txt`).
+  - All 6 stray trailing spaces (`ctr_yuki.txt`, `jr_scene6_2.txt`, `jr_scene8_9.txt`, `spd_scene1_6.txt`, `spd_scene1_7.txt`).
+- **Final static audit (all 3,933 entries):**
+  - `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags), `CP932 errors: 0`, `Double <k><p><k>: 0`, `NameTbl > 8B: 0`, `Unexpected non-ASCII: 0`, `Space before !/?: 0`, `Missing space around <cd N>/<pl>: 0`, `Trailing spaces: 0`.
+  - **`STORY (spd/jr/sr/pro/sub/tournament): 0 LONG, 0 TALL`**
+  - **`NPC (41 ctr_<char> files): 0 LONG, 0 TALL`**
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `c89144d18a1a5a8ec5a57185a896dd71d1a508e40f6108427ec2dd7aea792bd4` (`690` message files patched, `3933/3933` entries).
+  - `Card Hero (English).bps`: `29,783,957` bytes, SHA-256 `cfd6c8cac49fc45e85886bad421d826771dd567e61c15b10a6e4b3dc4bc7d9e9` (round-trip verified).

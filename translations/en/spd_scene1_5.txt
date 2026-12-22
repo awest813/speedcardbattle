@@ -1,0 +1,98 @@
+=== sc1_5_msg_01
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa>
+Oh, a new face!
+Welcome in.<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+Hello~<k><p>
+<f satoru_n>Hello.<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+What are you
+here to buy?<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 19>We just started
+Card Hero, so<k><p>
+we came to see
+new cards!<k><p><f3d_of 0><f3d_wa>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+Oh! You started
+Card Hero too?<k><p>
+Lots of folks
+ask lately.<k><p>
+Show me what
+cards you have.<k><p><f3d_of 0><f3d_wa>
+<jump sc1_5_msg_02>
+
+=== sc1_5_msg_02
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Yes, here!<k><p><f3d_oa><f3d_wa>
+<excmd show_card 132 132 132>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+Three <cd 132>...<k><p>
+<excmd close_card>
+<excmd show_card 0 1 0>
+one <cd 1>...<k><p>
+<excmd close_card>
+Not a single
+<color 1><se 33>Back monster<color 0>!<k><p>
+For rookies,
+that's rough.<k><p>
+Hahaha!<k><p>
+<f satoru_n>What's a Back
+monster?<k><p>
+<f tencho_n>It's <color 1>a monster
+that fights well<k><p>
+in the back<color 0>.<k><p>
+
+<j sc1_5_msg_02_02>
+
+=== sc1_5_msg_02_02
+<bgm_silent 30 60>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n>
+Fights in the
+back, huh...<k><p>
+<cd 132> sat idle
+back there...<k><p>
+<f3d_of 0><f3d_on 1>
+It just waited
+around...<k><p><bgm_silent 100 60>
+<jump sc1_5_msg_02_03>
+
+=== sc1_5_msg_02_03
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n>For example,
+this.<k><p>
+<excmd show_card 0 17 0>
+A classic Back
+card, "<cd 17>."<k><p>
+<f3d_ca><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<j sc1_5_msg_03>
+
+=== sc1_5_msg_03
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><win_on>
+Want to battle
+with <cd 17>?<k><p>
+<f haruka_n>Yeah, let's!<k><p>
+<f tencho_n>All right!
+As a favor, the<k><p>
+winner gets...<k><p>
+<excmd show_cardpack 1><f3d_oa><f3d_wa>
+<f tencho_n><se 13>to draw from a
+3-card pack!<k><p>
+<se 12>
+<f haruka_n><shake 10>
+It has 3 whole
+cards in it!?<k><p>
+<f satoru_n><shake 10>
+Awesome! Now I
+can't lose!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tｌ 0><f tencho_n><f3d_wa>
+Hahaha!
+Do your best.<k><p>
+<excmd close_cardpack>
+<f tencho_n>Ready to begin?
+Battle Start!<k><se 36><p>

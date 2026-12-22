@@ -1,0 +1,183 @@
+# spd_scene2_3.txt: 6 entries, 854 Japanese chars
+
+=== sc2_3_msg_01
+<bgm 114 0><se 37>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 kiriwo_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 haruka_03><f3d_p 2 2><f3d_tl 2>
+<f haruka_n><f3d_wa>
+あのー…
+こんにちは！<k><p>
+<f kiriwo_n><f3d_wa>
+？<wf 40>
+こんにちは<k><p>
+<f haruka_n><f3d_wa>
+きのうテレビに出てた<k>
+な…ナス…<wf 30><k><p>
+那須加キリヲ君ですよね？<k><p>
+<f kiriwo_n><f3d_wa>そうだけど<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_wa><se 12>
+きゃーっ！
+やっぱりそうだ！<k><p>
+<f3d_of 1><f3d_of 2>
+<j sc2_3_msg_01_02>
+
+=== sc2_3_msg_01_02
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+ねぇねぇ、キリヲ君<k>
+こんなところにいるってことは
+今日もテレビの撮影でしょ？<k><p>
+カメラどこにあるの？<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+いや
+今日は撮影じゃないよ<k><p>
+たまたま通りかかっただけだ<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+あ、そうなんだ～<k>
+（ちぇっ、ハズレか…）<k><p>
+<f satoru_n><f3d_wa>おーいっ！
+ハルカ！<k><p><se 37>
+<f3d 0 satoru_02><f3d_ri 0><f3d_tl 0>
+<f haruka_n><f3d_wa>あ、<pl>…<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0><se 26>
+<se 19>（はっ！！！）<k><p>
+<j sc2_3_msg_02>
+
+=== sc2_3_msg_02
+<f3d 0 haruka_05><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+ねぇ、<pl><k>
+今から、キリヲ君に
+バトルしてもらったらどう？<k><p>
+<f3d_of 1>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><se 32>
+は！？<k>
+いきなり何言い出すんだよ！<k><p>
+<f3d 0 haruka_05><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_02><f3d_p 3 -1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+いいじゃん！<k>
+有名人とバトルできるなんて
+めったに無いチャンスだよ！？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+そんなに有名人に
+興味があるなら<k>
+ハルカがやったら
+いいじゃねーか！<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+私は<k>
+<pl>のためを思って
+言ってるの！<k><p>
+<pl>にゆずってあげる
+この優しさがわからないの？<k><p>
+<f satoru_n><f3d_wa>ほんとかよ<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_tl 1>
+<f haruka_n><f3d_wa>はい、決定ね！<k>
+バトルしてもらえるかどうか
+ちょっときいてくる！<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa><f3d_lo 1><se 34>
+<f satoru_n><f3d_wa>お、おいっ！<k><p>
+<j sc2_3_msg_03>
+
+=== sc2_3_msg_03
+<f3d 0 haruka_05><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 kiriwo_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>
+ねぇねぇねぇねぇ
+キリヲ君！<k><p>
+今から、ここにいる<k>
+<pl>バトラーと
+対決しない？<k><p>
+<f kiriwo_n><f3d_wa>
+<pl>バトラー？？？<k><p>
+君達もカードヒーローやるのか…<k><p>
+どれくらいやってるの？<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+きのう始めたとこなの！
+へへっ<k><p>
+<f kiriwo_n><f3d_wa>きのう…<k><p>
+<f3d_o 1><f3d_i 0>
+<f haruka_n><f3d_wa>
+でも、<pl>は
+けっこういいセンスしてるの！<k><p>
+どう？
+やってくれるよね？<k><p>
+<f kiriwo_n><f3d_wa><bgm_mute 60>………………いいよ<k><p>
+<f satoru_n><f3d_wa><se 26>！！！<k><p>
+<f3d_of 2>
+<j sc2_3_msg_03_02>
+
+=== sc2_3_msg_03_02
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>バトル、しよう<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>
+（ま…<k><f3d_o 0><f3d_i 1>
+　マジでか！？！？）<k><p>
+<f3d_of 1>
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_05><f3d_tl 1>
+<f haruka_n><f3d_wa>
+<se 12>やったぁぁぁ！！！<k><p>
+<bgm_continue 60>ねぇねぇ、キリヲ君
+お願いがあるんだけど～<k><p>
+<f3d_o 0><f3d_i 1>
+<pl>が勝ったら
+超レアカードちょうだい！<k><p>
+<color 1><se 19>２人分！<color 0><k><p>
+<f3d_of 1>
+<f3d 0 satoru_05><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa>それが目的だったのかよ！<k><p>
+<j sc2_3_msg_04>
+
+=== sc2_3_msg_04
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+レアカードか…<k><p>
+いいよ<k>
+勝ったらあげるよ<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><se 12>
+きゃーっ！
+レアカードレアカード<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_ri 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+おい、ハルカ！
+お前、むちゃくちゃだなー！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+（でも…
+　ちょっと自分を試してみるか…）<k><p>
+<f3d 0 satoru_03><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 kiriwo_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 kiriwo_01><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+お、おいっ！
+キリ…なんだっけ…<k><p>
+やるからには真剣勝負だぞ！<k><p>
+<f3d_of 1><f3d_on 2>
+<f kiriwo_n><f3d_wa>
+君が<pl>君か
+僕はキリヲだ<k><p>
+よろしく頼むよ<k><p>
+<f satoru_n><f3d_wa>
+いくぜ！
+バトルスタート！<k><p>
+<bgm_stop normal>

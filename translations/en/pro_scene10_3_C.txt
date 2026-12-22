@@ -1,0 +1,23 @@
+=== sc10_3_C_msg_01
+<bgm 77 slow>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>S-so close~~~!!!
+It's a<k><p>
+draw~~~!!!<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>A draw doesn't
+count, right...?<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Yeah, yeah, I
+know... I'll<k><p>
+come<k><p>
+back again.<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>What a bad vibe!
+See ya~<k><p><bgm_stop normal>

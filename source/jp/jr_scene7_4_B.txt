@@ -1,0 +1,29 @@
+# jr_scene7_4_B.txt: 1 entries, 101 Japanese chars
+
+=== sc7_4_B_msg_01
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+<pl>君？<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+は、はいっ…！？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><bgm 101 slow>
+<f ichijo_n><f3d_wa>
+どうしたの？<k><p>
+バトルの前に
+立ったまま寝たりして…<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あれ？
+俺、寝てましたか？<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<pl>
+しっかりしなよー<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+準備はいいかい？<k><p>
+<f satoru_n><f3d_wa>
+はいっ！
+よろしくお願いします！<k><p><bgm_stop normal>

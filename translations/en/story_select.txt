@@ -1,0 +1,213 @@
+=== story_msg_01
+<f satoru_n><f3d 0 satoru_01><f3d_ri 0><f3d_wa><s 0>
+Which story
+will you play?
+
+=== story_dw_open4
+Center Mall and
+the shop
+are now open.
+
+=== story_dw_open5
+Wireless and
+Wi-Fi
+are now open.
+
+=== story_dw_next
+Move on to the
+next chapter?
+
+=== story_dw_cleared
+Cards that
+appear
+in the story
+won't be
+obtained
+this time.
+Is that okay?
+
+=== story_dw_cleared9
+You won't get a
+new Master even
+if you replay.
+Is
+that okay?
+
+=== story_dw_nodeck
+%s's deck
+does not
+contain
+%s.
+You cannot
+enter.
+
+=== story_clear_etc
+etc.
+
+=== story_rule_0
+Speed Battle
+
+=== story_rule_1
+Junior Rule
+
+=== story_rule_2
+Senior Rule
+
+=== story_rule_3
+Pro Rule
+
+=== story_title_01
+Ch.1 Card Hero?
+
+=== story_title_02
+Ch.2 Fateful Meet
+
+=== story_title_03
+Ch.3 Card Hero Club
+
+=== story_title_04
+Ch.4 Super Cards!
+
+=== story_title_05
+Ch.5 Kurama Club
+
+=== story_title_06
+Ch.6 A New Rule
+
+=== story_title_07
+Ch.7 Club Tourney
+
+=== story_title_08
+Ch.8 Nationals
+
+=== story_title_09
+Ch.9 Magical Master
+
+=== story_title_10
+Ch.10 Phantom Mstr
+
+=== story_title_11
+Spd Tourney Open
+
+=== story_title_12
+Jr. Tourney Open
+
+=== story_title_13
+Sr. White Tourney
+
+=== story_title_14
+Pro Black Tourney
+
+=== story_title_15
+Spd Student Cup
+
+=== story_title_16
+Ancient Battler Jr
+
+=== story_title_17
+Sr. Black Tourney
+
+=== story_title_18
+Pro White Tourney
+
+=== story_title_19
+Jr. Gamble Cup
+
+=== story_title_20
+Sr. Advanced Cup
+
+=== story_title_21
+Pro Advanced Cup
+
+=== story_title_22
+Spd Advanced Cup
+
+=== story_title_23
+Ancient Battler Sr
+
+=== story_title_24
+Ancient Battler Pro
+
+=== story_title_29
+Center Mall Trial
+
+=== story_title_30
+Center Mall Trial
+
+=== story_bt_next
+Next Chapter
+
+=== story_bt_menu
+Return to Menu
+
+=== story_clear_05
+<bgm 82 slow><color 2><center><s 0>Good work out
+there.<k><p><p><s -1>
+<center2>Are you
+enjoying
+Card Hero
+Speed Battle?<k><p><p>
+After this,
+we'll
+return to
+the menu
+screen.<k><p><p>
+If you'd like
+to
+play a little
+more Speed
+Battle,<k><p><p>
+keep sharpening
+your skills
+at Center Mall!<k><p><p>
+If you're
+curious
+about
+how the story
+continues,<k><p><p>
+you can go on
+ahead with
+the story,
+but...<k><p><p><sof><s 4>
+it seems a big
+change is
+waiting for you
+there...!?<wf 60><k><p><p><color 0><win_off><bgm_stop 120><fo_m 240><son>
+
+=== story_clear_08
+<bgm 82 slow><color 2><center><s 0>Good work out
+there.<k><p><p><s -1>
+<center2>How did you
+like
+Card Hero
+Junior Rule?<k><p><p>
+After this,
+we'll
+return to
+the menu screen
+again.<k><p><p>
+If you'd like
+to
+play a little
+more Speed
+Battle
+or Junior Rule,<k><p><p>
+try battles at
+Center Mall,<k><p><p>
+or play against
+friends
+over wireless.<k><p><p>
+If you're
+curious
+about
+how the story
+continues,<k><p><p>
+you can go on
+ahead with
+the story,
+but...<k><p><p><sof><s 4>
+it seems
+another
+big change is
+waiting for you
+there...!?<wf 60><k><p><p><color 0><win_off><bgm_stop 120><fo_m 240><son>

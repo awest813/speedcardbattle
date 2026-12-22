@@ -1,0 +1,491 @@
+=== ctr_yuki_greet_01
+<f3d 0 yuki_01><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>Nice to meet
+you!<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Whoa! You're
+pretty young!<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 yuki_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_01><f3d_p 4 -2><f3d_tr 4>
+<f yuki_n><f3d_wa>
+My name is Yuuki
+Suyama!<k><p>
+I just turned
+10!<k><p>
+At this Center
+Mall, I'm the<k><p>
+youngest
+battler,<k><p>
+actually.<k><p>
+<f3d_o 0><f3d_i 1>
+I'm still
+inexperienced,<k><p>
+but please treat
+me well!<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>I'm <pl>.<k><p>
+Nice to meet you
+too.<k><p>
+You're very
+mature for your<k><p>
+age.<k><p>
+<f yuki_n><f3d_wa>Not at all.<k><p>
+<f3d_of 1><f3d_on 3>
+Every day, I'm
+always learning<k><p>
+from my seniors.<k><p>
+<f satoru_n><f3d_wa>(He really is
+mature...)<k><p>
+
+=== ctr_yuki_greet_02
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 yuki_02><f3d_p 4 2><f3d_tl 4>
+<f yuki_n><f3d_wa>Ah!
+It's <pl>!<k><p>
+<f3d_o 0><f3d_i 4>
+I'm so happy to
+see you again!<k><p>
+<f3d_of 4><f3d_on 1>
+Please treat me
+well!<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>You're as polite
+as ever.<k><p>
+
+=== ctr_yuki_greet_03
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>Ah, <pl>!
+Hello!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Yo.<k><p>
+<f3d 0 yuki_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f yuki_n><f3d_wa>Actually, I have
+something I want<k><p>
+to ask about
+social studies.<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>W-what?<k><p>
+<f3d_of 0><f3d_on 1>
+<f yuki_n><f3d_wa>Please tell me
+after our battle<k><p>
+is over.<k><p>
+
+=== ctr_yuki_greet_04
+<f3d 0 yuki_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>
+Hello,
+<pl>!<k><p>
+Please teach me
+again today<k><p>
+after<k><p>
+our battle is
+over!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>S-sure, you bet!<k><p>
+
+=== ctr_yuki_greet_05
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>Hello!<k><p>
+Did you think of
+a way to<k><p>
+remember<k><p>
+the era names?<k><p>
+<f satoru_n><f3d_wa>S-sure. I'll
+reveal it after<k><p>
+our battle!<k><p>
+
+=== ctr_yuki_greet_06
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>Hello!<k><p>
+Did you think of
+a way to<k><p>
+remember<k><p>
+the new era
+name?<k><p>
+<f satoru_n><f3d_wa>S-sure. This
+time it's for<k><p>
+real!<k><p>
+I'll reveal it
+after our<k><p>
+battle!<k><p>
+
+=== ctr_yuki_greet_07
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>
+Hello!<k><p>
+Have you thought
+about the<k><p>
+tutoring thing?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I-I'm
+thinking...<k><p>
+
+=== ctr_yuki_battle_start1
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>Well then, let's
+begin the<k><p>
+battle!<k><p>
+<f satoru_n><f3d_wa>All right!<k><p>
+
+=== ctr_yuki_battle_start2_win
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>
+Whoa~ I'm in
+trouble! I can't<k><p>
+lose the next
+match!<k><p>
+<f satoru_n><f3d_wa>Heheh.<k><p>
+
+=== ctr_yuki_battle_start2_lose
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>Sorry for
+winning two in a<k><p>
+row...<k><p>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_yuki_battle_start3
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tl 2>
+<f yuki_n><f3d_wa>This is the
+deciding match!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>(I can't lose to
+the youngest<k><p>
+battler...!)<k><p>
+
+=== ctr_yuki_battle_draw
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>A draw, huh~
+That's rare~<k><p>
+In a way, I'm
+happier than<k><p>
+winning.<k><p>
+<f satoru_n><f3d_wa>You think?<k><p>
+Anyway, let's go
+one more round!<k><p>
+
+=== ctr_yuki_battle_end_win
+<f3d 0 yuki_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>I lost...!
+<pl>, you're<k><p>
+really strong!<k><p>
+<f satoru_n><f3d_wa>Nah~ it's no big
+deal.<k><p>
+
+=== ctr_yuki_battle_end_lose
+<f3d 0 yuki_03><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_12><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>I won!<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>I l-lost...<k><p>
+
+=== ctr_yuki_trade_start
+<f yuki_n><f3d_wa>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+Um~ This is a
+rather bold<k><p>
+request, but<k><p>
+if you'd like,<k><p>
+would you trade
+my "%s"<k><p>
+for your
+"%s",<k><p>
+<pl>?<k><p>
+<f satoru_n><f3d_wa>A trade, huh...
+Hold on a<k><p>
+moment.<k><p>
+
+=== ctr_yuki_trade_please
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>I really want it
+no matter what!<k><p>
+Please!<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_yuki_trade_ok
+<f3d 0 yuki_03><f3d_i 0><f3d_tl 0>
+<f3d 1 yuki_01><f3d_tl 1>
+<f3d 2 yuki_02><f3d_tl 2>
+<f yuki_n><f3d_wa>Really!?<k><p>
+<f3d_o 0><f3d_i 1>
+Thank you so
+much!!<k><p>
+<f3d_o 1><f3d_i 2>
+<pl>,
+you're so kind!<k><p>
+<f satoru_n><f3d_wa>I'm glad you're
+happy, too.<k><p>
+
+=== ctr_yuki_trade_ng
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>I figured...
+It's no good,<k><p>
+huh...<k><p>
+<f satoru_n><f3d_wa>Sorry... It's an
+important card<k><p>
+to<k><p>
+you.<k><p>
+
+=== ctr_yuki_byebye_01
+<f3d 0 yuki_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>That was a
+learning<k><p>
+experience!
+Please battle me<k><p>
+again!<k><p>
+<f satoru_n><f3d_wa>Same here! Let's
+battle again!<k><p>
+
+=== ctr_yuki_byebye_02
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>By the way,
+<pl>,<k><p>
+back in
+elementary<k><p>
+school, what
+subject were you<k><p>
+good at?<k><p>
+<f3d 0 satoru_n><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>Huh...<wf 30><k><p>
+Hmm... Maybe
+social studies.<k><p>
+<f yuki_n><f3d_wa>Social studies!
+How mature!<k><p>
+<f3d_of 1>
+<f3d 0 yuki_01><f3d_i 0><f3d_tl 0>
+I'm the
+opposite,<k><p>
+actually bad at<k><p>
+social studies,
+so please teach<k><p>
+me sometime!<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>Huh!?<wf 40>
+<f3d_o 0><f3d_i 1>
+I'm not good<k><p>
+enough at it to<k><p>
+teach
+anyone...!?<k><p>
+
+=== ctr_yuki_byebye_03
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>
+<pl>, please
+listen!<k><p>
+<f3d_of 1>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+Regarding the
+location of<k><p>
+Yamatai, there
+are various<k><p>
+theories such as
+Kyushu and<k><p>
+Kinki,<k><p>
+which theory do
+you support?<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_02><f3d_tr 2>
+<f satoru_n><f3d_wa>Huh... me?<k><p>
+Ya... Yamatai,
+you mean?<k><p>
+<f yuki_n><f3d_wa>Yes!<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Uhh,
+uhh.<k><p>
+.........<wf 60><f3d_of 1><f3d_on 2>Chiba.<k><p>
+<f yuki_n><f3d_wa>Huh!
+Chiba!?<k><p>
+<f satoru_n><f3d_wa>Yeah.<k><p>
+<f yuki_n><f3d_wa>What is your
+reason for<k><p>
+supporting the
+Chiba theory?<k><p>
+<f satoru_n><f3d_wa>Somehow... I
+feel like<k><p>
+there'd be<k><p>
+lots of shells
+buried there.<k><p>
+
+=== ctr_yuki_byebye_04
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>
+<pl>,
+actually,<k><p>
+there's
+apparently a<k><p>
+theory that the
+Kamakura<k><p>
+Shogunate was
+founded in 1185.<k><p>
+<f3d_of 1>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh, no way!
+Isn't it<k><p>
+"ii-kuni"
+(1192)?!<k><p>
+<f yuki_n><f3d_wa>The truth is, I
+don't know for<k><p>
+myself, but...<k><p>
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f3d 1 yuki_n><f3d_tl 1>
+So, if it really
+is 1185,<k><p>
+I was wondering
+if there's a<k><p>
+good<k><p>
+new way to
+remember the era<k><p>
+name...<k><p>
+<f satoru_n><f3d_wa>...A good...
+guy...<k><p>
+<f yuki_n><f3d_wa>A good guy?<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>A Kamakura
+Shogunate that<k><p>
+makes you want
+to say<k><p>
+"...sorry."<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>Is there
+anything else?<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+I-I'll think
+about it by next<k><p>
+time...<k><p>
+
+=== ctr_yuki_byebye_05
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>Please tell me!
+The new way to<k><p>
+remember the era
+name!<k><p>
+<f satoru_n><f3d_wa>Let's see, it's
+1185, right? So,<k><p>
+um... um...<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+A good guy...<k><p>
+a Kamakura
+Shogunate I want<k><p>
+to <f3d_o 0><f3d_i 1>strong-arm<k><p>
+<f yuki_n><f3d_wa>Um, may I say
+one thing?<k><p>
+<f3d_of 1><f3d_on 0>
+<f satoru_n><f3d_wa>What, what?<k><p>
+<f yuki_n><f3d_wa>Well...<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+"Strong-arm" and
+the Kamakura<k><p>
+Shogunate have
+nothing to do<k><p>
+with each other,
+or rather...<k><p>
+I can remember
+1185, but...<k><p>
+it's like I
+can't tell what<k><p>
+it was<k><p>
+supposed to
+mean...<k><p>
+<f satoru_n><f3d_wa>
+Right?! Right?!
+I know! I'll<k><p>
+think<k><p>
+about it
+properly by next<k><p>
+time!<k><p>
+<jump ctr_yuki_byebye_05_02>
+
+=== ctr_yuki_byebye_06
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>Please tell me!
+The way to<k><p>
+remember the
+1185 Kamakura<k><p>
+Shogunate!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>"Let's build a
+good hako,<k><p>
+Kamakura
+Shogunate!"<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 yuki_03><f3d_p 3 2><f3d_tl 3>
+<f yuki_n><f3d_wa>What's a "hako"?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+People say
+"hako," right...<k><p>
+Like for a live
+music venue.<k><p>
+<f3d_o 1><f3d_i 3>
+<f yuki_n><f3d_wa>Ahh!<k><p>
+<f satoru_n><f3d_wa>
+I mean, it's
+that kind of<k><p>
+feeling,<k><p>
+like let's just
+build it on<k><p>
+impulse...<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 yuki_n><f3d_i><f3d_tl 0>
+<f yuki_n>
+<pl>!<k><p>
+<f satoru_n>What?<k><p>
+<f yuki_n>
+Um...<k><p>
+Won't you become
+my tutor?<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>!!!<wf 60><k><p>
+I-I'll <f3d_o 0><f3d_i 1>think
+about it...<k><p>
+
+=== ctr_yuki_byebye_07
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>Please think
+about the<k><p>
+tutoring thing,
+okay!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>S-sure.<k><p>

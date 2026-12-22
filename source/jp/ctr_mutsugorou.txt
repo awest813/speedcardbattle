@@ -1,0 +1,247 @@
+# ctr_mutsugorou.txt: 19 entries, 1264 Japanese chars
+
+=== ctr_mutsugorou_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+<f mutsugorou_n><f3d_wa>非常～に
+おびえてるんですネ～<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え？<k><p>
+<f mutsugorou_n><f3d_wa>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+なっちゃんを見てくださ～い<k>
+私の手に
+噛み付いちゃってるでしょ～<k><p>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+これはですネ～<k><p>
+「知らない人が来たよ～
+　怖いよ～助けて～」<k><p>
+というサインを出してるんですネ～<k><p>
+かわいいですネ～<k><p>
+<f_of><center>ガルルルル<k><p><l_l>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_of 1><f3d 0 mutsugorou_02><f3d_i 0><f3d_tl 0>
+<f mutsugorou_n><f3d_wa>
+決して痛くはないんですネ～<k><p>
+
+=== ctr_mutsugorou_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+この子ですか～
+この子はですネ～<k><p>
+ぴーちゃんというんですネ～<k><p>
+オスのヒヨドリ２歳なんですネ～
+かわいいですネ～<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+ぴーちゃん
+ちょっとですネ～<k>
+後頭部のあたりですネ～
+毛がむしられてるんですネ～<k><p>
+これはですネ～<k>
+ちょっと私がなっちゃんから<k>
+目を離してしまったから
+なんですネ～<k><p>
+<f_of><center>ガルルルル<k><p><l_l>
+
+=== ctr_mutsugorou_greet_03
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 mutsugorou_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f mutsugorou_n><f3d_wa>
+動物と仲良くするにはですネ～<k>
+まずその動物をよく知ることが
+非常～に大切なんですネ～<k><p>
+<f satoru_n><f3d_wa>はあ<k><p>
+<f mutsugorou_n><f3d_wa>
+猫の舌がなんで
+ザラザラしてるか知ってますか～？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>さあ<k><p>
+<f3d_o 0><f3d_i 3>
+<f mutsugorou_n><f3d_wa>
+じゃあ私と一緒に
+お勉強していきましょうネ～<k><p>
+
+=== ctr_mutsugorou_greet_04
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f mutsugorou_n><f3d_wa>
+なっちゃ～ん
+おびえちゃダメですよ～<k><p>
+<f_of><center>ガルルルル<k><p><l_l>
+
+=== ctr_mutsugorou_battle_start1
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>始めましょうかネ～<k><p>
+<f satoru_n><f3d_wa>
+ネコ
+置いとかなくていいんですか？<k><p>
+
+=== ctr_mutsugorou_battle_start2_win
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+キバが手に食い込んで
+集中できなかったんですネ～<k><p>
+<f satoru_n><f3d_wa>
+始まる前から
+ずっと食い込んでましたけどね<k><p>
+
+=== ctr_mutsugorou_battle_start2_lose
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+動物達が私に力を
+与えてくれるんですネ～<k><p>
+かわいいですネ～<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_mutsugorou_battle_start3
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mutsugorou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f mutsugorou_n><f3d_wa>
+なっちゃ～ん
+ちょっと待っててくださいネ～<k><p>
+今、<wf 20><f3d_of 0><f3d_on 2>ぱぱっ<wf 40><f3d_of 2><f3d_on 0>と
+かたづけちゃいますからネ～<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>むっ<k><p>
+
+=== ctr_mutsugorou_battle_draw
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+やれやれ１試合終わりましたよ～
+なっちゃん<k><p>
+<f satoru_n><f3d_wa>
+引き分けだったんで
+もう１回ですけど<k><p>
+
+=== ctr_mutsugorou_battle_end_win
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>よしっ<k><p>
+<f mutsugorou_n><f3d_wa>帰ってごはんにしましょうかネ～<k><p>
+
+=== ctr_mutsugorou_battle_end_lose
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+子猫を寝かしつけるより
+簡単でしたネ～<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_mutsugorou_trade_start
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+なっちゃんから
+お願いがあるそうなんですネ～<k><p>
+私の「%s」と
+あなたの「%s」を<k><p>
+交換して欲しいということですよ～<k><p>
+<f_of><center>ガルル<k><p><l_l>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_mutsugorou_trade_please
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>さあどうしますかこれ～<k><p>
+<f satoru_n><f3d_wa>う～ん<k><p>
+
+=== ctr_mutsugorou_trade_ok
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+なっちゃんよかったですネ～
+ありがとうを言いましょうネ～<k><p>
+<f_of><center>ガル…<k><p><l_l>
+
+=== ctr_mutsugorou_trade_ng
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>ちっ…<k><p>
+<f satoru_n><f3d_wa>！<k><p>
+
+=== ctr_mutsugorou_byebye_01
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mutsugorou_n><f3d_wa>今度、私ネ～<k>
+なっちゃんを主人公にした映画を
+撮ろうかと考えてるんですネ～<k><p>
+<f satoru_n><f3d_wa>へー<k><p>
+<f mutsugorou_n><f3d_wa>
+動物映画のいいところはですネ～<k>
+主役が全く言うことを
+きかなくなってですネ～<k>
+やむをえず
+代役にしたとしてもですネ～<k>
+誰にも
+気づかれないところなんですネ～<k><p>
+<f3d_of 1><f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+<f_of><center>ガルル…<k><p><l_l>
+<f3d 0 mutsugorou_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mutsugorou_n><f3d_wa>決して痛くはないんですネ～<k><p>
+
+=== ctr_mutsugorou_byebye_02
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+映画の話ですけどもネ～<k>
+どんなストーリーにするか
+私ひらめいちゃったんですネ～<k><p>
+<f satoru_n><f3d_wa>
+へー
+どんなんですか<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+それはですネ～<k>
+なっちゃんとぴーちゃんの
+友情物語なんですネ～<k><p>
+かわいいですネ～<k><p>
+<f satoru_n><f3d_wa>（無理だと思う…）<k><p>
+
+=== ctr_mutsugorou_byebye_03
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+動物と仲良くするにはですネ～<k>
+その動物をよく知ることが
+大切なんですネ～<k><p>
+<f satoru_n><f3d_wa>さっき聞きましたけど<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+鳥がなぜ空を飛べるか
+知ってますか～？<k><p>
+<f satoru_n><f3d_wa>
+猫の舌の話は
+どうなったんですか？<k><p>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+動物の体は
+不思議がいっぱいですネ～<k><p>
+かわいいですネ～<k><p>
+
+=== ctr_mutsugorou_byebye_04
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mutsugorou_02><f3d_tl 2><f3d_p 2 2>
+<f mutsugorou_n><f3d_wa>
+あなたもですネ～
+動物と仲良くなれるといいですネ～<k><p>
+<f_of><center>ガルルルルルルルル<k><p><l_l>
+<f satoru_n><f3d_wa>………<k><p><f3d_o 0><f3d_i 2>
+<f mutsugorou_n><f3d_wa>決して痛くはないんですネ～<k><p>

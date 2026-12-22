@@ -1,0 +1,13 @@
+# yesno.txt: 4 entries, 31 Japanese chars
+
+=== ans_yes
+ハイ
+
+=== ans_no
+イイエ
+
+=== use_default
+デフォルトデッキを使いますか。
+
+=== edit_deck
+デッキを編集しますか。

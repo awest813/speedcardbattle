@@ -1,0 +1,114 @@
+=== sc6_2_A_msg_01
+<bgm 109 veryslow>
+<f3d 0 haruka_04><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_16><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_15><f3d_p 4 -1><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+I leveled up
+with all that<k><p>
+effort,<k><p>
+but it got taken
+down so easily<k><p>
+by<k><p>
+the charged-up
+attack...<wf 30><f3d_o 1><f3d_i 2>Pfft<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+Ah... you
+laughed...<wf 30><k><p><f3d_o 3><f3d_i 4>
+<se 31>Whaaa......t<wf 60><k><p>
+<f3d 0 satoru_11><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_12><f3d_p 1 -1><f3d_tr 1>
+<f3d 3 satoru_05><f3d_p 3 1><f3d_tl 3>
+<f3d_of 4><f3d_on 1><shake 10><f3d_of 2><f3d_on 3><se 35>
+Hey!!! Let me do
+it one more<k><p>
+time!!!!!<k><p>
+<jump sc6_2_A_msg_02>
+
+=== sc6_2_A_msg_02
+<f3d 0 ichijo_01><f3d_tl 0>
+<f3d 1 ichijo_n><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f ichijo_n><f3d_wa>
+Haha...<k><p>
+The power of
+charging up<k><p>
+really shouldn't
+be<k><p>
+underestimated.<k><p>
+<f3d_of 0><f3d_on 1>
+To deal damage
+to the Master,<k><p>
+you<k><p>
+need at least 3
+power.<k><p>
+So, by leveling
+up or making use<k><p>
+of charging up,<k><p>
+you have to
+think of a way<k><p>
+to deal<k><p>
+damage somehow!<k><p>
+<f3d_ca>
+<f3d 0 haruka_13><f3d_tr 0><f3d_on 0>
+<f haruka_n><f3d_wa>
+Understood!<k><p>
+Now that I
+understand,<k><p>
+please let me go
+again quickly!<k><p>
+<jump sc6_2_A_msg_03>
+
+=== sc6_2_A_msg_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+All right! You
+two are quick to<k><p>
+catch on, so<k><p>
+let's go ahead
+and try it with<k><p>
+the official
+rules!<k><p>
+<f3d 0 satoru_n><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_13><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 haruka_14><f3d_p 3 -1><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>That wasn't the
+official one?<k><p>
+<f ichijo_n><f3d_wa>
+In the official
+rules,<k><p>
+<se 33>the Master's HP
+is <color 1>5<color 0>.<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>Any other
+differences?<k><p>
+<f ichijo_n><f3d_wa>That's the only
+difference.<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n><f3d_wa>Hurry! Let's
+battle, hurry!<k><p>
+<jump sc6_2_A_msg_04>
+
+=== sc6_2_A_msg_04
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+OK!<k><p>
+Then,<k><p>
+I'll rent you a
+deck you can<k><p>
+battle with<k><p>
+under the
+official Junior<k><p>
+Rules!<k><p>
+Its contents are
+<color 1>20 cards<color 0>, all<k><p>
+cards you know
+well!<k><p><bgm_stop normal>
+Ready? Then,
+battle start!<k><p>

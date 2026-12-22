@@ -1,0 +1,117 @@
+=== sc1_9_msg_00
+<f haruka_n>
+I go first!
+Any complaints?<k><p>
+<f satoru_n>
+Yeah, none.<k><p>
+
+=== sc1_9_msg_01_help
+Put Manatot in
+front and Beyond
+in back!
+
+=== sc1_9_msg_02_help
+Level up the
+Manatot that's
+lost HP!
+
+=== sc1_9_msg_03_help
+Level up Beyond,
+who hasn't
+leveled up yet!
+
+=== sc1_9_msg_04_help
+Stay calm
+here... pull
+Beyond back and
+put Popple in
+front.
+
+=== sc1_9_msg_05
+<f ichijo_n>
+At this rate,
+<cd 4>'s KO'd!<k><p>
+Any way to stop
+it!?<k>
+
+=== sc1_9_msg_05_help
+#C0~How to Use
+Magic Cards~
+
+#C1 1 Touch the
+Magic Card! #C2
+2 Slide it to a
+monster... #C3 3
+Lift the
+stylus...! #C4 4
+Touch "OK" and
+you're done!
+
+=== sc1_9_msg_05_02
+<f ichijo_n>
+Nice! Good eye!
+Perfect move!<k><p>
+Magic Cards use
+stones, so you<k><p>
+may hesitate,
+but stones<k><p>
+return next
+turn! Use them!<k><p>
+
+=== sc1_9_msg_06_help
+Attack with
+Popple!
+
+=== sc1_9_msg_07
+<f ichijo_n>
+<excmd spot_on 44 100 100>
+<cd 27>
+saved <cd 4>!<k><p>
+That's Magic
+Card power!<k><p>
+<excmd spot_off>
+
+=== sc1_9_msg_08_help
+Level up
+Popple!
+
+=== sc1_9_msg_08_02_help
+End your turn
+here!
+
+=== sc1_9_msg_09_help
+Attack Beyond!
+
+=== sc1_9_msg_10_help
+End your turn
+here!
+
+=== sc1_9_msg_11_help
+Attack Manatot!
+
+=== sc1_9_msg_12_help
+End your turn
+here!
+
+=== sc1_9_msg_13_help
+Attack with
+Popple!
+
+=== sc1_9_msg_14_help
+End your turn
+here!
+
+=== sc1_9_msg_15
+<f ichijo_n>
+You can finish
+this turn!<k>
+
+=== sc1_9_msg_15_02
+<f ichijo_n>
+Great catch!
+Finish it with<k><p>
+<cd 34>!<k>
+
+=== sc1_9_msg_16_help
+Looks like you
+can finish it!

@@ -1,0 +1,14 @@
+=== c_bat_hlp_131
+Mud from a mire given
+life by magic. It has
+the trait of absorbing
+ally monsters into its
+body to power them up.
+Pursuit is very
+difficult, because it
+turns back into mud and
+retreats to the rear
+instantly.
+
+=== c_alias_hlp_131
+Dancing Mud

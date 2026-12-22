@@ -1,0 +1,22 @@
+=== sc8_6_C_msg_01
+<bgm 96 slow>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_01><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+A draw, huh!<k><p>
+<f3d_o 0><f3d_i 1>
+I can't take a
+girl home with<k><p>
+such a
+half-baked<k><p>
+result!<k><p>
+Rematch!!!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Well,<k><p>
+there's a rule
+that draws mean<k><p>
+a<k><p>
+rematch, after
+all.<k><p><bgm_stop normal>

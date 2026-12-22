@@ -1,0 +1,345 @@
+=== ctr_mutsugorou_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+<f mutsugorou_n><f3d_wa>She's very~ much
+frightened, you<k><p>
+see~<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f mutsugorou_n><f3d_wa>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+Have a look at
+Natchan, please~<k><p>
+She's biting my
+hand, you see~<k><p>
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+This means, you
+see~<k><p>
+"I don't know
+this person~ I'm<k><p>
+scared~ help
+me~"<k><p>
+She's giving me
+that sign, you<k><p>
+see~<k><p>
+So cute, you
+see~<k><p>
+<f_of><center>Grrrrrrr<k><p><l_l>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_of 1><f3d 0 mutsugorou_02><f3d_i 0><f3d_tl 0>
+<f mutsugorou_n><f3d_wa>
+It doesn't hurt
+at all, you see~<k><p>
+
+=== ctr_mutsugorou_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+This child, you
+see~? This child<k><p>
+is, you see~<k><p>
+Her name is
+Pi-chan, you<k><p>
+see~<k><p>
+She's a
+two-year-old<k><p>
+male brown-eared
+bulbul, you see~<k><p>
+So cute, you
+see~<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+Pi-chan, just
+here, you see~<k><p>
+Around the back
+of her head, you<k><p>
+see~, her
+feathers have<k><p>
+been plucked,
+you see~<k><p>
+This is because,
+you see~<k><p>
+I just took my
+eyes off Natchan<k><p>
+for a moment,
+you see~<k><p>
+<f_of><center>Grrrrrrr<k><p><l_l>
+
+=== ctr_mutsugorou_greet_03
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 mutsugorou_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f mutsugorou_n><f3d_wa>
+To get along
+with animals,<k><p>
+you see~<k><p>
+first, knowing
+that animal well<k><p>
+is very~
+important, you<k><p>
+see~<k><p>
+<f satoru_n><f3d_wa>I see.<k><p>
+<f mutsugorou_n><f3d_wa>
+Do you know why
+a cat's tongue<k><p>
+is<k><p>
+rough~?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>No idea.<k><p>
+<f3d_o 0><f3d_i 3>
+<f mutsugorou_n><f3d_wa>
+Then let's study
+together, you<k><p>
+see~<k><p>
+
+=== ctr_mutsugorou_greet_04
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f mutsugorou_n><f3d_wa>
+Natchan~
+Don't be scared~<k><p>
+<f_of><center>Grrrrrrr<k><p><l_l>
+
+=== ctr_mutsugorou_battle_start1
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>Shall we begin,
+you see~<k><p>
+<f satoru_n><f3d_wa>
+Aren't you going
+to put the cat<k><p>
+down?<k><p>
+
+=== ctr_mutsugorou_battle_start2_win
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+Her fangs dug
+into my hand, so<k><p>
+I<k><p>
+couldn't
+concentrate, you<k><p>
+see~<k><p>
+<f satoru_n><f3d_wa>
+They were
+digging in from<k><p>
+before we<k><p>
+even started,
+though.<k><p>
+
+=== ctr_mutsugorou_battle_start2_lose
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+The animals give
+me their<k><p>
+strength, you
+see~<k><p>
+So cute, you
+see~<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_mutsugorou_battle_start3
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mutsugorou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f mutsugorou_n><f3d_wa>
+Natchan~ Please
+wait just a<k><p>
+moment, you see~<k><p>
+I'll just,
+<wf 20><f3d_of 0><f3d_on 2>quick-quick,<wf 40><f3d_of 2><f3d_on 0><k><p>
+put this away,
+you see~<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Hmph.<k><p>
+
+=== ctr_mutsugorou_battle_draw
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+There now, one
+match is over~<k><p>
+Natchan.<k><p>
+<f satoru_n><f3d_wa>
+It was a draw,
+so it's one more<k><p>
+round.<k><p>
+
+=== ctr_mutsugorou_battle_end_win
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>All right.<k><p>
+<f mutsugorou_n><f3d_wa>Shall we go home
+and have dinner,<k><p>
+you see~<k><p>
+
+=== ctr_mutsugorou_battle_end_lose
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+That was easier
+than getting a<k><p>
+kitten to sleep,
+you see~<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_mutsugorou_trade_start
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+Natchan seems to
+have a request<k><p>
+for you, you
+see~<k><p>
+She says she
+wants to trade<k><p>
+my<k><p>
+"%s" for
+your "%s",<k><p>
+you see~<k><p>
+<f_of><center>Grrrr<k><p><l_l>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_mutsugorou_trade_please
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>Well now, what
+will you do~<k><p>
+<f satoru_n><f3d_wa>Hmm.<k><p>
+
+=== ctr_mutsugorou_trade_ok
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+Natchan, isn't
+that great, you<k><p>
+see~ Let's say
+thank you, you<k><p>
+see~<k><p>
+<f_of><center>Grr...<k><p><l_l>
+
+=== ctr_mutsugorou_trade_ng
+<f3d 0 mutsugorou_02><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>Tch...<k><p>
+<f satoru_n><f3d_wa>!<k><p>
+
+=== ctr_mutsugorou_byebye_01
+<f3d 0 mutsugorou_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mutsugorou_n><f3d_wa>You know, I've
+been thinking,<k><p>
+you see~<k><p>
+about making a
+movie with<k><p>
+Natchan as the
+star, you see~<k><p>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f mutsugorou_n><f3d_wa>
+The good thing
+about animal<k><p>
+movies is, you
+see~<k><p>
+the star
+completely stops<k><p>
+listening to
+what you say,<k><p>
+you see~<k><p>
+and even if
+you're forced to<k><p>
+use a stand-in,
+you see~<k><p>
+nobody notices,
+you see~<k><p>
+<f3d_of 1><f3d 0 mutsugorou_n><f3d_i 0><f3d_tl 0>
+<f_of><center>Grr...<k><p><l_l>
+<f3d 0 mutsugorou_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mutsugorou_n><f3d_wa>It doesn't hurt
+at all, you see~<k><p>
+
+=== ctr_mutsugorou_byebye_02
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+Speaking of the
+movie, you see~<k><p>
+I just had an
+inspiration for<k><p>
+what kind of
+story to make,<k><p>
+you see~<k><p>
+<f satoru_n><f3d_wa>
+Huh.
+What kind?<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+Well, you see~<k><p>
+it's a story of
+friendship<k><p>
+between Natchan
+and Pi-chan, you<k><p>
+see~<k><p>
+So cute, you
+see~<k><p>
+<f satoru_n><f3d_wa>(I don't think
+that'll work...)<k><p>
+
+=== ctr_mutsugorou_byebye_03
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+To get along
+with animals,<k><p>
+you see~<k><p>
+knowing that
+animal well is<k><p>
+important, you
+see~<k><p>
+<f satoru_n><f3d_wa>I heard that a
+little while<k><p>
+ago,<k><p>
+though.<k><p>
+<f3d_ca>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_i 0>
+<f mutsugorou_n><f3d_wa>
+Do you know why
+birds can fly in<k><p>
+the sky~?<k><p>
+<f satoru_n><f3d_wa>
+What ever
+happened to the<k><p>
+cat's tongue
+thing?<k><p>
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mutsugorou_n><f3d_wa>
+Animal bodies
+are full of<k><p>
+mysteries, you
+see~<k><p>
+So cute, you
+see~<k><p>
+
+=== ctr_mutsugorou_byebye_04
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mutsugorou_02><f3d_tl 2><f3d_p 2 2>
+<f mutsugorou_n><f3d_wa>
+You too, you
+see~, I hope you<k><p>
+can become
+friends with<k><p>
+animals, you
+see~<k><p>
+<f_of><center>Grrrrrrrrrrrr<k><p><l_l>
+<f satoru_n><f3d_wa>.........<k><p><f3d_o 0><f3d_i 2>
+<f mutsugorou_n><f3d_wa>It doesn't hurt
+at all, you see~<k><p>

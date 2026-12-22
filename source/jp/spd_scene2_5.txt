@@ -1,0 +1,32 @@
+# spd_scene2_5.txt: 1 entries, 142 Japanese chars
+
+=== sc2_5_msg_01
+<f3d 0 satoru_n><f3d_i 0><f3d_wa>
+<f haha_n><pl>ー
+電話よー<k><p>
+<f3d_t 0>
+<f satoru_n>はーい<k><p><f3d_ro 0><f3d_wa><w 60>
+<sof>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_09 0>
+<fwait>
+<excmd bgload_main bg_01 0>
+<fin_main 15>
+<f3d 0 satoru_17><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa><win_on>もしもし？<k><p>
+<s 4><f haruka_n><pl>…？
+<bgm 116 0>
+私…<k><p>
+<s -1><f satoru_n>ハルカか？
+なんで泣きそうなんだよ<k><p>
+<s 4><f haruka_n>あのね…電話…したんだけど…
+全国大会事務局に…<k><p>
+<s -1><f satoru_n>おう、どうだった？<k><p>
+<s 4><f haruka_n>そしたらね<k><p>
+<bgm_stop 180>出場するには<k>
+学校から<k>
+部として認められてないと
+ダメだって言われた…<k><p>
+<sof><s 8><f satoru_n>………………
+………………<wf 120><fo_a 0><wf 50><son><p>

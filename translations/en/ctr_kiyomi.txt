@@ -1,0 +1,416 @@
+=== ctr_kiyomi_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>Hii-ii It's
+Kiyomi-cchi~<k><p>
+What's your
+na-ame?<k><p>
+<f satoru_n><f3d_wa>Ah, I'm <pl>.<k><p>
+<f kiyomi_n><f3d_wa><pl>-cchi?<k><p>
+<pl>-cchi,
+<pl>-cchi~<k><p>
+<f3d_o 0><f3d_i 1>
+Ahahahaha~<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n>Hahaha<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi,
+want some gum~?<k><p>
+<f satoru_n><f3d_wa>Oh, thank you.
+What kind of gum<k><p>
+is it?<k><p>
+<f kiyomi_n><f3d_wa>Some kinda gum~
+Ahahahaha~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hahaha<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi, you
+look like<k><p>
+Kiyomi-cchi's
+big bro~<k><p>
+<f satoru_n><f3d_wa>Is that so?
+Which part do I<k><p>
+look<k><p>
+like?<k><p>
+<f kiyomi_n><f3d_wa>Kiyomi-cchi's
+big bro is a<k><p>
+middle schooler
+too~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh...<k><p>
+
+=== ctr_kiyomi_greet_02
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, it's
+<pl>-cchi!<k><p>
+<pl>-cchi,
+<pl>-cchi~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Hahaha It's
+<pl>-cchi~<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Kiyomi-cchi
+remembered<k><p>
+somethin'~<k><p>
+<f satoru_n><f3d_wa>Huh, what was
+it?<k><p>
+<f kiyomi_n><f3d_wa>Y'know, the name
+of that<k><p>
+Nanami-somebody
+person~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Ah, what was it?<k><p>
+<f kiyomi_n><f3d_wa>Umm~<k><p>
+<f satoru_n><f3d_wa>Yes?<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, I forgot~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>.........<wf 60><k><p>
+
+=== ctr_kiyomi_greet_03
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, it's
+<pl>-cchi~<k><p>
+<pl>-cchi,
+<pl>-cchi~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hahaha<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Kiyomi-cchi told
+her big bro<k><p>
+about
+<pl>-cchi~<k><p>
+<f satoru_n><f3d_wa>Oh? What did you
+tell him?<k><p>
+<f kiyomi_n><f3d_wa>That I played
+Card Hero<k><p>
+together with
+<pl>-cchi~<k><p>
+<f satoru_n><f3d_wa>Did he say
+anything?<k><p>
+<f kiyomi_n><f3d_wa>Umm, well~<k><p>
+He said "Huh."
+That's what he<k><p>
+said~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh...<k><p>
+
+=== ctr_kiyomi_greet_04
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, it's
+<pl>-cchi~<k><p>
+<pl>-cchi,
+<pl>-cchi~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hahaha It's
+<pl>-cchi~<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, yeah, yeah<k><p>
+I asked my big
+bro about that<k><p>
+thing~<k><p>
+<f satoru_n><f3d_wa>That thing?<k><p>
+<f kiyomi_n><f3d_wa>I asked him to
+be <pl>-cchi's<k><p>
+big brother~<k><p>
+<f satoru_n><f3d_wa>But your brother
+is older than<k><p>
+me,<k><p>
+right?<k><p>
+What did he say?<k><p>
+<f kiyomi_n><f3d_wa>He said "Sure,
+okay~" That's<k><p>
+what he said~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>(For real...)<k><p>
+
+=== ctr_kiyomi_greet_05
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, it's
+<pl>-cchi~<k><p>
+<pl>-cchi,
+<pl>-cchi~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hahaha
+Nice to see you.<k><p>
+
+=== ctr_kiyomi_battle_start1
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Let's staaart~<k><p>
+<f satoru_n><f3d_wa>Please go easy
+on me!<k><p>
+
+=== ctr_kiyomi_battle_start2_win
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Kiyomi looost~
+Ahaha~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hahaha Let's go
+to round two.<k><p>
+
+=== ctr_kiyomi_battle_start2_lose
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>I lost...!<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Yay, I woon~ I'm
+gonna email<k><p>
+Hiromi-cchi~<k><p>
+
+=== ctr_kiyomi_battle_start3
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Huh~? We're
+doing it<k><p>
+agaaain~?<k><p>
+<f satoru_n><f3d_wa>Yes. It's the
+deciding match.<k><p>
+
+=== ctr_kiyomi_battle_draw
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Huh, what,
+what~?<k><p>
+<f satoru_n><f3d_wa>It's a draw.
+One more round.<k><p>
+
+=== ctr_kiyomi_battle_end_win
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Who won just
+now~?<k><p>
+<f satoru_n><f3d_wa>M-me!<k><p>
+
+=== ctr_kiyomi_battle_end_lose
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi,
+aren't you<k><p>
+thirsty~?<k><p>
+<f satoru_n><f3d_wa>(Doesn't she
+have any<k><p>
+thoughts on<k><p>
+winning...)<k><p>
+
+=== ctr_kiyomi_trade_start
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Oh, yeah, yeah
+There's a card<k><p>
+Kiyomi-cchi
+wants~<k><p>
+If <pl>-cchi
+has it, I'd love<k><p>
+it if we could
+trade~<k><p>
+<f satoru_n><f3d_wa>I wonder if I
+have it~<k><p>
+<f kiyomi_n><f3d_wa>Umm~ I'll give
+you "%s",<k><p>
+so gimme
+"%s"~<k><p>
+<f satoru_n><f3d_wa>Oh, I do have
+that one. Wait a<k><p>
+moment, please.<k><p>
+
+=== ctr_kiyomi_trade_please
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Thanks in
+advaaance~<k><p>
+<f satoru_n><f3d_wa>Hmm~<k><p>
+
+=== ctr_kiyomi_trade_ok
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Thanks~<k><p>
+<f satoru_n><f3d_wa>Same to you.<k><p>
+
+=== ctr_kiyomi_trade_ng
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Thanks~<k><p>
+<f satoru_n><f3d_wa>No, I... turned
+you down,<k><p>
+though...<k><p>
+
+=== ctr_kiyomi_byebye_01
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Hey, hey,
+<pl>-cchi<k><p>
+Which celeb do
+you liiike~?<k><p>
+<f satoru_n><f3d_wa>Hmm~ Not anyone
+in particular~<k><p>
+Do you have
+someone you<k><p>
+like,<k><p>
+Kiyomi-cchi?<k><p>
+<f kiyomi_n><f3d_wa>Kiyomi-cchi
+likes that guy~<k><p>
+What was his
+na-ame~ Y'know,<k><p>
+the handsome
+ooone~<k><p>
+<f satoru_n><f3d_wa>Who could it
+be...<k><p>
+<f kiyomi_n><f3d_wa>There's that
+handsome guy,<k><p>
+y'know~ What was
+his na-ame~<k><p>
+<f satoru_n><f3d_wa>I'm not really
+sure...<k><p>
+<f kiyomi_n><f3d_wa>And then~ I like
+that person~<k><p>
+Umm,<k><p>
+Nanami-who~<k><p>
+<f satoru_n><f3d_wa>Ah, what was the
+first name...<k><p>
+What part of
+them do you<k><p>
+like?<k><p>
+<f kiyomi_n><f3d_wa>Umm, the cute
+pa-art~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_01><f3d_wa>Haaah<k><p>
+
+=== ctr_kiyomi_byebye_02
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi,
+want some<k><p>
+candy~?<k><p>
+<f satoru_n><f3d_wa>Oh, I'll have
+one.<k><p>
+<f kiyomi_n><f3d_wa>Are you the kind
+of person who<k><p>
+crunches their
+candy~?<k><p>
+<f satoru_n><f3d_wa>No, I don't
+crunch mine~<k><p>
+<f kiyomi_n><f3d_wa>Kiyomi's the
+no-crunch kind<k><p>
+too~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh...<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi, you
+really do look<k><p>
+like
+Kiyomi-cchi's<k><p>
+big bro~<k><p>
+<f satoru_n><f3d_wa>Is that so~...<k><p>
+<f kiyomi_n><f3d_wa>Wanna see a
+photo of my big<k><p>
+bro~? He<k><p>
+took one with a
+panda at the<k><p>
+amusement park
+the other day~<k><p>
+<f satoru_n><f3d_wa>Oh, let me see!<k><p>
+<f kiyomi_n><f3d_wa>Look, see~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_01><f3d_wa>(Not alike at
+all...)<k><p>
+
+=== ctr_kiyomi_byebye_03
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Does <pl>-cchi
+have any<k><p>
+siblings~?<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Oh, I don't~ I'm
+an only child~<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Huh~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Yeah.<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Sorry. I kinda
+killed the<k><p>
+conversation.<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>How 'bout I lend
+you my big bro~?<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>You want a big
+bro, right~?<k><p>
+<f satoru_n><f3d_wa>Um... well, I
+guess there are<k><p>
+times I'd want
+one... maybe...<k><p>
+<f3d_of 0><f3d_on 1>
+<f kiyomi_n><f3d_wa>Then I'm glad~<k><p>
+<f satoru_n><f3d_wa>How old is
+your brother?<k><p>
+<f3d_of 1><f3d_on 0>
+<f kiyomi_n><f3d_wa>He's in ninth
+grade~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>(Older than
+me...)<k><p>
+
+=== ctr_kiyomi_byebye_04
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>What's
+<pl>-cchi's<k><p>
+mama like~?<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Ah, she's a
+homemaker.<k><p>
+She's not that
+strict about<k><p>
+studying, but<k><p>
+she's pretty
+strict about<k><p>
+manners.<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>Huh~<k><p>
+<f satoru_n><f3d_wa>What about your
+mom,<k><p>
+Kiyomi-cchi?<k><p>
+<f kiyomi_n><f3d_wa>Umm~
+She has a perm~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_01><f3d_tr 2>
+<f satoru_n><f3d_wa>A perm...<k><p>
+<f kiyomi_n><f3d_wa>What's
+<pl>-cchi's<k><p>
+papa like~?<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Um... He doesn't
+have a perm~<k><p>
+<f kiyomi_n><f3d_wa>Huh~<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>What about your
+dad,<k><p>
+Kiyomi-cchi?<k><p>
+<f3d_of 2>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>Umm~ Shoes look
+good on him~<k><p>
+<f satoru_n><f3d_wa>H-huh...<k><p>
+<f kiyomi_n><f3d_wa>Oh, Kiyomi-cchi
+has cram school<k><p>
+soon, so I'm
+going home.<k><p>
+<f3d_of 0><f3d_on 1>
+Bye-byeee~<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Goodbye~<k><p>
+(So she goes to
+cram school...)<k><p>
+
+=== ctr_kiyomi_byebye_05
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>-cchi,
+see ya~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Bye~<k><p>

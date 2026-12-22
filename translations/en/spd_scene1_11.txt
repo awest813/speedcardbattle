@@ -1,0 +1,356 @@
+=== sc1_11_msg_01
+<f3d 0 haruka_16><f3d 1 satoru_11><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f3d_on 0><f3d_on 1>
+<f haruka_n><f3d_wa>
+Whoa! Is this
+Senpai's room!?<k><p>
+<f satoru_n>Awesome!
+So clean!<k><p>
+<f haruka_n>
+So much stuff,
+yet so tidy!<k><p>
+<f satoru_n>
+Must love to
+organize!<k><p>
+<f haruka_n>
+Unlike <pl>!<k><p>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>
+Hey, my room's
+tidy too!<k><p>
+<f haruka_n>
+Look, it's full
+of Card Hero!<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Make yourselves
+at home!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+When did you
+start playing?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+About 7 years
+ago now.<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_t 0><f haruka_n><f3d_wa>
+That long ago!?<k><p>
+<j sc1_11_msg_02>
+
+=== sc1_11_msg_02
+<f3d 0 ichijo_n><f3d 1 ichijo_01><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Card Hero is a
+deep strategy<k><p>
+game.<k><p>
+Now it feels
+like a big boom<k><p>
+is starting!<k><p>
+<f satoru_n>I saw it on TV
+too!<k><p>
+<f3d_of 0><f3d_on 1><f3d_t 1><f3d_wa>
+<f ichijo_n>As a longtime
+fan, I'm glad<k><p>
+to see it grow!<k><p>
+<f3d_of 1><f3d_on 0><f3d_wa>
+Oops, let's get
+to the point.<k><p>
+<j sc1_11_msg_03>
+
+=== sc1_11_msg_03
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+The official
+rules, right?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Yes. So far we
+guessed card<k><p>
+counts, stones,
+and turn order.<k><p>
+Now learn the
+official rules!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa><se 26>
+Wait! I'll take
+notes!<k><p>
+<j sc1_11_msg_04>
+
+=== sc1_11_msg_04
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+First, the real
+name of it:<k><p>
+<color 1><se 13>Card Hero
+Speed Battle<color 0>!<k><p>
+<f haruka_n>Speed Battle!<k><p>
+<f ichijo_n>
+Win by <color 1>KO'ing
+<se 19>5 monsters<color 0>!<k><p>
+Or fill the
+stone gauge (6)<k><p>
+and you lose.<k><p>
+<f haruka_n><sof><s 4>KO 5... Okay!<k><p><s -1><son>
+<j_c sc1_11_msg_04_02>
+
+=== sc1_11_msg_04_02
+<f ichijo_n>
+Next: deck size.
+<color 1>10 monsters<color 0>,<k><p>
+<color 1>4 magic cards<color 0>!<k><p>
+Total: <se 33><color 1>14 cards<color 0>
+in one <color 1><se 33>deck<color 0>!<k><p>
+<f haruka_n><sof><s 4>10 monsters...
+4 magic...<k><p><son><s -1>
+<f ichijo_n>
+Max <color 1>2<color 0> of the
+same card!<k><p>
+<f haruka_n><sof><s 4>2 cards...<son><s -1><k><p>
+<f ichijo_n>Cards <color 1>shuffle
+automatically<color 0>.<k><p>
+<f haruka_n><sof><s 4>Shuffled...<son><s -1><k><p>
+<f ichijo_n>A <color 1>coin toss<color 0>
+picks who goes<k><p>
+first!<k><p>
+<f haruka_n><sof><s 4>Coin toss...<son><s -1><wf 30><k><p>
+Got it all
+written down!<k><p><win_off><f3d_oa><f3d_wa>
+<f_of><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_06 0><fi_m 60><fw>
+<excmd touch>
+<excmd bgoff_sub vw_06 3>
+<j sc1_11_msg_05>
+
+=== sc1_11_msg_05
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa><win_on>Send me those
+notes later.<k><p>
+<f haruka_n>I'll send 'em
+by <color 1><se 33>mail<color 0>!<k><p><p>
+<f_of>
+<color 2><center2>
+Check Mail on
+the menu screen.<k><p><p>
+It has tips,
+rules, and even<k><p><p>
+free gifts from
+folks, so<k><p><p>
+<center>
+after each
+chapter,<k><p><p>
+<center2>
+check it often!<k><p><p><win_off>
+<l_l><color 0>
+<j sc1_11_msg_05_02>
+
+=== sc1_11_msg_05_02
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa><win_on>
+Let's battle
+using the real<k><p>
+rules now!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Do your best,
+<@><pl>!<k><p>
+<f3d 0 satoru_05><f3d 1 satoru_13><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 21>Eh!? Me!?<k><p>
+<f3d_o 0><f3d_i 1><f3d_tl 1><f3d_wa>
+I don't even
+have 14 cards!<k><p><f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+Oh, right! Take
+extras from my<k><p>
+collection.<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+Eh!? Really!?<k><p>
+<j sc1_11_msg_05_03>
+
+=== sc1_11_msg_05_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+<pl>, check
+your deck now.<k><p>
+<f_of><f3d_oa><f3d_wa><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_07 0><fi_m f><fw>
+<@>
+<f satoru_n><win_on>Um...
+Three <cd 132>,<k><p>
+Two <cd 1>,
+One <cd 4>,<k><p>
+Two <cd 17>,
+and...<k><p>
+One <cd 27>,
+One <cd 34>.<k><p>
+10 cards total.<k><p>
+<excmd bgoff_sub vw_03 3>
+<j sc1_11_msg_06>
+
+=== sc1_11_msg_06
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+You need 2 more
+monsters and<k><p>
+2 magic cards.<k><p>
+Max 2 <cd 132>,
+so add 1 more!<k><p>
+Wait a moment.<k><p><f3d_oa><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Oooh, what will
+he give us?<wf 30><k><p>
+<j sc1_11_msg_07_01>
+
+=== sc1_11_msg_07_01
+<f3d 0 ichijo_n><f3d_ri 0><f3d_t 0><f ichijo_n><f3d_wa>
+Sorry to wait.<wf 30>
+First, this!<k><p>
+<excmd show_card 0 20 0>
+<f3d_oa><f satoru_n><se 26>
+Whoa, a bird!<wf 30><k><p>
+<f ichijo_n><se 33>This is
+"<cd 20>."<k><p>
+Like <cd 17>, but
+<color 1>more HP than<k><p>
+<cd 17><color 0>! So easy!<k><p>
+<f satoru_n>Thank you!<k><p>
+<excmd close_card>
+<f ichijo_n>Next is this.<k><p>
+<excmd show_card 0 18 0>
+<se 33>This is
+"<cd 18>."<k><p>
+Back monster,
+<color 1>levels up to 3<color 0>!<k><p>
+<f haruka_n>Ooh, and cute!<k><p>
+<j_c sc1_11_msg_07_02>
+
+=== sc1_11_msg_07_02
+<f ichijo_n>
+Low ATK at LV1,
+scary at LV3!<k><p>
+And it <color 1>hits
+anywhere<color 0>!<k><p>
+<f satoru_n>
+Anywhere!?
+Awesome!<k><p>
+<f ichijo_n>
+That skill
+costs a stone.<k><p>
+Don't forget!<k><p>
+<f satoru_n>
+Got it!<k><p>
+<j_c sc1_11_msg_08>
+
+=== sc1_11_msg_08
+<excmd close_card>
+<f ichijo_n>And this one!<k><p>
+<excmd show_card 0 38 0>
+<se 19>This is
+"<cd 38>."<k><p>
+Front monster,
+attacks from<k><p>
+back too -- a
+<color 1>Mid monster<color 0>!<k><p>
+First time
+seeing one?<k><p>
+<f satoru_n>Yep!<wf 40> I wanna
+try it!<k><p>
+<excmd close_card>
+<f3d 0 ichijo_n><f3d_i 0><f3d_wa>
+<excmd show_card 20 18 38>
+<f ichijo_n>Like those 3
+monsters?<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa><win_on>
+Now Magic Cards.
+First, this.<k><p><f3d_oa>
+<j sc1_11_msg_09>
+
+=== sc1_11_msg_09
+<excmd show_card 0 82 0>
+<f ichijo_n><se 33>"<cd 82>."<k><p>
+<color 1>1 stone: deals
+1 damage<color 0>!<k><p>
+<f satoru_n>Handy!<k><p>
+<excmd close_card>
+<f ichijo_n>Then, this.<k><p>
+<excmd show_card 0 32 0>
+<se 33>"<cd 32>."<k><p>
+<color 1>2 stones: raise<color 0>
+or <color 1>lower<color 0> a LV!<k><p>
+Total gamble!<k><p>
+<f satoru_n>Sounds fun!<k><p>
+<excmd close_card>
+<excmd show_card 82 0 32>
+<f ichijo_n>
+Like those 2
+Magic Cards?<k><p>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo3 0>
+<excmd close_card>
+<j sc1_11_msg_09_02>
+
+=== sc1_11_msg_09_02
+<f3d 0 satoru_01><f3d 1 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa><win_on>
+Thank you!<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+Whoa! I feel
+like a real<k><p>
+<se 12>battler now!<k><p><f3d_of 1>
+<f3d 0 haruka_01><f3d_i 0><f haruka_n><f3d_wa>
+Good for you,
+battler!<k><p>
+<j sc1_11_msg_10>
+
+=== sc1_11_msg_10
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Now let's edit
+your deck.<k><p>
+Your <color 1>collection<color 0>
+has <color 1>15 cards<color 0>.<k><p>
+Remove one to
+make <color 1>14 cards<color 0>!<k><p>
+Give it a try!<k><p><f3d_oa><f3d_wa>
+
+=== sc1_11_msg_10_help
+Move to the deck
+edit screen.
+
+=== sc1_11_msg_10_01
+1 Remove one
+Spartas from the
+deck...
+
+2  Add Roughy!
+
+=== sc1_11_msg_10_02
+Your deck is
+complete! Press
+the "OK" button!
+
+=== sc1_11_msg_10_03
+You can use L or
+R to view card
+details here
+too.
+
+When done, touch
+"OK" to finish.
+
+=== sc1_11_msg_11
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+Done editing?<k><p>
+I'll <color 1>mail<color 0> you
+deck tips later!<k><p>
+Let's battle!
+Same deck as<k><p>
+yours, <pl>!<k><p>
+<f3d 0 haruka_01><f3d 2 satoru_02><f3d_li 0><f3d 1 satoru_00><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+The same deck!
+Test <pl>!<k><p>
+<f3d_of 1><f3d_on 2><f3d_p 2 1><f satoru_n><f3d_wa>
+Shut up! Quiet
+in the battle!<k><p>
+<f haruka_n>(He's fired up!)<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_03><f3d_i 0><f satoru_n><f3d_wa>
+All right!
+<se 19>Ready to go!<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Then let's go!
+Battle Start!<k><p><f3d_oa><f3d_wa>
+
+=== dedit_unable_exit
+Add Roughy to
+the deck!

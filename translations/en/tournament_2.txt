@@ -1,0 +1,1215 @@
+=== tnm_2_msg_02
+<f3d 0 haruka_01><f3d_tl 0><f3d_ri 0>
+<f3d 1 haruka_02><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Ah, it's <pl>!<k><p><f3d_o 0><f3d_i 1>
+Don't get in the
+way of my<k><p>
+championship!<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+It's Haruka. The
+championship is<k><p>
+mine.<k><p>
+
+=== tnm_2_msg_03
+<f3d 0 ichijo_02><f3d_tl 0><f3d_ri 0>
+<f3d 1 ichijo_n><f3d_tl 1>
+<f ichijo_n><f3d_wa>
+It's
+<pl>-kun... Oh<k><p>
+dear...<k><p><f3d_o 0><f3d_i 1>
+I'm counting on
+you.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Likewise, please
+go easy on me!<k><p>
+
+=== tnm_2_msg_04
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_ri 0>
+<f kiriwo_n><f3d_wa>
+It's you,
+<pl>-kun. Of<k><p>
+course you're
+aiming for the<k><p>
+championship...
+right?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Of course.
+Sorry, but I'm<k><p>
+taking<k><p>
+the win.<k><p>
+
+=== tnm_2_msg_06
+<f3d 0 haha_n><f3d_tl 0><f3d_ri 0>
+<f haha_n><f3d_wa>
+Oh my, it's
+<pl>! Just<k><p>
+because you're
+my son doesn't<k><p>
+mean<k><p>
+I'll go easy.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Just because
+you're my mom<k><p>
+doesn't mean
+I'll go easy<k><p>
+either!<k><p>
+
+=== tnm_2_msg_07
+<f3d 0 ika_n><f3d_tl 0><f3d_ri 0>
+<f ika_n><f3d_wa>
+You again. You
+really get on my<k><p>
+squid-nerve.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+What a very
+squid-like<k><p>
+comment.<k><p>
+
+=== tnm_2_msg_08
+<f3d 0 kiyomi_n><f3d_tl 0><f3d_ri 0>
+<f kiyomi_n><f3d_wa>
+Huh~? What are
+you doing here~?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Um... I'm in
+the tournament~<k><p>
+
+=== tnm_2_msg_09
+<f3d 0 komai_n><f3d_tl 0><f3d_ri 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+It's
+<pl>-kun...<k><p><f3d_o 0><f3d_i 1>
+Maybe my chance
+at winning is<k><p>
+already gone...<k><p>
+<f3d_ca>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+You never know
+until you try!<k><p>
+
+=== tnm_2_msg_10
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_ri 0>
+<f kyoutou_n><f3d_wa>
+Good day. How
+unlucky of you<k><p>
+to<k><p>
+face me.<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+The Vice
+Principal...? I<k><p>
+might really be
+in trouble...<k><p>
+
+=== tnm_2_msg_11
+<f3d 0 makoto_05><f3d_tl 0><f3d_ri 0>
+<f makoto_n><f3d_wa>
+Isn't that
+<pl>-san!<k><p>
+Please treat me
+well!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yeah! Let's have
+a fun battle!<k><p>
+
+=== tnm_2_msg_12
+<f3d 0 mariko_01><f3d_tl 0><f3d_ri 0>
+<f mariko_n><f3d_wa>
+The Goddess of
+Victory's laugh<k><p>
+lines are pretty
+deep...<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+That is truly a
+serious<k><p>
+problem...<k><p>
+
+=== tnm_2_msg_13
+<f3d 0 mustafa_n><f3d_tl 0><f3d_ri 0>
+<f mustafa_n><f3d_wa>
+Ah, hello~ I'm
+aiming for the<k><p>
+championship~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+What a
+coincidence! I'm<k><p>
+aiming for the
+championship<k><p>
+too!<k><p>
+
+=== tnm_2_msg_14
+<f3d 0 sensei_n><f3d_tl 0><f3d_ri 0>
+<f sensei_n><f3d_wa>
+It's you... Let
+the teacher win,<k><p>
+please. My
+salary will get<k><p>
+cut...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+No. I'll fight
+with everything<k><p>
+I've got!<k><p>
+
+=== tnm_2_msg_15
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_ri 0>
+<f sugiyama_n><f3d_wa>
+Hey! Let's both
+have a match<k><p>
+with<k><p>
+no regrets!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! Let's fight
+fair and square!<k><p>
+
+=== tnm_2_msg_16
+<f3d 0 tawarada_02><f3d_tl 0><f3d_ri 0>
+<f tawarada_n><f3d_wa>
+Thanksss!!! The
+championship's<k><p>
+mine, ssu!!!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I won't let that
+happen! Let's<k><p>
+battle!<k><p>
+
+=== tnm_2_msg_18
+<f3d 0 tokita_n><f3d_tl 0><f3d_ri 0>
+<f tokita_n><f3d_wa>
+Yo! It's you.
+You're not<k><p>
+aiming<k><p>
+for the
+championship<k><p>
+too, are you?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+L-let's
+get started!<k><p>
+
+=== tnm_2_msg_19
+<f3d 0 tomoya_n><f3d_tl 0><f3d_ri 0>
+<f tomoya_n><f3d_wa>
+Yo! Right now,
+I'm itching to<k><p>
+take apart the
+championship<k><p>
+prize!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+If you're gonna
+break it, give<k><p>
+it<k><p>
+to me.<k><p>
+
+=== tnm_2_msg_20
+<f3d 0 usami_n><f3d_tl 0><f3d_ri 0>
+<f usami_n><f3d_wa>
+Hello. I'm
+participating in<k><p>
+secret!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Won't
+participating in<k><p>
+that uniform
+cause problems?<k><p>
+
+=== tnm_2_msg_21
+<f3d 0 yuki_n><f3d_tl 0><f3d_ri 0>
+<f yuki_n><f3d_wa>
+Hello! Let's do
+our best aiming<k><p>
+for the
+championship!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yeah! Nice to
+meet you!<k><p>
+
+=== tnm_2_msg_22
+<f3d 0 billy_02><f3d_tl 0><f3d_ri 0>
+<f billy_n><f3d_wa>
+Are you...
+planning to rise<k><p>
+up to stardom?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I suppose so...
+I'd like to rise<k><p>
+up...<k><p>
+
+=== tnm_2_msg_23
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_ri 0>
+<f bobokofu_n><f3d_wa>
+I WRITE "WIN
+BRISKLY" AND I<k><p>
+WIN.<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+No mercy needed!
+Please go all<k><p>
+out!<k><p>
+
+=== tnm_2_msg_24
+<f3d 0 fukumen_n><f3d_tl 0><f3d_ri 0>
+<f fukumen_n><f3d_wa>
+By the name of
+our school, I<k><p>
+shall<k><p>
+bring home the
+championship<k><p>
+flag, yes I
+shall.<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Isn't it hard to
+breathe? Are you<k><p>
+okay?<k><p>
+
+=== tnm_2_msg_25
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_ri 0>
+<f hiirachan_n><f3d_wa>
+I'm
+Hiira-chan...<k><p>
+I'm gonna win...<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Seriously...?
+I'm gonna win<k><p>
+too.<k><p>
+
+=== tnm_2_msg_26
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_ri 0>
+<f mutsugorou_n><f3d_wa>
+This morning,
+Nacchan washed<k><p>
+her face, so my
+victory is<k><p>
+certain~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+At most,
+wouldn't it just<k><p>
+rain?<k><p>
+
+=== tnm_2_msg_27
+<f3d 0 panda_02><f3d_tl 0><f3d_ri 0>
+<f panda_n><f3d_wa>
+Fugo-fugo.
+Fuh-fugo-fu!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+"The
+championship is<k><p>
+mine!" you say?
+Bamboo is plenty<k><p>
+for you to take!<k><p>
+
+=== tnm_2_msg_28
+<f3d 0 racer_n><f3d_tl 0><f3d_ri 0>
+<f racer_n><f3d_wa>
+Leave the top of
+the podium<k><p>
+empty... And
+prepare the<k><p>
+champagne...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I'm a minor, so
+I'll have soda<k><p>
+sprayed on me!<k><p>
+
+=== tnm_2_msg_29
+<f3d 0 ranko_02><f3d_tl 0><f3d_ri 0>
+<f ranko_n><f3d_wa>
+Oh my... Why
+don't you quit<k><p>
+the tournament
+and go hang out<k><p>
+with me?<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+If we're going,
+at least let's<k><p>
+do<k><p>
+it after it's
+over.<k><p>
+
+=== tnm_2_msg_30
+<f3d 0 reggae_n><f3d_tl 0><f3d_ri 0>
+<f reggae_n><f3d_wa>
+Hello~ Thank you
+kindly~ Can<k><p>
+someone like me
+really win the<k><p>
+championship~?<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Not giving up
+until the end is<k><p>
+what matters, I
+think!<k><p>
+
+=== tnm_2_msg_31
+<f3d 0 sennin_n><f3d_tl 0><f3d_ri 0>
+<f sennin_n><f3d_wa>
+I'm the oldest
+one here, you<k><p>
+know. Read the
+room, would you?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Sorry. I'm going
+all out!<k><p>
+
+=== tnm_2_msg_32
+<f3d 0 tameko_n><f3d_tl 0><f3d_ri 0>
+<f tameko_n><f3d_wa>
+If I win, won't
+a bunch of<k><p>
+record<k><p>
+company signs go
+up, I wonder~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+It's not an
+audition! It's a<k><p>
+tournament!<k><p>
+
+=== tnm_2_msg_33
+<f3d 0 tameo_n><f3d_tl 0><f3d_ri 0>
+<f tameo_n><f3d_wa>
+I heard there's
+a treasure<k><p>
+called<k><p>
+the championship
+here, so I came~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+The heart that
+aims for the<k><p>
+championship is
+the real<k><p>
+treasure...
+Wait, did I just<k><p>
+say something
+cool?<k><p>
+
+=== tnm_2_msg_35
+<f3d 0 jockey_n><f3d_tl 0><f3d_ri 0>
+<f jockey_n><f3d_wa>
+The championship
+is mine. I'll be<k><p>
+riding the
+winning horse.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I feel like
+you're using<k><p>
+that<k><p>
+phrase wrong...<k><p>
+
+=== tnm_2_msg_36
+<f3d 0 ayumi_02><f3d_tl 0><f3d_ri 0>
+<f ayumi_n><f3d_wa>
+Hello~ I'll do
+my best in the<k><p>
+tournament~<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~ Let's do
+our best in the<k><p>
+tournament~<k><p>
+
+=== tnm_2_msg_37
+<f3d 0 mizutori_n><f3d_tl 0><f3d_ri 0>
+<f mizutori_n><f3d_wa>
+If I win this
+tournament, I'm<k><p>
+sure my illness
+will...<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I think you
+should go back<k><p>
+to<k><p>
+the hospital...<k><p>
+
+=== tnm_2_msg_38
+<f3d 0 piero_n><f3d_tl 0><f3d_ri 0>
+<f piero_n><f3d_wa>
+I took time off
+from my<k><p>
+part-time<k><p>
+job- Nice to
+meet you-!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+You can take
+time off pretty<k><p>
+easily, huh-
+Nice to meet you<k><p>
+too-<k><p>
+
+=== tnm_2_msg_39
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_ri 0>
+<f wariorosu_n><f3d_wa>
+I'm sorry you
+have to battle<k><p>
+someone like
+me... I'm<k><p>
+honored...<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+No, no.
+Fight! Fight!<k><p>
+
+=== tnm_2_msg_40
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_ri 0>
+<f usamimisa_n><f3d_wa>
+Hello! Do you
+know who I am?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+...Huh? The
+receptionist...<k><p>
+no, wait...<k><p>
+
+=== tnm_2_msg_41
+<f3d 0 mario_n><f3d_tl 0><f3d_ri 0>
+<f mario_n><f3d_wa>
+I'll be taking
+the title of<k><p>
+Dance Hero!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I think that's a
+different<k><p>
+tournament...<k><p>
+
+=== tnm_2_msg_42
+<f3d 0 kurama_n><f3d_tl 0><f3d_ri 0>
+<f kurama_n><f3d_wa>
+Just kidding.
+Your next<k><p>
+opponent is me.
+Please treat me<k><p>
+well.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Whoa! The
+organizer<k><p>
+himself is
+participating!<k><p>
+
+=== tnm_2_msg_43
+<f3d 0 erika_n><f3d_tl 0><f3d_ri 0>
+<f erika_n><f3d_wa>
+Good day... and
+goodbye<wf 40><k><p>
+I shall have you
+disappear here.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+That won't
+happen. You're<k><p>
+the one who's
+going to<k><p>
+disappear!<k><p>
+
+=== tnm_2_msg_44
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_ri 0>
+<f kisaragi_n><f3d_wa>
+Because of me,
+others can't<k><p>
+win... What a
+sinful man I<k><p>
+am...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~ Shall we
+get started?<k><p>
+
+=== tnm_2_msg_45
+<f3d 0 kazuma_n><f3d_tl 0><f3d_ri 0>
+<f kazuma_n><f3d_wa>
+It's you...
+Still getting<k><p>
+along<k><p>
+nicely with your
+girlfriend, huh?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Not really...
+Let's start<k><p>
+already.<k><p>
+
+=== tnm_2_msg_46
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_ri 0>
+<f uzumasa_n><f3d_wa>
+Wahahahaha!!!!!
+Young one, do<k><p>
+you<k><p>
+wish to reach
+the top!?<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I want to
+reach it! I'm<k><p>
+definitely going
+to win!<k><p>
+
+=== tnm_2_msg_47
+<f3d 0 narimiya_n><f3d_tl 0><f3d_ri 0>
+<f narimiya_n><f3d_wa>
+Hey, if I win
+this, how much<k><p>
+do<k><p>
+I get?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I feel like I
+heard at the<k><p>
+start that you
+get quite a<k><p>
+lot...<k><p>
+
+=== tnm_2_msg_48
+<f3d 0 takumi_n><f3d_tl 0><f3d_ri 0>
+<f takumi_n><f3d_wa>
+I'm definitely
+gonna win! My<k><p>
+Norrage-tan...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice to meet
+you~... I don't<k><p>
+think he heard
+me at all.<k><p>
+
+=== tnm_2_msg_49
+<f3d 0 robo_01><f3d_tl 0><f3d_ri 0>
+<f robo_n><f3d_wa>
+AH... NOW...
+WHAT AM I<k><p>
+DOING...?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Um...<k><p>
+Ah, <f3d_o 0><f3d_i 1>I forgot
+too...<k><p>
+
+=== tnm_2_msg_52
+<f3d 0 rina_01><f3d_tl 0><f3d_ri 0>
+<f rina_n><f3d_wa>
+I'm Rina Tokita!
+Nice to meet<k><p>
+you-!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice to meet
+you- Is it okay<k><p>
+to beat<k><p>
+you...?<k><p>
+
+=== tnm_2_msg_53
+<f3d 0 kasumi_n><f3d_tl 0><f3d_ri 0>
+<f3d 1 kasumi_01><f3d_tl 1>
+<f3d 2 kasumi_02><f3d_tl 2>
+<f kasumi_n><f3d_wa><sof><s 4>
+......<f3d_o 0><f3d_i 1>I......
+won't lose<wf 40><k><p>
+to
+you<f3d_o 1><f3d_i 2>............<k><p><son><s -1>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~ Nice to
+meet you~<k><p>
+
+=== tnm_2_msg_55
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Tameo<color 0>-kun's<k><p>
+deck!<k><p>
+The comment
+<color 1>Tameo<color 0>-kun left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Guys who go
+'squid squid'<k><p>
+are so last
+season! Real men<k><p>
+stay silent and
+act<k><p>
+like octopuses!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Octopus, huh...<k><p>
+
+=== tnm_2_msg_56
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Totoride<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Totoride<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Stories where
+no bad guys show<k><p>
+up are just no
+fun at all!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+True.<k><p>
+
+=== tnm_2_msg_57
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Mariko from
+long ago<color 0>'s deck!<k><p>
+The comment<k><p>
+<color 1>Mariko from long
+ago<color 0> left behind<k><p>
+is this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"When you see a
+lonely leaf,<k><p>
+remember me, Mr.
+North Wind."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+A poem, huh...<k><p>
+
+=== tnm_2_msg_58
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with<k><p>
+<color 1>Yuichi<color 0>-kun's
+deck!<k><p>
+The comment
+<color 1>Yuichi<color 0>-kun left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"There's a big
+brother I<k><p>
+secretly look up
+to."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I wonder who
+that is...<k><p>
+
+=== tnm_2_msg_59
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Noriko<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Noriko<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Little boy,
+please stay a<k><p>
+little boy
+forever."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Little boy...<k><p>
+
+=== tnm_2_msg_60
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Komai from
+long ago<color 0>'s deck!<k><p>
+The comment<k><p>
+<color 1>Komai from long
+ago<color 0><k><p>
+left behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I wonder if
+I'll still be<k><p>
+playing Card
+Hero when I'm in<k><p>
+college."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+He is...<k><p>
+
+=== tnm_2_msg_61
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with the <color 1>Narcy<color 0><k><p>
+deck!<k><p>
+The comment
+<color 1>Narcy<color 0> left<k><p>
+behind is<k><p>
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Do you believe
+in psychic<k><p>
+powers? Hehehe."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Psychic powers,
+huh...<k><p>
+
+=== tnm_2_msg_62
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with<k><p>
+<color 1>Shirou<color 0>-kun's
+deck!<k><p>
+The comment
+<color 1>Shirou<color 0>-kun left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I wonder if
+I'll be okay<k><p>
+even when I'm a
+grown-up..."<color 0><k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+What is he
+worried about...<k><p>
+
+=== tnm_2_msg_63
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Sugiyama
+from long ago<color 0>'s<k><p>
+deck!<k><p>
+The comment<k><p>
+<color 1>Sugiyama from
+long ago<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Even when I'm a
+grown-up, I want<k><p>
+to keep battling
+Komai!<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice...
+friendship.<k><p>
+
+=== tnm_2_msg_64
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Ami<color 0>'s deck!<k><p>
+The comment <color 1>Ami<color 0>
+left behind is<k><p>
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Teaching the
+rules is<k><p>
+actually pretty
+fun!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Is that so...<k><p>
+
+=== tnm_2_msg_65
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Kinoshita<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Kinoshita<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I can't win
+'cause my deck's<k><p>
+build is bad~?
+　Get it!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Oh!
+A dad joke!<k><p>
+
+=== tnm_2_msg_66
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with<k><p>
+<color 1>Tameko<color 0>-chan's
+deck!<k><p>
+The comment
+<color 1>Tameko<color 0>-chan left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"My big brother
+is actually a<k><p>
+very kind
+person."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice... sibling
+love.<k><p>
+
+=== tnm_2_msg_67
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Masuyo<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Masuyo<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Hehehe...
+Renewal...<k><p>
+hehehe."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Scary...<k><p>
+
+=== tnm_2_msg_68
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Old
+Uzumasa<color 0>'s deck!<k><p>
+The comment <color 1>Old
+Uzumasa<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"It seems my
+junior is about<k><p>
+to take the
+leading role<k><p>
+from me..."<color 0><k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+A junior...
+There was<k><p>
+someone with<k><p>
+the same name...<k><p>
+
+=== tnm_2_msg_69
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with<k><p>
+<color 1>Jenny<color 0>-chan's
+deck!<k><p>
+The comment
+<color 1>Jenny<color 0>-chan left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Kii! Kya-kya!
+　Kyakii!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+It's a monkey...<k><p>
+
+=== tnm_2_msg_70
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Daisuke<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Daisuke<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Youth is all
+about burning<k><p>
+energy!
+Wahahaha!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+So
+hot-blooded...<k><p>
+
+=== tnm_2_msg_71
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Lucky's<color 0>'<k><p>
+deck!<k><p>
+The comment
+<color 1>Lucky's<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Hello~ We're
+Raffy's~" "Wan!<k><p>
+Wan! ...Hey!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Oh! Playful
+banter...<k><p>
+
+=== tnm_2_msg_72
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Idegawa<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Idegawa<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Dealing with
+kids is pretty<k><p>
+tough too,
+　boy."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Treating me like
+a kid...<k><p>
+
+=== tnm_2_msg_73
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Lady Erika
+of old<color 0>'s deck!<k><p>
+The comment <color 1>Lady
+Erika of old<color 0><k><p>
+left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I have no
+favorite cards."<k><p>
+"I say, young
+mistress! That's<k><p>
+rude!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice...
+strong-willed.<k><p>
+
+=== tnm_2_msg_74
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Kenishiki<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Kenishiki<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Sumo practice
+is rough, su.<k><p>
+Like, very hard,
+su."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Pretty casual,
+huh...<k><p>
+
+=== tnm_2_msg_75
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle<k><p>
+with <color 1>Old
+Bobokofu<color 0>'s deck!<k><p>
+The comment <color 1>Old
+Bobokofu<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I HAVE RECENTLY
+STARTED STUDYING<k><p>
+JAPANESE."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+How refined...<k><p>
+
+=== tnm_2_msg_76
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Granny<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Granny<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Next time, come
+visit<k><p>
+　our Jun too!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+I'm kind of
+starting to want<k><p>
+some takoyaki...<k><p>
+
+=== tnm_2_msg_77
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Kumi<color 0>-chan's<k><p>
+deck!<k><p>
+The comment
+<color 1>Kumi<color 0>-chan left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"Taciturn men
+are surprisingly<k><p>
+attractive!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+(Do I talk too
+much<k><p>
+normally...)<k><p>
+
+=== tnm_2_msg_78
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Toshio<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Toshio<color 0> left<k><p>
+behind is
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I want to work
+hard and make<k><p>
+Grandpa's life<k><p>
+easier!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice... caring
+for family.<k><p>
+Ah...
+grandfather,<k><p>
+huh.<k><p>
+
+=== tnm_2_msg_79
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Tame<color 0>'s<k><p>
+deck!<k><p>
+The comment <color 1>Tame<color 0>
+left behind is<k><p>
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"I'm still
+active and<k><p>
+kicking, I tell
+ya!"<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Nice... active
+for life.<k><p>
+
+=== tnm_2_msg_80
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+It's a battle
+with <color 1>Zadai<color 0>'s<k><p>
+deck!<k><p>
+The comment
+<color 1>Zadai<color 0> left<k><p>
+behind is<k><p>
+this...<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+"The end..."<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+.........<k><p>

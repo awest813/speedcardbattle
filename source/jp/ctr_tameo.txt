@@ -1,0 +1,395 @@
+# ctr_tameo.txt: 23 entries, 1936 Japanese chars
+
+=== ctr_tameo_greet_01
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>いや～
+疲れたとです～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは～
+どうしたんですか？<k><p>
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tameo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f tameo_n><f3d_wa>
+今さっき
+帰って来たばっかりとですよ～<k><p>
+汗だくだくとです～<k><p>
+<f satoru_n><f3d_wa>トンネル工事でもしてたんですか？<k><p>
+<f3d_o 0><f3d_i 2>
+<f tameo_n><f3d_wa>
+違うとですよ！！！<k><p>
+自分は
+「トレジャーハンター」とです！<k><p>
+<f satoru_n><f3d_wa>とれじゃーはんたー？<k><p>
+<f3d_o 2><f3d_i 0>
+<f tameo_n><f3d_wa>
+簡単に言うと
+宝探しをしてるとです！<k>
+しかも歩いて
+全国を回ってるとです～<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+へー！今までに
+どんなものを見つけたんですか？<k><p>
+<f3d_ca>
+<f3d 0 tameo_03><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>まだ何も見つけてないとです…<k><p>
+
+=== ctr_tameo_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f tameo_n><f3d_wa><shake 30>やったとです！！！<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>へっ！？<k><p>
+<f3d_ca>
+<f3d 0 tameo_02><f3d_tl 0><f3d_on 0>
+<f tameo_n><f3d_wa><shake 30>
+ついに黄金のかまぼこ板を
+見つけたとです！！！<k><p>
+<f satoru_n><f3d_wa>マジですか！<k><p>
+<f tameo_n><f3d_wa>
+泊まりがけで行ったかいが
+あったとです～<k><p>
+<f3d 0 satoru_11><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_02><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>どこにあったんですか？<k><p>
+<f tameo_n><f3d_wa>小田原とです！<k><p>
+
+=== ctr_tameo_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは！<k><p>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>はぁ～…<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 tameo_03><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>どうしたんですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f tameo_n><f3d_wa>
+黄金のかまぼこ板を
+海にしかけたとですが<k><p>
+全然かまぼこがかからんとです…<k><p>
+<f3d_ca>
+<f3d 0 satrou_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+あの…
+ひょっとして<k>
+かまぼこって生物が
+海泳いでると思ってます？<k><p>
+<f tameo_n><f3d_wa>
+え！？
+違うとですか！？<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>かまぼこは加工品なんでー…<k><p>
+<f tameo_n><f3d_wa>
+あ！<k>
+ひょっとして<k>
+練り物って
+そういう意味とですか！？<k><p>
+<f3d_ca>
+<f3d 0 tameo_03><f3d_tl 0><f3d_i 0>
+海を練るように泳ぐ生き物だと
+思ってたとです…<k><p>
+
+=== ctr_tameo_greet_04
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tameo_01><f3d_p 3 2><f3d_tl 3>
+<f tameo_n><f3d_wa>こんにちは～
+とです！<k><p>
+<f satoru_n><f3d_wa>こんにちは！<k><p>
+<f tameo_n><f3d_wa>
+はぁ～かまぼこ板は
+残念だったとです…<k><p>
+<f satoru_n><f3d_wa>ほんとに残念でしたねぇ…<k><p>
+<f tameo_n><f3d_wa>
+でも気を取り直して
+新しいお宝を探しに行くとですよ！<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 1><f3d_i 2>
+ふっ…<k>
+いや、<f3d_of 2><f3d_on 1>はい！
+頑張ってください！<k><p>
+<f tameo_n><f3d_wa>
+え？
+なにかおかしかったとですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+いや…<k>
+練るように泳ぐかまぼこを
+想像してしまって…<k>
+ちょっと…<k><p>
+<f3d_o 0><f3d_i 3>
+<f tameo_n><f3d_wa>笑わないでくださいとです！<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+はい
+ごめんなさい<k><wf 60><p>
+<f3d_o 1><f3d_i 2>
+ふっ…<k><p>
+
+=== ctr_tameo_greet_05
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tl 3>
+<f tameo_n><f3d_wa>こんにちは～
+とです！<k><p>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f tameo_n><f3d_wa>
+いや～
+やっと見つけてきたとですよ<k><p>
+１００億円のお宝とです！<k><p>
+<f satoru_n><f3d_wa>
+おーっ！
+すごいじゃないですかー！<k><p>
+<f tameo_n><f3d_wa>
+今回はさすがに疲れたとです～<k><p>
+そろそろ歩いてお宝を探すのは
+やめにしたいとです…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+え！<k>
+歩いて…<k><p>
+その１００億円のお宝って
+確か…アメリカにあったんじゃ…<k><p>
+<f tameo_n><f3d_wa>そうとですけど<k><p>
+<f satoru_n><f3d_wa>
+え…<k><p>
+ちょっ…<k><f3d_o 2><f3d_i 3>
+どういうことだ！？<k><p>
+
+=== ctr_tameo_greet_06
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>こんにちは～
+とです！<k><p>
+<f satoru_n><f3d_wa>宝探し、順調ですか？<k><p>
+
+=== ctr_tameo_battle_start1
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f tameo_n><f3d_wa>バトルスターとです！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>スターとです！<k><p>
+
+=== ctr_tameo_battle_start2_win
+<f3d 0 tameo_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>歩き疲れて力が出ないとです…<k><p>
+<f satoru_n><f3d_wa>ファイとです！<k><p>
+
+=== ctr_tameo_battle_start2_lose
+<f3d 0 tameo_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>ファイとです！
+ファイと！<k><p>
+<f satoru_n><f3d_wa>くっ…<k><p>
+
+=== ctr_tameo_battle_start3
+<f3d 0 tameo_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>決着をつけるとです！<k><p>
+<f satoru_n><f3d_wa>つけんといかんとです！<k><p>
+
+=== ctr_tameo_battle_draw
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>引き分けとですか？<k><p>
+<f satoru_n><f3d_wa>もう１回やらないとです…<k><p>
+
+=== ctr_tameo_battle_end_win
+<f3d 0 satoru_04><f3d_p 0 -2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_04><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tameo_01><f3d_p 2 2><f3d_tl 2><f3d_i 2>
+<f satoru_n><f3d_wa>やった<f3d_o 0><f3d_i 1><f3d_wa>やった<f3d_o 1><f3d_i 0><f3d_wa>やったーーーっ！！！<k><p>
+<f tameo_n><f3d_wa>喜び過ぎとですよ…<k><p>
+
+=== ctr_tameo_battle_end_lose
+<f3d 0 tameo_02><f3d_p 0 2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>勝った<f3d_o 0><f3d_i 1><f3d_wa>勝った<f3d_o 1><f3d_i 0><f3d_wa>勝ったとですー！！！<k><p>
+<f satoru_n><f3d_wa>喜び過ぎじゃないですか？<k><p>
+
+=== ctr_tameo_trade_start
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+カード交換せんとですか？
+お宝あげるとですよ？<k><p>
+「%s」のかわりに<k>
+「%s」が
+欲しいとです！<k><p>
+<f satoru_n><f3d_wa>んー…<k><p>
+
+=== ctr_tameo_trade_please
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>貴重なお宝とですよ？<k><p>
+<f satoru_n><f3d_wa>ほんとですか？<k><p>
+
+=== ctr_tameo_trade_ok
+<f3d 0 tameo_02><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+ありがとです！
+優しいひとです！<k><p>
+<f satoru_n><f3d_wa>どういたしまして！<k><p>
+
+=== ctr_tameo_trade_ng
+<f3d 0 tameo_01><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+断られたとです！
+トラウマとです！<k><p>
+<f satoru_n><f3d_wa>ごめんなさい…<k><p>
+
+=== ctr_tameo_byebye_01
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>
+実は今
+密かに狙ってるお宝があるとです！<k><p>
+<f satoru_n><f3d_wa>お！
+なんですか？<k><p>
+<f3d_ca>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+「黄金のかまぼこ板」とです！<k><p>
+時価総額
+１０億円はするらしいとですよ<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+へー<k><p>
+<f tameo_n><f3d_wa>それを海に投げて
+しかけるとですよ<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>しかける？<k><p>
+<f3d_ca>
+<f3d 0 tameo_02><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+きっと
+黄金のかまぼこがかかるとです！<k><p>
+
+=== ctr_tameo_byebye_02
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>
+さ！
+急いで帰るとです！<k><f3d_o 0><f3d_i 1>
+かまぼこ板を
+海にしかけるとですよ！<k><p>
+<f satoru_n><f3d_wa>行ってらっしゃい…<k><p>
+
+=== ctr_tameo_byebye_03
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satrou_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>
+はぁ～…<k>
+かまぼこは海には
+いなかったとですね…<k><p>
+<f satoru_n><f3d_wa>残念でしたねぇ…<k><p>
+<f3d_ca>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_03><f3d_tl 1>
+<f tameo_n><f3d_wa>
+せっかく見つけたかまぼこ板も
+海の底に沈めてしまったとです…<k><p>
+<f satoru_n><f3d_wa>
+え？
+回収すればいいじゃないですか<k><p>
+<f tameo_n><f3d_wa>
+かまぼこがかからなかったから
+回収できないとです…<k><p>
+<f satoru_n><f3d_wa>
+へ…なんで？<k><p>
+ヒモ的なものは
+つけなかったんですか？<k><p>
+<f tameo_n><f3d_wa>
+かまぼこがかかると
+思ってたとですから…<k><p>
+<f satoru_n><f3d_wa>
+というか<k>
+そもそもヒモがなかったら<k>
+かまぼこがかかっても
+回収できないじゃないですか<k><p>
+<f tameo_n><f3d_wa>
+あ…<k><f3d_o 0><f3d_i 1>
+あ…そっか…<k><p>
+
+=== ctr_tameo_byebye_04
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f tameo_n><f3d_wa>
+実は今<k>
+新たに狙ってるお宝があるとですよ<k><p>
+<f satoru_n><f3d_wa>
+へー！
+なんですか！？<k><p>
+<f tameo_n><f3d_wa>アメリカの方に
+あるらしいとですが<k><p>
+<f satoru_n><f3d_wa>アメリカ！<k><p>
+<f tameo_n><f3d_wa>
+時価総額
+１００億円はするらしいとでして…<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 1><f3d_i 3>
+ふっ…<k>
+あ…<f3d_o 3><f3d_i 1>はい<k><p>
+<f tameo_n><f3d_wa>今また笑ったとですか？<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いや…ちょっと練り物が…
+ツボに入ってしまって…<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_10><f3d_p 4 -2><f3d_tr 4>
+<f3d 5 satoru_06><f3d_p 5 -2><f3d_tl 5>
+<f tameo_n><f3d_wa>笑わないでくださいとです！！！<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 0><f3d_i 2>
+はいっ！
+すみません！<k><p><wf 45><f3d_o 2><f3d_i 3>
+ふっ…<k><wf 24><f3d_o 3><f3d_i 4>
+くすっ…<k><p><wf 24><f3d_o 4><f3d_i 3><wf 40><f3d_o 3><f3d_i 5>
+あはははは！！！<k><p>
+<f tameo_n><f3d_wa>笑わないでくださいとです！！！<k><p>
+
+=== ctr_tameo_byebye_05
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f tameo_n><f3d_wa>
+実は、次に狙ってるお宝は
+すごいところにあるとですよ…<k><p>
+<f satoru_n><f3d_wa>どこですか？<k><p>
+<f tameo_n><f3d_wa>月にあるとです！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>月！？<k><p>
+<f tameo_n><f3d_wa>
+でも正直
+行こうかどうか悩んでるとです…<k><p>
+月には空気が無いとですから…<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>（海にも無いと思うんだけど…）<k><p>
+
+=== ctr_tameo_byebye_06
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>新しいお宝を探しに
+行ってくるとです！<f3d_o 0><f3d_i 1><k><p>
+<f satoru_n><f3d_wa>行ってらっしゃい！<k><p>

@@ -1,0 +1,151 @@
+# ctr_kazuma.txt: 15 entries, 577 Japanese chars
+
+=== ctr_kazuma_greet_01
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>よぅ<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ども<k><p>
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>相変わらず彼女と
+よろしくやってんのかよ<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>は？<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_n><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+ちっ
+お前さえいなきゃ…<k>
+<f3d_of 0><f3d_on 1>
+まあいいや<k><p>
+
+=== ctr_kazuma_greet_02
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+ふん…お前か…
+彼女…元気なのかよ<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>さっさと始めようぜ<k><p>
+
+=== ctr_kazuma_battle_start1
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+手加減しないわよ！<k>
+
+=== ctr_kazuma_battle_start2_win
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+次は負けないわ！<k>
+
+=== ctr_kazuma_battle_start2_lose
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+この勝負もいただきね！<k>
+
+=== ctr_kazuma_battle_start3
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+最後に勝つのは私よ！<k>
+
+=== ctr_kazuma_battle_draw
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+引き分けだったね。
+もう１回バトルだよ！<k>
+
+=== ctr_kazuma_battle_end_win
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+く～～～！
+くやしいわ！！<k>
+
+=== ctr_kazuma_battle_end_lose
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+お～ほっほっ
+おちゃのこさいさいだわ！！<k>
+
+=== ctr_kazuma_trade_start
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+私の「%s」と
+あなたの「%s」を
+交換しない？<k>
+
+=== ctr_kazuma_trade_please
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+交換してくれる？<k>
+
+=== ctr_kazuma_trade_ok
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+ありがとう！
+大切にするわ！<k>
+
+=== ctr_kazuma_trade_ng
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+そうなの。
+残念だわ。<k>
+
+=== ctr_kazuma_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 kazuma_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 kazuma_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tl 3>
+<f satoru_n><f3d_wa>
+そういや文通するとか
+言ってなかったか？<k><p>
+<f kazuma_n><f3d_wa>ああ<k><p>
+<f satoru_n><f3d_wa>やってんの？<k><p>
+<f3d_of 1><f3d_on 2>
+<f kazuma_n><f3d_wa>ふん<k><p>
+<f satoru_n><f3d_wa>
+まあいーや<f3d_o 0><f3d_i 3>
+じゃな<k><p>
+<f kazuma_n><f3d_wa>
+<f3d_of 2><f3d_of 3>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_02><f3d_tl 1>
+おい…ちょっと待てよ
+ききたくないのか？<k><p>
+<f satoru_n><f3d_wa>別に<k><p>
+<f3d_o 0><f3d_i 1>
+<f kazuma_n><f3d_wa>来たぜ、彼女から、返事<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ふーん<k><p>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>くっ…<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 kazuma_03><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>またな<k><p>
+
+=== ctr_kazuma_byebye_02
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>んじゃお疲れ<f3d_o 0><f3d_i 1>様ー<wf 30><k><p>
+<f kazuma_n><f3d_wa>なんて書いてあったと思う！？<k><p>
+<f3d_o 1><f3d_i 0>
+<f satoru_n><f3d_wa>え？<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_n><f3d_tl 1>
+<f3d 2 kazuma_02><f3d_tl 2>
+<f kazuma_n><f3d_wa>
+文通の話だよ<k>
+<f3d_of 0><f3d_on 2>
+彼女からの手紙に
+なんて書いてあったと思う！？<k><p>
+<f satoru_n><f3d_wa>さあ<k><p>
+<f3d_of 2><f3d_on 0>
+<f kazuma_n><f3d_wa>
+「カズマさんは洋画と邦画
+　どちらがお好きですか？<k>
+　よろしければ、今度一緒に
+　何か観に行きませんか？」…って<k><p>
+<f3d_of 0><f3d_on 2>
+へへっ
+誘われちゃったぜ？<k>
+すげーだろ<k><p>
+<f3d_of 2>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ふーん<k><p>
+<f3d 0 kazuma_02><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>悔しいか<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>アイツ邦画なんて単語知らねーもん<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>！！！<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tl 2>
+<f satoru_n><f3d_wa>じゃーな<f3d_o 1><f3d_i 2><wf 60><k><p>

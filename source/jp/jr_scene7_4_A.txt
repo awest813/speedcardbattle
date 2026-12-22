@@ -1,0 +1,125 @@
+# jr_scene7_4_A.txt: 9 entries, 573 Japanese chars
+
+=== sc7_4_A_msg_01
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+勝った…
+勝ったぞ…！！！<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa><bgm 101 0>
+おめでとう、<pl>君。
+君はやっぱり強いね！<k><p>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+キリヲ君と戦うのは
+<se 12><pl>で決定！！！<k><p>
+みんな！
+文句ないよね！？<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n><f3d_wa>文句なしです！<k><p>
+<f tokita_n><f3d_wa>チッ…<k><p>
+
+=== sc7_4_A_msg_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+部内トーナメント優勝おめでとう！<k><p>
+お祝いと応援の気持ちをこめて<k>
+最後に僕から
+カードをプレゼントするよ！<k><p>
+<f satoru_n>え！？
+ほんとですか！？<k><p>
+<excmd show_card 63 0 35>
+<f ichijo_n>
+「<cd 63>」か「<cd 35>」
+好きな方を選んで！<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_kaze
+
+<f haruka_n><win_on>
+「<cd 63>」にするんだ！<k><p>
+<f ichijo_n>
+ちなみに
+「<cd 35>」の使いやすさ
+強力さは<cd 34>に匹敵するよ！<k><p>
+デッキに決定力が足りない
+と思ったら是非入れるべきだね！<k><p>
+<f haruka_n>
+それでも
+「<cd 63>」にする？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_kaze_2
+<f haruka_n><win_on>
+「<cd 63>」にする？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_ken
+
+<f haruka_n><win_on>
+「<cd 35>」かー！<k><p>
+<f ichijo_n>
+「<cd 63>」も便利だよ。<k><p>
+相手モンスターが
+シールドで守られてて<k>
+困ったなー
+って時とか<k><p>
+自分のモンスターに
+変な魔法をかけられて<k>
+どうしよう
+って時に<k><p>
+それらを取りのぞくことが
+できるんだ！<k><p>
+<f haruka_n>
+どう？やっぱり
+「<cd 35>」にする？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc7_4_A_msg_03_ken_2
+<f haruka_n><win_on>
+どう？やっぱり
+「<cd 35>」にする？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc7_4_A_msg_04_kaze
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+ああ！
+「<cd 63>」にするぜ！<k><p>
+一条先輩！
+ありがとうございます！<k><p>
+<excmd close_card>
+
+=== sc7_4_A_msg_04_ken
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+ああ！
+「<cd 35>」にするぜ！<k><p>
+一条先輩！
+ありがとうございます！<k><p>
+<excmd close_card>
+
+=== sc7_4_A_msg_05
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+よし！<k><p>
+それじゃあ<k>
+全国大会当日まで
+各自、腕を磨こう！<k><p>
+今日は解散！！！<k><p><bgm_stop veryslow>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+（キリヲと戦うチャンスを
+　手にすることができた…<k>
+　このチャンスを
+　無駄にしないためにも<k>
+　絶対に決勝まで
+　勝ち残らなくては…！）<k><p>

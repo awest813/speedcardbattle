@@ -1,0 +1,35 @@
+# spd_scene3_3_C.txt: 1 entries, 195 Japanese chars
+
+=== sc3_3_C_msg_01
+<bgm 109 slow>
+<f3d 0 makoto_04><f3d_i 0><f3d_tr><f makoto_n><f3d_wa>
+<s 8>引き分けだ…！<k><s -1>
+<pl>さんと
+互角に戦えて嬉しいです。<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 makoto_05><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+なかなかやるじゃん！<k><p>
+自信ついただろ？
+部員になってくれるね！？<k><p>
+<f makoto_n><f3d_wa><se 33>
+はい！もちろんです！
+よろしくお願いします！<k><p>
+<f3d 0 satoru_n><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_10><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_01><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_05><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa><bgm_silent 50 normal>
+<pl>、うまいうまい！<k><p>
+<f satoru_n>
+何が？<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n><f3d_wa>
+マコト君に自信つけさせるために
+わざと引き分けにしたんでしょ？<k>
+負けもしないし、勝ちもしない！
+<se 12>絶妙なアシストじゃんっ！<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>
+あ、ああ…まあな…
+<se 31>（本気で戦ったんですけど…）<k><p>

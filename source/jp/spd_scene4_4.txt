@@ -1,0 +1,201 @@
+# spd_scene4_4.txt: 7 entries, 1181 Japanese chars
+
+=== sc4_4_msg_01
+<bgm 124 0>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tl 3>
+<f satoru_n><f3d_wa>
+うへぇ～
+ここがセンター<f3d_o 2><f3d_i 3>モールかー！<k><p>
+<f haruka_n>超近未来<f3d_o 0><f3d_i 1>って感じ！<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+２人とも！
+受付はこっちだよ。<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_14 0>
+<fwait>
+<j sc4_4_msg_02>
+
+=== sc4_4_msg_02
+<excmd bgload_main bg_15 0>
+<fin_main 15><win_on>
+<f3d 0 usami_02><f3d_i 0><f3d_tl 0><f3d_wa>
+<f usami_n>いらっしゃいませ。<k><p>
+センターモール
+バトルセンターへようこそ！<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+カードヒーロースピードバトルの
+対戦を申し込みたいのですが…<k><p>
+<f3d_of 1>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+かしこまりました。<k><p>
+では、申し込みされる方の
+プレイターミナルを<k>
+ポータルに
+セットしてください。<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あ、これか<k><p>
+これをここに
+セットするんだな？<k><p>
+<f_of><center><se 11>カチャッ<l_l><k><p>
+<j sc4_4_msg_03>
+
+=== sc4_4_msg_03
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_p 3 2><f3d_tl 3>
+<f usami_n><f3d_wa>
+<pl>様。
+初めてのご利用ですね？<k><p>
+<f satoru_n>はい、そうです。<k><p>
+<f3d_o 0><f3d_i 3>
+<f usami_n><f3d_wa>
+そうでございますか！<k><p>
+当センターモールには<k>
+カードヒーロー大好き！…という
+全国のバトラーさん達が<k>
+老若男女を問わず
+大勢いらっしゃってます！<k><p>
+みなさんとのバトルを
+是非ともお楽しみくださいね！<k><p>
+<f satoru_n>
+へーっ！
+楽しみだなー<k><p>
+<j_c sc4_4_msg_03_02>
+
+=== sc4_4_msg_03_02
+<f3d_o 3><f3d_i 0>
+<f usami_n><f3d_wa>
+ところで、<pl>様<k>
+スピードバトルのルールの方は
+もう、ご存知ですか？<k><p>
+<f satoru_n>はい…<k>
+<f3d_o 1><f3d_i 2>
+うっ…
+本当に大丈夫かな…<k><p>
+<f_of><center2><color 2>
+ストーリーは何度でも
+プレイすることができます。<k><p><p><p>
+ルールを忘れてしまった時は
+再度プレイしてみてください。<k><p><p><p>
+<center>ただし<k><p>
+<center2>
+２度目以降は、ストーリー中で
+カードが手に入っても<k><p><p><p>
+コレクションに追加されませんので
+ご注意ください。<color 0><k><p><p><p><l_l>
+<f3d_o 2><f3d_i 1>
+<f satoru_n>はい…大丈夫です。<k><p>
+<f usami_n>
+それでは
+対戦の手続きに入ります。<k><p>
+
+=== sc4_4_msg_04
+<bgm 124 0>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+このセンターモールでは
+<color 1>２本先取制<color 0>を採用しております。<k><p>
+対戦ブースに入られましたら
+まず第１回戦を行ってください。<k><p>
+そして勝負が決まったら<k>
+次は先攻後攻を
+入れかえて戦っていただきます。<k><p>
+<f satoru_n>
+ふむふむ…<k><p>
+<f usami_n>
+２連勝した場合は
+そのまま勝利となります！<k><p>
+しかし、１勝１敗になった場合は<k>
+第３回戦目で
+決着をつけることとなります。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+わかりました！<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f3d 1 usami_02><f3d_tl 1>
+<f usami_n><f3d_wa>
+プレイターミナルを
+お返しします。<k><p>
+それでは<f3d_o 0><f3d_i 1><pl>様<k><p>
+バトルステージへ
+行ってらっしゃいませ！<k><p>
+<j sc4_4_msg_05>
+
+=== sc4_4_msg_05
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 3><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_01><f3d_i 2><f3d_p 2 -3><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -1><f3d_tl 3>
+<f haruka_n><f3d_wa>バトルステージは
+どこにあるんですか？<k><p>
+<f usami_n>そこのエスカレーターを
+あがったところにございますよ。<k><p>
+<f3d_tl 2>
+<f haruka_n>ダッシュ！<f3d_lo 2><se 34><k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n>おいハルカ待てよ！<k><p>
+<f haruka_n><bgm_stop 0>キャーーーっ！！！！！<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n>どうした！？<k><p>
+<f haruka_n><pl>
+はやくきてーーー！！！！！<k><p>
+すごいことになってるから！！！<k><p>
+<f satoru_n>なんだなんだ！？<k><p>
+<f3d_oa><f3d_wa><f3d_ca>
+<win_off><fo_a 60><fw><wf 120>
+<excmd bgload_sub vw_09 0><bgoff_sub><se 13><fi_a 0>
+<f satoru_n><bgm 75 0><wf 10>
+<win_on><shake 30>うおおっ！すげーーーーっ！！！
+なんだこりゃ！！！！！<k><p>
+<f haruka_n>
+私達がいっつも見てるのと
+全然違うじゃん！！！！！<k><p>
+ってか、ホンモノ！？
+コレ<k><p>
+<f ichijo_n>
+ふふ、驚いた？
+これは立体映像だよ。<k><p>
+このバトルステージには
+ミクロの素子が充満してるんだ。<k><p>
+それが光学レーザーに反応して<k>
+空中に映し出されるという
+仕組みなんだよ。<k><p>
+<f haruka_n>
+へーっ！！！<k>
+全然わかんなかったけど
+すごーい！！！！！<k><p><bgm_stop 200><fout_all 200><fw>
+<excmd bgoff_sub vw_09 3><bg_sub cardhero>
+<win_off>
+<j sc4_4_msg_06>
+
+=== sc4_4_msg_06
+<fin_all 30><bgm 124 veryslow><f3d 0 satoru_02><f3d_i 0><f3d_p 0 3><f3d_tl 0>
+<f3d 2 haruka_01><f3d_i 2><f3d_p 2 -3><f3d_tr 2>
+<f3d 1 ichijo_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 3 haruka_02><f3d_p 3 -3><f3d_tr 3><win_on>
+<f satoru_02>
+あんなすごいトコで
+対戦してくんのかー<k><p>
+身震いしちまうなー…<k><p>
+<f haruka_n>
+<pl>、超頑張って！<k><p>
+<f ichijo_n>
+僕達は
+観戦席から応援してるからね！<k><p>
+<f satoru_n>
+よし、んじゃ、行ってくます！<k><p>
+<f3d_of 2><f3d_on 3>
+<f haruka_n>
+言えてないよ？<k><p><bgm_silent 50 normal>

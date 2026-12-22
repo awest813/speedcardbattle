@@ -1,0 +1,237 @@
+=== sc1_2_msg_01
+<f3d 0 haruka_07><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f haruka_1><f3d_wa>
+Hey, <pl>!
+Over here!<k><p>
+<f3d 1 satoru_09><f3d_p 1 2><f3d_ri 1>
+<f satoru_1><f3d_wa>
+You're here
+already? Fast.<k><p>
+<f3d_oa><f3d_wa>
+<f haruka_1>
+<f3d 0 haruka_07><f3d 1 haruka_10><f3d_i 0><f3d_wa>
+Hey, listen!
+Card Hero is in<k><p>
+the news, right?<k><p>
+Well, I had a
+great idea~...<k><p>
+<f3d_o 0><f3d_i 1><f3d_t 1><f3d_wa>
+Let's start a
+<color 1><se 13>Card Hero Club<color 0>!<k><p><f3d_of 1>
+<f3d 0 satoru_16><f3d_tl 0><f3d_on 0>
+<f satoru_1><f3d_wa>
+Huh!?<wf 30><k><p>
+Wait, you wanna
+enter that<k><p>
+Nationals
+tourney!?<k><p>
+<jump sc1_2_msg_02>
+
+=== sc1_2_msg_02
+<f3d 0 haruka_08><f3d_tr 0>
+<f3d 1 haruka_07><f3d_tr 1>
+<f3d 2 haruka_10><f3d_tr 2>
+<f3d_i 0><f haruka_1><f3d_wa>
+Nationals?<wf 30><k><p>
+<f3d_of 0><f3d_on 1>
+Well~ maybe,
+but...<k><p>
+<f3d_o 1><f3d_i 2>
+Even more, I
+want <se 33>TV fame!<k><p>
+<f3d_o 2><f3d_i 1>
+A club is sure
+to draw crowds!<k><p>
+Like Kiriwo, TV
+crews might come<k><p>
+interview us!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_16><f3d_tl 0>
+<f3d 1 satoru_07><f3d_tl 1>
+<f3d_i 0><f satoru_1><f3d_wa>
+Eh! Clubs are
+already popping<k><p>
+up everywhere...
+Well, okay...<k><p>
+<f3d_o 0><f3d_i 1>
+More than that,
+I've never even<k><p>
+played Card
+Hero before...<k><p>
+<f3d_of 1>
+<f3d 0 haruka_10><f3d_tr 0>
+<f3d 1 haruka_07><f3d_tr 1>
+<f3d_i 0><f haruka_1><f3d_wa>
+It's fine! I've
+played before!<k><p>
+<f satoru_1>
+Then explain the
+game to me.<k><p>
+<f haruka_1>
+Okay!<k><p>
+<f3d_o 0><f3d_i 1>
+Well, um...
+First, you line<k><p>
+up your cards...<k><p>
+Then... then...
+Um...<k><p>
+<jump sc1_2_msg_03>
+
+=== sc1_2_msg_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_on 0>
+<f_hat ichijo_n><f3d_wa>
+Hey, <bgm_stop 8><se_stop 15 0>got a
+minute?<k><p>
+<se 26>
+<f3d 0 haruka_18><f3d_tr 0><f3d_on 0>
+<f haruka_1><f3d_wa>
+Huh!?
+W-who are you!?<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f_hat ichijo_n><f3d_wa>
+Can I join in?
+Sounds fun.<k><p>
+<f3d 0 haruka_08><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_ri 1>
+<f3d 2 haruka_07><f3d_tr 2><f3d_p 2 -2>
+<f haruka_1><f3d_wa>
+Um... Who might
+you be?<k><p>
+<f ichijo_n>
+Oh, sorry. I'm
+<se 33>Akihiro Ichijo<k><p>
+from Class 3-A.
+I know Card Hero<k><p>
+pretty well.<k><p>
+<f ichijo_n>
+Looked like you
+needed help<k><p>
+explaining it,
+so mind if I do?<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_1><f3d_wa>
+Oh, really?
+You're a huge<k><p>
+help, Ichijo!<k><p>
+<f ichijo_n>
+Hahaha.<k><p>
+First, may I see
+your cards?<k><bgm 101 0><p>
+<jump sc1_2_msg_04>
+
+=== sc1_2_msg_04
+<f3d 0 haruka_07><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+Yes! Here they
+are!<k><p>
+<excmd show_card 132 132 132>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Three <cd 132>.
+And then?<k><p>
+<f3d 0 haruka_07><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+Ah, that's all
+of them~<k><p><excmd close_card>
+<f3d 0 haruka_07><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ichijo_01><f3d_tl 2>
+<f ichijo_n><f3d_wa>
+Huh! You battle
+with just three<k><p>
+<cd 132>?<k><p>
+<f haruka_1>Yep!<k><p>
+<f ichijo_n>
+<f3d_o 1><f3d_i 2><f3d_p 2 2><f3d_tl 2><f3d_wa>
+Ha... haha...
+I see, I see.<k><p>
+You can still
+play with three<k><p>
+<cd 132>!<k><p>
+<jump sc1_2_msg_05>
+
+=== sc1_2_msg_05
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Hey, you there!
+Take three<k><p>
+<cd 132> too.<k><p>
+<f3d 0 satoru_16><f3d_tr 0><f3d_on 0>
+<f satoru_1><f3d_wa>
+Eh, for me?
+A real gift!?<k><p>
+<excmd show_card 132 132 132>
+<f_of><center><color 2><se 14>
+Got 3 <cd 132>!<k><p>
+<f3d_ca><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<color 0><l_l>
+<f3d 0 satoru_15><f3d_tr 0><f3d_i 0>
+<f satoru_1><f3d_wa><win_on>
+Whoa!<k><p>
+Dunno why, but
+I'm fired up!<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Practice time!
+You two battle!<k><p>
+<f3d 0 haruka_17><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+All right! Time
+to battle!<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Hahaha! Put
+these on first!<k><p><win_off><fo_m vf><fw>
+<jump sc1_2_msg_06>
+
+=== sc1_2_msg_06
+<excmd bgload_sub vw_04 3>
+<fi_m f><fw><wf 60>
+<f satoru_1><win_on>
+What is
+this...?!!<k><p>
+<f ichijo_n><color 1>Play Terminal<color 0>
+and <color 1>El Visor<color 0>.<k><p>
+Always wear
+these to play.<k><p>
+<f haruka_1>
+I didn't know
+you need these!<k><p>
+<win_off><wf 40>
+<excmd bgoff_sub vw_04 3>
+<jump sc1_2_msg_07>
+
+=== sc1_2_msg_07
+<f3d 0 haruka_08><f3d_tr 0><f3d_p 0 92><f3d_i 0>
+<f3d 1 haruka_18><f3d_tr 1><f3d_p 1 92><f3d_i 2>
+<f3d 2 satoru_18><f3d_tr 2><f3d_p 2 -3><f3d_i 3>
+<f3d 3 ichijo_n><f3d_tl 3><f3d_p 3 3>
+<f3d 4 ichijo_01><f3d_tl 4><f3d_p 4 3>
+<f3d 5 satoru_19><f3d_tr 5><f3d_p 5 -3>
+<f satoru_1><f3d_wa><win_on>
+Why do you have
+two spare sets?<k><p>
+<f3d_of 3><f3d_on 4>
+<f ichijo_n><f3d_wa>
+Well... That's
+embarrassing...<k><p>
+I hoped folks
+like you'd show<k><p>
+up, so I always
+carried them...<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_1><f3d_wa>
+Always carrying
+them... So cool!<k><p>
+<f satoru_1>
+Can I try it
+on!?<k><p>
+<f3d_of 4><f3d_on 3>
+<f ichijo_n><f3d_wa>Sure!<k><p>
+<f3d_o 2><f3d_i 5>
+<f satoru_1>Like this?<k><p><se 36><bgm_s 0>
+<f3d_ca><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_05 3>
+<fi_m vf><fw><wf 30>

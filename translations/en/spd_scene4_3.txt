@@ -1,0 +1,171 @@
+=== sc4_3_msg_01
+<bgm 102 normal>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Whoa!!!<k><p>
+The power of
+Super Cards is<k><p>
+amazing!!!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 ichijo_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Amazing,
+amazing! <pl>,<k><p>
+you got
+something great!<k><p>
+<f ichijo_n>Good for you,
+<pl>-kun!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+All right, now
+that I've got a<k><p>
+Super Card too,<k><p>
+I'm gonna win
+and win and win<k><p>
+battles at
+Center Mall!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+Earn lots of
+points and come<k><p>
+buy again!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -3><f3d_tr 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tr 2>
+<f satoru_n><f3d_wa>
+Yes!<k><p>
+<f haruka_n>
+Well then, old
+man, we'll come<k><p>
+again~, bye-bye!<k><p>
+<bgm_stop normal>
+<f3d_t 1><f3d_lo 1><wf 10>
+<f3d_t 0><f3d_lo 0><wf 10>
+<f3d_t 2><f3d_lo 2><wf 10>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_13 0>
+<fwait>
+
+=== sc4_3_msg_02
+<excmd bgload_main bg_05 0>
+<fin_main 15>
+<win_on>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+I'm glad you got
+your hands on a<k><p>
+valuable Super
+Card!<k><p>
+<se 33>Since we have
+the chance,<k><p>
+let's put<k><p>
+the new card
+into your deck<k><p>
+right<k><p>
+away!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Understood! I'll
+put it in right<k><p>
+away!<k><p><bgm 109 slow>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Ah!<l> Before that,
+let me tell you<k><p>
+one good thing.<k><p>
+When editing
+your deck,<k><p>
+there's an auto
+feature that<k><p>
+builds a
+balanced deck.<k><p>
+<f satoru_n><f3d_wa>
+Eh!
+Automatically!?<k><p>
+<f ichijo_n><f3d_wa>
+Yeah.<k><p>
+I think it'll be
+quite useful<k><p>
+until you get
+used to it,<k><p>
+so why not try
+using it once?<k><p>
+<j_c sc4_3_msg_03>
+
+=== sc4_3_msg_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+Once you enter
+the deck edit<k><p>
+screen,<k><p>
+there's an auto
+button inside<k><p>
+<color 1>Menu<color 0>, so try
+pressing it!<k><p>
+"<color 1>Leave
+everything to<k><p>
+auto<color 0>" really
+leaves it all to<k><p>
+auto.<k><p>
+"<color 1>Leave the rest
+to auto<color 0>" is good<k><p>
+when you've
+built part of it<k><p>
+and aren't sure
+about the rest.<k><p>
+Of course, after
+either one<k><p>
+finishes, you're
+free to adjust<k><p>
+it!<k><p>
+<f satoru_n>
+Ooh!<k><p>
+It'll even build
+from the middle,<k><p>
+huh.<k><p>
+Seems pretty
+handy.<k><p>
+<j_c sc4_3_msg_04>
+
+=== sc4_3_msg_04
+<f ichijo_n>
+Let's set aside
+your current<k><p>
+deck<k><p>
+for now...<k><p>
+Why don't you
+try making a<k><p>
+completely new
+deck with the<k><p>
+auto feature?<k><p>
+After trying it,
+if<k><p>
+you think the
+deck you've been<k><p>
+using is more
+familiar and<k><p>
+better...<k><p>
+then when you
+battle,<k><p>
+you just choose
+that deck!<k><p>
+<f satoru_n><f3d_wa>
+I see!<k><p>
+The old one is
+still there as<k><p>
+before!<k><p>
+Then, for now,<k><p>
+I'll try making
+a new deck with<k><p>
+the<k><p>
+auto feature!<k><p>
+
+=== sc4_3_hlp_01
+Auto buttons are
+in "Menu". Try!
+
+=== dedit_exit_dialog
+Raffio isn't in
+this deck. OK?

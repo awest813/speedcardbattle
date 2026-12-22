@@ -1,0 +1,184 @@
+# designation.txt: 61 entries, 426 Japanese chars
+
+=== designation_00
+通信不調
+
+=== designation_01
+見習いバトラー
+
+=== designation_02
+見習いバトラー
+
+=== designation_03
+部員スカウト中
+
+=== designation_04
+駆け出しバトラー
+
+=== designation_05
+チームの切り札
+
+=== designation_06
+Jr．練習中
+
+=== designation_07
+実力No．１？
+
+=== designation_08
+全国大会参加者
+
+=== designation_09
+全国大会優勝者
+
+=== designation_10
+目指せ幻のマスター
+
+=== designation_11
+トーナメント初優勝
+
+=== designation_12
+優勝２回目！
+
+=== designation_13
+新鋭のヒーロー
+
+=== designation_14
+トーナメントキラー
+
+=== designation_15
+優勝５回目！
+
+=== designation_16
+次世代の波
+
+=== designation_17
+鉄壁のヒーロー
+
+=== designation_18
+トーナメントキング
+
+=== designation_19
+切れ味バツグン
+
+=== designation_20
+脅威の１０回制覇
+
+=== designation_21
+無敵のヒーロー
+
+=== designation_22
+もう止まらない
+
+=== designation_23
+トーナメント王
+
+=== designation_24
+カードの勇者
+
+=== designation_25
+オトナ顔負け
+
+=== designation_26
+熟練の技巧派
+
+=== designation_27
+連勝、どこまで
+
+=== designation_28
+みんなタジタジ
+
+=== designation_29
+かなりすごいね
+
+=== designation_30
+まさかの２０回制覇
+
+=== designation_31
+初心わすれず
+
+=== designation_32
+いつもごきげん
+
+=== designation_33
+やりこみありがとう
+
+=== designation_34
+私生活も２行動
+
+=== designation_35
+進化したアイツ
+
+=== designation_36
+常勝、無敗の勇者
+
+=== designation_37
+ライバル募集中
+
+=== designation_38
+カード魔人
+
+=== designation_39
+やる気マンマン
+
+=== designation_40
+３０回も優勝！
+
+=== designation_41
+伝説のヒーロー
+
+=== designation_42
+キングオブキングス
+
+=== designation_43
+たのしいぜぃ
+
+=== designation_44
+負け知らず
+
+=== designation_45
+カード王
+
+=== designation_46
+ウワサのヒーロー
+
+=== designation_47
+がんばりやさん
+
+=== designation_48
+もはや伝道師
+
+=== designation_49
+開発者もおどろき
+
+=== designation_50
+４０回も優勝？
+
+=== designation_51
+カード番長
+
+=== designation_52
+ホネが大好きです。
+
+=== designation_53
+おてやわらかに
+
+=== designation_54
+対戦だいすき
+
+=== designation_55
+かなりのヤリ手
+
+=== designation_56
+常連さん
+
+=== designation_57
+マナトット界の王者
+
+=== designation_58
+オレ、すごいぜ？
+
+=== designation_59
+ここまできました！
+
+=== designation_60
+カードヒーロー

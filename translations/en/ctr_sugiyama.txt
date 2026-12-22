@@ -1,0 +1,267 @@
+=== ctr_sugiyama_greet_01
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+Hey there. Nice
+to meet you.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Nice to meet you
+too.<k><p>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 sugiyama_02><f3d_tl 2><f3d_p 2 2>
+<f sugiyama_n><f3d_wa>Are you a middle
+schooler?<k><p>
+<f satoru_n><f3d_wa>Yes, that's
+right.<k><p>
+<f3d_o 0><f3d_i 2>
+<f sugiyama_n><f3d_wa>
+Haha, you're
+bursting with<k><p>
+youth! That's
+the feeling!<k><p>
+It gives me
+energy too!<k><p>
+<f satoru_n><f3d_wa>Heh heh heh.<k><p>
+
+=== ctr_sugiyama_greet_02
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 sugiyama_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f sugiyama_n><f3d_wa>Hey there!<k><p>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f sugiyama_n><f3d_wa>
+Hey, kid...<f3d_o 0><f3d_i 2><k><p>
+Lately Komai
+seems kind of<k><p>
+out<k><p>
+of sorts,
+somehow...<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Hm...<k>
+Ahh...<k><p>
+But isn't he
+always kind of<k><p>
+like that?<k><p>
+<f3d_ca>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sugiyama_02><f3d_tl 1>
+<f sugiyama_n><f3d_wa>
+Well, that's
+true, but I'm a<k><p>
+little worried,
+you know...<k><p>
+Still, saying
+that won't get<k><p>
+us<k><p>
+anywhere...<f3d_o 0><f3d_i 1>
+Let's just start<k><p>
+the battle!<k><p>
+
+=== ctr_sugiyama_greet_03
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>Hey there!<k><p>
+<f satoru_n><f3d_wa>
+Hello! You're
+always so<k><p>
+refreshing!<k><p>
+
+=== ctr_sugiyama_battle_start1
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>Shall we begin?<k><p>
+<f satoru_n><f3d_wa>Please treat me
+well!<k><p>
+
+=== ctr_sugiyama_battle_start2_win
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>Whoa!
+This is bad...<k><p>
+<f satoru_n><f3d_wa>Heh heh heh.<k><p>
+
+=== ctr_sugiyama_battle_start2_lose
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+<f sugiyama_n><f3d_wa>I'll take the
+win just like<k><p>
+this!<k><p>
+
+=== ctr_sugiyama_battle_start3
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f sugiyama_n><f3d_wa>At last, the
+next one decides<k><p>
+it...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+This is a
+serious match!<k><p>
+Here I<k><p>
+come!<k><p>
+
+=== ctr_sugiyama_battle_draw
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>A draw, huh!<k><p>
+<f satoru_n><f3d_wa>Let's go one
+more round.<k><p>
+
+=== ctr_sugiyama_battle_end_win
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>All right!
+That settles it!<k><p>
+<f sugiyama_n><f3d_wa>Ouch!<k><p>
+
+=== ctr_sugiyama_battle_end_lose
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f sugiyama_n><f3d_wa>Challenge me
+again anytime!<k><p>
+
+=== ctr_sugiyama_trade_start
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+That's right!<k><p>
+If you'd like,
+how about<k><p>
+trading<k><p>
+cards as a
+souvenir?<k><p>
+My "%s"
+and<k><p>
+your "%s",
+how about it!<k><p>
+<f satoru_n><f3d_wa>
+Hm! Please wait
+a moment!<k><p>
+
+=== ctr_sugiyama_trade_please
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+How about it?
+Not a bad offer,<k><p>
+is<k><p>
+it?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_sugiyama_trade_ok
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+Thank you. Now
+that's a nice<k><p>
+memory!<k><p>
+<f satoru_n><f3d_wa>Yes! I'll take
+good care of it!<k><p>
+
+=== ctr_sugiyama_trade_ng
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+Haha.
+It's fine!<k><p>
+It was an
+important card<k><p>
+to<k><p>
+you, wasn't it?<k><p>
+<f satoru_n><f3d_wa>Yes... sorry...<k><p>
+
+=== ctr_sugiyama_byebye_01
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>
+I've been
+playing Card<k><p>
+Hero ever<k><p>
+since I was
+around your age,<k><p>
+you know.<k><p>
+<f satoru_n><f3d_wa>Is that so~<k><p>
+<f sugiyama_n><f3d_wa>
+Especially with
+Komai, we have a<k><p>
+great rivalry.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+Do you have a
+rival?<k><p>
+<f satoru_n><f3d_wa>
+A rival, you
+say?<k><p><f3d_o 0><f3d_i 1>
+Well...<k><p>
+<f3d_ca>
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f3d 1 sugiyama_n><f3d_tl 1>
+<f sugiyama_n><f3d_wa>
+You should
+definitely have<k><p>
+a<k><p>
+rival! It helps
+you grow, you<k><p>
+know.<k><p>
+The reason I can
+keep on<f3d_o 0><f3d_i 1> battling<k><p>
+like this<k><p>
+is thanks to
+Komai.<k><p>
+He's a great
+guy.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 sugiyama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 sugiyama_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+That's pretty
+cool!<k><p>
+<f3d_o 1><f3d_i 2>
+<f sugiyama_n><f3d_wa>
+I hope a good
+rival appears<k><p>
+for<k><p>
+you too!<k><p>
+
+=== ctr_sugiyama_byebye_02
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+I want Komai to
+stay in good<k><p>
+spirits.<k><p>
+After all, if
+your rival isn't<k><p>
+doing well, you
+can't feel<k><p>
+energetic
+yourself, right?<k><p>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+Hey, if you run
+into Komai,<k><p>
+would<k><p>
+you cheer him up
+for me?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Okay!
+Leave it to me!<k><p>
+You're really
+kind,<k><p>
+Sugiyama-san!<k><p>
+
+=== ctr_sugiyama_byebye_03
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>
+That was fun.
+Come play with<k><p>
+me<k><p>
+again!<k><p>
+<f satoru_n><f3d_wa>
+Likewise! Thank
+you very much!<k><p>

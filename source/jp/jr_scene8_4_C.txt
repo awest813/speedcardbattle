@@ -1,0 +1,14 @@
+# jr_scene8_4_C.txt: 1 entries, 36 Japanese chars
+
+=== sc8_4_C_msg_01
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n><f3d_wa>ふぉ？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>引き分けか…<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n><f3d_wa>ふぉー<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>もう１回だ！<se 19>
+次は倒す！<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n><f3d_wa>ふぉ！<k><p>

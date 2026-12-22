@@ -1,0 +1,5 @@
+=== col_info_00
+%3d/%3d types
+
+=== col_info_01
+%4d cards

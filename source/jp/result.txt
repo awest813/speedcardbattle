@@ -1,0 +1,51 @@
+# result.txt: 16 entries, 98 Japanese chars
+
+=== result_list_01
+基本ボーナス
+
+=== result_list_02
+ターン数ボーナス
+
+=== result_list_03
+残りＨＰボーナス
+
+=== result_list_04
+スーパーカードボーナス
+
+=== result_list_05
+カードボーナス
+
+=== result_list_06
+自力バトルボーナス
+
+=== result_list_07
+テクニカルボーナス
+
+=== result_list_08
+ダミー1
+
+=== result_list_09
+ダミー2
+
+=== result_list_10
+ダミー3
+
+=== result_list_11
+ダミー4
+
+=== result_list_12
+ダミー5
+
+=== result_list_13
+ダミー6
+
+=== result_list_14
+ダミー7
+
+=== result_sum_01
+合計
+
+=== result_msg_01
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+お疲れ様でした！

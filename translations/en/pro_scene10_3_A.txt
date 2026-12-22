@@ -1,0 +1,184 @@
+=== sc10_3_A_msg_01
+<bgm 77 normal><f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 13>I won!!!<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Um~ About that
+Phantom Master<k><p>
+thing...<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Oh man...<k><p>
+Since you won't
+talk to me,<k><p>
+I can't even get
+the Master...<k><p>
+<f master_n><f3d_wa><bgm_silent 0 2>Congratulations.<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+!?!?<k><p>
+(H-he
+talked...!!!)<k><p>
+<jump sc10_3_A_msg_02>
+
+=== sc10_3_A_msg_02
+<f3d 0 master_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_04><f3d_p 2 -2><f3d_tr 2>
+<f master_n><f3d_wa>
+<bgm_silent 100 120>You're strong.<k><p>
+As I thought,
+you're the one<k><p>
+who deserves to
+be this story's<k><p>
+hero.<k><p>
+<f satoru_n><f3d_wa>
+Hero...?<k><p>
+What do you
+mean?<k><p>
+<f master_n><f3d_wa>
+I'll give you<k><p>
+the <color 1>Wonder
+Master<color 0><k><p>
+card.<k><p>
+It's the
+ultimate Master.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+<se 12>Yay! Thank you
+very much!<k><p>
+
+=== sc10_3_A_msg_03
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>
+Of the Magic
+that Wonder<k><p>
+Master can<k><p>
+use,<k><p>
+2 are already
+decided,<k><p>
+but you can
+choose the last<k><p>
+1<k><p>
+yourself.<k><p>
+<j_c sc10_3_A_msg_04>
+
+=== sc10_3_A_msg_04_pre
+<win_on>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<j_c sc10_3_A_msg_04>
+
+=== sc10_3_A_msg_04
+<f master_n>
+Well, what will
+you do? Touch<k><p>
+for<k><p>
+more detailed
+info.<k>
+
+=== sc10_3_A_msg_05
+<f3d_oa><f3d_wa><f_of><win_off>
+
+=== sc10_3_A_msg_06_pre
+<win_on>
+<j sc10_3_A_msg_06>
+
+=== sc10_3_A_msg_06
+<bgm 77 normal>
+<f3d 0 master_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f master_n><f3d_wa>
+Congratulations.<k><p>
+Keep it a secret
+from everyone<k><p>
+else that I
+talked.<k><p>
+I've got my
+image to keep<k><p>
+up, after<k><p>
+all.<k><p>
+<f satoru_n><f3d_wa>Y-yes...<k><p>
+<win_off><fo_m 120><fw><bgm_s 120>
+<excmd bgoff_main bg_28 3>
+<jump sc10_3_A_msg_07>
+
+=== sc10_3_A_msg_07
+<bgm 124 slow><excmd bgload_main bg_15 0>
+<fin_main 15>
+<bgm 124 0>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa><win_on>
+How was it?<k><p>
+Were you able to
+get the Phantom<k><p>
+Master?<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Yes!<k><p>
+<f3d_of 0><f3d_on 1>
+Just who is the
+person inside<k><p>
+there?<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 usami_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f usami_n><f3d_wa>
+According to
+rumor,<k><p>
+he was a battler
+who was quite<k><p>
+active in
+ancient times!<k><p>
+<f satoru_n><f3d_wa>
+Ancient times...
+Just how long<k><p>
+ago<k><p>
+is that...<k><p>
+<f3d_of 0><f3d_on 2>
+<f usami_n><f3d_wa>
+Though there's
+no one inside,<k><p>
+really!<k><p><f3d_o 2><f3d_i 0>
+In any case,
+congratulations!<k><p><bgm_stop 240>
+<f3d_o 1><f3d_i 3>
+<f satoru_n>
+Man~ it's been a
+long road...<k><p>
+getting all the
+way here...<k><p>
+<j sc10_3_A_msg_08>
+
+=== sc10_3_A_msg_08
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n>
+<pl>-sama.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Yes<wf 60><p>
+<f usami_n>
+<pl>-sama...<k><p>
+You have only
+just now reached<k><p>
+the starting
+line...<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n>
+Huh...?<wf 60><fo_a 60><fw>
+
+=== card_dw_01
+Is this all
+right?
+
+(If you clear
+this chapter
+again, you can
+always choose
+again.)

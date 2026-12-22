@@ -1,0 +1,164 @@
+=== sc7_4_A_msg_01
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+I won...
+I won...!!!<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa><bgm 101 0>
+Congratulations,
+<pl>-kun. You<k><p>
+really are
+strong!<k><p>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+The one who'll
+fight Kiriwo-kun<k><p>
+is decided:
+<se 12><pl>!!!<k><p>
+Everyone! No
+complaints,<k><p>
+right!?<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n><f3d_wa>No complaints!<k><p>
+<f tokita_n><f3d_wa>Tch...<k><p>
+
+=== sc7_4_A_msg_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Congrats on
+winning the club<k><p>
+tournament!<k><p>
+With a feeling
+of celebration<k><p>
+and<k><p>
+support,<k><p>
+as a final gift
+from me, I'll<k><p>
+give you a card!<k><p>
+<f satoru_n>Huh!?
+For real!?<k><p>
+<excmd show_card 63 0 35>
+<f ichijo_n>
+Choose whichever
+you like: "<cd 63>" or<k><p>
+"<cd 35>"!<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_kaze
+<f haruka_n><win_on>
+You're going
+with "<cd 63>"!<k><p>
+<f ichijo_n>
+By the way, "<cd 35>"'s
+ease of use and<k><p>
+power rival <cd 34>!<k><p>
+If you feel your
+deck lacks a<k><p>
+decisive punch,
+you should<k><p>
+definitely put
+it in!<k><p>
+<f haruka_n>
+Even so, will
+you go with "<cd 63>"?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_kaze_2
+<f haruka_n><win_on>
+Will you go with
+"<cd 63>"?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc7_4_A_msg_03_ken
+<f haruka_n><win_on>
+"<cd 35>" it is~!<k><p>
+<f ichijo_n>
+"<cd 63>" is handy too,
+you know.<k><p>
+When an enemy
+monster is<k><p>
+protected by a
+shield<k><p>
+and you're in
+trouble,<k><p>
+or when your own
+monster has<k><p>
+weird<k><p>
+magic cast on it<k><p>
+and you don't
+know what to do,<k><p>
+it can get rid
+of those things<k><p>
+for<k><p>
+you!<k><p>
+<f haruka_n>
+What do you
+think? Going<k><p>
+with<k><p>
+"<cd 35>" after all?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc7_4_A_msg_03_ken_2
+<f haruka_n><win_on>
+What do you
+think? Going<k><p>
+with<k><p>
+"<cd 35>" after all?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc7_4_A_msg_04_kaze
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+Yeah!
+I'll take "<cd 63>"!<k><p>
+Ichijo-senpai!
+Thank you very<k><p>
+much!<k><p>
+<excmd close_card>
+
+=== sc7_4_A_msg_04_ken
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+Yeah!
+I'll take "<cd 35>"!<k><p>
+Ichijo-senpai!
+Thank you very<k><p>
+much!<k><p>
+<excmd close_card>
+
+=== sc7_4_A_msg_05
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+All right!<k><p>
+Then<k><p>
+until the day of
+the national<k><p>
+tournament,
+let's each<k><p>
+polish<k><p>
+our skills!<k><p>
+We're dismissed
+today!!!<k><p><bgm_stop veryslow>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+(I managed to
+get my hands on<k><p>
+a<k><p>
+chance to fight
+Kiriwo...<k><p>
+To make sure I
+don't waste this<k><p>
+chance,<k><p>
+I absolutely
+have to survive<k><p>
+all<k><p>
+the way to the
+finals...!)<k><p>

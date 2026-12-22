@@ -1,0 +1,25 @@
+# jr_scene7_3_A.txt: 1 entries, 97 Japanese chars
+
+=== sc7_3_A_msg_01
+<f3d 0 tokita_04><f3d_i 0><f3d_tl 0><bgm 118 veryslow>
+<f tokita_n><f3d_wa>くっ…<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+よっしゃぁぁぁ！！！
+勝ったぜーっ！！！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+いいぞ！いいぞ！
+<pl>ーっ！<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tl 0><bgm_stop slow>
+<f makoto_n><f3d_wa>
+いよいよ決勝戦ですね！<k><p>
+<win_off><fo_a 60><fw><f3d_ca>
+<excmd bgload_sub vw_22 0><bgoff_sub>
+<fi_a 60><fw>
+<f ichijo_n><f3d_wa><win_on>
+<pl>君は手ごわいからな…
+絶対に手加減はしないよ！<k><p>
+<f satoru_n><f3d_wa>のぞむところです…！<wf 40><k><p><win_off><wf 30>
+<fo_a 120><fw>
+<excmd bgoff_sub vw_22 0>

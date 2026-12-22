@@ -1,0 +1,272 @@
+=== ctr_racer_greet_01
+<f3d 0 racer_n><f3d_on 0><f3d_tl 0>
+<f racer_n><f3d_wa>Hi-YAH!<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Eek!? D-did
+something scare<k><p>
+you!?<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 racer_02><f3d_p 3 2><f3d_tr 3>
+<f racer_n><f3d_wa>
+I said "Hello"
+at high speed.<k><p>
+<f3d_o 0><f3d_i 1><sof>
+Couldn't catch
+it<wf 8><f3d_o 1><f3d_i 3><k><p>
+huh?<k><p><son>
+<f satoru_n><f3d_wa>That's a bit
+much for me...<k><p>
+<f3d_ca>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>My name is Shun
+Hayami. I'm the<k><p>
+fastest man in
+the world.<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>Whaat~ That's
+laying it on a<k><p>
+bit<k><p>
+thick~<k><p>
+<f racer_n><f3d_wa>It's no lie!<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>How many seconds
+does it take you<k><p>
+to run 50m?<k><p>
+<f3d_of 1>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>7.2 seconds.<k><p>
+<f satoru_n><f3d_wa>(That's... not
+that fast...)<k><p>
+
+=== ctr_racer_greet_02
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>You-again--
+let's-go!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+"We meet again--
+let's get right<k><p>
+to it!"<k><p>
+Is that it?<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>You're getting
+quicker at<k><p>
+catching on.<k><p>
+<f satoru_n><f3d_wa>By the way, why
+are you carrying<k><p>
+a steering
+wheel?<k><p>
+<f3d_of 1>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f3d 1 racer_02><f3d_tl 1>
+<f3d 2 racer_02><f3d_tr 2>
+<f racer_n><f3d_wa>This? It's my
+hand. To become<k><p>
+one with my
+machine, I carry<k><p>
+it around all
+the time.<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>Like this, I get
+my hands<f3d_o 1><f3d_i 2><f3d_wa> used to<k><p>
+it.<k><p>
+<f satoru_n><f3d_wa>A true pro~<k><p>
+
+=== ctr_racer_greet_03
+<f3d 0 racer_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 racer_02><f3d_tr 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f racer_n><f3d_wa>Hiya!<wf 30><k>
+...............<wf 30><k><p><f3d_of 0><f3d_on 2>
+See you!<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>That's too
+fast...<k><p>
+
+=== ctr_racer_battle_start1
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa>Let's--<f3d_of 0><f3d_on 1>go!<k><p>
+<f satoru_n><f3d_wa>"Let's get
+started right<k><p>
+away!" you mean?<k><p>
+
+=== ctr_racer_battle_start2_win
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>I wasn't losing
+when it came to<k><p>
+speed, but...<k><p>
+<f satoru_n><f3d_wa>Taking time to
+think things<k><p>
+through is
+important too.<k><p>
+
+=== ctr_racer_battle_start2_lose
+<f3d 0 racer_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>Couldn't keep up
+with<k><p>
+<f3d_t 0>my speed<f3d_t 0>, huh?<k><p>
+<f satoru_n><f3d_wa>Not really... We
+take turns,<k><p>
+after<k><p>
+all...<k><p>
+
+=== ctr_racer_battle_start3
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa><wf 30>Fin--<f3d_of 0><f3d_on 1>al!<k><p>
+<f satoru_n><f3d_wa>"At last, the
+final match!"<k><p>
+you<k><p>
+mean...?<k><p>
+
+=== ctr_racer_battle_draw
+<f3d 0 racer_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f racer_n>A draw...!? And
+I don't have<k><p>
+time!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>Now, now, let's
+take our time.<k><p>
+
+=== ctr_racer_battle_end_win
+<f3d 0 satoru_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>I win~!!!<k><p>
+<f racer_n><f3d_wa>I don't get
+depressed. My<k><p>
+recovery speed
+is light-speed<k><p>
+too.<k><p>
+
+=== ctr_racer_battle_end_lose
+<f3d 0 racer_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa>Wahahahaha!<wf 40><k><p>
+<f3d_of 0><f3d_on 1>
+By the way, this
+isn't because<k><p>
+I'm<k><p>
+happy that I
+just won.<k><p>
+I'm happy that I
+won the race two<k><p>
+matches from
+now.<k><p>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_racer_trade_start
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>
+Pit in!<k><p>
+How about
+swapping cards,<k><p>
+like changing
+tires?<k><p>
+My "%s"
+for that<k><p>
+"%s"<k><p>
+of yours!<k><p>
+Answer within
+two seconds!<k><p>
+<f satoru_n><f3d_wa>Whaaat!?<k><p>
+
+=== ctr_racer_trade_please
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>So--?!<k><p>
+<f satoru_n><f3d_wa>"Well, what will
+you do?" you<k><p>
+mean...<k><p>
+
+=== ctr_racer_trade_ok
+<f3d 0 racer_02><f3d_i 0><f3d_tr 0>
+<f racer_n><f3d_wa>Thx!<k><p>
+<f satoru_n><f3d_wa>You said
+"Thanks,"<k><p>
+right!?<k><p>
+
+=== ctr_racer_trade_ng
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f3d 1 racer_01><f3d_tl 1>
+<f racer_n><f3d_wa>
+I even pitted
+in... and it<k><p>
+ends<k><p>
+without anything
+happening!<k><p>
+<f3d_of 0><f3d_on 1>
+Who's ever heard
+of such a thing!<k><p>
+<f satoru_n><f3d_wa>Don't compare
+this to a tire<k><p>
+change...<k><p>
+
+=== ctr_racer_byebye_01
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3>
+<f racer_n><f3d_wa><wf 40><f3d_of 0><f3d_on 1>Matsu-take!<k><p>
+<f satoru_n><f3d_wa>Ma... "meet
+again"?<k><p>
+Tsu... "till
+next time"?<k><p>
+Ta... "take
+care"?<k><p>
+Ke...<wf 60><f3d_of 2><f3d_on 3>ke...?<wf 60><k><p>
+What's
+that supposed to<k><p>
+be...<k><p>
+
+=== ctr_racer_byebye_02
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_04><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>
+Could I hold
+that steering<k><p>
+wheel<k><p>
+for a second
+too?<k><p>
+<f racer_n><f3d_wa>Sure, go ahead.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Yay!<k><p>
+<f3d_o 0><f3d_i 1>
+<f racer_n><f3d_wa>.........<wf 60><f3d_o 1><f3d_i 0><f3d_wa><wf 60>
+<f3d_of 3>
+<f3d 0 racer_n><f3d_tl 0>
+<f3d 1 racer_01><f3d_tl 1>
+<f3d_on 1><wf 20><f3d_of 1><f3d_on 0><wf 8><f3d_of 0>
+<f3d_on 1><wf 70><f3d_of 1><f3d_on 0><wf 60>.........<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f racer_n><f3d_wa>I-I can't get it
+off...<k><p>
+
+=== ctr_racer_byebye_03
+<f3d 0 racer_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 racer_02><f3d_tr 3><f3d_p 3 2>
+<f racer_n><f3d_wa>
+Well then, see
+you!<k><p><f3d_o 0><f3d_i 3>
+...............<wf 30><k><p><f3d_of 3><f3d_on 0>
+Hey! We meet
+again!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>That's way too
+fast...<k><p>

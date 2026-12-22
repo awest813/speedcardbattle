@@ -1,0 +1,12 @@
+=== c_bat_hlp_189
+At its nose is the
+ultra-hard Astro Horn.
+Anyone pierced by that
+powerful horn is
+destroyed in one blow.
+Better not stand before
+Gigantas.
+
+=== c_alias_hlp_189
+Close-Range Mobile
+Lifeform

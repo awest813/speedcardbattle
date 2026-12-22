@@ -1,0 +1,28 @@
+# sub_rujyu_3.txt: 2 entries, 167 Japanese chars
+
+=== sub_rujyu_3_msg_01
+<f3d 0 takumi_n><f3d_tl 0>
+<f3d 1 takumi_01><f3d_tl 1>
+<f3d 2 takumi_02><f3d_i 2><f3d_tl 2>
+<f_nm takumi_n>やった！！！！！
+ルージュ！！！！！<k>
+僕は君を守り抜いたぞ！！！！！<k><p>
+<f_mon 18>ひとつききたいんだけど<k><p>
+<f3d_of 2><f3d_on 0>
+<f_nm takumi_n>なんだい？<k><p>
+<f_mon 18>おまえマシーンを
+「弱」に設定しただろ<k><p>
+<f_nm takumi_n>えっと…<k><p>
+<f_mon 18>どうなの？<k><p>
+<f_nm takumi_n>は、はい<k><p>
+<f_mon 18>ふーん<k><p>
+<j_c sub_rujyu_3_msg_02>
+
+=== sub_rujyu_3_msg_02
+<f_nm takumi_n>僕はどうなるんでしょうか<k><p>
+<f_mon 18>今まで話しかけられたことを
+ボイスレコーダーに録音してあるけど<k>
+どうする？<k><p>
+<f_nm takumi_n>もう一度チャンスをください<k><p>
+<f_mon 18>終～了～<k><p>
+<j sub_rujyu_3_msg_03>

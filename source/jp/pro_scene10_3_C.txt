@@ -1,0 +1,21 @@
+# pro_scene10_3_C.txt: 1 entries, 92 Japanese chars
+
+=== sc10_3_C_msg_01
+<bgm 77 slow>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>お、惜しい～～～っ！！！
+引き分けか～～～っ！！！<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>引き分けじゃダメですよね…？<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>はいはい、わかってます…
+またきますよ<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>カンジ悪！
+さいなら～<k><p><bgm_stop normal>

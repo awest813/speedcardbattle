@@ -1,0 +1,31 @@
+# jr_scene8_4_A.txt: 1 entries, 187 Japanese chars
+
+=== sc8_4_A_msg_01
+<bgm 96 slow>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n>よーっし！
+勝ったぜー！<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n>ふぉっふぉっふぉっ<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n>悔しがってるのか
+喜んでるのか<k><p>
+よくわからないんだけど…<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n>感情を決して顔に出さない。
+それが我々の誇りナリ。<k><p>
+<f satoru_n>覆面してるだけじゃねーか<k><p>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n>無事、１回戦突破ですね！<k><p>
+<f tokita_n>ちょろいぜ！<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n>みんな！
+油断しちゃダメだよ！<k><p>
+先に進めば進むほど<k>
+相手も
+強くなってくるはずだからね！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n>そうですね…！<k>
+気をひきしめて行かないと…<k><p><fo_m 60><fw><bgm_stop normal>

@@ -1,0 +1,314 @@
+# battle_msg.txt: 81 entries, 1240 Japanese chars
+
+=== btl_help_msg_001
+考え中
+
+=== dlg_turnend
+ターンエンドしますか？
+
+=== dlg_lvup
+レベルアップしますか？
+
+=== dlg_lvupsuper
+スーパーカードを
+使いますか？
+
+=== dlg_lvassign
+レベルアップを
+アシストしますか？
+
+=== dlg_lvassignsuper
+アシスト
+スーパーを選んで下さい
+
+=== dlg_lvuppena
+ペナルティを受けますが
+レベルアップしますか？
+
+=== dlg_lvupsuperpena
+ペナルティを受けますが
+スーパーカードを
+使いますか？
+
+=== dlg_lvassignpena
+ペナルティを受けますが
+レベルアップを
+アシストしますか？
+
+=== dlg_lvassignsuperpena
+アシスト
+ペナルティーを受けますが
+スーパーを選びますか
+
+=== dlg_rotation
+どちらの方向に
+回転させますか？
+
+=== dlg_search
+どの種類のカードを
+手に入れますか？
+
+=== dlg_refresh
+捨てるカードを
+選んでください
+
+=== dlg_narabekae
+好きな順番に
+カードを
+並べ替えてください
+
+=== dlg_drawchance
+ドローチャンス！
+一度だけドローを
+やり直すことができます！
+
+=== dlg_fix
+これでいいですか？
+
+=== dlg_turnover_ch
+ターンオーバーのため
+ＨＰの多い方が
+勝ちになります
+
+=== dlg_turnover_sp
+ターンオーバーのため
+倒したモンスターの
+多い方が勝ちになります
+
+=== dlg_conditionflag
+条件を満たしました
+敵を倒してください
+
+=== dlg_discardtefuda
+手札が多いので
+捨てるカードを１枚
+選んでください
+
+=== dlg_tomblooter
+どちらの墓地を
+選びますか？
+
+=== dlg_wshield
+もう１体対象を選択しま
+すか？
+
+=== dlg_darega
+誰が対象ですか？
+
+=== dlg_dareni
+誰になりますか？
+
+=== dlg_ppt
+どのモンスターを
+マナトットに
+変えますか？
+
+=== dlg_ppk
+どちらのマスターの
+ストーンを増やしますか？
+
+=== dlg_hel
+どのモンスターを
+回復させますか？
+
+=== dlg_hsd
+どのモンスターに
+使いますか？
+
+=== dlg_pwd
+誰の攻撃力を
+下げますか？
+
+=== dlg_den
+どちらのマスターに
+使いますか？
+
+=== dlg_thn
+誰に使いますか？
+
+=== dlg_ymy
+どのマスターの
+ストーンを
+ちょうだいしますか？
+
+=== dlg_ggr
+どのモンスターの
+レベルを下げますか？
+
+=== dlg_dgr
+どのモンスターの
+レベルを上げますか？
+
+=== dlg_chm
+誰を
+挑発しますか？
+
+=== dlg_tlp
+どのモンスターの
+位置を入れかえますか？
+
+=== dlg_ltn
+誰を回復させますか？
+
+=== dlg_kmi
+どちらのフィールドに
+使いますか？
+
+=== dlg_akb1
+誰が
+オトリになりますか？
+
+=== dlg_akb2
+誰を
+挑発しますか？
+
+=== dlg_kst
+どちらのマスターの
+ストーンを減らしますか？
+
+=== dlg_yuw1
+どのモンスターが
+誘いますか？
+
+=== dlg_yuw2
+誘惑する相手を
+選んでください
+
+=== dlg_mig1
+どちらのマスターを
+守りますか？
+
+=== dlg_mig2
+みがわりになる
+モンスターを
+選んでください
+
+=== dlg_hen1
+どのモンスターを
+変身させますか？
+
+=== dlg_hen2
+変身後の
+モンスターの姿を
+選んでください
+
+=== dlg_dth1
+１体目のモンスターを
+選んでください
+
+=== dlg_dth2
+２体目のモンスターを
+選んでください
+
+=== dlg_mmt
+どのスパルタスに
+使いますか？
+
+=== dlg_shc1
+どのモンスターを
+フィールドから
+消しますか？
+
+=== dlg_shc2
+フィールドに登場させる
+モンスターを
+選んでください
+
+=== dlg_pena
+ペナルティを受けますが
+よろしいですか？
+
+=== btl_cmd_set
+おく
+
+=== btl_cmd_use
+つかう
+
+=== btl_cmd_move
+いどう
+
+=== btl_cmd_tsuihou
+にげる
+
+=== btl_cmd_taiki
+きあい
+
+=== bmenu_title
+バトル中メニュー
+
+=== bmenu_info
+%2dターン目　%s
+
+=== bmenu_senkou
+先攻
+
+=== bmenu_koukou
+後攻
+
+=== bmenu_yamafudacnt_head
+山札
+
+=== bmenu_yamafudacnt
+%2d枚
+
+=== bmenu_makecard
+メイクカード
+
+=== bmenu_partnerchg
+ＣＰＵにおまかせ
+
+=== bmenu_condition
+しょうはいじょうけん
+
+=== bmenu_giveup
+ギブアップする
+
+=== bmenu_suspend
+いちじちゅうだんする
+
+=== bmenu_end
+バトルにもどる
+
+=== bmenu_makecard_confirm
+マスターのＨＰが
+１減りますが
+よろしいですか？
+
+=== bmenu_giveup_confirm
+本当にギブアップしますか？
+
+=== bmenu_suspend_confirm
+内容を、一旦保存します。
+
+保存後に、電源を切る必要が
+ありますが、よろしいですか？
+
+=== bmenu_condition_win_head
+しょうりじょうけん
+
+=== bmenu_condition_lose_head
+はいぼくじょうけん
+
+=== btl_wifi_msg_001
+持ち時間がなくなりました。
+このターンは、ＣＰＵが
+引きつぎバトルをします。
+
+=== btl_wifi_msg_002
+通信が切断されました。
+相手のＣＰＵが
+バトルを続けます。
+
+=== bmenu_partnerchg_talk
+<f satoru_n>
+困ったな…ＣＰＵにまかせて
+様子を見てみよう…<w 180>
+
+=== btl_fuseji
+？？？？？
+
+=== btl_summon_first
+あなたは先攻です。
+
+=== btl_summon_second
+あなたは後攻です。

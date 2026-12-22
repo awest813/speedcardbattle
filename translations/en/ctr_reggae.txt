@@ -1,0 +1,316 @@
+=== ctr_reggae_greet_01
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>Hey there~
+Thanks a lot~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~
+Reggae, right?<k><p>
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f reggae_n><f3d_wa>
+Me? I used to be
+a trading<k><p>
+company<k><p>
+man, y'know~<k><p>
+But then, one
+day, I got to<k><p>
+thinking,
+y'know.<k><p>
+Is it really
+okay to keep<k><p>
+working<k><p>
+at a company
+like this?<k><p>
+Isn't there some
+other, more<k><p>
+brilliant path
+waiting for me<k><p>
+in<k><p>
+life?<k><p>
+...So I set off
+on a journey to<k><p>
+find<k><p>
+myself~<k><p>
+And what I
+happened to run<k><p>
+into was reggae,
+y'know~<k><p>
+<f satoru_n><f3d_wa>I see~<k><p>
+<f reggae_n><f3d_wa>
+Honestly, I
+still haven't<k><p>
+found<f3d_o 0><f3d_i 2><k><p>
+myself, y'know.<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Maybe if you win
+a battle, you'll<k><p>
+find something!<k><p>
+
+=== ctr_reggae_greet_02
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_02><f3d_tl 2><f3d_p 2 2>
+<f reggae_n><f3d_wa>We meet again~<k><p>
+<f satoru_n><f3d_wa>Hello~<k><p><f3d_o 0><f3d_i 2>
+<f reggae_n><f3d_wa>Reggae is
+Jamaican music,<k><p>
+y'know.<k><p>
+<f satoru_n><f3d_wa>
+The Jamaican
+flag is pretty<k><p>
+cool,<k><p>
+isn't it?<k><p>
+
+=== ctr_reggae_greet_03
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 reggae_01><f3d_tl 4><f3d_p 4 2>
+<f reggae_n><f3d_wa>
+Hey there~<k><p><f3d_o 0><f3d_i 2>
+The Jamaican
+flag, you're<k><p>
+right, it's
+really cool.<k><p>
+<f satoru_n><f3d_wa>
+Right~?<k><p>
+That yellow
+crossed part is<k><p>
+just cool,
+y'know?<k><p><f3d_o 2><f3d_i 0>
+<f reggae_n><f3d_wa>Huh... yellow...
+cross?<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>Hm?<k><p>
+<f reggae_n><f3d_wa>
+No... huh...?<f3d_o 0><f3d_i 4>
+Was it really<k><p>
+like<k><p>
+that...?<k><p>
+
+=== ctr_reggae_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>
+'Scuse me~ About
+that flag thing<k><p>
+the other day...<k><p>
+<f satoru_n><f3d_wa>Ah, you mean
+Jamaica's?<k><p>
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+I mixed it up
+with Dominica~<k><p>
+<f satoru_n><f3d_wa>That's pretty
+different, isn't<k><p>
+it?<k><p>
+
+=== ctr_reggae_greet_05
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f reggae_n><f3d_wa>
+Hey there~
+Thanks a lot~<k><p>
+Good to see<k><p>
+you again,
+y'know~<k><p>
+
+=== ctr_reggae_battle_start1
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+Let's have a
+battle with<k><p>
+soul,<k><p>
+shall we~<k><p>
+<f satoru_n><f3d_wa>Soul, you say!?<k><p>
+
+=== ctr_reggae_battle_start2_win
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>I'll win next
+time~<k><p>
+<f satoru_n><f3d_wa>Keep at it with
+soul power!<k><p>
+
+=== ctr_reggae_battle_start2_lose
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>Mufufufufu.<k><p>
+<f satoru_n><f3d_wa>You look happy
+about it!<k><p>
+
+=== ctr_reggae_battle_start3
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>The final match,
+huh~<k><p>
+<f satoru_n><f3d_wa>Mmmh.<k><p>
+
+=== ctr_reggae_battle_draw
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+A draw, huh~
+Things like this<k><p>
+happen, I guess~<k><p>
+<f satoru_n><f3d_wa>Let's go one
+more round.<k><p>
+
+=== ctr_reggae_battle_end_win
+<f3d 0 reggae_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f reggae_n><f3d_wa>...I'm heading
+out on my<k><p>
+journey<k><p>
+of
+self-discovery<k><p>
+again~<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>You don't have
+to be that down<k><p>
+about it...<k><p>
+
+=== ctr_reggae_battle_end_lose
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>Love and peace,
+baby~!!<k><p>
+<f satoru_n><f3d_wa>Congratulations~<k><p>
+
+=== ctr_reggae_trade_start
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>
+By the way, I've
+got a favor to<k><p>
+ask~<k><p>
+My "%s"
+and that<k><p>
+"%s"<k><p>
+of yours<k><p>
+Could you trade
+with me, maybe~?<k><p>
+<f satoru_n><f3d_wa>
+A trade? Please
+wait a moment.<k><p>
+
+=== ctr_reggae_trade_please
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>Pleeease~
+I'm begging you~<k><p>
+<f satoru_n><f3d_wa>Hmm~ What should
+I do...<k><p>
+
+=== ctr_reggae_trade_ok
+<f3d 0 reggae_02><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>Oh! That's
+funky, y'know~<k><p>
+<f satoru_n><f3d_wa>Is it?<k><p>
+
+=== ctr_reggae_trade_ng
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f3d 1 reggae_01><f3d_tl 1>
+<f reggae_n><f3d_wa>Gah<f3d_o 0><f3d_i 1>...<k><p>
+<f satoru_n><f3d_wa>S-sorry...<k><p>
+
+=== ctr_reggae_byebye_01
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+By the way,
+reggae was music<k><p>
+from which
+country again?<k><p>
+<f reggae_n><f3d_wa>...India, maybe?<k><p>
+
+=== ctr_reggae_byebye_02
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tl 2><f3d_p 2 -2>
+<f3d 3 reggae_01><f3d_tl 3><f3d_p 3 2>
+<f reggae_n><f3d_wa>
+(What did the
+Jamaican flag<f3d_o 0><f3d_i 3><k><p>
+look like
+again...)<k><p>
+<f satoru_n><f3d_wa>See you again~<f3d_o 1><f3d_i 2><k><p>
+
+=== ctr_reggae_byebye_03
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Speaking of the
+Jamaican flag,<k><p>
+it's a yellow
+cross, right?<k><p>
+<f reggae_n><f3d_wa>
+Seriously...?
+Th-that's<k><p>
+weird...<k><p>
+<f satoru_n><f3d_wa>
+Maybe you're
+mixing it up<k><p>
+with<k><p>
+Jakarta or
+somewhere?<wf 30><k><p>
+<f3d_o 1><f3d_i 2>
+Jakarta isn't a
+country,<k><p>
+though...<k><p>
+<f3d_ca>
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f3d 1 reggae_01><f3d_tl 1>
+<f reggae_n><f3d_wa>
+<wf 20>...Huh~?<k><p><f3d_o 0><f3d_i 1>
+I'll make sure
+to check next<k><p>
+time~<k><p>
+
+=== ctr_reggae_byebye_04
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 reggae_n><f3d_tl 3><f3d_p 3 2>
+<f reggae_n><f3d_wa>
+<pl>-san,
+besides Jamaica,<k><p>
+which country's
+flag do you<k><p>
+like?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Hmm~ I don't
+really have any<k><p>
+particular
+favorite, but<k><p>
+<f3d_of 2><f3d_on 1>
+I like simple,
+easy-to-remember<k><p>
+ones! That's me!<k><p>
+<f3d_o 0><f3d_i 3>
+<f reggae_n><f3d_wa>
+Hah~!
+I see~...<k><p>
+I rather like<k><p>
+elaborate
+designs myself,<k><p>
+So that's kind
+of fresh~<k><p>
+
+=== ctr_reggae_byebye_05
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Thank you very
+much~<k><p>
+<f reggae_n><f3d_wa>Please battle
+again sometime~<k><p>

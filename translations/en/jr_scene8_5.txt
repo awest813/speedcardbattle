@@ -1,0 +1,351 @@
+=== sc8_5_msg_01
+<bgm 96 60>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+We're winning
+steadily<k><p>
+somehow...
+Already in the<k><p>
+semifinals,
+huh...<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><bgm_s 60>
+Ah... w-wait,
+everyone,<k><p>
+sorry...<k><p>
+I suddenly need
+to use the<k><p>
+restroom...<bgm 112 slow><k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_01><f3d_on 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>Whaat!?<k><p>
+<f tokita_n><f3d_wa>
+Don't go ruining
+the tense<k><p>
+atmosphere!<k><p>
+<f3d_of 1>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+I'll be back in
+a flash! I'm<k><p>
+going<k><p>
+at a full
+sprint!<k><p>
+<f3d_t 0><se 34><f3d_ro 0><f3d_wa 0>
+<f satoru_n><f3d_wa>Don't get lost!<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_16 0>
+<fwait>
+<jump sc8_5_msg_02>
+
+=== sc8_5_msg_02
+<excmd bgload_main bg_22 0>
+<fin_main 15>
+<win_on><center>
+<se 34>Da-da-da-dash!<k><p>
+<se 35><bgm_stop 0><shake 10><s 0>BONK!!!!!<k><p><s -1>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0><l_l>
+<f kazuma_n><f3d_wa>Owwww!!!<k><p>
+<f3d 0 haruka_14><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Ow ow ow ow...<k><p>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0>
+<bgm 94 0>
+<f kazuma_n><f3d_wa>
+Hey, you! Where
+are you looking<k><p>
+while
+walking...hm...<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>I'm so sorry!<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa><bgm_silent 0 slow>Sh-she's cute...<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 32>Huh?<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_01><f3d_tl 1>
+<f kazuma_n><f3d_wa><bgm_silent 100 normal>
+Um, uh...<k><p><f3d_of 0><f3d_on 1>
+Please go out
+with me!<k><p>
+<f3d_of 1>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Ah, um...
+I'm sorry!!!<k><p>
+<f3d_t 0><f3d_lo 0><f3d_wa><bgm_stop normal>
+<f_of><se 34><center>Da-da-da-dash!<k><p><l_l>
+<win_off>
+<fout_main 60>
+<excmd bgoff_main bg_22 0>
+<fwait>
+<jump sc8_5_msg_03>
+
+=== sc8_5_msg_03
+<excmd bgload_main bg_20 0><wf 120>
+<fin_main 60>
+<f3d 0 haruka_01><f3d_ri 0><f3d_tl 0><win_on>
+<f haruka_n><f3d_wa>Ahh, I feel so
+refreshed.<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tr 0>
+<f makoto_n><f3d_wa>
+Welcome back.
+That really was<k><p>
+fast.<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+On the way, I
+bumped into some<k><p>
+scary guy.<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_02><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>A scary guy?<k><p>
+<f haruka_n><f3d_wa>All muscular and
+super<k><p>
+power-type.<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 tokita_01><f3d_p 2 1><f3d_tr 2>
+<f ichijo_n><f3d_wa>I'm glad you
+weren't hurt.<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+Never mind that,
+let's hurry to<k><p>
+the next match!<k><p>
+<win_off>
+<fout_main 60>
+<excmd bgoff_main bg_20 0>
+<fwait>
+<jump sc8_5_msg_04>
+
+=== sc8_5_msg_04
+<excmd bgload_main bg_21 0>
+<fin_main 15>
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<bgm 96 0>
+<f kazuma_n><f3d_wa><win_on>
+So you guys are
+the semifinal<k><p>
+opponents.<k><p>
+<f3d 0 tokita_01><f3d_i 0><f3d_tr 0>
+<f tokita_n><f3d_wa>What do you mean
+"you guys"!<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><shake 10><se 19>!!!!!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>What's wrong?<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>It's that guy
+from before!<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+<shake 10>Y-you're the
+girl from<k><p>
+earlier...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+I-I-I-<k><p>
+<jump sc8_5_msg_05>
+
+=== sc8_5_msg_05
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>Hey, why are you
+hiding!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>Help me, <pl>!<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+Wait a second...<k><p>
+Don't tell me
+that guy is your<k><p>
+boyfriend!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>That's right,
+he's my<k><p>
+boyfriend!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>HAAAH!?<k><p>
+<f haruka_n><f3d_wa>(Just play along
+with it!)<k><p>
+<f3d_of 2>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+Someone like you
+is the boyfriend<k><p>
+of such a cute
+girl!?<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>I'm not her
+boyfriend!<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa><bgm_stop slow>
+Ooooh...<k><p>
+Unforgivable...
+Unforgivable...<k><p>
+<f3d_of 0><f3d_on 1><bgm 94 0>
+<shake 30>UNFORGIVABLE!!!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>Don't get all
+hyped up by<k><p>
+yourself!<k><p>
+<jump sc8_5_msg_06>
+
+=== sc8_5_msg_06
+<f3d 0 kazuma_01><f3d_on 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+Hey, you! So
+you're <pl>!<k><p>
+<f3d_of 0>
+<f3d_on 1>
+If I beat you,
+that girl<k><p>
+becomes<k><p>
+mine!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>!?<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>What did you
+just say!?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+She's not mine
+or anything, but<k><p>
+sure, fine.<k><p>
+If I lose, I'll
+give her to you.<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 17>BWUOOOOOOH!!!!!<k><p>
+<f3d 0 kazuma_02><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>All right!
+You said it!<k><p>
+<jump sc8_5_msg_07>
+
+=== sc8_5_msg_07
+<f3d 0 haruka_12><f3d_on 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_15><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_on 2><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<pl>! What is
+the meaning of<k><p>
+this!<k><p>
+Don't go making
+promises on your<k><p>
+own!<k><p>
+<f satoru_n><f3d_wa>It's fine as
+long as I win,<k><p>
+right?<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+If you lose,
+what's gonna<k><p>
+happen to
+meeeeee!!!<k><p>
+<f satoru_n><f3d_wa>I won't lose, I
+won't lose.<k><p>
+<f3d_of 1><f3d_on 0>
+<f haruka_n><f3d_wa><se 35>You'd better win
+no matter what!?<k><p><bgm_stop normal>
+<f3d_ca>
+<f3d 0 ichijo_02><f3d_tl><f3d_i 0>
+<f ichijo_n><f3d_wa>
+All right!
+Everyone! Here<k><p>
+we<k><p>
+go!<k><p>
+<win_off><fo_a 60><fw><jump sc8_5_msg_08>
+
+=== sc8_5_msg_08
+<bgm 78 0><fout_all 15><fw>
+<excmd bgload_main bg_29 0><bgoff_sub>
+<excmd msgobj_on sc8_5_result>
+<fin_all 15><fw>
+<se 42><ex mo_ad_r 108 110 1><ex mo_ad 128 110 2><ex mo_ad_l 148 110 3><wf 60>
+<se 43><ex mo_ad_r 108 90 4><ex mo_ad 128 90 5><ex mo_ad_l 148 90 6><wf 60>
+<se 44><ex mo_ad_r 108 70 7><ex mo_ad 128 70 8><ex mo_ad_l 148 70 9><wf 60>
+<se 45><ex mo_ad_r 108 50 10><ex mo_ad 128 50 11><ex mo_ad_l 148 50 12><wf 60>
+<jump sc8_5_msg_09>
+
+=== sc8_5_msg_09
+<f haruka_n><f3d_wa><win_on>
+I lost again!
+Sorry! Actually,<k><p>
+my own safety's
+in danger here!<k><p>
+<f makoto_n><f3d_wa><pl>-san, I'm
+counting on you!<k><p>
+<f tokita_n><f3d_wa>
+Hurry up and
+take care of<k><p>
+that<k><p>
+arrogant guy!<k><p>
+<f ichijo_n><f3d_wa>
+Barely 2 wins
+and 2 losses...!<k><p>
+<pl>-kun, I'm
+counting on you!<k><p>
+<win_off><wf 60>
+<se 46><ex mo_ad_r 108 30 13><ex mo_ad 128 30 14><ex mo_ad_l 148 30 15><wf 60>
+<f satoru_n><f3d_wa><win_on>
+It's fine, it's
+fine. I'm<k><p>
+definitely not
+gonna lose.<k><p><bgm_stop normal>
+<fout_all 15><fw>
+<excmd msgobj_off>
+
+=== sc8_5_result1
+Haruka  ×
+
+=== sc8_5_result2
+-
+
+=== sc8_5_result3
+<orn 1 2>○<orn 0 1>  First
+
+=== sc8_5_result4
+Makoto  <orn 1 2>○
+
+=== sc8_5_result5
+-
+
+=== sc8_5_result6
+×  Second
+
+=== sc8_5_result7
+Tokita  ×
+
+=== sc8_5_result8
+-
+
+=== sc8_5_result9
+<orn 1 2>○<orn 0 1>  Third
+
+=== sc8_5_result10
+Ichijo  <orn 1 2>○
+
+=== sc8_5_result11
+-
+
+=== sc8_5_result12
+×  Fourth
+
+=== sc8_5_result13
+<orn 1 3><pl>  ?
+
+=== sc8_5_result14
+<orn 1 3>-
+
+=== sc8_5_result15
+<orn 1 3>?  Kazuma

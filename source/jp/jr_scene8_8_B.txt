@@ -1,0 +1,28 @@
+# jr_scene8_8_B.txt: 1 entries, 143 Japanese chars
+
+=== sc8_8_B_msg_01
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>うわあああああ！！！！！<k><p>
+<f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+ど、どうしたの！？
+<pl>！！！<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><bgm 96 slow>
+いや…<k>
+負けた時のことを
+リアルに想像してしまって<k>
+ちょっと
+怖くなったんだ…<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+そんな弱気でどうすんの！？
+キリヲ君を絶対倒すんでしょ！？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あ、ああ…
+よし、バトルスタートだ！！！<k><p>
+<f3d 0 kiriwo_02><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+本気でいくよ！
+勝負だ！！！<k><p><bgm_stop normal>

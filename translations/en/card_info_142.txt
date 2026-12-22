@@ -1,0 +1,14 @@
+=== c_bat_hlp_142
+The young form of the
+legendary fire dragon
+Agito. Its body is still
+small and frail, but it
+strikes back at anyone
+who confronts it, no
+matter how powerful. Its
+stance shows the battle
+talent of the fire
+dragon clan.
+
+=== c_alias_hlp_142
+Scion of the Fire Dragon

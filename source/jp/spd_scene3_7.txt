@@ -1,0 +1,303 @@
+# spd_scene3_7.txt: 10 entries, 1690 Japanese chars
+
+=== sc3_7_msg_01
+<bgm 109 slow><f3d 0 tokita_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 2>
+<f3d 3 tokita_04><f3d_tr 3><f3d_p 3 -2>
+<f tokita_n><f3d_wa>
+どうだ？<k><p>
+ボムのこと
+ちょっとはわかったか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+フィールドが
+空いててもいい場合があるって<k>
+わかりました！<k><p>
+一条先輩！<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+<cd 8>みたいに<k>
+ターンの途中でフィールドから
+消えるモンスターって<k>
+他にも
+けっこういるんだよ。<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+へぇ～！<k><p><f3d_o 0><f3d_i 1>
+じゃ、今教えてもらったこと
+ちゃんと覚えとかないとまずいな…<k><p>
+<j sc3_7_msg_01_02>
+
+=== sc3_7_msg_01_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>
+ははは<k><p>
+けっこうしっかり
+説明してしまったけど<k>
+まあ
+途中でフィールドから消えることは<k>
+わりと
+特別な場合だからね。<k><p>
+普段は<k>
+<color 1>カードは必ず置けるだけ置くもの<color 0>
+って覚えておけばいいと思うよ！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+はい！
+わかりました！<k><p>
+<f3d_ca>
+<f3d 0 haruka_13><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+ねぇねぇ
+早く先生のとこ行こうよ！<k><p>
+急がないと
+帰っちゃうかも知れないよ！？<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+それはマズイな…
+よし、急ぐぞ！<k><p><bgm_stop normal>
+<win_off>
+<j sc3_7_msg_02>
+
+=== sc3_7_msg_02
+<fout_main 15><fw>
+<excmd bgload_main bg_08 3>
+<fin_main 15>
+<se 23>
+<se_wait 45>
+<bgm 112 0>
+<f3d 1 satoru_01><win_on><f3d_ri 1><f3d_p 1 0><f3d_tl 1><f satoru_n><f3d_wa>
+失礼します！<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 -3><f3d_tl 0><f haruka_n><f3d_wa>
+失礼しまーす！<k><p>
+<f3d 2 ichijo_n><f3d_ri 2><f3d_p 2 3><f3d_tl 2><f ichijo_n><f3d_wa>
+失礼します。<k><p>
+<f3d_of 0><f3d_of 1><f3d_of 2>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+お、おう、君達か。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+先生！<se 33>５人集めましたよ！
+部の発足、認めてください！<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+なんだって！？<k><p><bgm_stop veryslow>
+うーむ、そうか<sof><s 8>………。<k><p><son><s -1>
+先生は認めてやってもいいんだが<k>
+最終的には、<color 1>教頭先生<color 0>の
+許可が必要なんだな。<k><p>
+今から交渉に行ってきなさい。<k><p>
+<f satoru_n><se 32>教頭先生…<k><p>
+え、先生は一緒に
+行ってくれないんですか？<k><p>
+<f sensei_n>せ…先生は忙しいんだよ
+それじゃ、失礼。<k><p><f3d_tl 0><se 34><f3d_lo 0><f3d_wa>
+<bgm_stop slow>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f satoru_n><f3d_wa>
+そ、そんな…先生…！！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -3><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 0><f3d_tl 1>
+<f3d 2 satoru_13><f3d_tl 2>
+<f3d 3 ichijo_02><f3d_i 3><f3d_p 3 3><f3d_tl 3><f haruka_n><f3d_wa><bgm 116>
+どうする？
+教頭先生に直接交渉だって…<k><p>
+<f3d_o 1><f3d_i 2><f satoru_n><f3d_wa>
+教頭先生って…
+あの、冷酷な、鬼教師の…<k><p>
+<f ichijo_n>だ、大丈夫さ、行こう！<k><p>
+<f3d_oa><f3d_wa>
+<win_off>
+<fout_main 10>
+<fwait>
+<bg_main bg_12>
+<j sc3_7_msg_03>
+
+=== sc3_7_msg_03
+<fin_main 15>
+<se 39><bgm_stop veryslow>
+<se_wait 45>
+<w 120>
+<win_on><f3d 1 ichijo_02><f3d_ri 1><f3d_p 1 0><f3d_tl 0><f ichijo_n><f3d_wa>
+失礼します。<k><p>
+<f3d 0 haruka_02><f3d_ri 0><f3d_p 0 -3><f3d_tl 1><f haruka_n><f3d_wa>
+失礼します…<k><p>
+<f satoru_n>失礼…しま…す<wf 30><k><p>
+<f3d 2 satoru_02><f3d_ri 2><f3d_p 2 3><f3d_tl 2><f3d_wa>
+<f3d_of 1><f3d_of 2>
+<bgm 121 0>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f kyoutou_n><f3d_wa>
+ドア。<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f3d_wa>
+<se 26>
+<shake 0><f satoru_n>はいっ！？<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>ドアを閉めてちょうだい。<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f3d_wa>
+<f satoru_n><shake 0>はいっ！
+すみませんっ！<k><p><win_off><se 34><f3d_oa><f3d_wa>
+<se_wait 0><se 40>
+<se_wait 0>
+<j sc3_7_msg_04>
+
+=== sc3_7_msg_04
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0>
+<f kyoutou_n><win_on><f3d_wa>
+なんの用件ですか？
+手短にお願いします。<k><p>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+新しい部の発足を
+認めていただきたくて<k><p>
+お願いに参りました。<k><p>
+<f kyoutou_n>何の部ですか？<k><p>
+<f ichijo_n>カードヒーロー部です。<k><p>
+<f3d 0 kyoutou_n><f3d_on 0><f3d_tr 0><f3d_wa>
+<se 26>
+<f kyoutou_n><se 19>！<k><p>
+<f ichijo_n>ご存知ですか？<k><p>
+<f kyoutou_n>ええ、<s 8>まあ…<s -1>知っています。<k><p>
+<j sc3_7_msg_05>
+
+=== sc3_7_msg_05
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+私達、どうしても<k>
+カードヒーロー部を
+作りたいんです！<k><p>
+お願いします！
+教頭先生！<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f kyoutou_n><f3d_wa>
+作って
+どうしようというのですか？<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f3d_wa>
+<f haruka_n>全国大会に出たいんです！<k><p>
+<f kyoutou_n>全国大会に？
+あなた達が？<k><p>
+<f haruka_n>はいっ！
+で、優勝したいんです！<k><p>
+<f3d 0 kyoutou_02><f3d_i 0><f3d_tr 0>
+<f3d 1 kyoutou_n><f3d_tr 1><f kyoutou_n><f3d_wa>
+優勝ですか。<k>
+それはまたずいぶんと
+大きな夢を持っているんですね。<k><p>
+でも実力は
+ともなっているのですか？<k><p>
+<f haruka_n>う…、そ、それは…<k><p>
+<f3d_of 0><f3d_on 1>
+<f kyoutou_n>実力がともなっていなければ<k>
+部の発足を認めるわけには
+いきません。<k><p>
+<f haruka_n>そんなぁ…<k><p>
+<j sc3_7_msg_06>
+
+=== sc3_7_msg_06
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+どうすれば認めて
+いただけますか？<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>そうですねぇ…。<k><p><wf 60>
+では、条件を与えましょう。<k><p>
+<f ichijo_n><se 26>条件…ですか？<k><p>
+<f kyoutou_n>私の古い知り合いに
+<se 33><color 1>クラマさん<color 0>という方がいます。<k><p>
+彼はカードヒーローの達人。<k><p>
+その彼が主催する
+「<color 1>クラマクラブ<color 0>」に<k>
+<color 1>３人のツワモノ<color 0>がいます。<k><p>
+<f haruka_n>ツワモノ…<k><p>
+<f kyoutou_n>その３人に<k>
+あなた達の中の<k>
+誰か１人でも
+勝ち抜くことができたら<k>
+部の発足を
+認めてあげましょう。<k><p>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+誰か…１人でも…<k><p>
+<f3d 0 kyoutou_02><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>誰が行きますか？<k><p>
+<j sc3_7_msg_07>
+
+=== sc3_7_msg_07
+<bgm_stop 30><f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n><wf 60>…俺が行くぜ<k><p>
+<f haruka_n><pl><se 32>…！？<k><p>
+<f satoru_n>全国大会に出たいのは
+俺がアイツを倒したいからだ…<k><p>
+教頭先生、その条件
+俺がクリアしてみせます！<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>よろしい。では
+あなたが勝ち抜いてきなさい。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>ツワモノだかなんだか知らねぇけど
+<se 13>コテンパンにしてきてやるぜ！<k><p><f3d_oa><f3d_wa>
+<win_off>
+<fout_main 10><fwait>
+<bgm_stop normal>
+<bg_main bg_10>
+<j sc3_7_msg_08>
+
+=== sc3_7_msg_08
+<fin_main 15>
+<w 120><f3d 0 satoru_13><f3d_li 0><f3d_tr 0><f satoru_n><win_on><f3d_wa>
+あんなこと言っちまったけど
+大丈夫なのか？俺…<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0><f haruka_n><f3d_wa>
+<pl>…<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_13><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3><f ichijo_n><f3d_wa>
+<bgm 101 0>
+いや、偉いよ<pl>君！<k><p>
+僕がしっかりバックアップするから
+頑張ろう！<k><p>
+<f3d_o 1><f3d_i 2><se 12>
+<f satoru_n>
+ありがとうございます！<wf 40><k><p><f3d_o 2><f3d_i 3>
+しかし、今のままじゃ
+どうにもならないなぁ…<k><p>
+<f ichijo_n>
+確かに
+今すぐ行くのは無茶かもね…。<k><p>
+もうちょっとカードを<k>
+買いそろえてからの方が
+いいと思うよ。<k><p><f3d_of 3>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f haruka_n><pl>、貯金あるの？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>えっと…財布には<k>
+１０円玉が２枚と
+５円玉が１枚…<k><p>
+<se 17>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0><f3d_wa>
+<f haruka_n><shake 0>
+全然無いーーー！！！<k><p>
+<j sc3_7_msg_09>
+
+=== sc3_7_msg_09
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+いい方法があるよ。<k><p>
+最近、駅の近くに
+カードヒーロー専門の施設<k>
+「<color 1><se 33>センターモール<color 0>」というのが
+オープンしたんだ。<k><p>
+そこでバトルに勝つと
+ポイントがもらえるんだけど<k><p>
+なんと、そのポイント！<k>
+マルヒゲ屋で使えるんだ！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_03><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 1><f3d_tl 3>
+<f satoru_n><f3d_wa><se 12>
+うおおおお！！！
+マジですか！！！<k><p>
+<f3d_o 1><f3d_i 2><f3d_wa>
+<f haruka_n>やったじゃん、<pl>！<k><p>
+<f3d_o 0><f3d_i 3><f satoru_n><f3d_wa>
+バトルに勝ちまくり！<k>
+ポイントかせぎまくりで
+カードを買いまくろう！<k><p>
+<bgm_stop normal>

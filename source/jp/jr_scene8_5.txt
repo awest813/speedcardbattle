@@ -1,0 +1,294 @@
+# jr_scene8_5.txt: 24 entries, 1015 Japanese chars
+
+=== sc8_5_msg_01
+<bgm 96 60>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+なんとか順調に勝ち進んでるね…
+もう準決勝か…<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><bgm_s 60>
+あ…ちょ、ちょっと
+みんな、ごめん…<k>
+私
+トイレ行きたくなっちゃった…<bgm 112 slow><k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_01><f3d_on 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>えぇっ！？<k><p>
+<f tokita_n><f3d_wa>
+緊迫したムードを
+ぶち壊すなよ！<k><p>
+<f3d_of 1>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+大至急戻ってくるから！
+ダッシュで行ってくる！<k><p>
+<f3d_t 0><se 34><f3d_ro 0><f3d_wa 0>
+<f satoru_n><f3d_wa>道に迷うなよ！？<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_16 0>
+<fwait>
+<jump sc8_5_msg_02>
+
+=== sc8_5_msg_02
+<excmd bgload_main bg_22 0>
+<fin_main 15>
+<win_on><center>
+<se 34>ダダダダダッ<k><p>
+<se 35><bgm_stop 0><shake 10><s 0>ドカッ！！！！！<k><p><s -1>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0><l_l>
+<f kazuma_n><f3d_wa>いてーーーっ！！！<k><p>
+<f3d 0 haruka_14><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>イタタタタ…<k><p>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0>
+<bgm 94 0>
+<f kazuma_n><f3d_wa>
+おいこら！
+どこ見て歩いて…ん…<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>すみません！<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa><bgm_silent 0 slow>か…かわいい…<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 32>へ？<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_01><f3d_tl 1>
+<f kazuma_n><f3d_wa><bgm_silent 100 normal>
+あ、あの…<k><f3d_of 0><f3d_on 1>
+俺とつきあってください！<k><p>
+<f3d_of 1>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+いや、あの…
+ごめんなさいっ！！！<k><p>
+<f3d_t 0><f3d_lo 0><f3d_wa><bgm_stop normal>
+<f_of><se 34><center>ダダダダダッ<k><p><l_l>
+<win_off>
+<fout_main 60>
+<excmd bgoff_main bg_22 0>
+<fwait>
+<jump sc8_5_msg_03>
+
+=== sc8_5_msg_03
+<excmd bgload_main bg_20 0><wf 120>
+<fin_main 60>
+<f3d 0 haruka_01><f3d_ri 0><f3d_tl 0><win_on>
+<f haruka_n><f3d_wa>あー
+スッキリした<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tr 0>
+<f makoto_n><f3d_wa>
+お帰りなさい。
+ほんとに早かったですね。<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+なんか、途中で
+怖い人とぶつかった<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_02><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>怖い人？<k><p>
+<f haruka_n><f3d_wa>筋肉質で超パワー系なの<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 tokita_01><f3d_p 2 1><f3d_tr 2>
+<f ichijo_n><f3d_wa>ケガがなくてよかったね。<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+そんなことより
+さっさと次行くぜ！<k><p>
+<win_off>
+<fout_main 60>
+<excmd bgoff_main bg_20 0>
+<fwait>
+<jump sc8_5_msg_04>
+
+=== sc8_5_msg_04
+<excmd bgload_main bg_21 0>
+<fin_main 15>
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<bgm 96 0>
+<f kazuma_n><f3d_wa><win_on>
+お前らが
+準決勝の相手か<k><p>
+<f3d 0 tokita_01><f3d_i 0><f3d_tr 0>
+<f tokita_n><f3d_wa>お前らとはなんだ！<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><shake 10><se 19>！！！！！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>どした？<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>さっきの人だ！<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+<shake 10>き…キミはさっきの…<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+さささっ<k><p>
+<jump sc8_5_msg_05>
+
+=== sc8_5_msg_05
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>おい、なんで隠れるんだよ！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>助けて<pl>！<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+ちょっと待て…<k><p>
+まさか、その男
+彼氏なんじゃないだろうな！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>そうだよ、彼氏だよ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ハァ！？<k><p>
+<f haruka_n><f3d_wa>（そういうことにしておいて！）<k><p>
+<f3d_of 2>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+お前みたいなもんが
+こんなかわいい子の彼氏だって！？<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>彼氏じゃねーって<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa><bgm_stop slow>
+う～っ…<k>
+許せん…許せん…<k><p>
+<f3d_of 0><f3d_on 1><bgm 94 0>
+<shake 30>許せーーーーーん！！！！！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 56><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>１人で盛り上がるなよ<k><p>
+<jump sc8_5_msg_06>
+
+=== sc8_5_msg_06
+<f3d 0 kazuma_01><f3d_on 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+おい、お前！
+<pl>というのか！<k>
+<f3d_of 0>
+<f3d_on 1>
+もし俺がお前に勝ったら
+その子は俺がもらう！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>！？<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>なんですって！？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+別に俺のものじゃねーけど
+いいぜ<k><p>
+負けたらお前にやるよ<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 17>ぶほおおおおお！！！！！<k><p>
+<f3d 0 kazuma_02><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>よし！
+言ったな！<k><p>
+<jump sc8_5_msg_07>
+
+=== sc8_5_msg_07
+<f3d 0 haruka_12><f3d_on 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_15><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_on 2><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<pl>！
+どういうことよ！<k><p>
+勝手な約束しないでよ！<k><p>
+<f satoru_n><f3d_wa>別に勝ちゃいいじゃん<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+もし負けたら
+私はどーなんのよーーー！！！<k><p>
+<f satoru_n><f3d_wa>負けない負けない<k><p>
+<f3d_of 1><f3d_on 0>
+<f haruka_n><f3d_wa><se 35>絶対に勝ちなさいよ！？<k><p><bgm_stop normal>
+<f3d_ca>
+<f3d 0 ichijo_02><f3d_tl><f3d_i 0>
+<f ichijo_n><f3d_wa>
+よし！
+みんな！行くよ！<k><p>
+<win_off><fo_a 60><fw><jump sc8_5_msg_08>
+
+=== sc8_5_msg_08
+<bgm 78 0><fout_all 15><fw>
+<excmd bgload_main bg_29 0><bgoff_sub>
+<excmd msgobj_on sc8_5_result>
+<fin_all 15><fw>
+<se 42><ex mo_ad_r 108 110 1><ex mo_ad 128 110 2><ex mo_ad_l 148 110 3><wf 60>
+<se 43><ex mo_ad_r 108 90 4><ex mo_ad 128 90 5><ex mo_ad_l 148 90 6><wf 60>
+<se 44><ex mo_ad_r 108 70 7><ex mo_ad 128 70 8><ex mo_ad_l 148 70 9><wf 60>
+<se 45><ex mo_ad_r 108 50 10><ex mo_ad 128 50 11><ex mo_ad_l 148 50 12><wf 60>
+<jump sc8_5_msg_09>
+
+=== sc8_5_msg_09
+<f haruka_n><f3d_wa><win_on>
+私また負けちゃった！ごめん！
+っていうか自分の身が危ない！<k><p>
+<f makoto_n><f3d_wa><pl>さん
+頼りにしてます！<k><p>
+<f tokita_n><f3d_wa>
+あんなエラそうなヤツ
+とっととやっちまってくれ！<k><p>
+<f ichijo_n><f3d_wa>
+ギリギリ２勝２敗だ…！<k>
+<pl>君頼んだよ！<k><p>
+<win_off><wf 60>
+<se 46><ex mo_ad_r 108 30 13><ex mo_ad 128 30 14><ex mo_ad_l 148 30 15><wf 60>
+<f satoru_n><f3d_wa><win_on>
+大丈夫大丈夫
+絶対負けないし<k><p><bgm_stop normal>
+<fout_all 15><fw>
+<excmd msgobj_off>
+
+=== sc8_5_result1
+ハルカ　×
+
+=== sc8_5_result2
+ー
+
+=== sc8_5_result3
+<orn 1 2>○<orn 0 1>　ヒトリメ
+
+=== sc8_5_result4
+マコト　<orn 1 2>○
+
+=== sc8_5_result5
+ー
+
+=== sc8_5_result6
+×　フタリメ
+
+=== sc8_5_result7
+トキタ　×
+
+=== sc8_5_result8
+ー
+
+=== sc8_5_result9
+<orn 1 2>○<orn 0 1>　サンニンメ
+
+=== sc8_5_result10
+一条　<orn 1 2>○
+
+=== sc8_5_result11
+ー
+
+=== sc8_5_result12
+×　ヨニンメ
+
+=== sc8_5_result13
+<orn 1 3><pl>　？
+
+=== sc8_5_result14
+<orn 1 3>ー
+
+=== sc8_5_result15
+<orn 1 3>？　カズマ

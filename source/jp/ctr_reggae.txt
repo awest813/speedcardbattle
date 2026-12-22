@@ -1,0 +1,239 @@
+# ctr_reggae.txt: 21 entries, 1145 Japanese chars
+
+=== ctr_reggae_greet_01
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>どうも～おおきにです～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは～
+レゲエですか？<k><p>
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f reggae_n><f3d_wa>
+自分
+元は商社マンだったんすよ～<k><p>
+でもね～
+ある日ふと思うわけですよ<k><p>
+このまま会社勤めしてていいのか？<k>
+何かもっと他に、人生の
+輝ける道があるんじゃないか？って<k><p>
+…で
+自分探しの旅に出まして～<k>
+たまたま出会ったのが
+レゲエだったんすけど～<k><p>
+<f satoru_n><f3d_wa>なるほど～<k><p>
+<f reggae_n><f3d_wa>
+正直
+まだ<f3d_o 0><f3d_i 2>自分が見つかってないんす<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+バトルに勝ったら
+何か見つかるかも知れませんよ！<k><p>
+
+=== ctr_reggae_greet_02
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_02><f3d_tl 2><f3d_p 2 2>
+<f reggae_n><f3d_wa>また会いましたね～<k><p>
+<f satoru_n><f3d_wa>こんにちは～<k><p><f3d_o 0><f3d_i 2>
+<f reggae_n><f3d_wa>レゲエはジャマイカの音楽っす<k><p>
+<f satoru_n><f3d_wa>
+ジャマイカの国旗って
+カッコイイですよね<k><p>
+
+=== ctr_reggae_greet_03
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 reggae_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 reggae_01><f3d_tl 4><f3d_p 4 2>
+<f reggae_n><f3d_wa>
+どうも～<k><p><f3d_o 0><f3d_i 2>
+ジャマイカの国旗
+確かにカッコイイっすよね<k><p>
+<f satoru_n><f3d_wa>
+ですよね～<k><p>
+あの黄色でクロスされてるとこが
+クールっていうかー<k><p><f3d_o 2><f3d_i 0>
+<f reggae_n><f3d_wa>え…黄色で…くろす？<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f reggae_n><f3d_wa>
+いや…え…？<f3d_o 0><f3d_i 4>
+そんなんだったかな…<k><p>
+
+=== ctr_reggae_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>
+すんませ～ん
+このあいだの国旗の件ですけど…<k><p>
+<f satoru_n><f3d_wa>あ、ジャマイカのですよね？<k><p>
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+自分
+ドミニカと間違えてましたわ～<k><p>
+<f satoru_n><f3d_wa>だいぶ違うじゃないですか<k><p>
+
+=== ctr_reggae_greet_05
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f reggae_n><f3d_wa>
+どうも～おおきにです～
+またお会いできたっすね～<k><p>
+
+=== ctr_reggae_battle_start1
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+ソウルでバトル
+やっちゃいましょ～<k><p>
+<f satoru_n><f3d_wa>ソウルですか！<k><p>
+
+=== ctr_reggae_battle_start2_win
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>次は勝ちますわ～<k><p>
+<f satoru_n><f3d_wa>ソウルパワーで頑張ってください！<k><p>
+
+=== ctr_reggae_battle_start2_lose
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>むふふふふ<k><p>
+<f satoru_n><f3d_wa>嬉しそうですねっ！<k><p>
+
+=== ctr_reggae_battle_start3
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>決勝戦ですわ～<k><p>
+<f satoru_n><f3d_wa>むむむっ<k><p>
+
+=== ctr_reggae_battle_draw
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>
+引き分けっすか～
+こんなこともあるんすね～<k><p>
+<f satoru_n><f3d_wa>もう１回やりましょっか<k><p>
+
+=== ctr_reggae_battle_end_win
+<f3d 0 reggae_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f reggae_n><f3d_wa>…また自分探しの旅に
+出かけますわ～<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>そこまで落ち込まなくても…<k><p>
+
+=== ctr_reggae_battle_end_lose
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f reggae_n><f3d_wa>ラーブアンドピースですわ～！！<k><p>
+<f satoru_n><f3d_wa>おめでとうございまーす<k><p>
+
+=== ctr_reggae_trade_start
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>
+ところでお願いがあるんですわ～<k><p>
+自分の「%s」と
+その「%s」<k><p>
+トレードしてくんないっすかね～<k><p>
+<f satoru_n><f3d_wa>
+トレードですか？
+少々お待ちください<k><p>
+
+=== ctr_reggae_trade_please
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>頼んます～
+この通りですわ～<k><p>
+<f satoru_n><f3d_wa>う～ん
+どうしよう…<k><p>
+
+=== ctr_reggae_trade_ok
+<f3d 0 reggae_02><f3d_tl 0><f3d_i 0>
+<f reggae_n><f3d_wa>おぉっ！
+ファンキーっすね～<k><p>
+<f satoru_n><f3d_wa>そうっすか？<k><p>
+
+=== ctr_reggae_trade_ng
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f3d 1 reggae_01><f3d_tl 1>
+<f reggae_n><f3d_wa>が<f3d_o 0><f3d_i 1>くっ…<k><p>
+<f satoru_n><f3d_wa>す、すみません…<k><p>
+
+=== ctr_reggae_byebye_01
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+ところでレゲエって
+どこの国の音楽でしたっけ？<k><p>
+<f reggae_n><f3d_wa>…インドだったかな？<k><p>
+
+=== ctr_reggae_byebye_02
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tl 2><f3d_p 2 -2>
+<f3d 3 reggae_01><f3d_tl 3><f3d_p 3 2>
+<f reggae_n><f3d_wa>
+（ジャマイカの国旗って<f3d_o 0><f3d_i 3>
+　どんなだったかな…）<k><p>
+<f satoru_n><f3d_wa>また会いましょ～<f3d_o 1><f3d_i 2><k><p>
+
+=== ctr_reggae_byebye_03
+<f3d 0 reggae_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+ジャマイカの国旗といえば
+黄色でクロスでしょ？<k><p>
+<f reggae_n><f3d_wa>
+マジっすか…
+お…おかしいなぁ…<k><p>
+<f satoru_n><f3d_wa>
+ジャカルタかどっかと
+間違えてるんじゃないですか？<wf 30><k><p>
+<f3d_o 1><f3d_i 2>
+ジャカルタは
+国じゃないか…<k><p>
+<f3d_ca>
+<f3d 0 reggae_n><f3d_tl 0><f3d_i 0>
+<f3d 1 reggae_01><f3d_tl 1>
+<f reggae_n><f3d_wa>
+<wf 20>…あれ～？<k><f3d_o 0><f3d_i 1>
+ちゃんと確認しときますわ～<k><p>
+
+=== ctr_reggae_byebye_04
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 reggae_n><f3d_tl 3><f3d_p 3 2>
+<f reggae_n><f3d_wa>
+<pl>さんは<k>
+ジャマイカ以外だったら
+どこの国旗が好きっすか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ん～特にどこが好きとか
+そういうのはないですけど<k><p>
+<f3d_of 2><f3d_on 1>
+シンプルで覚えやすいのが
+いいです、僕は！<k><p>
+<f3d_o 0><f3d_i 3>
+<f reggae_n><f3d_wa>
+は～っ！
+なるほどー…<k><p>
+自分はけっこう<k>
+凝ったデザインのものが
+好きだったりするんで<k><p>
+なんか新鮮ですわ～<k><p>
+
+=== ctr_reggae_byebye_05
+<f3d 0 reggae_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>ありがとうございました～<k><p>
+<f reggae_n><f3d_wa>またやったってください～<k><p>

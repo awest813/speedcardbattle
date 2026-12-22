@@ -1,0 +1,140 @@
+=== sc5_7_A_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<shake 10><se 13>All riiight!!!
+<shake 10>I won!!!<k><p>
+<f3d 0 haruka_11><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<shake 30><se 12>Yayyyyy!!!!!<k><p>
+<bgm_stop normal>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+Fufufu.<k><p><bgm 121 0>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 32>.........<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+Fufufufufufu.<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<se 32>.........<k><p>
+<f3d 0 kyoutou_04><f3d_i 0><f3d_tl 0>
+<se 13><f kyoutou_3><f3d_wa>
+You did well.
+Splendid.<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa><se 26>
+V-Vice
+Principal!?<wf 30><k><p>
+<f3d_o 0><f3d_i 1>
+(Hey, <pl>,
+act surprised<k><p>
+too!)<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n>Eh! It was you,
+Vice Principal!?<k><p>
+<j sc5_7_A_msg_02>
+
+=== sc5_7_A_msg_02
+<f3d 0 kyoutou_04><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 kurama_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f kyoutou_3><f3d_wa>
+Hmph, were you
+surprised?<k><p>
+I wanted to see
+for myself<k><p>
+just how capable
+you are,<k><p>
+so I asked
+Kurama-san<k><p>
+to set up an
+opportunity like<k><p>
+this.<k><p>
+<f kurama_n>Exactly.<k><p>
+<f satoru_n>So that's how it
+was.<k><p>
+<j sc5_7_A_msg_03>
+
+=== sc5_7_A_msg_03
+<f3d 0 kyoutou_04><f3d_i 0><f3d_tl 0>
+<f kyoutou_3><f3d_wa>
+You are strong.<k><p>
+And the
+companions who<k><p>
+supported you
+are admirable<k><p>
+too.<k><p>
+<se 12>I will approve
+the founding of<k><p>
+your club.<k><p>
+At the National
+Tournament, get<k><p>
+excellent
+results!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Really!?<k><p>
+<bgm_stop 0><se 28>
+<f_of><center>Bang! Bang!
+Baan!<wf 60><p><l_l>
+<j sc5_7_A_msg_04>
+
+=== sc5_7_A_msg_04
+<f3d 1 makoto_05><f3d_li 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 0 tokita_n><f3d_p 0 1><f3d_tr 0>
+<bgm 103 slow>
+<f makoto_n><f3d_wa>
+Congratulations!
+You did it!<k><p>
+<f3d_li 0>
+<f tokita_n>Heh.
+Not bad at all.<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa><se 26>
+Everyone!
+You came!?<k><p>
+<f3d 0 tokita_n><f3d_i 0><f3d_p 0 3><f3d_tr 0>
+<f3d 1 ichijo_n><f3d_p 1 0><f3d_tr 1>
+<f3d 2 makoto_05><f3d_i 2><f3d_p 2 -3><f3d_tr 2><f3d_wa><f3d_li 1>
+<f ichijo_n><f3d_wa>
+We wanted to
+celebrate<k><p>
+together the
+moment the Card<k><p>
+Hero Club was
+born.<k><p>
+So I hurried and
+brought these<k><p>
+two<k><p>
+along.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_03><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+So that "urgent
+business" was<k><p>
+about that!<k><p>
+<f haruka_n>As expected of
+Ichijo-senpai~!<wf 60><win_off><fo_a 120><fw>
+<j sc5_7_A_msg_05>
+
+=== sc5_7_A_msg_05
+<ex bgload_256 ed_01 ed_02><wf 60>
+<f satoru_n><win_on>All right!<k><p>
+Then,<k><p>
+to celebrate the
+club's founding,<k><p>
+let's do a
+huddle with all<k><p>
+5!<k><p>
+<f haruka_n>Okay!<k><p>
+<f_of><center><wf 30><s 0><se 13>Card Hero Club,
+let's go!<wf 45><p><p>
+<se 12>Oh!!!!!<l_l><wf 120><p><p><win_off><bgm_stop 240><fw><fo_a 300><fw>

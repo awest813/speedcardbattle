@@ -1,0 +1,11 @@
+# jr_scene7_3_C.txt: 1 entries, 25 Japanese chars
+
+=== sc7_3_C_msg_01
+<f3d 0 tokita_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tokita_n><f3d_wa>
+ちっ！
+引き分けかよ！<k><p>
+<f satoru_n><f3d_wa>
+もう１回やるぜ！
+<k><p>

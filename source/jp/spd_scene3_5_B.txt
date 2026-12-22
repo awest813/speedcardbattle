@@ -1,0 +1,27 @@
+# spd_scene3_5_B.txt: 1 entries, 191 Japanese chars
+
+=== sc3_5_B_msg_01
+<bgm 115 0>
+<f_of><center>結局アイツには勝てなかった…。<k><p><p>
+<center2>カードヒーロー部は
+アイツが高慢にしきり<k><p><p>
+入ってきた部員も
+次々と辞めていった…<k><p><p>
+<center>やがて俺達も気力を失い<k><p><p>
+<center2>カードヒーローのことは
+頭から消えていった…<k><p><p>
+………………
+………………<k><p><p><l_l>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0><f satoru_n>
+………ってなことになったら
+<shake><bgm_stop 0><se 21>どうしよー！！！！！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d_wa><f haruka_n>
+<pl>、<pl>、
+なにボケっとしてるの！？<k><p>
+勝負が始まるよ！<k>
+集中して！<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+<se 26>いけねぇ
+妄想しちまった…<k><p>
+よし、バトル開始だ！<k><p>

@@ -1,0 +1,175 @@
+# tournament_4.txt: 14 entries, 843 Japanese chars
+
+=== tnm_4_msg_01
+<bgm 90 normal>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_04><f3d_tr 2><f3d_p 2 -2>
+<f kurama_n><f3d_wa>
+おめでとう、<pl>君！
+賞金の<color 1>%dｐ<color 0>だ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+わーい！
+ありがとうございますー！！！<k><p>
+
+=== tnm_4_msg_02
+<bgm 90 normal>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_04><f3d_tr 2><f3d_p 2 -2>
+<f kurama_n><f3d_wa>
+おめでとう、<pl>君！
+賞金の%dｐだ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+わーい！
+ありがとうございますー！！！<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+…しかしまさか<k><p>
+%d度も
+イベントを制覇するとはね…。<k><p>
+まだ若いのにたいしたものだ。<k><p>
+そんな、<pl>君を
+一言で表現するなら<k><p>
+「<color 1>%s<color 0>」<k>
+といったところかな。<k><p>
+そんな呼ばれ方はイヤかい？<k><p>
+<f satoru_n>
+「<color 1>%s<color 0>」かー…<k>
+
+=== tnm_4_msg_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+そうそう…<k><p>
+イベント初制覇を達成した君に
+とっておきのサプライズがあるよ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+来た！<k>
+サプライズ！<k><p>
+<f kurama_n>
+なんだと思う？<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n>
+なんだろ…
+究極のレアカードか何かですか？<k><p>
+<f kurama_n>
+はっはっは！<k>
+サプライズプレゼントはね…<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+<shake 10>新しいマスターだよ！！！<k><p>
+<f satoru_n>
+<shake 10>！！！！！<k><p>
+<f kurama_n>
+新しいマスター
+その名も<se 33><color 1><f3d_o 0><f3d_i 1>グレートマスター<color 0>だ。<k><p>
+<j tnm_4_msg_03_02>
+
+=== tnm_4_msg_03_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+グレートマスター…<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+グレートマスターはだね<k>
+特技として<se 33>「<color 1>呪縛<color 0>」が使えるんだ。<k><p>
+しかし後の<color 1>２つ<color 0>は決まっていない。<k>
+後の２つの組み合わせは
+自由に選ぶことができるよ。<k><p>
+<f3d_ca>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+さあ<k>
+「<color 1>呪縛<color 0>」以外の２つはどうする？
+タッチで詳細を確認できるよ。<k>
+
+=== tnm_4_msg_03r
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><win_on><f3d_wa>
+特技の１つは「<color 1>呪縛<color 0>」だ。
+あとの２つはどれにする？<k>
+
+=== tnm_4_msg_04
+<f3d_oa><f3d_wa><win_off>
+
+=== tnm_4_msg_05
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+おや…？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+もしかして、<pl>君…<k><p>
+これで全てのイベントを
+制覇したんじゃないかい？<k><p>
+<f satoru_n><wf 30><f3d_o 0><f3d_i 1><f3d_wa>
+あ<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f kurama_n><f3d_wa>
+まさか１４もあるイベントを
+全て制覇する若者が現れるとは…<k><p>
+<f3d_o 0><f3d_i 1>
+いやー…おめでとう。
+心からおめでとう。<k><p>
+<f satoru_n>
+なんかあんまり実感ないです…
+俺、すごいことやったんですよね？<k><p>
+<j tnm_4_msg_05_02>
+
+=== tnm_4_msg_05_02
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+そうとも！
+すごいことをやりとげたんだよ！<k><p>
+これは
+お祝いを贈らなくてはいけないね！<k><p>
+<f3d_o 0><f3d_i 1>
+後で送っておくから
+楽しみにしていておくれ。<k><p>
+<f satoru_n><f3d_wa>
+お！
+やったー<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+ちなみに、なんですか？
+お祝いって！<k><p>
+<f3d 0 kurama_02><f3d_tl 0><f3d_on 0>
+<f kurama_n><f3d_wa><bgm_m 0>
+それは言えないよ<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0><f satoru_n>
+！<k><bgm_c 30><p>
+
+=== tnm_4_msg_06
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+では、これにて失礼するよ。
+また遊びに来ておくれ！<k><p>
+<f satoru_n>
+はい！
+ありがとうございました！<k><f3d_oa><f3d_wa><p>
+
+=== tnm_4_msg_07
+<win_on>
+
+=== tnm_4_dw_01
+これからそう呼んでもらいますか？
+
+=== card_select_01
+%s&%s
+
+=== card_dw_01
+これでいいですか？
+
+=== card_dw_02
+１度しか選べませんが…
+
+本当によろしいですか？

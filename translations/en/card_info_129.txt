@@ -1,0 +1,12 @@
+=== c_bat_hlp_129
+An artillery combat unit
+equipped with a long-
+range rail cannon. Using
+its performance well can
+turn a difficult battle
+amazingly in your favor.
+A unit we'd love to
+mass-produce.
+
+=== c_alias_hlp_129
+88mm Anti-Aircraft Gun

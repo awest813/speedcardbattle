@@ -1,0 +1,405 @@
+# ctr_makoto.txt: 23 entries, 2057 Japanese chars
+
+=== ctr_makoto_greet_01
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+あ！<pl>さん！
+こんにちは！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_05><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>おーっす！<k><p>
+<f makoto_n><f3d_wa>
+ここで会うのは初めてですね！
+なんか新鮮です！<k><p>
+<f satoru_n><f3d_wa>
+だな！<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+それにしてもマコト君
+最近すっかり明るくなったよね<k><p>
+初めて会った頃は<k>
+常にうつむき気味で
+すぐ泣いてたのに…<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+すぐ泣くのは今もなんですけど…<k>
+明るくなったのは本当です！<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+カードヒーロー部に入ってから
+友達がすごく増えたんですよ！<k><p>
+<f satoru_n><f3d_wa>
+そっか！
+それはよかった！<k><p>
+
+=== ctr_makoto_greet_02
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>こんにちは<k><p>
+<f satoru_n><f3d_wa>
+おっす！<k><p>
+ねぇねぇ、情報って
+たとえばどんなこと知ってるの？<k><p>
+<f3d_ca>
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+えっとですねぇ…<k><p>
+キリヲさんが密かに<k>
+ティーン向け雑誌のモデルを
+されていることとか…<k><p>
+一条先輩は料理が得意で<k>
+サバの味噌煮を作らせたら
+右にも左にも出る者がいない<k><p>
+とか…<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+へー！
+そんなマニアックなことまで…<k><p>
+ほんとに情報ツウかも<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+バトル終わるまでに<k>
+また耳ヨリ情報を
+思い出しておきます！<k><p>
+
+=== ctr_makoto_greet_03
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>こんにちは<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>おっす<k><p>
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_02><f3d_tl 1>
+<f makoto_n><f3d_wa>
+<pl>さん…<k>
+前回のこと…<k><f3d_o 0><f3d_i 1>
+怒ってらっしゃいます？<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ん？
+なんのこと？<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+いえ…<k>
+覚えてらっしゃらないなら
+よかったです…<k><p>
+忘れてください…<k><p>
+
+=== ctr_makoto_greet_04
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>こんにちは！<k><p>
+<f satoru_n><f3d_wa>おっす！<k><p>
+<f3d_ca>
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_04><f3d_tl 1>
+<f makoto_n><f3d_wa>
+<pl>さん<k>
+例の件、調べてみたんですけど…<k><p>
+<f3d_o 0><f3d_i 1>
+教頭先生と校長先生には<k>
+特に職場以外でのつながりは
+ないみたいです…<k><p>
+教頭先生のお父さんが<k>
+校長先生のお父さんの
+元上司なんじゃないかとか…<k>
+いろいろな線で
+あたってみたんですけど…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+へー…
+そっかぁ…<k><p>
+じゃ、あれはただ単に<k>
+教頭先生が
+威圧的なオーラを発してるから<k><p><f3d_o 0><f3d_i 1>
+なんとなく
+逆らえないだけのことなんだね<k><p>
+<f makoto_n><f3d_wa>そんなとこですかね<k><p>
+
+=== ctr_makoto_greet_05
+<f3d 0 makoto_05><f3d_tl 0><f3d_on 0>
+<f makoto_n><f3d_wa>
+<pl>さん！<k><p>
+文通の件
+詳しい情報を入手しましたよ！<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>！！！<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 makoto_04><f3d_tl 2><f3d_p 2 2>
+<f makoto_n><f3d_wa>
+ハルカさんに直接きくのは
+ためらわれたので<k>
+カズマさんにもう一度
+直撃取材してみたところ<k>
+なんと、届いた手紙の
+文面を教えてくれたんですよ！<k><p>
+<f satoru_n><f3d_wa>ほう<k><p>
+<f3d_o 0><f3d_i 2>
+<f makoto_n><f3d_wa>
+バトルが終わったら
+お話ししますね！<k><p>
+
+=== ctr_makoto_greet_06
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+あ、<pl>さん！
+こんにちは！<k><p>
+<f satoru_n><f3d_wa>
+おっす！
+今日も元気そうだな！<k><p>
+
+=== ctr_makoto_battle_start1
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>始めようぜ！<k><p>
+<f makoto_n><f3d_wa>負けませんよ！<k><p>
+
+=== ctr_makoto_battle_start2_win
+<f3d 0 makoto_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+いぇ～い！
+まずは１勝～！<k><p>
+<f makoto_n><f3d_wa>泣きそうだけど我慢…<k><p>
+
+=== ctr_makoto_battle_start2_lose
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>うわ…やばい…<k><p>
+<f makoto_n><f3d_wa>
+僕だって
+そうとう練習してますから！<k><p>
+
+=== ctr_makoto_battle_start3
+<f3d 0 makoto_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>決勝戦か！<k><p>
+<f makoto_n><f3d_wa>緊張するなぁ…<k><p>
+
+=== ctr_makoto_battle_draw
+<f3d 0 makoto_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+引き分けか！
+もう１回やり直そうぜ！<k><p>
+<f makoto_n><f3d_wa>こんなこともあるんですね…<k><p>
+
+=== ctr_makoto_battle_end_win
+<f3d 0 makoto_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_05><f3d_tr 2><f3d_p 2 -2>
+<f makoto_n><f3d_wa>
+<shake 30>うわ<f3d_o 1><f3d_i 2>あああん！！！
+負けちゃったあああ！！！<k><p>
+<f satoru_n><f3d_wa>泣くなって<k><p>
+
+=== ctr_makoto_battle_end_lose
+<f3d 0 makoto_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>泣いてるんですか？<k><p>
+<f satoru_n><f3d_wa>泣いてなんか…<k><p>
+
+=== ctr_makoto_trade_start
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+あの、<pl>さん<k><p>
+もしよかったら<k>
+僕の「%s」と
+その「%s」を<k><p>
+交換しませんか？<k><p>
+<f satoru_n><f3d_wa>
+ん！
+ちょっと待ってね<k><p>
+
+=== ctr_makoto_trade_please
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>お願いします！<k><p>
+<f satoru_n><f3d_wa>どうしようかな…<k><p>
+
+=== ctr_makoto_trade_ok
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+ありがとうございます！
+大切にします！<k><p>
+<f satoru_n><f3d_wa>こちらこそありがとう<k><p>
+
+=== ctr_makoto_trade_ng
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>そ、そうですか…<k><p>
+<f satoru_n><f3d_wa>あ、泣かないでよ…！？<k><p>
+
+=== ctr_makoto_byebye_01
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+それにしても<k>
+友達が１人もいなかった僕が<k>
+今じゃ「情報ツウ」って
+呼ばれてるほどですからね…<k><p>
+カードヒーローの力ってすごいなぁ<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+ちょっと待って…
+情報ツウ？<k><p>
+<f makoto_n><f3d_wa>
+はい
+一応そう呼んでもらってます…<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>へー…<k><p>
+<f3d_ca>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f makoto_n><f3d_wa>
+なんですか？
+その微妙な表情は…<k>
+何か知りたいことでも
+あるんですか？<k><p>
+<f satoru_n><f3d_wa>
+んー…
+いや…<wf 30><f3d_o 1><f3d_i 2>そう…ねぇ…<k><p>
+<f makoto_n><f3d_wa>
+なんでもきいてくださいね<k><p>
+じゃ、失礼します！<k><p>
+
+=== ctr_makoto_byebye_02
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+そうだ！<k><p>
+とっておきの情報を
+お伝えし忘れてました！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>ん、何！？<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_on 0>
+<f makoto_n><f3d_wa>
+ハルカさんとカズマさんが
+本当に文通を始めたそうです！<wf 60><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>………………<k><p>
+<f3d 0 makoto_03><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1>
+<f3d 2 makoto_02><f3d_tl 2>
+<f makoto_n><f3d_wa>
+あ…<k><f3d_o 0><f3d_i 1>
+え、えっと…すみません…<k>
+この情報は…<k><f3d_o 1><f3d_i 2>
+まずかったですかね…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+別にまずくないよ
+もっと聞かせてよ<k><p>
+<f makoto_n><f3d_wa>
+え…えっと…<k><f3d_o 1><f3d_i 2>
+し…失礼します！！！<wf 30><f3d_t 1><f3d_o 2><f3d_i 1><f3d_ro 1><k><p>
+
+=== ctr_makoto_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あのさ<k>
+調べて欲しいってほどの
+ことでもないんだけどー…<k>
+ちょっと気になってることが
+あるんだよね…<k><p>
+<f makoto_n><f3d_wa>
+はい
+なんですか？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 makoto_05><f3d_tl 4><f3d_p 4 2>
+<f satoru_n><f3d_wa>
+うちの教頭先生と
+校長先生ってさ<k><p>
+どういう関係なのかな<k><p>
+<f3d_o 1><f3d_i 2>
+<f makoto_n><f3d_wa>
+あー…<k><p>
+校長先生は常に<k>
+教頭先生の言いなり
+みたいな感じですけど<k>
+それには深いワケが
+あるんじゃないか、とか<k><p>
+そういうことですか？<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>うん、そんなとこ<k><p>
+<f3d_of 2><f3d_on 4>
+<f makoto_n><f3d_wa>
+わかりました！<k>
+調べてきます！<k><p>
+
+=== ctr_makoto_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+あのさ…<k>
+話ちょっとさかのぼるけど…<k><p>
+あいつとハルカが
+文通始めたってのは<k>
+どこから仕入れた情報なの？<k><p>
+<f makoto_n><f3d_wa>
+あいつ…<k><f3d_o 1><f3d_i 2>
+ああ、カズマさんですか？<k><p>
+カズマさんご本人が
+そうおっしゃってたんですよ…<k><p>
+<f satoru_n><f3d_wa>ハルカから聞いたわけじゃないのか<k><p>
+<f makoto_n><f3d_wa>はい<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ふーん<k><p>
+<f makoto_n><f3d_wa>
+もうちょっとちゃんと
+調べてきましょうか？<k><p>
+<f satoru_n><f3d_wa>
+いや…<k>
+あ…そう？<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+極秘で動きますから！
+おまかせください！<k><p>
+
+=== ctr_makoto_byebye_05
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_03><f3d_tl 1>
+<f3d 2 makoto_02><f3d_tl 2>
+<f makoto_n><f3d_wa>
+えっとですね…<k>
+ハルカさんから送られてきた
+手紙には…<k><p><f3d_of 0><f3d_on 1>
+「カズマさんは洋画と邦画
+　どちらがお好きですか？<k>
+　よろしかったら今度
+　一緒に映画を観に行きましょう」<k><p><f3d_o 1><f3d_i 0>
+と書かれていたそうです…<k><p><f3d_o 0><f3d_i 2>
+誘ってますね、明らかに…<k><p>
+<f satoru_n><f3d_wa>それウソじゃん<k><p>
+<f3d_of 2><f3d_on 1>
+<f makoto_n><f3d_wa>
+え…！？
+そうなんですか！？<k><p>
+なんでわかるんですか？<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あいつ
+邦画なんて単語知らねーもん<k><p>
+<f makoto_n><f3d_wa>あ…なるほど<k><p>
+
+=== ctr_makoto_byebye_06
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>またいろんな情報教えてくれよな！<k><p>
+<f makoto_n><f3d_wa>
+はい！
+まかせてください！<k><p>

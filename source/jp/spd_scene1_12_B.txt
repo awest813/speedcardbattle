@@ -1,0 +1,33 @@
+# spd_scene1_12_B.txt: 1 entries, 204 Japanese chars
+
+=== sc1_12_B_msg_01
+<f3d 0 satoru_02><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>
+（くっ…負けちまった…<k>
+　やっぱり７年もやってる
+　一条先輩と<k>
+　同じデッキで戦うなんて
+　ムチャだったか）<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_wa>
+<f haruka_n>
+<pl>、<pl>、
+何ボーッとしてるの！？<k><p>
+早くバトルの準備しなよ！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_wa>
+<f satoru_n>
+（あれ？<wf 60>いけねー
+　妄想しちまったか…<k>
+　バトルはまだ
+　始まってなかったんだ…<k>
+　負けるんじゃないかって<k>
+　思い込み過ぎたかも
+　知んねぇな…<k>
+　強気で行くぜ！！！）<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f ichijo_n>
+<pl>君
+準備はいいかい？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>
+いいですよ！
+バトルスタート！<k><p><f3d_oa><f3d_wa>

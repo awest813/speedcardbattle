@@ -1,0 +1,12 @@
+# jr_scene8_8_C.txt: 1 entries, 35 Japanese chars
+
+=== sc8_8_C_msg_01
+<bgm 96 normal>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+引き分けか…！！！<k><p>
+<f3d 0 kiriwo_02><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+惜しかった…
+次は必ず倒すよ！<k><p>
+再戦だ！<k><p><bgm_stop normal>

@@ -1,0 +1,13 @@
+=== c_bat_hlp_200
+A hair-raising monster
+that revived an evil
+demon as an undead. Its
+skill 'Final Scream'
+packs all remaining
+power into one blow and
+aims to take the foe
+with it as it collapses.
+Utterly vicious.
+
+=== c_alias_hlp_200
+Deathbed Strike

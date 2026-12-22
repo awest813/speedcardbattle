@@ -1,0 +1,103 @@
+=== sc4_2_msg_01
+<f tencho_n>Super Cards are
+just like Magic<k><p>
+Cards: keep them
+in your hand.<k><p>
+<f satoru_n>Got it!<k><p>
+<f tencho_n>
+Now, it's
+<pl>-kun's<k><p>
+turn! I'll tell
+you when it's<k><p>
+time to use it.<k><p>
+
+=== sc4_2_msg_02
+<f tencho_n>The level 2 <cd 38>
+defeated an<k><p>
+enemy<k><p>
+monster!<k><p>
+Now's the time
+to bring out the<k><p>
+Super Card <cd 39>!<k><p>
+<f satoru_n>
+All riiight!!!<k>
+Come forth, <cd 39>!!!<k><p>
+
+=== sc4_2_msg_03
+<f satoru_n><shake 10>Whoa!!!<k><p>
+Wh-what was
+that!? I was<k><p>
+overwhelmed and
+couldn't really<k><p>
+tell...<k><p>
+<f tencho_n>
+Hahaha!<k><p>
+<cd 39>'s entrance!
+Was it cool?<k><p>
+And did you see
+the monsters on<k><p>
+the field get
+blown away?<k><p>
+A monster
+brought out by a<k><p>
+Super Card<k><p>
+can <color 1>wipe out all
+opposing<k><p>
+monsters on the
+field<k><p>
+the moment it
+appears<color 0>!<k><p>
+<f satoru_n>Amazing!
+So refreshing!!!<k><p>
+<f tencho_n>Now take a look
+at its attack<k><p>
+power.<k><p>
+<f satoru_n>Um...<k><p>
+<excmd ui_select 0 0>
+<excmd powanm_on 0 5>
+<excmd powanm_on 1 5>
+<color 1>5 P<color 0>!? It has
+<color 1>5 P<color 0>!?<k><p>
+<f tencho_n>Incredible
+destructive<k><p>
+power, right?<k><p>
+<f satoru_n>Amazing!<k><p>
+<excmd powanm_off>
+<win_off>
+
+=== sc4_2_msg_04
+<f satoru_n>
+Um...<k><p>
+before I finish
+it off...<k><p>
+I want to see
+<cd 39> up close!<k><p>
+During battle,
+can't I view my<k><p>
+own monsters<k>
+from the front?<k><p>
+<f tencho_n>
+Oh!<k><p>
+That's a stylish
+thing to say!<k><p>
+There is a
+proper way!<k><p>
+When your turn
+comes,<k><p>
+<color 1>keep touching
+the monster you<k><p>
+want to see from
+the front<color 0>.<k><p>
+Then the camera
+should catch<k><p>
+that monster<k><p>
+straight on!<k><p>
+<f satoru_n>
+Really!?<k><p>
+Yay!<k><p>
+I'll try it
+right away!!!<k><p>
+
+=== sc4_2_msg_05
+<f tencho_n>Too bad!
+Try again.<k><p>

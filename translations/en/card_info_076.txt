@@ -1,0 +1,15 @@
+=== c_bat_hlp_076
+A super-ancient weapon
+said to have been made
+by an ancient people.
+Its Heaven's Door, which
+erases the enemy before
+it in an instant, is
+very powerful, but it
+was originally a
+technique for
+communicating with the
+dead.
+
+=== c_alias_hlp_076
+Beyond Time and Space

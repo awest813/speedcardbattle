@@ -1,0 +1,567 @@
+=== ctr_ranko_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>Oh, my~?<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 ranko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_n><f3d_p 4 -2><f3d_tl 4>
+<f3d 5 ranko_02><f3d_p 5 2><f3d_tl 5>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>Nice to meet
+you.<k><p>
+<f ranko_n><f3d_wa>
+What happened to
+Kiriwo-kun?<k><p>
+Where's
+Kiriwo-kun~?<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Are you
+acquainted with<k><p>
+Kiriwo?<k><p>
+<f3d_o 1><f3d_i 3>
+<f ranko_n><f3d_wa>
+Big sis here
+wants to battle<k><p>
+Kiriwo-kun~<k><p>
+<f satoru_n><f3d_wa>
+I see. So you
+want Kiriwo,<k><p>
+then.<k><p>
+<f3d_o 2><f3d_i 4>
+Then let me go
+call him.<k><p>
+<f3d_o 3><f3d_i 5>
+<f ranko_n><f3d_wa>
+Fufu... Just
+kidding. I was<k><p>
+just being a
+little mean.<k><p>
+
+=== ctr_ranko_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>'Lo.<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 ranko_02><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>Hey, what do you
+think,<k><p>
+<pl>-kun?<k><p>
+<f satoru_n><f3d_wa>About what?<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+Do you think
+Kiriwo-kun has a<k><p>
+girlfriend?<k><p>
+<f satoru_n><f3d_wa>
+Probably? C'mon,
+let's start the<k><p>
+battle.<k><p>
+<f3d_o 2><f3d_i 1>
+<f ranko_n><f3d_wa>So cold~<k><p>
+
+=== ctr_ranko_greet_03
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>Hiii~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 ranko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 ranko_02><f3d_p 3 2><f3d_tl 3>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+<pl>-kun, you
+do have a<k><p>
+girlfriend~<k><p>
+That girl is
+your girlfriend,<k><p>
+right?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Huh? Who are you
+talking about?<k><p>
+<f3d_o 0><f3d_i 3>
+<f ranko_n><f3d_wa>
+The girl with
+bright pink<k><p>
+hair~<k><p>
+tied up high~<k><p>
+<j ctr_ranko_greet_03_02>
+
+=== ctr_ranko_greet_03_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_10><f3d_tr 2>
+<f3d 3 satoru_02><f3d_tr 3>
+<f3d 4 satoru_n><f3d_tr 4>
+<f satoru_n><f3d_wa>Huh? Huh? I
+don't know who<k><p>
+that<k><p>
+is...<k><p>
+<f ranko_n><f3d_wa>
+Oh, she exists~<k><p>
+Big eyes and a
+bit<k><p>
+strong-willed~<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Strong-willed...<wf 60><k><p>
+Ah!<wf 30>
+<f3d_o 1><f3d_i 2>
+Do you mean<k><p>
+Haruka?<wf 40><k><p><f3d_o 2><f3d_i 3>
+She's not my
+girlfriend.<k><p><f3d_of 3><f3d_on 4>
+Who's been
+saying that?<k><p>
+<f3d_ca>
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1>
+<f ranko_n><f3d_wa>Everyone was
+gossiping about<k><p>
+it~<k><p>
+<f satoru_n><f3d_wa>It's just a
+rumor.<k><p>
+<f3d_o 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+Oh... is that
+so? How strange~<k><p>
+
+=== ctr_ranko_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>'Lo.<k><p>
+<f ranko_n><f3d_wa>
+Hey, you
+<pl>-ku~n<k><p>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_01><f3d_tl 1>
+It's about time
+you noticed<k><p>
+Haruka-chan's
+feelings...<k><p>
+<f satoru_n><f3d_wa>What are you
+talking about?<k><p>
+<f3d_o 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+Haruka-chan
+likes you, I'm<k><p>
+sure of it...<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>No way~<k><p>
+<f ranko_n><f3d_wa>Why not~<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+But she's my
+childhood<k><p>
+friend, you
+know?<k><p>
+<f ranko_n><f3d_wa>
+Maybe because
+she's your<k><p>
+childhood
+friend, she<k><p>
+can't<k><p>
+bring herself to
+say it~<k><p>
+You really are
+dense~<k><p>
+
+=== ctr_ranko_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 ranko_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f ranko_n><f3d_wa>
+Hey, hey,
+<pl>-kun. Are<k><p>
+you and
+Ichijo-kun<k><p>
+friends?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Why do you ask?
+Are you after<k><p>
+Ichijo-senpai
+this time?<k><p>
+<f ranko_n><f3d_wa>
+He's young, but
+so mature, and<k><p>
+he's kind to
+everyone, right?<k><p><f3d_o 1><f3d_i 3>
+I've just
+realized how<k><p>
+wonderful he is.<k><p>
+<f satoru_n><f3d_wa>
+I see.<k><p><f3d_of 2><f3d_on 0>
+Then next time,
+I'll ask him if<k><p>
+he<k><p>
+likes older
+women.<k><p><f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+Leave out the
+"older" part,<k><p>
+little boy...<k><p>
+
+=== ctr_ranko_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+Hiii~ Are you
+having a nice<k><p>
+romance?<k><p>
+
+=== ctr_ranko_battle_start1
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>Here I go...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Gulp...<k><p>
+
+=== ctr_ranko_battle_start2_win
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>
+Not bad at
+all... To think<k><p>
+you<k><p>
+could toy with
+me like that...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Toy with?<k><p>
+
+=== ctr_ranko_battle_start2_lose
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>
+Sorry, kid... No
+crying just<k><p>
+because you're
+frustrated,<k><p>
+okay?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Darn it, she's
+treating me like<k><p>
+a kid!<k><p>
+
+=== ctr_ranko_battle_start3
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ranko_n><f3d_wa>The deciding
+match... Luck<k><p>
+decides these
+things...<k><p>
+<f satoru_n><f3d_wa>Luck is part of
+skill too!<k><p>
+
+=== ctr_ranko_battle_draw
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>A draw, huh...<k><p>
+<f ranko_n><f3d_wa>How unusual...
+All right! A<k><p>
+rematch!<k><p>
+
+=== ctr_ranko_battle_end_win
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Yay
+I won~<k><p>
+<f ranko_n><f3d_wa>
+Fufu Aren't you
+honest and cute.<k><p>
+
+=== ctr_ranko_battle_end_lose
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ranko_n><f3d_wa>
+Fufufu I only
+meant it as a<k><p>
+bit<k><p>
+of fun, but<k><p>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_ranko_trade_start
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+As a reward for
+entertaining big<k><p>
+sis,<k><p>
+I'll trade cards
+with you.<k><p>
+How about my
+"%s" for<k><p>
+your "%s"?<k><p>
+<f satoru_n><f3d_wa>
+A trade, right?
+Give me a<k><p>
+moment.<k><p>
+
+=== ctr_ranko_trade_please
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+If you decide
+now, I'll even<k><p>
+throw in a kiss
+mark.<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_ranko_trade_ok
+<f3d 0 ranko_01><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>Take good care
+of it.<k><p>
+<f satoru_n><f3d_wa>
+Huh? There's no
+kiss mark.<k><p>
+
+=== ctr_ranko_trade_ng
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>Hmm.<k><p>
+<f satoru_n><f3d_wa>Sorry about
+that.<k><p>
+
+=== ctr_ranko_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>Well then,
+goodbye~<f3d_o 0><f3d_i 1><k><p>
+<f ranko_n><f3d_wa>
+Hey, hey,
+<pl>-kun~<k><p>
+You're close
+with Kiriwo-kun,<k><p>
+right?<k><p>
+<f satoru_n><f3d_wa>Huh?<wf 8><f3d_o 1><f3d_i 0><k><p>
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+There's
+something I'd<k><p>
+like you to ask
+him next time~<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 ranko_01><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+As long as it's
+not something<k><p>
+like whether he
+has a<k><p>
+girlfriend,<k>
+I don't mind.<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+Whaaat!? That's
+exactly what I<k><p>
+was going to
+ask!<k><p>
+You meanie,
+<pl>-kun!<k><p>
+
+=== ctr_ranko_byebye_02
+<f3d 0 ranko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 ranko_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 ranko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_02><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+You know,
+<pl>-kun,<k><p>
+you're pretty
+cool.<k><p>
+<f3d_o 0><f3d_i 2>
+So, <pl>-kun,
+do you have a<k><p>
+girlfriend?<k><p>
+<f3d_o 1><f3d_i 4>
+<f satoru_n><f3d_wa>
+Saying I do or
+saying I don't,<k><p>
+I just don't
+like either.<k><p>
+<f3d_o 2><f3d_i 3>
+<f ranko_n><f3d_wa>Come on, tell
+me~ It's fine,<k><p>
+isn't<k><p>
+it~<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Then next time
+we meet.<k><p>
+<f ranko_n><f3d_wa>Promise, okay~?<k><p>
+
+=== ctr_ranko_byebye_03
+<f3d 0 ranko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f ranko_n><f3d_wa>
+Hey, hey<k><p>
+what do you
+think about<k><p>
+Haruka-chan~<k><p>
+<f satoru_n><f3d_wa>
+What do I think?
+I don't really<k><p>
+think anything
+about her.<k><p>
+<f3d_o 0><f3d_i 2>
+<f ranko_n><f3d_wa>
+Then<k><p>
+maybe big sis
+should go<k><p>
+declare<k><p>
+herself
+Haruka-chan's<k><p>
+rival.<k><p>
+<f satoru_n><f3d_wa>
+Huh? What would
+you say?<k><p>
+<f3d_ca>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_02><f3d_tl 1>
+<f ranko_n><f3d_wa>
+"Seems he
+doesn't think of<k><p>
+you that<k><p>
+way at all,<k><p>
+and maybe big
+sis has a better<k><p>
+chance,"<wf 40><k><p><f3d_o 0><f3d_i 1>
+or something
+like that.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Go ahead, go
+ahead, tell her.<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>You really are
+so cold...<k><p>
+
+=== ctr_ranko_byebye_04
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 ranko_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_01><f3d_tr 5><f3d_p 5 -2>
+<f ranko_n><f3d_wa>
+You've got to be
+properly kind to<k><p>
+a girl who likes
+you,<k><p>
+okay? Got it?<k><p>
+<f satoru_n><f3d_wa>
+What makes you
+so sure Haruka<k><p>
+likes<k><p>
+me?<k><p><f3d_o 0><f3d_i 3>
+<f ranko_n><f3d_wa>You can tell
+just by looking~<k><p>
+<f3d_of 1><f3d_on 2>
+<f3d 1 ranko_01><f3d_tl 1><f3d_p 1 2>
+<f satoru_n><f3d_wa>
+You're reading
+too much into<k><p>
+it.<k><p><f3d_o 2><f3d_i 4>
+She thinks of me<k><p>
+not as a
+"friend"<k><p>
+but as a
+"troublesome<k><p>
+little brother"
+at best, she<k><p>
+says...<k><p>
+<f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+Huh~?
+You think so~?<k><p>
+<f3d_o 4><f3d_i 5>
+<f satoru_n><f3d_wa>I'm sure of it!<k><p>
+<f3d_o 1><f3d_i 0>
+<f ranko_n><f3d_wa>
+Oh...
+How boring~<k><p>
+
+=== ctr_ranko_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 ranko_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>
+By the way, big
+sis, don't you<k><p>
+have a
+boyfriend?<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+Oh my~? What's
+this all of a<k><p>
+sudden~<k><p>
+You looked like
+you couldn't<k><p>
+care<k><p>
+less.<k><p>
+<f satoru_n><f3d_wa>
+No, I just kinda
+wondered how it<k><p>
+was going,
+that's all.<k><p>
+<f3d_o 2><f3d_i 1>
+<f ranko_n><f3d_wa>Which do you
+think?<k><p>
+<f3d_o 0><f3d_i 4>
+<f satoru_n><f3d_wa>Probably not,
+right?<k><p>
+<f3d_o 1><f3d_i 3>
+<f ranko_n><f3d_wa>Huh~? How mean~!
+Why do you say<k><p>
+that~<k><p>
+<f satoru_n><f3d_wa>
+Hmm...<f3d_o 4><f3d_i 0><k><p>
+Every guy you
+date is crazy<k><p>
+about you and
+does whatever<k><p>
+you<k><p>
+say,<k><p>
+so you kinda get
+bored of that,<k><p>
+and it never
+lasts long,<k><p>
+right...<k><p>
+<f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+How do you know
+all that? Don't<k><p>
+go saying such
+realistic<k><p>
+things.<k><p>
+
+=== ctr_ranko_byebye_06
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f ranko_n><f3d_wa>
+Bye~ Blowing you
+a kiss☆<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hahaha...<k><p>

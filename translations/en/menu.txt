@@ -1,0 +1,143 @@
+=== menu_msg_01
+<f_nm_of satoru_n><s 0>
+What should
+I do?
+
+=== menu_msg_02
+<f_nm_of satoru_n><s 0>
+Card Hero Club!
+I'm so excited!
+
+=== menu_msg_03
+<f_nm_of satoru_n><s 0>
+I want to join
+the Nationals!
+
+=== menu_msg_04
+<f_nm_of satoru_n><s 0>
+I'll earn points
+at Center Mall!
+
+=== menu_msg_05
+<f_nm_of satoru_n><s 0>
+Kurama Club, or
+train at Mall...
+
+=== menu_msg_06
+<f_nm_of satoru_n><s 0>
+So much to do!
+What next?
+
+=== menu_msg_07
+<f_nm_of satoru_n><s 0>
+Better practice
+Junior Rule...
+
+=== menu_msg_08
+<f_nm_of satoru_n><s 0>
+The Nationals
+are here!
+
+=== menu_msg_09
+<f_nm_of satoru_n><s 0>
+Now then...
+what next?
+
+=== menu_msg_10
+<f_nm_of satoru_n><s 0>
+Try a Rank Up at
+<color 1>Center Mall<color 0>!
+
+=== menu_msg_11
+<f_nm_of satoru_n><s 0>
+Is the paperwork
+done by now?
+
+=== menu_msg_12
+<f_nm_of satoru_n><s 0>
+Win 5 Pro fights
+at <color 1>Center Mall<color 0>!
+
+=== menu_msg_13
+<f_nm_of satoru_n><s 0>
+That <color 1>Phantom
+Master<color 0>... huh...
+
+=== menu_msg_14
+<f_nm_of satoru_n><s 0>
+What should
+I do?
+
+=== menu_msg_15
+<f_nm_of satoru_n><s 0>
+An event at the
+Kurama Club!
+
+=== menu_bar_collection
+Collection
+
+=== menu_bar_debug
+Debug
+
+=== menu_bar_deck
+Deck
+
+=== menu_bar_menu
+Main Menu
+
+=== menu_bar_partner
+Partner
+
+=== menu_bar_cardshop
+Card Shop
+
+=== menu_bar_story
+Story
+
+=== menu_bar_battletower
+Center Mall
+
+=== menu_bar_wireless
+Wireless
+
+=== menu_bar_wifi
+Wi-Fi
+
+=== menu_bar_userdata
+Options
+
+=== menu_bar_blend
+Blend-kun
+
+=== menu_bar_trade
+Trade
+
+=== menu_bar_option
+Settings
+
+=== menu_bar_rename
+Change Name
+
+=== menu_bar_password
+Password
+
+=== menu_bar_receivedeck
+Decks Received
+
+=== menu_bar_nameentry
+Name Entry
+
+=== menu_bar_birthday
+Birthday
+
+=== menu_bar_result
+Results
+
+=== menu_bar_mail
+Mail
+
+=== menu_bar_mydata
+My Data
+
+=== menu_bar_mictest
+Mic Test

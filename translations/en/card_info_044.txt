@@ -1,0 +1,13 @@
+=== c_bat_hlp_044
+In close combat he
+strikes with his iron
+staff; at range he
+finishes foes with
+magic. Cold and
+ruthless, he sometimes
+shows mercy even to
+enemies. That may be his
+own way of life.
+
+=== c_alias_hlp_044
+Fighting Cleric

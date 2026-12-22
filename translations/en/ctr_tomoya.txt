@@ -1,0 +1,312 @@
+=== ctr_tomoya_greet_01
+<f3d 0 tomoya_02><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>Yoo-hoo!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hey there.<k><p>
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>
+I'm Tomoya!
+Nice to meet ya!<k><p>
+Even if I do say
+so myself, my<k><p>
+family<k><p>
+runs an auto
+repair shop!<k><p>
+Pretty awesome,
+huh!<k><p>
+Leave any
+machine repairs<k><p>
+to me!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Yeah. I can tell
+just by looking<k><p>
+at you.<k><p>
+
+=== ctr_tomoya_greet_02
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>Yo! How's your
+bike running?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>For some reason
+the saddle keeps<k><p>
+turning
+backwards right<k><p>
+away.<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>Seriously!?<k><p>
+That's weird~ I
+fixed it<k><p>
+properly, too~<k><p>
+
+=== ctr_tomoya_greet_03
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>Yo! How are the
+headphones<k><p>
+doing?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>For some reason
+I keep hearing a<k><p>
+woman's voice in
+my left ear.<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>Seriously!?<k><p>
+That's weird~ I
+fixed them<k><p>
+properly, too~<k><p>
+
+=== ctr_tomoya_greet_04
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>Yo! How's the
+digital camera<k><p>
+doing?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Just as I
+thought, no<k><p>
+matter what I
+shoot, it comes<k><p>
+out pitch black,
+you know?<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>Seriously!?<k><p>
+That's weird~ I
+fixed it<k><p>
+properly, too~<k><p>
+
+=== ctr_tomoya_greet_05
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n>Yo! What do you
+want me to fix<k><p>
+today?<k><p>
+<f satoru_n><f3d_of 1><f3d_on 2>
+Nah...
+I'm good today.<k><p>
+
+=== ctr_tomoya_battle_start1
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>My deck is tuned
+up and ready to<k><p>
+go!<k><p>
+<f satoru_n><f3d_wa>Tune mine up
+too.<k><p>
+
+=== ctr_tomoya_battle_start2_win
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>Huh... Maybe my
+tune-up was<k><p>
+sloppy?<k><p>
+<f satoru_n><f3d_wa>I knew I should
+do my own<k><p>
+maintenance.<k><p>
+
+=== ctr_tomoya_battle_start2_lose
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n><f3d_wa>Heh heh heh.<k><p>
+Maybe taking my
+Robo Monsters<k><p>
+apart and
+putting them<k><p>
+back<k><p>
+together worked!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Huh!? You can do
+that!?<k><p>
+
+=== ctr_tomoya_battle_start3
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_05><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n><f3d_wa>
+If I win, let me
+take apart your<k><p>
+deck!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Gah!!!<k><p>
+
+=== ctr_tomoya_battle_draw
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>What's this,
+what's this!?<k><p>
+<f satoru_n><f3d_wa>They say it's a
+draw. Let's go<k><p>
+one more round.<k><p>
+
+=== ctr_tomoya_battle_end_win
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_04><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>I won~!!! I was
+almost taken<k><p>
+apart~<k><p>
+<f tomoya_n><f3d_wa>So even my deck
+still has room<k><p>
+to<k><p>
+be taken apart,
+huh...<k><p>
+
+=== ctr_tomoya_battle_end_lose
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>Ugh, I'm
+crushed.<k><p>
+<f tomoya_n><f3d_wa>Your deck got
+taken all to<k><p>
+pieces!?<k><p>
+
+=== ctr_tomoya_trade_start
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>Hey, so~<k><p>
+My prized
+"%s" and<k><p>
+that "%s"
+of yours<k><p>
+I'll trade 'em
+with ya!<k><p>
+<f satoru_n><f3d_wa>A trade, huh...
+Let me think for<k><p>
+a<k><p>
+second.<k><p>
+
+=== ctr_tomoya_trade_please
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>What'll it be?
+It's not a bad<k><p>
+deal, I think!?<k><p>
+<f satoru_n><f3d_wa>Hmm, what should
+I do.<k><p>
+
+=== ctr_tomoya_trade_ok
+<f3d 0 tomoya_02><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>Heh heh heh.
+That one's been<k><p>
+modified by me!<k><p>
+Take good care
+of it!<k><p>
+<f satoru_n><f3d_wa>It's already
+modified!?<k><p>
+
+=== ctr_tomoya_trade_ng
+<f3d 0 tomoya_01><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>Cheh!
+You're no fun~<k><p>
+<f satoru_n><f3d_wa>I can't decide
+this on a whim~<k><p>
+
+=== ctr_tomoya_byebye_01
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>
+Hey,<k><p>
+if there's
+anything you<k><p>
+want<k><p>
+fixed, bring it
+by, whatever it<k><p>
+is!<k><p>
+<f satoru_n><f3d_wa>Then, I'll leave
+my bike to you.<k><p>
+
+=== ctr_tomoya_byebye_02
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>Next time, bring
+me something<k><p>
+other than a
+bike!<k><p>
+<f satoru_n><f3d_wa>Then I'll ask
+you to fix my<k><p>
+headphones too.<k><p>
+
+=== ctr_tomoya_byebye_03
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tomoya_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>Isn't there
+anything else<k><p>
+you<k><p>
+want fixed?<k><p>
+<f satoru_n><f3d_wa>Hmm, when you
+fix stuff for<k><p>
+me, it<k><p>
+gets even
+weirder, so...<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>Huh~? There's no
+way that's true~<k><p>
+<f satoru_n><f3d_wa>Then next time,
+fix my digital<k><p>
+camera.<k><p>
+No matter what I
+shoot, it comes<k><p>
+out pitch black.<k><p>
+<f3d_of 3><f3d_on 2>
+<f tomoya_n><f3d_wa>Okay!
+Leave it to me!<k><p>
+
+=== ctr_tomoya_byebye_04
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_02><f3d_p 4 -2><f3d_tr 4>
+<f tomoya_n><f3d_wa>Hey, so~ about
+that digital<k><p>
+camera earlier.<k><p>
+Maybe the lens
+cover is just<k><p>
+left closed the
+whole time?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Oh, maybe that's
+it.<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>Hey~ Check
+things properly,<k><p>
+will<k><p>
+ya~<k><p>
+<f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>Then what
+exactly did you<k><p>
+fix for<k><p>
+me?<k><p>
+<f3d_oa>
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl>
+<f tomoya_n><f3d_wa>Hm?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>Heh heh heh.<k><p>
+(I just took it
+apart and put it<k><p>
+back together.)<k><p>
+
+=== ctr_tomoya_byebye_05
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n>If there's
+anything you<k><p>
+want<k><p>
+fixed, bring it
+by, don't be<k><p>
+shy!<k><p>
+<f satoru_n><f3d_o 1><f3d_i 2>
+Yeah.<k><p>

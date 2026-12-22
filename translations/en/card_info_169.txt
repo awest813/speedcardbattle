@@ -1,0 +1,15 @@
+=== c_bat_hlp_169
+A terrifying card that
+transforms whoever is
+reflected in its mirror
+into a completely
+different creature.
+Fitting the name
+Phantom, its very
+existence is a
+'phantom,' and its
+rarity is high.
+
+=== c_alias_hlp_169
+Turn Headwind into
+Tailwind

@@ -1,0 +1,19 @@
+# shop.txt: 4 entries, 65 Japanese chars
+
+=== shop_msg_no_many
+<f tencho_n>
+おっと…
+ポイントが足りないみたいだよ。
+
+=== shop_msg_look_card
+<f tencho_n>
+カードをタッチすれば
+詳しい情報がわかるよ。<k>
+
+=== shop_msg_maido
+<f tencho_n>
+まいどあり～！
+
+=== shop_msg_no_card
+<f tencho_n>
+カードが入っていないよ？

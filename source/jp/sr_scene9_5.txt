@@ -1,0 +1,124 @@
+# sr_scene9_5.txt: 7 entries, 523 Japanese chars
+
+=== sc9_5_msg_01
+<bgm 109 slow>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+どっちにするか決まったね？<k>
+
+=== sc9_5_msg_01_w
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_01><f3d_i 3><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_03><f3d_p 4 -1><f3d_tr 4>
+<f satoru_n><f3d_wa>
+<se 33>俺はホワイトがいいな！<k>
+<f3d_o 0><f3d_i 1>
+ハルカは？<k><p>
+<f haruka_n><f3d_wa>
+私はブラックの方がいいと
+思ってたところ！<k><p>
+<f3d_o 3><f3d_i 4>
+ちょうどよかった！
+<se 12>これで決定だね！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+だけど
+ブラックも捨てがたかったなぁ…<k><p>
+<jump sc9_5_msg_02>
+
+=== sc9_5_msg_01_b
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_01><f3d_i 3><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_03><f3d_p 4 -1><f3d_tr 4>
+<f satoru_n><f3d_wa>
+<se 33>俺はブラックがいいな！<k>
+<f3d_o 0><f3d_i 1>
+ハルカは？<k><p>
+<f haruka_n><f3d_wa>
+私はホワイトの方がいいと
+思ってたところ！<k><p>
+<f3d_o 3><f3d_i 4>
+ちょうどよかった！
+<se 12>これで決定だね！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+だけど
+ホワイトも捨てがたかったなぁ…<k><p>
+<jump sc9_5_msg_02>
+
+=== sc9_5_msg_01_b2
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_01><f3d_i 3><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_03><f3d_p 4 -1><f3d_tr 4>
+<f satoru_n><f3d_wa>
+<se 33>俺はブラックがいいな！<k>
+<f3d_o 0><f3d_i 1>
+ハルカは？<k><p>
+<f haruka_n><f3d_wa>
+私はホワイトの方がいいと
+思ってたところ！<k><p>
+<f3d_o 3><f3d_i 4>
+ちょうどよかった！
+<se 12>これで決定だね！<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n>
+それじゃ
+２人にはそれぞれ<k>
+僕がサンプルデッキを
+作ってあげるよ<k><se 33><wf 60><p>
+よし、できた！
+調整は自由にやっていいよ！<k><p>
+
+=== sc9_5_msg_01_b3
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ブラックでよかったと思ってるけど…<k>
+ホワイトの方も捨てがたかったなぁ<k><p>
+<jump sc9_5_msg_02>
+
+=== sc9_5_msg_02
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+もう一方のマスターも欲しい？<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 1><f3d_i 1>
+<f haruka_n><f3d_wa>
+うん<wf 30><k><p>
+<f satoru_n><f3d_wa>
+うん<wf 30><k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_05><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+<wf 40>ふふっ<f3d_o 0><f3d_i 1>…す…素直だね…<k><p>
+頑張ってたらそのうち
+もらえると思うよ<k><p>
+<f haruka_n>
+頑張ってたら…か…<k><p>
+<f satoru_n>
+頑張るしかないな<k><p>
+<jump sc9_5_msg_03>
+
+=== sc9_5_msg_03
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+それじゃ<k>
+マジカルマスターも
+手に入れたことだし<k><p>
+さっそくセンターモールへ<k>
+ランクアップの手続きしに
+行こっか！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -3><f3d_tr 1>
+<f3d 2 kiriwo_01><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f satoru_n><f3d_wa>
+よし！
+キリヲありがとな！<k><p>
+んじゃ！<k><p><bgm_stop normal>

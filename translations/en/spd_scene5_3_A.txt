@@ -1,0 +1,65 @@
+=== sc5_3_A_msg_01
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+I-I lost...<k><p>
+<f3d_of 0><f3d_on 1><bgm 125 normal><se 33>
+But somehow I'm
+happy.<k><p>
+Seeing the
+younger<k><p>
+generation<k><p>
+surpass us like
+this, it makes<k><p>
+me<k><p>
+think...<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+All right! I
+beat the first<k><p>
+one!<k><p>
+<j sc5_3_A_msg_02>
+
+=== sc5_3_A_msg_02
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+Then, as a
+commemoration of<k><p>
+beating me, I'll
+give you a card.<k><p>
+<f satoru_n><f3d_wa>
+Eh!
+Really!?<k><p>
+<f komai_n><f3d_wa>
+This... is my
+beloved<k><p>
+<excmd show_card 0 15 0>Polis Spinner.<k><p>
+<f satoru_n><f3d_wa>
+Yay!<k><p>
+Isn't this rare?
+Thank you very<k><p>
+much!<k><p><f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 1>
+<excmd close_card>
+<f3d 0 komai_n><f3d_tl 0><f3d_i 0>
+<f komai_n><f3d_wa><win_on>
+Polis Spinner is<k><p>
+one of the few
+precious<k><p>
+monsters that<k><p>
+can do <color 1>2
+actions<color 0>.<k><p>
+Please take good
+care of it.<k><p>
+<f satoru_n><f3d_wa>
+Yes!<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>
+Congratulations
+on defeating the<k><p>
+first one,
+<pl>-kun.<k><p>
+Well then, I'll
+go call the<k><p>
+second one.<k><p>

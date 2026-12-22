@@ -1,0 +1,13 @@
+=== c_bat_hlp_158
+Everything born into
+this world has a true
+name given by God. The
+Book of True Names
+records them... When he
+chants a name written
+there, that being takes
+damage equal to its own
+power.
+
+=== c_alias_hlp_158
+Purple-Robed Mage

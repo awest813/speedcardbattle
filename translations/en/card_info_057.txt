@@ -1,0 +1,12 @@
+=== c_bat_hlp_057
+A strong enemy is a
+great disadvantage. This
+magic steals that attack
+power. Breaking the
+enemy's spirit and
+gaining the upper hand
+is the very basics of
+battle.
+
+=== c_alias_hlp_057
+Weakening Magic

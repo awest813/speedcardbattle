@@ -1,0 +1,213 @@
+=== sc2_0_1_msg_01
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1><f3d_wa>
+<f haruka_n><pl>~!!<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 1><f3d_tl 0><f3d_wa>
+<f3d_t 1><f3d 2 satoru_02><f3d_p 2 -1><f3d_tr 2><f satoru_n><f3d_wa>
+Oh, Haruka!
+Homeroom over?<k><p>
+<f haruka_n>Yeah! Let's go
+see the teacher!<k><p>
+<f3d_of 1><f3d_on 2><f satoru_n><f3d_wa>
+I'm kinda
+nervous...<k><p>
+Okay, let's go!<k><p><f3d_oa><f3d_wa>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_03 0>
+<fwait>
+<j sc2_0_1_msg_02>
+
+=== sc2_0_1_msg_02
+<excmd bgload_main bg_08 0>
+<fin_main 15>
+<se 23>
+<se_wait 45>
+<bgm 112 0>
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tl 0><f3d_ri 0>
+<f3d 2 haruka_01><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tr 3>
+<f3d 4 satoru_02><f3d_p 4 1><f3d_tl 4>
+<f haruka_n><f3d_wa><win_on>
+Excuse uuus.<k><p>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1><f3d_ri 1>
+<f satoru_n><f3d_wa>
+Excuse us.<k><p>
+<f haruka_n><f3d_wa>
+<f3d_o 0><f3d_i 2>Um...<wf 60> where's
+<f3d_o 2><f3d_i 0>the teacher...?<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 3>Not here...<k><p>
+<f haruka_n><f3d_wa>Let me go ask.<f3d_o 3><f3d_i 1><wf 30><f3d_lo 0><k><p>
+<f haruka_n><f3d_wa>
+Um, excuse me.<k><p>
+Is Yurugi-sensei
+here...?<k><p>
+<f_of><center><f3d_wa>
+If you mean
+Yurugi-kun, he<k><p>
+just went out<k><p><p><center2>
+to get more
+yellow chalk<k><p>
+since he ran
+out...<k><p><p>
+<center>
+He still hasn't
+come back.<k><p><l_l>
+<f3d 5 haruka_n><f3d_p 5 -1><f3d_tr 5><f3d_li 5>
+<f haruka_n><f3d_wa>Yuru-Yuru's not
+here, she says!<k><p>
+<f3d_of 1><f3d_on 4>
+<f satoru_n><f3d_wa>Seriously?<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_03 0>
+<fwait>
+<j sc2_0_1_msg_03>
+
+=== sc2_0_1_msg_03
+<bgm_s f><excmd bgload_main bg_10 0>
+<fin_main 15>
+<f3d 0 satoru_02><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_02><f3d_p 2 -1><f3d_tr 2>
+<f3d_li 0><f3d_wa><f3d_t 0>
+<f satoru_n><f3d_wa><win_on>
+What a pain...<f3d_li 1><k><p>
+I wanna talk
+about the club!<k><p>
+<f haruka_n><f3d_wa>Right.<k><p>
+<f satoru_n><f3d_wa>
+Not yet~?<wf 60><f3d_t 0><k><p>
+Hasn't he come
+back yet~?<k><p>
+<f3d_of 1><f3d_on 2>
+<f haruka_n><f3d_wa>
+Too soon! Of
+course not yet~<k><p>
+<f satoru_n><f3d_wa>Sheesh.<k><p>
+<f haruka_n><f3d_wa>
+Let's wait
+patiently!<k><p>
+<j sc2_0_1_msg_04>
+
+=== sc2_0_1_msg_04
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0><bgm 109 slow>
+<f haruka_n><f3d_wa>
+Hey hey,<k><p>
+while we wait,
+let's review!<k><p>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?
+Review?<k><p>
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_12><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 satoru_02><f3d_p 4 1><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+From the cards
+we got from<k><p>
+Ichijo-senpai,<k><p>
+one looks just
+like me, right?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Eh, which one!?
+There isn't one!<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+Hey!<k><p>
+This one! <excmd show_card 0 18 0>
+Rouge!<wf 30><f3d_o 3><f3d_i 0><k><p>
+This one,<k><p>
+you know it can
+level up to 3?<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+I know!
+I was listening!<k><p><excmd close_card>
+<f haruka_n><f3d_wa>
+Then, then,<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+do you know how<k><p>
+to jump her
+right to <se 33>3?<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_on 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa><se 19>!!!!!<k><p>
+<f haruka_n><f3d_wa>...Do you?<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>...I don't know
+that.<k><p>
+<j sc2_0_1_msg_05>
+
+=== sc2_0_1_msg_05
+<f3d 0 haruka_03><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Want Haruka-chan
+to teach you?<k><p>
+<f3d_ca>
+<f3d 0 haruka_03><f3d_p 0 -1><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_01><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_02><f3d_p 4 -1><f3d_tr 4>
+<f satoru_n><f3d_wa>
+I'd love to
+learn that,<k><p>
+but...<k><p><f3d_of 1><f3d_on 2>
+I mean, how do
+you know?<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+I asked
+Ichijo-senpai.<k><p>
+<f satoru_n><f3d_wa>When?<k><p>
+<f haruka_n><f3d_wa>I asked by mail
+yesterday.<k><p>
+<f satoru_n><f3d_wa>
+Eh... why? Are
+you guys<k><p>
+mail buddies
+now?<k><p>
+<f3d_of 3><f3d_on 4>
+<f haruka_n><f3d_wa>
+What's wrong
+with that~?<wf 60><k><p><f3d_of 4><f3d_on 3>
+Okay! Quiz time!<k><p><bgm_stop normal>
+
+=== sc2_0_2_msg_01
+<f haruka_n><f3d_wa>
+From this state,<k><p>
+there's a way to
+raise Rouge<k><p>
+straight to
+<se 13>level 3!<k><p>
+Now then, what
+should you do!!<k><p>
+<f satoru_n><f3d_wa>Hmm...?<k><p>
+
+=== sc2_0_2_msg_02
+<f haruka_n><f3d_wa>
+Too bad!
+Try again~!<k><p>
+<f satoru_n>
+Whaaat!? Not
+right?<k><p>
+What's the hint?<k><p>
+<f haruka_n>
+Hint?<k>
+Hmm...<k><p>
+Look closely at
+the two enemies.<k><p>
+<color 1>Something's<color 0>
+different!<k><p>
+<f satoru_n>
+Something... I
+mean, they<k><p>
+obviously look
+different!<k><p>
+<f haruka_n>
+That's not what
+I mean~...<k><p>

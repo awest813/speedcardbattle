@@ -1,0 +1,337 @@
+=== ctr_uzumasa_greet_01
+<shake 20><f3d 0 uzumasa_n><f3d_tl 0><f3d_on 0>
+<f uzumasa_n><f3d_wa>Wahahahaha!!!<k><p>
+<shake 5><f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>!!!<k><p>
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 uzumasa_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 uzumasa_02><f3d_tl 4><f3d_p 4 2>
+<f3d 5 satoru_01><f3d_tr 5><f3d_p 5 -2>
+<f uzumasa_n><f3d_wa>
+My name is Ukyo
+Uzumasa!<f3d_o 1><f3d_i 2><k><p><f3d_o 0><f3d_i 3>
+Few people can
+read it<k><p>
+correctly!<k><p><f3d_o 3><f3d_i 0>
+It is read
+"Uzumasa Ukyo"!<k><p><f3d_of 0><f3d_on 4>
+You may call me
+Ukkyon!<k><p>
+<f3d_of 2><f3d_on 5>
+<f satoru_n><f3d_wa>
+Uzumasa-san,
+then. What kind<k><p>
+of work do you
+do?<k><p><f3d_of 4><f3d_on 0>
+<f uzumasa_n><f3d_wa>
+Young man! Let
+us begin a<k><p>
+battle at<k><p>
+once!<k><p>
+<f satoru_n><f3d_wa>
+.........<k><p>
+
+=== ctr_uzumasa_greet_02
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>
+Wahahahaha!
+Young man, <shake 10>we<k><p>
+meet again!<k><p>
+<f satoru_n><f3d_wa>
+Hello~<wf 30><f3d_o 1><f3d_i 2>
+You're as pumped<k><p>
+up as ever~<k><p>
+
+=== ctr_uzumasa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f uzumasa_n><f3d_wa>
+Young man!
+UzumaSUN is<k><p>
+broadcasting on
+a specialty<k><p>
+internet
+channel!<k><p>
+<wf 30>Watch it, won't
+you!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Huh!? It's
+online only!?<k><p>
+With the setup
+at my house,<f3d_o 2><f3d_i 3> I<k><p>
+might<k><p>
+not be able to
+watch it.<k><p>
+
+=== ctr_uzumasa_greet_04
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 uzumasa_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 uzumasa_01><f3d_tl 4><f3d_p 4 2>
+<f3d 5 satoru_11><f3d_tr 5><f3d_p 5 -2>
+<f uzumasa_n><f3d_wa>
+We meet again!
+Young man!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+I subscribed to
+UzumaSUN! What<k><p>
+kind of story is
+it, anyway?<k><p>
+<f uzumasa_n><f3d_wa>
+It is the story
+of a hero who is<k><p>
+active on the
+stage of Kyoto!<k><p>
+The star is, of
+course, <wf 10><f3d_of 0><f3d_on 3>yours<k><p>
+truly!<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Ooh~ So he
+defeats villains<k><p>
+and stuff!<k><p>
+<f3d_o 3><f3d_i 4>
+<f uzumasa_n><f3d_wa>
+No, that is a
+little<k><p>
+different!<k><p>
+UzumaSUN's
+mission is to<k><p>
+protect the
+scenery of<k><p>
+Kyoto!<k><p>
+He simply and
+single-mindedly<k><p>
+protects the
+beautiful<k><p>
+streetscape!<k><p>
+<f3d_o 1><f3d_i 5>
+<f satoru_n><f3d_wa>Ooh, sounds
+interesting~!<k><p>
+
+=== ctr_uzumasa_greet_05
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>
+Wahahahaha!!!!!
+How are you,<k><p>
+young man!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yes!!! I watch
+UzumaSUN every<k><p>
+day!!<k><p>
+
+=== ctr_uzumasa_battle_start1
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>Come! I'll cut
+you to pieces!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>You'll be the
+one cut down!<k><p>
+
+=== ctr_uzumasa_battle_start2_win
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>I won!<k><p>
+<f uzumasa_n><f3d_wa>Muh...<k><p>
+
+=== ctr_uzumasa_battle_start2_lose
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa><shake 30>
+Wahahahahaha!!!<k><p>
+<f satoru_n><f3d_wa>He's even more
+pumped up...<k><p>
+
+=== ctr_uzumasa_battle_start3
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>Now, the
+decisive<k><p>
+battle...<k><p>
+<f satoru_n><f3d_wa>A man-to-man
+showdown...<k><p>
+
+=== ctr_uzumasa_battle_draw
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>A draw sure is
+rare!<k><p>
+<f satoru_n><f3d_wa>Let's go one
+more round!<k><p>
+
+=== ctr_uzumasa_battle_end_win
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>Ahahahaha...<k><p>
+<f satoru_n><f3d_wa>
+Oh, <wf 30>
+he's a little<k><p>
+less pumped up.<k><p>
+
+=== ctr_uzumasa_battle_end_lose
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>
+Young man! Don't
+be<k><p>
+discouraged!!!<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_uzumasa_trade_start
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>
+I have a
+proposal!<k><p>
+My "%s"
+and your<k><p>
+"%s"<k><p>
+How would you
+like to trade<k><p>
+them!<k><p>
+<f satoru_n><f3d_wa>A trade, you
+say?<k><p>
+
+=== ctr_uzumasa_trade_please
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>
+Will you not
+accept my offer?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_uzumasa_trade_ok
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>Ooh!
+I am grateful!<k><p>
+<f satoru_n><f3d_wa>You're welcome.<k><p>
+
+=== ctr_uzumasa_trade_ng
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>I see... It
+cannot be<k><p>
+helped.<k><p>
+<f satoru_n><f3d_wa>Sorry.<k><p>
+
+=== ctr_uzumasa_byebye_01
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 uzumasa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f uzumasa_n><f3d_wa>
+"Space
+Magistrate<k><p>
+UzumaSUN!"<k><p>
+Now airing to
+great acclaim!<wf 30><f3d_of 0><f3d_on 2><k><p>
+Watch it, won't
+you!<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 3>
+Huh!?
+You're in it!?<k><p><f3d_o 3><f3d_i 4>
+So you're an
+actor!<k><p>
+
+=== ctr_uzumasa_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+By the way, when
+does<k><p>
+"UzumaSUN!!"
+come on?<k><p>
+It's not in the
+newspaper, you<k><p>
+know?<k><p>
+<f uzumasa_n><f3d_wa>Wahahahahahaha!<k><p>
+
+=== ctr_uzumasa_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 uzumasa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Sorry... I don't
+think I'll be<k><p>
+able to watch
+UzumaSUN...<k><p>
+It's a shame,
+but<k><p>
+<f3d_of 1><f3d_on 2>
+<f uzumasa_n><f3d_wa>
+Then buy the DVD
+and watch it,<k><p>
+young man!<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+Huh!? It's been
+released on<k><p>
+DVD!?<k><p>
+It's actually
+pretty popular!<k><p>
+
+=== ctr_uzumasa_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 uzumasa_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_04><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Is the filming,
+as expected,<k><p>
+done<k><p>
+in Uzumasa?<k><p>
+<f uzumasa_n><f3d_wa>
+That's right!
+But we do<k><p>
+location<k><p>
+shoots sometimes
+too!<k><p>
+Just the other
+day we finished<k><p>
+filming at Shijo
+Ohashi!<k><p>
+<f satoru_n><f3d_wa>Are there
+special effects<k><p>
+and stuff<k><p>
+too?<k><p>
+<f3d_o 1><f3d_i 2>
+<f uzumasa_n><f3d_wa>
+We even use
+cutting-edge CG<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+Whoa!!! I want
+to watch it so<k><p>
+bad!!!<k><p>
+
+=== ctr_uzumasa_byebye_05
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 uzumasa_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f uzumasa_n><f3d_wa>
+Wahahahaha!!!!!<wf 30><f3d_of 0><f3d_on 1>
+Let us meet<k><p>
+again!!!!!<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+I'm rooting for
+you!!! Do your<k><p>
+best with the
+filming!!!<k><p>

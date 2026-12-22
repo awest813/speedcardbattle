@@ -1,0 +1,11 @@
+=== c_bat_hlp_018
+It is said that a candy
+machine full of sweets,
+cherished for 30 years,
+gains life and becomes a
+Popple. It follows
+candy-loving children
+around, but is harmless.
+
+=== c_alias_hlp_018
+Loves Candy!

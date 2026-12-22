@@ -1,0 +1,158 @@
+=== sc1_12_A_msg_01
+<f3d 0 satoru_11><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+<s 8><sof>I-I won...<wf 24><son>
+<s -1>Did I win?<k><p>
+<@>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Well played!
+You beat me.<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<pl>, amazing!
+A lucky fluke?<k><p>
+<f3d 0 satoru_13><f3d_i 0><f satoru_n><f3d_wa>
+Maybe a fluke...
+Did you go easy?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Go easy? Haha,
+never!<k><p>
+I always fight
+for real!<k><p>
+That's <se 19><color 1>Card
+Hero Spirit<color 0>!<k><p>
+No luck there,
+<pl>.<k><p><f3d_oa>
+<j_c sc1_12_A_msg_01_02>
+
+=== sc1_12_A_msg_01_02
+<f3d_wa><f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+Sharp instincts!
+Real talent!<k><p>
+You'll pass me
+in no time.<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Really? Thanks!<k><p>
+
+=== sc1_12_A_msg_02_a
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+To celebrate,
+take a card!<k><p>
+<f3d 0 satoru_11><f3d 1 satoru_03><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 19>Another gift!?
+Is that okay?<k><p><f3d_oa><f3d_wa>
+<f3d_oa><f ichijo_n><f3d_wa>
+Here, take this.
+<excmd show_card 3 0 7> <k><p>
+Pick "<cd 3>"
+or "<cd 7>."<k><p>
+<f haruka_n>Squid or octo!
+Which, <pl>?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika1
+<f haruka_n><win_on>
+Sure about
+<cd 3>?<k><p>
+<cd 7> hits
+<color 1>harder<color 0>!<k><p>
+Cuter than
+<cd 3> too!<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika2
+<f haruka_n><win_on>
+Sure about
+<cd 3>?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika3
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+Yeah! It <color 1>levels
+up to 3<color 0>!<k><p>
+I pick <cd 3>!<k><p>
+<excmd close_card>
+
+=== sc1_12_A_msg_02_c_tako1
+<f haruka_n><win_on>
+Sure on <cd 7>?
+<cd 3> hits <color 1>LV3<color 0>!<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako2
+<f haruka_n><win_on>
+Really sure?
+<cd 3> hits <color 1>far<color 0>!<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako3
+<f haruka_n><win_on>
+Really want
+that one?<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako4
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+Yeah! <color 1>High ATK<color 0>
+& <color 1>HP on LV up<color 0>!<k><p>
+I pick <cd 7>!<k><p>
+<excmd close_card>
+
+=== sc1_12_A_msg_02_d
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f ichijo_n>Congrats,
+<pl>!<k><p>
+<se 14>
+<f3d 0 satoru_04><f3d 1 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Yay!<k><p>
+<f3d_o 0><f3d_i 1><f3d_tl><f3d_wa>
+<bgm_stop slow>Hey, Haruka.
+Count me in<k><p>
+for the club!<k><p><f3d_of 1>
+<f3d 0 haruka_16><f3d_on 0><f haruka_n><f3d_wa>
+<se 19>Eh! Really!?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Make Ichijo our
+president!<k><p>
+<j sc1_12_A_msg_03>
+
+=== sc1_12_A_msg_03
+<f3d 0 ichijo_03><f3d_on 0><f ichijo_n><f3d_wa>
+Me, president!?<k><p>
+<f3d 0 haruka_05><f3d 1 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Nice idea!
+You'll do it,<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+right, Senpai?<k><p><f3d_of 1>
+<f3d 0 ichijo_01><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Me... president?
+Aww shucks...<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d 1satoru_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1><f satoru_n><f3d_wa>
+Please, Senpai!<k><p>
+<f haruka_n>Please!<k><p>
+<f3d_of 0><f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+If you'll have
+me, I'd love to!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d 1satoru_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f satoru_n><f3d_wa>
+<se 12>We did it!<k><p>
+Let's ask the
+teacher next!<k><p>
+<f haruka_n>We did it!<k><p><f3d_oa><f3d_wa>
+
+=== sc1_12_A_msg_end
+<f3d 0 tencho_n><f3d_i 0><f3d_wa><center>Stay tuned for
+more!<k><p>
+<f tencho_n><l_l>Oh! Take 600 yen
+for a pack!<k>

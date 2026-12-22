@@ -1,0 +1,428 @@
+=== ctr_billy_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>
+Billy Yamada
+here...<k><p>
+Please... listen
+to my new<k><p>
+song...<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 billy_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>Huh, um...<k><p>
+<f billy_n><f3d_wa>A battle...<k><p>
+<f satoru_n><f3d_wa>Yes...<k><p>
+<f3d_of 1>
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>Let's do that
+first, shall<k><p>
+we...<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Okay.<k><p>
+
+=== ctr_billy_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+......... Yamada
+the other day...<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh? Yamada...
+ah, yes.<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+Yamada the other
+day<f3d_o 1><f3d_i 2> went to the<k><p>
+station late at
+night...<k><p>
+And then...<k><p>
+there were these
+young guys with<k><p>
+guitars...<k><p>
+two of them...
+singing...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+And Yamada
+thought to<k><p>
+himself then<k><p>
+Those guys are
+definitely gonna<k><p>
+be a success<k><p>
+Those guys are
+definitely gonna<k><p>
+grab the stars I
+tell ya...<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+...Why did you
+think that?<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f billy_n><f3d_wa>
+Why, you ask...<k><p><f3d_o 0><f3d_i 2>
+Both of them
+were wearing<k><p>
+glasses...<wf 60><k><p><f3d_o 2><f3d_i 0>
+Well then,
+please give this<k><p>
+song a<k><p>
+listen...<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Huh, huh, I
+don't get it...<k><p>
+
+=== ctr_billy_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f3d 2 billy_02><f3d_tl 2>
+<f billy_n><f3d_wa>
+Yamada the other
+day went to the<k><p>
+department
+store...<k><p>
+And then,
+y'see...<k><p><f3d_o 0><f3d_i 1>
+There was this
+baby<wf 60><f3d_o 1><f3d_i 0> who kept<k><p>
+begging his
+parents to buy<k><p>
+him a toy,
+y'see...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f billy_n><f3d_wa>
+And then, Yamada
+thought<k><p>
+This kid is
+definitely gonna<k><p>
+grow up big<k><p><f3d_o 0><f3d_i 2>
+This kid is
+definitely gonna<k><p>
+climb that
+mountain I tell<k><p>
+ya...<k><p>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_13><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+In this world,
+y'see, it's the<k><p>
+greedy ones who
+rise to the<k><p>
+top...<k><p>
+The ones without
+ambition are no<k><p>
+good<k><p>
+So then, you
+too,<k><p>
+you'd really
+better take care<k><p>
+of your health<k><p>
+<f satoru_n><f3d_wa>Huh?<f3d_o 1><f3d_i 2><wf 60>
+Y... yes...<k><p>
+
+=== ctr_billy_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f billy_n><f3d_wa>
+Yamada has
+lately been<k><p>
+hooked on<k><p>
+Card Hero,
+y'see...<k><p><f3d_o 2><f3d_i 1>
+So let's get
+this battle<k><p>
+started<k><p>
+right away...<k><p>
+
+=== ctr_billy_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>Let's start...<k><p>
+<f satoru_n><f3d_wa>Please go easy
+on me...<k><p>
+
+=== ctr_billy_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+I'm the type who
+doesn't look<k><p>
+back<k><p>
+at the past,
+y'see<k><p>
+<f satoru_n><f3d_wa>Then let's go
+straight to<k><p>
+round<k><p>
+two<k><p>
+
+=== ctr_billy_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+In a contest,
+y'see... the one<k><p>
+with the
+stronger<k><p>
+feelings wins...<k><p>
+<f satoru_n><f3d_wa>I won't lose
+next time...<k><p>
+
+=== ctr_billy_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+Don't get so
+hung up on<k><p>
+winning or<k><p>
+losing... Let's
+enjoy the match<k><p>
+more, y'see...<k><p>
+<f satoru_n><f3d_wa>I want to win!<k><p>
+
+=== ctr_billy_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+A draw, huh?
+Well then,<k><p>
+here's a<k><p>
+song...<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>C'mon, let's go
+one more round<k><p>
+
+=== ctr_billy_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>All right!!!!!<k><p>
+<f billy_n><f3d_wa>
+If you can enjoy
+the match even<k><p>
+when you lose,
+you're a winner,<k><p>
+y'see...<k><p>
+
+=== ctr_billy_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_o 1><f3d_i 2>
+<f billy_n><f3d_wa>
+It's the ones
+who keep getting<k><p>
+up<k><p>
+no matter how
+many times they<k><p>
+lose<k><p>
+that stick
+around, y'see...<k><p>
+
+=== ctr_billy_trade_start
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+Yamada's got a
+great present<k><p>
+for<k><p>
+you, y'see...<k><p>
+My "%s"
+and your<k><p>
+"%s",<k><p>
+I'll trade 'em
+for ya, y'see...<k><p>
+<f satoru_n><f3d_wa>
+You want to
+trade? Please<k><p>
+wait a moment.<k><p>
+
+=== ctr_billy_trade_please
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+A dream offer,
+right? Baby<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_billy_trade_ok
+<f3d 0 billy_02><f3d_tl 0><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f billy_n><f3d_wa>
+No need for
+thanks, y'see...<k><p>
+Because Yamada
+is<wf 40><f3d_o 0><f3d_i 1>a star...<k><p>
+<f satoru_n><f3d_wa>Thank you very
+much!<k><p>
+
+=== ctr_billy_trade_ng
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>..............<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_billy_byebye_01
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>Now then, please
+listen...<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh!?<k>
+Ah, y... yes...<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 billy_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f billy_n><f3d_wa>
+<bgm_silent 0 120>Please listen...
+to my new<k><p>
+song...<k><p>
+<f3d_of 1>
+<f3d 0 billy_n><f3d_on 0><f3d_tl 0>
+<f3d 1 billy_01><f3d_tl 1>
+"Forever
+Memories"<k><p><wf 60><f3d_o 0><f3d_i 1><sof><s 6>
+Deep~ deep~
+down~ in my<k><p>
+heart~ I've<k><p>
+tucked it away~<k><p>
+<f3d_of 1><f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+My precious~
+precious~<f3d_o 0><f3d_i 1>that's<k><p>
+my precious~<k><p><son><s -1>
+<f3d 2 billy_01><f3d_tl 2>
+<f3d 3 billy_n><f3d_tl 3>
+<f3d 4 billy_02><f3d_tl 4>
+<f satoru_n><f3d_wa><s -1>
+Um... hey<f3d_of 1><f3d_i 2> can I
+say something?<wf 30><k><p>
+<f3d_o 2><f3d_i 3>
+<f billy_n><f3d_wa>
+<bgm_silent 100 slow><wf 40>What is it...
+I'm in the<k><p>
+middle of a<k><p>
+song...<k><p>
+<f satoru_n><f3d_wa>
+That
+instrument...<k><p>
+that's a guitar,
+right? Aren't<k><p>
+you<k><p>
+gonna use it?<k><p>
+<f billy_n><f3d_wa>
+I don't want to
+rely on<k><p>
+instruments...<k><p>
+That's the style
+I've been doing.<k><p>
+<f satoru_n><f3d_wa>Huh, but...<k><p>
+<f3d_of 3><f3d_on 4>
+<f billy_n><f3d_wa>
+That's the
+style!<wf 70><f3d_o 4><f3d_i 2><k><p>
+That's what I've
+been doing...<k><p>
+<f3d_of 2>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Y-yes...<k><p>
+
+=== ctr_billy_byebye_02
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+Now then, please
+give a listen to<k><p>
+one song from my
+new album...<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa><bgm_silent 0 120>Huh...<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_on 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f billy_n><f3d_wa>"Beyond That
+Sky"<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_o 0><f3d_i 1>
+<f billy_n><f3d_wa><sof><s 6>
+<wf 60>Lately~ right
+around my<k><p>
+throat~<k><p>
+there's this
+weird feeling~<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+Could it be~
+from smoking too<k><p>
+much~<k><p>
+or could it be~<wf 40><k><p><son><s -1>
+<f satoru_n><f3d_wa>
+W-wait...<bgm_silent 100 slow><wf 30><f3d_o 0><f3d_i 1>Hold on
+a second!<k><p>
+Doesn't the
+title differ way<k><p>
+too<k><p>
+much from the
+lyrics...?<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+I don't stick to
+titles. That's<k><p>
+my<k><p>
+style, y'see<k><p>
+
+=== ctr_billy_byebye_03
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f billy_n><f3d_wa>
+Now then, this
+next song was<k><p>
+cut<k><p>
+as a single from
+my second album<k><p>
+Please give it a
+listen...<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_on 0>
+<f3d 1 billy_02><f3d_tl 1>
+<bgm_silent 0 0>"Hot Summer"<wf 72><k><p>
+<f3d_o 0><f3d_i 1>
+Summer, <wf 20>summer,
+<wf 20>summer, <wf 20>summer,<k><p>
+<wf 20>hot summer~<wf 20><k><p>
+<f satoru_n><f3d_wa>
+Um, excuse me...<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<bgm_silent 100 slow>Did that song
+really get<k><p>
+released as a
+single?<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>What do you mean
+by that...<k><p>
+<f satoru_n><f3d_wa>Ah, sorry...<k><p>
+
+=== ctr_billy_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f billy_n><f3d_wa>
+Goodbye baby<k><p>
+Buy my new
+album, okay...<f3d_o 1><f3d_i 2><wf 30><k><p>
+You<k><p>
+<f satoru_n><f3d_wa>Yes...<k><p>

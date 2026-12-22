@@ -1,0 +1,128 @@
+# save_msg.txt: 21 entries, 629 Japanese chars
+
+=== save_msg_write
+データを保存しています…。
+電源を切ったりＤＳカードを
+抜いたりしないでください。
+
+
+
+　
+
+=== save_msg_ok
+データを保存しました。
+
+=== save_msg_ok_suspend_next
+データを一旦保存しました。
+
+=== save_msg_ok_suspend
+　
+電源を切ってください。…次回は
+
+「ちゅうだんデータからはじめる」
+
+を選べば、続きから再開できます。
+　
+
+=== save_msg_write_clear
+　
+データを消去しています。
+
+
+
+　
+
+=== save_msg_ok_clear
+データを消去しました。
+
+=== save_msg_write_return
+しばらくお待ちください…。
+電源を切ったりＤＳカードを
+抜いたりしないでください。
+
+
+
+　
+
+=== save_msg_ok_return
+お待たせしました！
+
+=== save_msg_error
+　　
+データの保存に失敗しました…。
+
+このまま電源を切り、
+ＤＳカードを入れ直してください。
+　
+
+=== save_msg_suspend_start
+　
+前回、中断したところから遊ぶには
+
+「ちゅうだんデータからはじめる」
+
+　　　を、選んでください。
+　
+
+=== save_msg_suspend_delete
+　
+「ちゅうだんデータ」が
+　
+　消えてしまいます！
+　
+　よろしいですか…？
+　
+
+=== save_button_suspend
+ちゅうだんデータからはじめる
+
+=== save_button_gamestart
+メニューからはじめる
+
+=== save_story_suspend
+いちじちゅうだんする
+
+=== save_story_return
+メニューにもどる
+
+=== save_story_continue
+ストーリーをつづける
+
+=== save_msg_suspend_end
+　
+ストーリーを一旦保存します。
+
+
+保存後に、電源を切る必要が
+ありますが、よろしいですか？
+　
+
+=== save_msg_return_end
+　
+　ストーリーを強制終了して
+　メニュー画面に戻りますか？
+
+※この章を、ここまで進めた
+　データは消えてしまいます！
+　
+
+=== save_msg_read_error
+データを読めませんでした。
+
+電源を切って、ＤＳカードを
+入れ直してください。
+
+=== save_msg_write_start
+セーブデータを作っています。
+しばらくお待ちください。
+
+
+
+
+　
+
+=== save_msg_write_error
+データを書きこめませんでした。
+
+電源を切って、ＤＳカードを
+入れ直してください。

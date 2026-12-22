@@ -1,0 +1,176 @@
+# ctr_ika.txt: 17 entries, 890 Japanese chars
+
+=== ctr_ika_greet_01
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>タコノアシハポン？<k>
+イカノアシジュポン！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>あ、フランス語っぽい<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>噛めば噛むほど味が出る…<k>
+そんな男に誰がした<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>あーキミキミ<k>
+イカのスミは非常に美味しい<k><p>
+しかしタコのスミはマズイのだ<k><p>
+なぜだか知っているか？<k><p>
+<f satoru_n><f3d_wa>さあ…<k><p>
+
+=== ctr_ika_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>こんにちは～…<k><p>
+<f ika_n><f3d_wa>おい君！<wf 8><f3d_of 0><f3d_on 1><k><p>
+<f3d_ca>
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f3d 1 ika_01><f3d_tl 1>
+君に会ったら
+言いたいことがあったのだ！<k><p>
+敵から逃げるために
+同じスミを吐くなら<k><p>
+普通に美味しい方がいいだろう！<k><p>
+そう思わなイカ！？<k><p>
+<f satoru_n><f3d_wa>そ、そうですね…<k><p>
+<f3d_of 0><f3d_on 1>
+<f ika_n><f3d_wa>わかってくれたらいいのだよ
+これで君もイカ派だな<k><p>
+<f satoru_n><f3d_wa>他に何派があるんでしょう…<k><p>
+
+=== ctr_ika_greet_03
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>タコノアシハポン？<k><p>
+<f satoru_n><f3d_wa>イカノアシモハポ～ン<k><p>
+
+=== ctr_ika_battle_start1
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>さっそく始めないか？<k><p>
+<f satoru_n><f3d_wa>「始めなイカ」の方が
+よくないですか？<k><p>
+
+=== ctr_ika_battle_start2_win
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>もーイカリング！<k><p>
+<f satoru_n><f3d_wa>「怒ってる」ってことですか？<k><p>
+
+=== ctr_ika_battle_start2_lose
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>ぐぐぐ…<k><p>
+<f ika_n><f3d_wa>負けたからって
+そんなイカめしいツラをするな<k><p>
+
+=== ctr_ika_battle_start3
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>決勝戦をやらなイカ？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>手も足もスミも出ないって
+言わせますよ！<k><p>
+
+=== ctr_ika_battle_draw
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_06><f3d_p 3 -2><f3d_tr 3>
+<f ika_n><f3d_wa>引き分けか…
+引き分けは<k><p>
+<f satoru_n><f3d_wa>イカがなものかと<k><p>
+<f ika_n><f3d_wa>俺が言おうと思ったのに！<wf 8><f3d_o 2><f3d_i 3><k><p>
+
+=== ctr_ika_battle_end_win
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_04><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>負けた…
+スミを吐いて逃げよう<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>これで俺もお墨つきだ<k><p>
+
+=== ctr_ika_battle_end_lose
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_12><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f3d_of 0><f3d_on 1>
+<f ika_n><f3d_wa>タコばっかり
+食っているからではなイカ？<k><p>
+
+=== ctr_ika_trade_start
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>はい！
+足を挙げて提案しよう！<k><p>
+私の「%s」と
+君の「%s」を<k><p>
+交換する
+というわけにはいくまイカ！<k><p>
+<f satoru_n><f3d_wa>交換ですか…
+ちょっとお待ちください<k><p>
+
+=== ctr_ika_trade_please
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>交換しなイカ？<k><p>
+<f satoru_n><f3d_wa>どうするまイカ…<k>
+<s 4>いや、どうスルメイカ…<wf 30><s -1>
+って、もういいや<k><p>
+
+=== ctr_ika_trade_ok
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>君に感謝する
+イカ同文<k><p>
+<f satoru_n><f3d_wa>あ、省略された<k><p>
+
+=== ctr_ika_trade_ng
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>そんなことではイカーん！！！<k><p>
+<f satoru_n><f3d_wa>スミません…<k><p>
+
+=== ctr_ika_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>で、タコのスミは
+なんでマズイんですか？<k><p>
+<f ika_n><f3d_wa>タコのスミがマズイのは
+相手を攻撃するためのものだからさ<k><p>
+タコは襲われるとマズイスミを吐く！<k><p>
+そして敵が面食らっている間に
+逃げるのだ！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>イカは？<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>イカは襲われると
+美味しいスミを吐く！<k><p>
+そして敵がその美味しさに
+心を奪われている間に逃げるのだ！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>つまり
+どっちでも同じってことですね<k><p>
+
+=== ctr_ika_byebye_02
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>また会おう！<f3d_of 0><f3d_on 1>
+タコノアシハポン？<k><p>
+<f satoru_n><f3d_wa>イカノアシモハポ～ン<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>え？<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>いや
+２本は手かなと思って<k><p>
+<f ika_n><f3d_wa>あ…そっかそっか<k><p>
+
+=== ctr_ika_byebye_03
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>タコノアシハポン？<k><p>
+<f satoru_n><f3d_wa>タコノアシハロポン？<k><p>

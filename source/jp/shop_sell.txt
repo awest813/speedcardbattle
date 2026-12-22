@@ -1,0 +1,60 @@
+# shop_sell.txt: 12 entries, 310 Japanese chars
+
+=== shop_msg_sell_first
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+売りたいカードを
+下のマルヒゲボックスに入れてね。
+
+=== shop_msg_sell
+<f tencho_n>
+売りたいカードを
+下のマルヒゲボックスに入れてね。
+
+=== shop_msg_regi_sell
+<f tencho_n>
+売りたいカードが全部決まったら
+マルヒゲボックスをタッチしてね。
+
+=== shop_msg_ask_sell
+<f tencho_n>
+これらのカードを売るかい？
+売りたくないカードにはタッチ！
+
+=== shop_msg_deck_sell
+<f tencho_n>
+売りたくないカードは
+デッキアイコンにもどしてね。
+
+=== shop_msg_other_sell
+<f tencho_n>
+他に売りたいカードはあるかい？
+
+=== shop_msg_price
+<f tencho_n>
+「%s」は
+<color 1>%dｐ<color 0>で買い取るよ。
+
+=== shop_msg_no_sell
+<f tencho_n>
+一度に買い取れる枚数を
+越えてしまう…ごめんねぇ…
+
+=== shop_msg_no_sell_deck
+<f tencho_n>
+デッキに使われている
+カードは売れないよ。
+
+=== shop_msg_no_sell_num
+<f tencho_n>
+そのカードはもう
+０枚になってしまったみたいだよ。
+
+=== shop_msg_rev_sell
+<f tencho_n>
+売りたくないカードは
+真ん中のファイルに戻そう。
+
+=== shop_sell_dw_00
+マルヒゲボックスに
+カードが入っています。
+売らずに戻ってよろしいですか？

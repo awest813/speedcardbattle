@@ -1,0 +1,66 @@
+# sub_fururu_1.txt: 3 entries, 511 Japanese chars
+
+=== sub_fururu_1_msg_01
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>はー…<k>
+昼間あまりにも暇だから
+ガーデニングを始めてみたものの<k>
+なかなか咲かないわねー…
+咲いて欲しい花に限って咲かないわ<k>
+なんでかしら…<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>それは妖精の力が足りないからじゃよ<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>！！！
+誰ですかあなた！！！<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>ふぉっふぉっふぉっ<k>
+仙人じゃよ
+山から降りてきたのじゃ<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm haha_n>山ってどこのですか？<k><p>
+<f_nm sennin_n>船岡山じゃ<k><p>
+<f_nm haha_n>ずいぶん小規模ですね<k><p>
+<j_c sub_fururu_1_msg_02>
+
+=== sub_fururu_1_msg_02
+<f_nm sennin_n>妖精を召喚するのじゃ<k>
+そうすれば、どんなつぼみも
+たちまち大輪の花を咲かせるであろう<k><p>
+<f_nm haha_n>どうやって召喚するんですか？<k><p>
+<f_nm sennin_n>おぬしはフルールを知っておるか？<k><p>
+<f_nm haha_n>なんですか？
+Ｂ級喫茶店ですか？<k><p>
+<f_nm sennin_n>花の妖精、フルールじゃよ<k>
+わしとカードヒーローで闘うのじゃ<k>
+フルールを召喚することができれば
+おぬしの願いは叶うぞよ<k><p>
+<f_nm haha_n>カードヒーロー…<k>
+ああ、息子がよくやってるあれですね<k><p>
+<j_c sub_fururu_1_msg_03>
+
+=== sub_fururu_1_msg_03
+<f_nm sennin_n>おぬしはカードヒーローを
+あまり知らぬようじゃから<k>
+ルールがわかるようになる
+魔法をかけてやろう<k><p>
+<f3d_of 1>
+<f3d 0 sennin_02><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>ほれほれほれ～<k><p>
+どうじゃ？<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>把握しました<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm sennin_n>それではゆくぞ！<k>
+フルールを召喚して、
+なおかつバトルに勝つのじゃ！<k><p>
+<f_nm haha_n>え、召喚した上に
+勝たないといけないんですか？<k><p>
+<f_nm sennin_n>なにか問題が？<k><p>
+<f_nm haha_n>いえ、いいです
+始めてください<k><p>
+<f_nm sennin_n>
+バトルスタート！<k><p>
+<j sub_fururu_1_msg_04>

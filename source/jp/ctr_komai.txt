@@ -1,0 +1,313 @@
+# ctr_komai.txt: 21 entries, 1343 Japanese chars
+
+=== ctr_komai_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+こんにちは～！<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+やあ、また会ったね！
+僕のこと、覚えてる？<k><p>
+<f3d_ca>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_13><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 komai_n><f3d_i 4><f3d_p 4 2><f3d_tl 4>
+<f3d 5 komai_02><f3d_p 5 2><f3d_tl 5>
+<f satoru_n><f3d_wa>
+もちろん覚えてますよ！<k><p>
+えっと…<f3d_o 0><f3d_i 1>コマ…<wf 60>
+<f3d_o 1><f3d_i 2>コマイさんですよね<k><p>
+<f3d_o 4><f3d_i 5>
+<f komai_n><f3d_wa>
+あ
+覚えててくれてたか<k><p>
+ははは<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+コマの印象が強いから
+覚えやすいんですよー<k><p>
+
+=== ctr_komai_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 komai_02><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f komai_n><f3d_wa>
+やあ、また会ったね
+僕のこと覚えてる？<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+コマ…<wf 60><f3d_o 2><f3d_i 0>
+コマイさん！<k><p>
+<f3d_o 1><f3d_i 3>
+<f komai_n><f3d_wa>ははは
+覚えてくれてたか！<k><p>
+
+=== ctr_komai_greet_03
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 komai_01><f3d_p 4 2><f3d_tl 4>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f komai_n><f3d_wa>やあ、僕のこと覚えてる？<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 0><f3d_i 2>
+覚えてますってば…えっと…<wf 60>
+<f3d_o 2><f3d_i 3>
+コマ…<wf 30>コマの…<k><p>
+<f3d_o 1><f3d_i 4>
+<f komai_n><f3d_wa>僕の印象はコマしかないのかな<k><p>
+
+=== ctr_komai_greet_04
+<f3d 0 satoru_01><f3d_on 0><f3d_tr 0>
+<f satoru_n>コマイさんっ！！！<k><p>
+<f3d 0 komai_n><f3d_on 0><f3d_tl 0>
+<f komai_n><f3d_wa>！<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+ふーっ<k><p>
+今回は
+先に言ってしまおうと思って<k><p>
+<f komai_n><f3d_wa>
+はは…<k><p>
+
+=== ctr_komai_greet_05
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_10><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 komai_n><f3d_i 2><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f komai_n><f3d_wa>やあ！
+コマのコマイだよ<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>ははは…<k><p>
+
+=== ctr_komai_battle_start1
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>始めようか<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>よろしくお願いします！<k><p>
+
+=== ctr_komai_battle_start2_win
+<f3d 0 komai_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>やっぱりスランプなのかな…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>たまたまですって！<k><p>
+
+=== ctr_komai_battle_start2_lose
+<f3d 0 komai_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>珍しく勝ったよ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>次は負けませんよ！<k><p>
+
+=== ctr_komai_battle_start3
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 komai_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f komai_n><f3d_wa>
+決勝戦か…<k>
+コーチがいつも言ってたな…<k><p><f3d_o 0><f3d_i 1>
+「お前はここ一番の勝負に弱い」<k><p>
+<f satoru_n><f3d_wa>が、<f3d_o 2><f3d_i 3>頑張りましょう！<k><p>
+
+=== ctr_komai_battle_draw
+<f3d 0 komai_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f komai_n><f3d_wa>引き分けか…<k><p>
+<f satoru_n><f3d_wa>もう１回やりましょう！<k><p>
+
+=== ctr_komai_battle_end_win
+<f3d 0 satoru_10><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 komai_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>か、勝ちました！<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>おめでとう…<k><p>
+
+=== ctr_komai_battle_end_lose
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 komai_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>まさか…僕が勝てるなんて…<wf 48>
+<f3d_o 0><f3d_i 1>
+素直に嬉しいよ<k><p>
+<f satoru_n><f3d_wa>
+なんか僕も
+自分のことのように嬉しいです…<k><p>
+
+=== ctr_komai_trade_start
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>そうだ！<k>
+よかったら<k><p>
+僕の「%s」と
+君の「%s」を<k><p>
+トレードしないかい？<k><p>
+<f satoru_n><f3d_wa>お！
+ちょっとお待ちください！<k><p>
+
+=== ctr_komai_trade_please
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>どうする？<k><p>
+<f satoru_n><f3d_wa>えーっと…<k><p>
+
+=== ctr_komai_trade_ok
+<f3d 0 komai_02><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>ありがとう！<k><p>
+<f satoru_n><f3d_wa>どういたしまして<k><p>
+
+=== ctr_komai_trade_ng
+<f3d 0 komai_01><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+いや…
+気にしなくていいんだよ<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_komai_byebye_01
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+コマイさんて
+野球やってるんですか？<k><p>
+<f komai_n><f3d_wa>なんでわかったんだい？<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え、だって…<k><p>
+<f3d 0 komai_02><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_n><f3d_tl 1>
+<f komai_n><f3d_wa>
+そうなんだよ<k>
+小学校の頃から
+もうずっとやってんだ<k><p>
+<f satoru_n><f3d_wa>どこ守ってるんですか？<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>センター<k><p>
+<f satoru_n><f3d_wa>
+へー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+今度、試合とか<k>
+観に行ったりしちゃっても
+いいですか？<k><p>
+<f komai_n><f3d_wa>
+是非、観に来てくれよと
+いいたいところだけど<k><p>
+<f satoru_n><f3d_wa>だけど？<k><p>
+<f3d_oa>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+………………<wf 60><k>
+<f3d_o 0><f3d_i 1>今期は大学リーグのスタメンに
+入れなかったんだ…<k><p>
+<f satoru_n><f3d_wa>話題を変えましょう！<k><p>
+
+=== ctr_komai_byebye_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 komai_01><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><f3d_wa>
+コマイさんはカードヒーロー
+どれくらいやってるんですか？<k><p>
+<f komai_n><f3d_wa>
+けっこう長いよ<k>
+もう７年以上やってるかな…<k><p>
+でも、実質４年だね<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>え、なんでですか？<k><p>
+<f3d_o 1><f3d_i 3>
+<f komai_n><f3d_wa>
+スランプから抜け出せなくなって
+しばらく休んでた時期があるんだ<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_03><f3d_tr 2>
+<f satoru_n><f3d_wa>………<k><p>
+<f komai_n><f3d_wa>
+もうこのままやめてやろうかと
+思ってたんだけど<k><p>
+<f3d_o 0><f3d_i 1>
+野球でもスランプになってさ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>話題を変えましょう！<k><p>
+
+=== ctr_komai_byebye_03
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f3d 2 komai_02><f3d_tl 2>
+<f satoru_n><f3d_wa>スランプ抜けられそうですか？<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>
+抜けるっていうか<k><p>
+結局
+常にスランプなんだよね、僕…<k><p>
+<f3d_o 1><f3d_i 2>
+何やってもさ
+中途半端なんだよ…<k><p>
+<f satoru_n><f3d_wa>
+そんな！
+そんなことないですよ！<k><p>
+<f3d_o 2><f3d_i 0>
+<f komai_n><f3d_wa>そう？<k><p>
+<f satoru_n><f3d_wa>
+そもそも人生なんて<k>
+いつも順風満帆にいくわけ
+ないんですよ！<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>そうかな…<k><p>
+<f satoru_n><f3d_wa>
+そうですよ！
+頑張ってくださいよ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>ありがとう…<k><p>
+<f3d_of 2>
+<f3d 0 satoru_03><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>応援してます、コマダさん！<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>………<k><p>
+<f3d 0 satoru_03><f3d_on 0><f3d_tr 0>
+<f satpri_n><f3d_wa>
+俺、コマダさんが
+スタメンになれるように<k><p>
+精一杯頑張ります！<k><p>
+<f komai_n><f3d_wa>
+ははは、どうやって
+スタメンにしてくれるんだい？<k><p>
+<f satoru_n>まかせてください！<k><p>
+
+=== ctr_komai_byebye_04
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 komai_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>
+あれから俺<k>
+コマイさんが
+スタメンになれるように<k>
+神社に行って
+お参りしてきたんです！<k><p>
+<f komai_n><f3d_wa>
+え…ほんとかい？
+どこの神社だい？<k><p>
+<f satoru_n><f3d_wa>生米神社です！<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>あそこは縁切りの神様だよ…<k><p>
+
+=== ctr_komai_byebye_05
+<f3d 0 komai_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>またな！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>野球頑張ってください！<k><p>

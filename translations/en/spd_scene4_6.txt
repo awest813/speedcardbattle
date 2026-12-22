@@ -1,0 +1,180 @@
+=== sc4_6_msg_shop_01_01
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n>That was a good
+fight, <pl>!<k><p>
+<f ichijo_n>Yeah yeah.
+You did well!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>Heheh.<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>For now,<k><p>
+you've saved up
+enough points to<k><p>
+buy at least one
+pack!<k><p>
+So, let's go to
+Maruhige Shop<k><p>
+right away!<k><p>
+
+=== sc4_6_msg_shop_01_02
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><pl>, you did
+great!<k><p>
+<f ichijo_n>Yeah yeah.
+Good job!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>Heheh.<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>You've saved up
+enough points to<k><p>
+buy at least one
+more pack!<k><p>
+Let's go to
+Maruhige Shop<k><p>
+again!<k><p>
+
+=== sc4_6_msg_shop_01_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><pl>, good
+work!<k><p>
+<f ichijo_n>You're quite a
+hard worker!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>Heheh.<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>You've saved up
+even more<k><p>
+points,<k><p>
+enough for one
+more pack!<k><p>
+Let's go to
+Maruhige Shop!<k><p>
+
+=== sc4_6_msg_shop_02
+<bgm 100 slow>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f ichijo_n>Huh? You're
+going home<k><p>
+already?<k><p>
+You still have
+enough points<k><p>
+left to buy
+cards, you know?<k><p>
+<f haruka_n>That's right,
+<pl>. Let's<k><p>
+buy<k><p>
+as many as we
+can!<k>
+
+=== sc4_6_msg_shop_03
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n>You're right.
+Let's buy a bit<k><p>
+more.<k><p>
+<f haruka_n>That's right,
+that's right!<k>
+
+=== sc4_6_msg_shop_04
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n>No, somehow,
+using up all the<k><p>
+points feels
+like a waste...<k><p>
+<f ichijo_n>Is that so? Then
+let's use them<k><p>
+next time we
+come.<k>
+
+=== sc4_6_msg_shop_welcome_01
+<fo_a 15><bgm_s 15><fw>
+<bg_m bg_04>
+<fi_a 15><bgm 102 0><fw>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+Hey, welcome.
+Did you save up<k><p>
+points?<k><p>
+<f satoru_n>Yes, that's
+right!<k><p>
+<f tencho_n>I see, I see.<k><p>
+Then, before
+shopping, let me<k><p>
+explain just a
+little.<k><p>
+Cards, you see,<k><p>
+are categorized
+by series and<k><p>
+sold that way.<k><p>
+As for the
+series currently<k><p>
+available...<k><p>
+<fout_sub fast><fw>
+<bg_sub shop_4>
+<fin_sub fast><fw>
+"<color 2>World of Quest<color 0>"<k><p>
+and "<color 2>Monster
+Squad<color 0>",<k><p>
+those two kinds!<k><p>
+<f satoru_n>
+Waaarudo obu
+Kuesuto...<k><p>
+What kind of
+cards are in<k><p>
+that<k><p>
+one?<k><p>
+<j_c sc4_6_msg_shop_welcome_01_b>
+
+=== sc4_6_msg_shop_welcome_01_b
+<f tencho_n>
+"<color 2>World of Quest<color 0>"
+has basic,<k><p>
+easy-to-use
+cards!<k><p>
+Besides <cd 1> and
+<cd 17>, you know,<k><p>
+<cd 8> and <cd 3> are
+also in World<k><p>
+of Quest.<k><p>
+Of course,<k><p>
+it's packed with
+lots of cards<k><p>
+you've never
+seen!<k><p>
+Like <cd 10>...
+Do you know <cd 10>?<k><p>
+<f satoru_n>
+Kamikiri
+Maru...!<k><p>
+I feel like I've
+seen it<k><p>
+somewhere, or
+maybe not...<k><p>
+<f tencho_n>
+"<color 2>Monster Squad<color 0>"
+has more<k><p>
+advanced and
+unique cards.<k><p>
+This one has
+mostly cards you<k><p>
+don't know yet.<k><p>
+If you want an
+adventure, try<k><p>
+buying this one!<k><p>
+
+=== sc4_6_msg_shop_welcome_02
+<fo_a 15><bgm_s 15><fw>
+<bg_m bg_04>
+<fi_a 15><bgm 102 0><fw>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+Hey, you're back
+again. Welcome.<k><p>
+Buy lots and
+lots, okay!<k><p>

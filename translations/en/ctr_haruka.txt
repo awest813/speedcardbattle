@@ -1,0 +1,540 @@
+=== ctr_haruka_greet_01
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>Ah, it's <pl>.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hey. Funny
+running into you<k><p>
+here.<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 haruka_n><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f haruka_n><f3d_wa>
+Heh heh.<k><p>
+I'm already kind
+of a celebrity<k><p>
+here at Center
+Mall.<k><p>
+Haruka-chan's
+Undead deck is<k><p>
+seriously
+strong, you<k><p>
+know.<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>It's just a
+bluff, right?<k><p><f3d_of 0><f3d_on 3>
+<f haruka_n><f3d_wa>Want to find out
+if it's a bluff?<k><p><f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>You're on?<k><p>
+
+=== ctr_haruka_greet_02
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>Ah, it's
+<pl>-cchi.<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Don't call me
+<pl>-cchi.<k><p><f3d_of 0><f3d_on 2>
+Huh? Are you
+eating<k><p>
+something?<k><p>
+<f haruka_n><f3d_wa>I'm sucking on a
+candy.<k><p>
+<f satoru_n><f3d_wa>That's unusual.<k><p>
+<f haruka_n><f3d_wa>
+Kiyomi-cchi-san
+gave it to me<k><p>
+just<k><p>
+a little while
+ago~<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+Ah,
+I see.<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tl 0><f3d_on 0>
+<f_of><center><shake 10>Crunch!<k><p><l_l>
+<f3d 0 satoru_05><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>Gah! So you're a
+<shake 5>candy-biter!<k><p>
+<f3d 0 satoru_05><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f haruka_n><f3d_wa>I bite into it
+pretty early on.<k><p>
+
+=== ctr_haruka_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Heyy! Is your
+phone fixed...?<k><p>
+<f3d 0 haruka_15><f3d_tl 0><f3d_on 0>
+<f haruka_n><f3d_wa><shake 30>Uwaaaaaaah!!!!!<k><p>
+<f3d 0 satoru_05><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>!!!!!<k><p>
+<f3d 0 haruka_15><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_05><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 haruka_02><f3d_tl 3><f3d_p 3 2>
+<f haruka_n><f3d_wa>
+It got smashed
+to pieces!!!<wf 60><k><p><f3d_o 0><f3d_i 3>
+My phone got
+totally<k><p>
+busted...<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I knew it...<k><p>
+<f haruka_n><f3d_wa>Sniffle...<k><p>
+
+=== ctr_haruka_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey.<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f3d 1 haruka_05><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Hey, hey,
+<pl>!<k><p><f3d_o 0><f3d_i 1>
+Do you know why
+octopus ink<k><p>
+tastes bad!?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_05><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Because it's ink
+meant for<k><p>
+attacking its
+enemies, right?<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>
+Oh... So you
+already knew.<k><p>
+How<k><p>
+boring.<k><p>
+
+=== ctr_haruka_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Heyy.<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_on 0>
+<f haruka_n><f3d_wa>Come on, let's
+start!<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 haruka_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_02><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>What's with the
+suddenness?<k><p>
+<f haruka_n><f3d_wa>I've got a date
+after this<k><p>
+today!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Huh... a date?<k><p>
+<f3d_o 1><f3d_i 3>
+<f haruka_n><f3d_wa>
+Oh, are you
+jealous? Huh,<k><p>
+are<k><p>
+you jealous?<k><p>
+<f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>No way, you
+dummy.<k><p>
+
+=== ctr_haruka_greet_06
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hey.<k><p>
+How was it? The
+date.<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 haruka_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 haruka_16><f3d_tl 5><f3d_p 5 2>
+<f haruka_n><f3d_wa>
+Hmm... It was
+just so-so...<k><p>
+Piero-san wasn't
+in the show for<k><p>
+some reason,<k><p>
+and Pan-ta-kun
+was all wilted<k><p>
+from the heat...<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Haha...<k><p>
+<f3d_of 1><f3d_on 3>
+<f haruka_n><f3d_wa>
+But the rides
+were pretty fun.<k><p>
+<f satoru_n><f3d_wa>Ooh.<k><p>
+<f haruka_n><f3d_wa>Want to go
+together<k><p>
+sometime?<k><p>
+<f3d_o 2><f3d_i 4>
+<f3d 0 haruka_12><f3d_tl 0><f3d_p 0 2>
+<f satoru_n><f3d_wa>
+Hm?
+No thanks.<k><p><f3d_o 3><f3d_i 5><wf 30>
+<f3d_of 5><f3d_on 0>
+<f haruka_n><f3d_wa>
+What is with
+you!!! I was<k><p>
+nice<k><p>
+enough to invite
+you and<k><p>
+everything!!!<k><p>
+<f satoru_n><f3d_wa>Let's start the
+battle.<k><p>
+
+=== ctr_haruka_greet_07
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey.<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>Ah, <pl>...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_03><f3d_tl 2><f3d_p 2 2>
+<f haruka_n><f3d_wa>.........<wf 60><f3d_o 1><f3d_i 2>Let's
+battle.<k><p>
+
+=== ctr_haruka_battle_start1
+<f3d 0 haruka_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>
+Let's start! I'm
+not going easy<k><p>
+on<k><p>
+you!<k><p>
+<f satoru_n><f3d_wa>Please go easy
+on me.<k><p>
+
+=== ctr_haruka_battle_start2_win
+<f3d 0 haruka_12><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f haruka_n><f3d_wa>Come on, let's
+move on to the<k><p>
+next one, the
+next!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Don't get all
+irritated just<k><p>
+because you
+lost.<k><p>
+
+=== ctr_haruka_battle_start2_lose
+<f3d 0 haruka_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>Let's give it
+our all next<k><p>
+round<k><p>
+too!<k><p>
+<f satoru_n><f3d_wa>You're really
+easy to read.<k><p>
+
+=== ctr_haruka_battle_start3
+<f3d 0 haruka_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 haruka_11><f3d_tl 2><f3d_p 2 2>
+<f haruka_n><f3d_wa>The finals,
+huh...<k><p>
+<f satoru_n><f3d_wa>I'm gonna win.<k><p>
+
+=== ctr_haruka_battle_draw
+<f3d 0 haruka_16><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>No way!
+A draw!?<k><p>
+<f satoru_n><f3d_wa>That's rare!
+Let's go one<k><p>
+more<k><p>
+round!<k><p>
+
+=== ctr_haruka_battle_end_win
+<f3d 0 haruka_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>Boo...<k><p>
+<f satoru_n><f3d_wa>Stop making that
+face.<k><p>
+
+=== ctr_haruka_battle_end_lose
+<f3d 0 haruka_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>
+Eheheh.
+I won.<k><p>
+<f satoru_n><f3d_wa>Congrats.<k><p>
+
+=== ctr_haruka_trade_start
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Hey, I've got a
+favor to ask~<k><p>
+My "%s"
+and <pl>'s<k><p>
+"%s"<k><p>
+I was hoping
+you'd trade them<k><p>
+for me~<k><p>
+<f satoru_n><f3d_wa>
+A trade, huh.
+Let me think<k><p>
+about it<k><p>
+for a bit.<k><p>
+
+=== ctr_haruka_trade_please
+<f3d 0 haruka_05><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+It's fine,
+right? Please!<k><p>
+<f satoru_n><f3d_wa>Hmm, what should
+I do~<k><p>
+
+=== ctr_haruka_trade_ok
+<f3d 0 haruka_03><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Yay! I'll take
+good care of it!<k><p>
+<f satoru_n><f3d_wa>Be grateful!<k><p>
+
+=== ctr_haruka_trade_ng
+<f3d 1 haruka_16><f3d_tl 1><f3d_on 1>
+<f3d 0 haruka_12><f3d_tl 0>
+<f haruka_n><f3d_wa>
+Mean!<wf 40><f3d_of 1><f3d_on 0> Fine then!
+Please go home!<k><p>
+<f satoru_n><f3d_wa>
+Don't be mad! It
+was an important<k><p>
+card to me!<k><p>
+
+=== ctr_haruka_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Who did you
+battle at Center<k><p>
+Mall?<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>
+Hmm... I think I
+battled pretty<k><p>
+much everyone.<k><p>
+<f satoru_n><f3d_wa>
+Do you ever talk
+with them after<k><p>
+the battle?<k><p>
+<f3d_of 2><f3d_on 1>
+<f haruka_n><f3d_wa>
+Oh, yeah.
+I do, I do.<k><p>
+<f satoru_n><f3d_wa>Was anyone
+interesting?<k><p>
+<f haruka_n><f3d_wa>
+More like,<k><p>
+I end up
+cheering<k><p>
+Komai-san on
+like<k><p>
+crazy.<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_haruka_byebye_02
+<f3d 0 haruka_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tr 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f haruka_n><f3d_wa>Okay,<wf 20><f3d_o 0><f3d_i 1> I've gotta
+hurry home.<k><p>
+<f satoru_n><f3d_wa>Huh, what's up?<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1>
+<f3d 2 haruka_n><f3d_tl 2>
+<f haruka_n><f3d_wa>
+I asked
+Tomoya-kun<f3d_o 0><f3d_i 1> to<k><p>
+fix<k><p>
+my phone, see.<k><p>
+It should be
+about done by<k><p>
+now, so I'm
+going to pick it<k><p>
+up.<k><p>
+<f satoru_n><f3d_wa>Huh...
+seriously?<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>What's wrong?<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+No... I was just
+wondering if<k><p>
+it'll be okay...<k><p>
+Shouldn't you
+ask the<k><p>
+manufacturer<k><p>
+properly?<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+But he said he'd
+do it for free.<k><p>
+<f satoru_n><f3d_wa>But...<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f haruka_n><f3d_wa>
+Ah, I've gotta
+go!<k><p>
+See ya, byeee!<k><f3d_t 0><f3d_ro 0><p>
+
+=== ctr_haruka_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 haruka_16><f3d_tl 4><f3d_p 4 2>
+<f3d 5 haruka_15><f3d_tl 5><f3d_p 5 2>
+<f satoru_n><f3d_wa>
+By the way, how
+exactly did your<k><p>
+phone get
+broken?<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>
+The flip part
+won't close<k><p>
+anymore...<k><p>
+<f satoru_n><f3d_wa>It stays open
+all the time?<k><p>
+<f haruka_n><f3d_wa>When I try to
+close it,<wf 20><k><p>
+<shake 5>boing<wf 20>, like
+that.<k><p>
+<f satoru_n><f3d_wa>
+So it's not
+actually broken<k><p>
+inside...<k><p>
+Then isn't it
+fine?<f3d_o 0><f3d_i 3> Why not<k><p>
+hold it shut
+with a rubber<k><p>
+band or<k><p>
+something?<k><p>
+<f3d_o 2><f3d_i 4>
+<f haruka_n><f3d_wa>
+No way~<wf 30><f3d_o 4><f3d_i 5>
+That would be so<k><p>
+uncool!!!<k><p>
+
+=== ctr_haruka_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 haruka_n><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+See ya!<k><f3d_o 0><f3d_i 2>
+Takonoashihapon!<k><p>
+<f3d_o 1><f3d_i 3>
+<f haruka_n><f3d_wa>
+Huh?
+What's that?<k><p>
+
+=== ctr_haruka_byebye_05
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 haruka_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 haruka_01><f3d_tl 4><f3d_p 4 2>
+<f3d 5 satoru_n><f3d_tr 5><f3d_p 5 -2>
+<f satoru_n><f3d_wa>Who are you
+going on a date<k><p>
+with?<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>
+Oh, so you are
+curious. Hehehe~<k><p>
+<f satoru_n><f3d_wa>.........<k><f3d_o 2><f3d_i 3><wf 24><p>
+<f3d_o 3><f3d_i 4>
+<f haruka_n><f3d_wa>It's Yuuki-kun.<k><p>
+<f3d_of 0><f3d_on 5>
+<f satoru_n><f3d_wa>!<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f3d 1 haruka_05><f3d_tl 1>
+<f haruka_n><f3d_wa>
+I'm going to the
+amusement park<k><p>
+with Yuuki-kun.<k><p>
+The Piero-san I
+met here is<k><p>
+going<k><p>
+to be in a
+circus,<k><p>
+apparently,<k><p><f3d_o 0><f3d_i 1>
+and Pan-ta-kun
+has a show too!<k><p>
+<f satoru_n><f3d_wa>Ooh.<k><p>
+<f3d_ca>
+<f3d 0 haruka_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 haruka_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 haruka_03><f3d_tl 3><f3d_p 3 2>
+<f haruka_n><f3d_wa>
+Well then,<f3d_o 0><f3d_i 2> I'm
+off!<k><p><f3d_o 2><f3d_i 3>
+I'm so excited!<k><p>
+
+=== ctr_haruka_byebye_06
+<f3d 0 haruka_02><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>You're really
+not coming?<k><p>
+<f satoru_n><f3d_wa>To what?<k><p>
+<f3d 0 haruka_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 haruka_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f haruka_n><f3d_wa>To the amusement
+park~<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Hmm~<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_wa>Come on, let's
+go.<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>
+Then~ with
+everyone from<k><p>
+the<k><p>
+club.<k><p>
+<f3d_o 2><f3d_i 0>
+<f haruka_n><f3d_wa>
+Ehh~?<k><p>
+<f3d_ca>
+<f3d 0 haruka_02><f3d_tl 0><f3d_i 0>
+Tch... how
+boring...<k><p>
+
+=== ctr_haruka_byebye_07
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n><f3d_wa>Well, see ya!<f3d_o 0><f3d_i 1><k><p>
+<f haruka_n><f3d_wa>Hey, <pl>!<k><p>
+<f3d_o 1><f3d_i 0>
+<f satoru_n><f3d_wa>What?<k><p>
+<f3d_ca>
+<f3d 0 haruka_n><f3d_tl 0><f3d_i 0>
+<f3d 1 haruka_03><f3d_tl 1>
+<f haruka_n><f3d_wa>.........<wf 60><f3d_o 0><f3d_i 1>Never
+mind.<k><p>
+<f3d 0 haruka_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 haruka_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+<wf 30>I see...
+...Later!<f3d_t 1><k><f3d_lo 1><wf 60><f3d_o 0><f3d_i 2><wf 60><p>

@@ -1,0 +1,27 @@
+# wifi_free.txt: 6 entries, 94 Japanese chars
+
+=== wifi_msg_select_opp
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+デッキに、レア度<color 1>８<color 0>のカードを
+入れている人と対戦しますか？
+
+=== wifi_msg_matching
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+<color 1>%s<color 0>で
+探しています
+
+=== wifi_msg_found
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+対戦相手が見つかりました！
+
+=== wifi_button_star_free
+「８」を入れている人でもイイ！
+
+=== wifi_button_star_lower
+「８」を入れていない人がイイ！
+
+=== wifi_deck_name
+%sのデッキ

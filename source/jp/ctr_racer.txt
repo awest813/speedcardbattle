@@ -1,0 +1,205 @@
+# ctr_racer.txt: 17 entries, 933 Japanese chars
+
+=== ctr_racer_greet_01
+<f3d 0 racer_n><f3d_on 0><f3d_tl 0>
+<f racer_n><f3d_wa>こわっ！<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え！？
+な、何か怖かったですか！？<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 racer_02><f3d_p 3 2><f3d_tr 3>
+<f racer_n><f3d_wa>
+「こんにちは」を
+高速で言ったのだ。<k><p>
+<f3d_o 0><f3d_i 1><sof>
+聞き取れなかった<wf 8><f3d_o 1><f3d_i 3>かい？<k><p><son>
+<f satoru_n><f3d_wa>ちょっと無理でした…<k><p>
+<f3d_ca>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>俺の名前は速見駿。
+この世で最も速い男だ。<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>えー
+それは言い過ぎでしょー<k><p>
+<f racer_n><f3d_wa>嘘ではない！<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>５０ｍ何秒で走れますか？<k><p>
+<f3d_of 1>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>７秒２だ。<k><p>
+<f satoru_n><f3d_wa>（微妙…）<k><p>
+
+=== ctr_racer_greet_02
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>マナトット！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+「また会ったな
+　とっとと始めようぜ！」<k><p>
+ですか？<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>察しがよくなってきたな。<k><p>
+<f satoru_n><f3d_wa>ところで、なんで
+ハンドル持ってきてるんですか？<k><p>
+<f3d_of 1>
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f3d 1 racer_02><f3d_tl 1>
+<f3d 2 racer_02><f3d_tr 2>
+<f racer_n><f3d_wa>これか？
+これはマイハンドルだ。<k><p>
+マシンと一体化するために
+常日頃から持ち歩いているのだよ。<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>こうして手を<f3d_o 1><f3d_i 2><f3d_wa>なじませているのだ。<k><p>
+<f satoru_n><f3d_wa>プロですね～<k><p>
+
+=== ctr_racer_greet_03
+<f3d 0 racer_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 racer_02><f3d_tr 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f racer_n><f3d_wa>やあ！<wf 30><k>
+………………………<wf 30><k><p><f3d_of 0><f3d_on 2>
+また会おう！<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>速過ぎですよ…<k><p>
+
+=== ctr_racer_battle_start1
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa>さぞ<f3d_of 0><f3d_on 1>っ！<k><p>
+<f satoru_n><f3d_wa>「さっそく始めるぞ！」ですか？<k><p>
+
+=== ctr_racer_battle_start2_win
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>スピードでは
+負けていなかったのだが…<k><p>
+<f satoru_n><f3d_wa>じっくり考えることも大切ですよ<k><p>
+
+=== ctr_racer_battle_start2_lose
+<f3d 0 racer_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f racer_n><f3d_wa>あまりのスピードに
+<f3d_t 0>ついて来れなかった<f3d_t 0>かい？<k><p>
+<f satoru_n><f3d_wa>そうでもないです…
+交替でやってますから…<k><p>
+
+=== ctr_racer_battle_start3
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa><wf 30>ツナ<f3d_of 0><f3d_on 1>っ！<k><p>
+<f satoru_n><f3d_wa>「ついに決勝戦だな」でしょうか…<k><p>
+
+=== ctr_racer_battle_draw
+<f3d 0 racer_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f racer_n>引き分けとは…！
+俺には時間が無いのに！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>まぁまぁ
+ゆっくりやりましょうよ<k><p>
+
+=== ctr_racer_battle_end_win
+<f3d 0 satoru_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>勝ったぜー！！！<k><p>
+<f racer_n><f3d_wa>俺は落ち込みなどしない。
+立ち直りの早さも光速なのだ。<k><p>
+
+=== ctr_racer_battle_end_lose
+<f3d 0 racer_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f racer_n><f3d_wa>わはははは！<wf 40><k><p>
+<f3d_of 0><f3d_on 1>
+ちなみにこれは今勝ったことを
+喜んでいるのではない。<k><p>
+２回先の試合に勝ったことを
+喜んでいるのだ。<k><p>
+<f satoru_n><f3d_wa>くっ…<k><p>
+
+=== ctr_racer_trade_start
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>
+こちらピットイン！<k><p>
+タイヤを交換するように
+カードを交換しないか？<k><p>
+俺の「%s」と
+その「%s」だ！<k><p>
+返事は２秒以内！<k><p>
+<f satoru_n><f3d_wa>えーっ！<k><p>
+
+=== ctr_racer_trade_please
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f racer_n><f3d_wa>サドっ！<k><p>
+<f satoru_n><f3d_wa>「さあ、どうする？」か…<k><p>
+
+=== ctr_racer_trade_ok
+<f3d 0 racer_02><f3d_i 0><f3d_tr 0>
+<f racer_n><f3d_wa>カスっ！<k><p>
+<f satoru_n><f3d_wa>「感謝する」って
+言ってるんですよね！？<k><p>
+
+=== ctr_racer_trade_ng
+<f3d 0 racer_n><f3d_i 0><f3d_tl 0>
+<f3d 1 racer_01><f3d_tl 1>
+<f racer_n><f3d_wa>
+ピットインまでしたのに…
+何もせずに終了だ！<k><p>
+<f3d_of 0><f3d_on 1>
+こんな話があるか！<k><p>
+<f satoru_n><f3d_wa>タイヤ交換と
+一緒にしないでくださいよ…<k><p>
+
+=== ctr_racer_byebye_01
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_02><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3>
+<f racer_n><f3d_wa><wf 40><f3d_of 0><f3d_on 1>まつたけっ！<k><p>
+<f satoru_n><f3d_wa>ま…また会おう？<k>
+つ…つぎ会う時は？<k>
+た…たぶん？<k>
+け…<wf 60><f3d_of 2><f3d_on 3>け…？<wf 60>なんだろう…<k><p>
+
+=== ctr_racer_byebye_02
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 racer_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_04><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>
+そのハンドル、僕にもちょっと
+握らせてもらえませんか？<k><p>
+<f racer_n><f3d_wa>よし、いいだろう<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>わーい<k><p>
+<f3d_o 0><f3d_i 1>
+<f racer_n><f3d_wa>………<wf 60><f3d_o 1><f3d_i 0><f3d_wa><wf 60>
+<f3d_of 3>
+<f3d 0 racer_n><f3d_tl 0>
+<f3d 1 racer_01><f3d_tl 1>
+<f3d_on 1><wf 20><f3d_of 1><f3d_on 0><wf 8><f3d_of 0>
+<f3d_on 1><wf 70><f3d_of 1><f3d_on 0><wf 60>………<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f racer_n><f3d_wa>と、とれない…<k><p>
+
+=== ctr_racer_byebye_03
+<f3d 0 racer_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 racer_02><f3d_tr 3><f3d_p 3 2>
+<f racer_n><f3d_wa>
+ではまた！<k><f3d_o 0><f3d_i 3>
+………………………<wf 30><k><p><f3d_of 3><f3d_on 0>
+やあ！また会ったな！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>速過ぎですって…<k><p>

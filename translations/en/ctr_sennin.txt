@@ -1,0 +1,301 @@
+=== ctr_sennin_greet_01
+<f3d 0 satoru_01><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><shake 10>Hello!!!!!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>You've got
+spirit, I'll<k><p>
+give<k><p>
+you that.<k><p>
+<f satoru_n><f3d_wa>
+I figured if I
+didn't greet you<k><p>
+loudly, you
+might not hear<k><p>
+me.<k><p>
+<f sennin_n><f3d_wa>Hmph.<k><p>
+<f satoru_n><f3d_wa>
+Ah, sorry...<k><p>
+
+=== ctr_sennin_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hello!!!!!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f sennin_n><f3d_wa>
+It's been a
+while. Have you<k><p>
+been well?<k><p>
+<f satoru_n><f3d_wa>
+Oh, you actually
+remembered me?<k><p>
+<f sennin_n><f3d_wa>Hmph.<k><p>
+<f satoru_n><f3d_wa>Ah, sorry...<k><p>
+
+=== ctr_sennin_greet_03
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Helloooo!!!!!<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_04><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>
+You don't have
+to shout so<k><p>
+loud, I<k><p>
+can hear you!!!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Ah, excuse me...<k><p>
+I just kind of
+get anxious<k><p>
+about it.<k><p>
+<f sennin_n><f3d_wa>Hmph.<k><p>
+
+=== ctr_sennin_greet_04
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa><shake 4>He!<shake 4><wf 8>ll!<shake 4><wf 8>o!<shake 4><wf 8>...<k><p>
+<f sennin_n><f3d_wa>I told you, I
+can hear you!!!<k><p>
+
+=== ctr_sennin_battle_start1
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+The power of
+nature is great.<k><p>
+I shall show you
+that power now.<k><p>
+<f satoru_n><f3d_wa>
+A nature-type
+deck, right?<k><p>
+
+=== ctr_sennin_battle_start2_win
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+Angering nature
+leads to<k><p>
+terrible<k><p>
+things!<k><p>
+<f satoru_n><f3d_wa>Nature sure is
+scary.<k><p>
+
+=== ctr_sennin_battle_start2_lose
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+Nyaah, have you
+learned the<k><p>
+terror of
+nature~?<k><p>
+<f satoru_n><f3d_wa>That's only one
+loss for me.<k><p>
+
+=== ctr_sennin_battle_start3
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>
+Everyone in the
+mountains! Lend<k><p>
+me a little of
+your power!<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_sennin_battle_draw
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+It's a draw,
+apparently,<k><p>
+Gramps.<k><p>
+<f sennin_n><f3d_wa>Don't call me
+Gramps!!!<k><p>
+
+=== ctr_sennin_battle_end_win
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>A body this old
+needs to be<k><p>
+treated with
+care...<k><p>
+<f satoru_n><f3d_wa>
+You're not just
+any old man, are<k><p>
+you?<k><p>
+
+=== ctr_sennin_battle_end_lose
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>Muhhya!
+I won!<k><p>
+<f satoru_n><f3d_wa>It's more
+frustrating when<k><p>
+you're genuinely
+happy about<k><p>
+it...<k><p>
+
+=== ctr_sennin_trade_start
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+Oh yes.<k><p>
+I could share
+some of the<k><p>
+mountain's
+bounty with you,<k><p>
+I suppose!<k><p>
+My "%s"
+for your<k><p>
+"%s"<k><p>
+I'll trade them
+with you.<k><p>
+<f satoru_n><f3d_wa>
+A trade? Please
+wait a moment.<k><p>
+
+=== ctr_sennin_trade_please
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>How about it?
+It's fresh from<k><p>
+the mountain,
+you know.<k><p>
+<f satoru_n><f3d_wa>Hmm~...<k><p>
+
+=== ctr_sennin_trade_ok
+<f3d 0 sennin_02><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>How honest of
+you.<k><p>
+<f satoru_n><f3d_wa>I'll gratefully
+accept it.<k><p>
+
+=== ctr_sennin_trade_ng
+<f3d 0 sennin_01><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>Not so honest,
+are you...<k><p>
+<f satoru_n><f3d_wa>I'll take it
+another time.<k><p>
+
+=== ctr_sennin_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Grandpa, how old
+are you?<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+Estimated age:
+120 years.<k><p>
+And besides, I'm
+not just any old<k><p>
+man.<k><p>
+I'm a hermit.<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>A hermit!?<k><p>
+<f sennin_n><f3d_wa>I came down from
+the mountain,<k><p>
+I'll have you
+know.<k><p>
+<f satoru_n><f3d_wa>Which mountain?<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+Huh?<k><p><wf 60>
+Um... well...<k><p>
+the mountain...
+behind... over<k><p>
+there...<k><p>
+<f satoru_n><f3d_wa>H-huh?<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 sennin_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f sennin_n><f3d_wa>
+You know... come
+on... behind the<k><p>
+community
+center... there<k><p>
+was a mountain,
+wasn't there...<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+H-huh? What
+place are you<k><p>
+talking<k><p>
+about?<k><p>
+<f3d_o 0><f3d_i 1>
+<f sennin_n><f3d_wa>Oh, come on...
+what does it<k><p>
+matter where!<k><p>
+
+=== ctr_sennin_byebye_02
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>Well then, I
+suppose I'll<k><p>
+head<k><p>
+back to the
+hotel.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+What!? You're
+staying at a<k><p>
+hotel!?<k><p>
+<f3d_of 2>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+It's quite
+comfortable, you<k><p>
+know.<k><p>
+Not only can you
+stay for 3990<k><p>
+yen, but it even
+comes with a<k><p>
+sauna.<k><p>
+<f satoru_n><f3d_wa><shake 10>A capsule
+hotel!?<k><p>
+
+=== ctr_sennin_byebye_03
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>Are you going
+back to the<k><p>
+hotel<k><p>
+today too?<k><p>
+<f sennin_n><f3d_wa>
+No, today<k><p>
+I'll be staying
+at the comic<k><p>
+cafe<k><p>
+in front of the
+station.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Staying at a
+comic cafe!?<k><p>
+<f sennin_n><f3d_wa>
+Not only are
+DVDs unlimited,<k><p>
+but there's even
+a shower room!<k><p>
+They even sell
+spare underwear!<k><p>
+<f satoru_n><f3d_wa>Whoa~...<k><p>
+<f sennin_n><f3d_wa>
+Maybe that's
+what they mean<k><p>
+when<k><p>
+they talk about
+heaven.<k><p>
+<f3d_of 2><f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Uhh... yeah.<k><p>
+
+=== ctr_sennin_byebye_04
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 sennin_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>Well then, today
+too, I'll return<k><p>
+to the hotel<f3d_o 0><f3d_i 1>, I
+suppose.<k><p>
+<f satoru_n><f3d_wa>Good night~<k><p>

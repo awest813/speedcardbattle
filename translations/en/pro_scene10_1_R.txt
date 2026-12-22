@@ -1,0 +1,320 @@
+=== sc10_1_R_msg_01
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>1 more win<color 0>
+in Pro Rules,<k><p>
+you'll<k><p>
+earn that right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much!<k><p>
+I'll do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_02
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>2 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much!<k><p>
+I'll do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_03
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>3 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much!<k><p>
+I'll do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_04
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>4 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much!<k><p>
+I'll do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_05
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>5 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much!<k><p>
+I'll do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_06
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>6 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much! I'll<k><p>
+do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_07
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>7 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much! I'll<k><p>
+do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_08
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>8 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much! I'll<k><p>
+do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_09
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>9 more wins<color 0>
+in Pro Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much! I'll<k><p>
+do my best!<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_10
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>Welcome!<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p>
+Huh... um... now
+then...<wf 30><f3d_o 1><f3d_i 2><k><p>
+What was I here
+for again...<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>-sama is
+currently<k><p>
+<se 33>aiming to earn
+the right to<k><p>
+challenge <color 1>Master
+X<color 0>!<k><p>
+With <color 1>10 more
+wins<color 0> in Pro<k><p>
+Rules,<k><p>
+you'll earn that
+right,<k><p>
+so please do
+your best!<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+Yes! Thank you
+very much! I'll<k><p>
+do my best!<k><p><bgm_stop normal>

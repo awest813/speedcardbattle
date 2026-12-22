@@ -1,0 +1,93 @@
+=== sc2_1_msg_01
+<se 23><f haruka_n>
+Excuse uuus.<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 -1><f3d_tl 0><f3d_wa>
+<f3d 1 satoru_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1><f satoru_n><f3d_wa>
+Excuse us.<k><p>
+<f haruka_n><bgm 112 0>Um~, sensei.<k><p>
+<j sc2_1_msg_02>
+
+=== sc2_1_msg_02
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0>
+<f sensei_n><f3d_wa><se 32>
+Hm? What is it?
+Both of you<k><p>
+together...<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+We have a favor
+to ask, sensei.<k><p>
+<f3d 0 sensei_n><f3d_tr 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+No hints for
+the test!<k><p>
+<f3d 0 haruka_02><f3d_tl 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_tl 2><f3d_p 2 1>
+<f haruka_n><f3d_wa>
+Not that! Um...<k><p><se 32>
+<f sensei_n>.........?<k><p>
+<f haruka_n>(<pl>... you
+tell him.)<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n>
+(Me? Okay...)<k><p>
+<j sc2_1_msg_03>
+
+=== sc2_1_msg_03
+<f3d 0 satoru_02><f3d_on 0><f3d_tl><f satoru_n><f3d_wa>
+Sensei! We want
+to start a club!<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr><f sensei_n><f3d_wa>
+Club? What kind?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa><se 19>
+Card Hero.<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+Card Hero?
+What's that?<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+A card game!
+It's super huge!<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+Never heard of
+it.<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+Please, sensei!<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+Starting a club
+takes work.<k><p>
+Why do you even
+want one?<k><p>
+<j sc2_1_msg_04>
+
+=== sc2_1_msg_04
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_05><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_16><f3d_p 3 -1><f3d_tl 3>
+<f3d_i 0><f3d_i 1><f haruka_n><f3d_wa>
+<bgm_stop 0><se 22>
+To get on TV.<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n>
+(H-hey...!)<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><se 26>
+(Ah...!)<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 sensei_02><f3d_i 0><f3d_tr 0>
+<f3d 1 sensei_n><f3d_tr 1><f sensei_n><f3d_wa>
+To get on TV?<k><p>
+For such a
+shallow reason?<k><p><f3d_o 0><f3d_i 1>
+No way! Denied!<k><p><f3d_ca>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+W-wait, it's not
+just that...<k><p>
+Clubs build
+character...!<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+No, no. Go home.<k><p>
+<f3d 0 haruka_04><f3d_i 0><f3d_p 0 -1><f3d_tl 0><f3d 1 satoru_12><f3d_i 1><f3d_p 1 1><f3d_tl 1><f satoru_n><f3d_wa>
+...<se 31><k><p>
+<sc scene2_2>

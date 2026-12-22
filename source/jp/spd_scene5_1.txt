@@ -1,0 +1,126 @@
+# spd_scene5_1.txt: 4 entries, 602 Japanese chars
+
+=== sc5_1_msg_01
+<bgm 76 0>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+着いた…
+ここがクラマクラブ…<k><p>
+<f haruka_n>立派なお屋敷だね～<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa><se 26>
+あ…ごめん、２人とも<k>
+僕、ちょっと用事を思い出したから
+ここで失礼するよ。<k><p>
+頑張って勝ち抜いてね！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa><se 32>
+えぇっ！？
+そうなんですか！？<k><p>
+<f satoru_n>一条先輩がいないと
+心細いなぁ…<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f ichijo_n>大丈夫！
+健闘を祈ってるよ、じゃ！<se 34><f3d_oa><f3d_wa><k><p>
+<j sc5_1_msg_02>
+
+=== sc5_1_msg_02
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_02><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+なんの用事だろうね。
+まあいっ<f3d_o 0><f3d_i 1>か、頑張ろ！<k><p>
+<f satoru_n>よし、<f3d_o 2><f3d_i 3>じゃ
+インターホンを押すぞ<k><p>
+<f3d_oa>
+<se 27><f_of><center>ピンポーン<l_l><k><p><p>
+<f_of><center2>はい
+どちら様ですか？<k><p><p><l_l>
+<f satoru_n>あ、あの
+僕、門広中学校から…<k><p>
+<f_of><center2>ああ、<pl>さんですね。
+うかがっていますよ。<k><p><p><center>
+どうぞおあがりください。<k><p><l_l>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+おあがりください、だって！
+行こ、<pl>！<k><p>
+<f satoru_n>あ、ああ！<bgm_stop normal><k><p>
+<win_off>
+<fout_main 15><se 39>
+<excmd bgoff_main bg_20 0>
+<fwait>
+<j sc5_1_msg_03>
+
+=== sc5_1_msg_03
+<excmd bgload_main bg_17 0>
+<fin_main 15>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f3d 2 haruka_16><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 haruka_01><f3d_p 3 -1><f3d_tl 3>
+<f3d 4 haruka_01><f3d_p 4 -1><f3d_tr 4>
+<f haruka_n><win_on><f3d_wa><se 12>
+うひゃあ～
+なんか、高級感漂う<f3d_o 1><f3d_i 2>部屋だね～<k><p>
+<f satoru_n>おい、ハルカ…
+あんまりキョロキョロするなよ<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n>クラマさんはどこかな？<k><p>
+<f3d_oa>
+<f3d 0 kurama_n><f3d_ri 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+いやいや
+お待たせしました。<bgm 125 0><k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1><f3d_wa>
+<f haruka_n><se 26>あ、こんにちは<k><p>
+<f satoru_n>あなたがクラマさんですか？<k><p>
+<f3d_of 1>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>いかにも。
+私がクラマですよ。<k><p>
+<j sc5_1_msg_04>
+
+=== sc5_1_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 1><f3d_tl 2>
+<f satoru_n><f3d_wa>
+あの、ここに
+カードヒーローのツワモノが<k>
+３人いるって
+きいてきたんですけど…<k><p>
+<f haruka_n>その３人を<k>
+<se 13>コテンパンにするために
+来たんですよ！<k><p>
+ね！<pl>！<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><se 26>お、おい…！<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+君達のことは<k>
+君達の教頭先生から
+きいていますよ。<k><p>
+はてさて<k>
+うちの３人に勝ち抜くことが
+できるかな？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><f3d_wa>
+<f satoru_n><se 19>頑張りますっ！<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>
+それじゃあ
+１人目を呼んでくるから<k>
+そこで待っていなさい。<f3d_oa><f3d_wa><k><p><bgm_stop normal>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+どんな人が来るんだろうね<k><p>
+<sc scene5_2>

@@ -1,0 +1,164 @@
+# wireless.txt: 38 entries, 523 Japanese chars
+
+=== wls_msg_top
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ワイヤレス通信の方法を
+選んでください。
+
+=== wls_msg_recruit
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+バトラーのサンカを
+待っています
+
+=== wls_msg_search
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ボシュウ中のバトラーを
+探しています
+
+=== wls_msg_join
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どなたとバトルしますか？
+
+=== wls_msg_connect
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+このバトラーと通信しますか？
+
+=== wls_msg_find
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+バトラーが見つかりました！
+このバトラーと通信しますか？
+
+=== wls_msg_select_parent
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+相手の方の選択が終わるのを
+待っています
+
+=== wls_msg_trans_data
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+データを送信しています
+
+=== wls_msg_save
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+データを保存しています。
+
+=== wls_msg_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+通信を切断しています
+
+=== wls_msg_recipe_change
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+レシピを交換しています
+
+=== wls_msg_recipe_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+レシピを交換しました。
+
+=== wls_msg_mode
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのモードをプレイしますか？
+
+=== wls_msg_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのルールでバトルしますか？
+
+=== wls_msg_error
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+相手の方との通信が
+切断されました。
+
+=== wls_msg_error2
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+通信が切断されました。
+
+=== wls_msg_push_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+「OK」をタッチして
+先へお進みください。
+
+=== wls_msg_opp_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+相手の方が通信を
+切断しています
+
+=== wls_msg_end
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ワイヤレスモードを
+終了しますか？
+
+=== wls_msg_off
+<win_off><f3d_oa><f3d_wa>
+
+=== wls_dw_wait
+しばらくお待ちください。
+
+=== wls_dw_cut
+通信を終了しますか？
+
+=== wls_dw_get_recipe
+新しいレシピを%dコもらいました。
+
+=== wls_dw_no_recipe
+新しいレシピはありませんでした。
+
+=== wls_dw_friend_many
+トモダチリストがいっぱいです。
+リストに追加できませんでした。
+
+=== wls_dw_error
+通信エラーが発生しました。
+「ＯＫ」をタッチしてください。
+
+=== wls_dw_cancel_parent
+通信を拒否しました。
+
+=== wls_dw_cancel_child
+通信を断られました。
+
+=== wls_dw_stop
+通信を切断しました。
+
+=== wls_top_recruit
+ボシュウ
+
+=== wls_top_join
+サンカ
+
+=== wls_mode_battle
+バトル
+
+=== wls_mode_trade
+トレード
+
+=== wls_mode_recipe
+レシピコウカン
+
+=== wls_rule_spd
+スピードバトル
+
+=== wls_rule_jr
+ジュニアルール
+
+=== wls_rule_sr
+シニアルール
+
+=== wls_rule_pro
+プロルール

@@ -1,0 +1,322 @@
+# ctr_kiyomi.txt: 21 entries, 1651 Japanese chars
+
+=== ctr_kiyomi_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>こんちー
+キヨミっすー<k>
+名前なんてゆーの？<k><p>
+<f satoru_n><f3d_wa>あ、<pl>です<k><p>
+<f kiyomi_n><f3d_wa><pl>ー？<k>
+<pl>っち
+<pl>っちー<k>
+<f3d_o 0><f3d_i 1>
+あははははー<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n>ははは<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っちガム食べるー？<k><p>
+<f satoru_n><f3d_wa>あ、いただきます
+なんのガムっすか？<k><p>
+<f kiyomi_n><f3d_wa>なんかのガムー
+あははははー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ははは<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っち
+キヨミっちのおとーとに似てるー<k><p>
+<f satoru_n><f3d_wa>そうですか
+どの辺が似てますか？<k><p>
+<f kiyomi_n><f3d_wa>キヨミっちのおとーとも中学生ー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>へー…<k><p>
+
+=== ctr_kiyomi_greet_02
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、<pl>っちだ<k>
+<pl>っち
+<pl>っちー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+ははは
+<pl>っちでーす<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>キヨミっち思い出したよー<k><p>
+<f satoru_n><f3d_wa>え、何をですか？<k><p>
+<f kiyomi_n><f3d_wa>ホラ
+なんとかまなみって人の名前ー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ああ、なんでした？<k><p>
+<f kiyomi_n><f3d_wa>えっとねー<k><p>
+<f satoru_n><f3d_wa>はい<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、忘れちゃったー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>………<wf 60><k><p>
+
+=== ctr_kiyomi_greet_03
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、<pl>っちだー<k>
+<pl>っち
+<pl>っちー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ははは<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>キヨミっち、おとーとに<k>
+<pl>っちのこと
+話したんだー<k><p>
+<f satoru_n><f3d_wa>へー
+なんて話したんですか？<k><p>
+<f kiyomi_n><f3d_wa>一緒にカードヒーロー
+やったんだよーって<k><p>
+<f satoru_n><f3d_wa>なんか言ってました？<k><p>
+<f kiyomi_n><f3d_wa>んっとねー<k>
+「へー」
+って言ってたー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>へー…<k><p>
+
+=== ctr_kiyomi_greet_04
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、<pl>っちだー<k>
+<pl>っち
+<pl>っちー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ははは
+<pl>っちですー<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、そーそー<k>
+おとーとに
+あのことお願いしといたよー<k><p>
+<f satoru_n><f3d_wa>あのことって？<k><p>
+<f kiyomi_n><f3d_wa><pl>っちの
+おとーとになってあげてーって<k><p>
+<f satoru_n><f3d_wa>でも弟さん
+僕より年上ですよね？<k><p>
+なんて言ってました？<k><p>
+<f kiyomi_n><f3d_wa>「うん、いいよー」
+って言ってたよー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>（マジでか…）<k><p>
+
+=== ctr_kiyomi_greet_05
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、<pl>っちだー<k><p>
+<pl>っち
+<pl>っちー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ははは
+よろしくお願いします<k><p>
+
+=== ctr_kiyomi_battle_start1
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>はじめよー<k><p>
+<f satoru_n><f3d_wa>よろしくお願いします！<k><p>
+
+=== ctr_kiyomi_battle_start2_win
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>キヨミの負けー
+あははー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ははは
+２回戦いきましょう<k><p>
+
+=== ctr_kiyomi_battle_start2_lose
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>負けた…！<k><p>
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>わーい勝ったー
+ひろみっちにメールしよー<k><p>
+
+=== ctr_kiyomi_battle_start3
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あれー？
+もう１回やるのー？<k><p>
+<f satoru_n><f3d_wa>そうですね
+決勝戦です<k><p>
+
+=== ctr_kiyomi_battle_draw
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>え、なになにー？<k><p>
+<f satoru_n><f3d_wa>ひきわけです
+もう１回です<k><p>
+
+=== ctr_kiyomi_battle_end_win
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>今のどっち勝ったのー？<k><p>
+<f satoru_n><f3d_wa>ぼ、僕ですよ！<k><p>
+
+=== ctr_kiyomi_battle_end_lose
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っち
+のどかわかないー？<k><p>
+<f satoru_n><f3d_wa>（勝った感想とかないのかな）<k><p>
+
+=== ctr_kiyomi_trade_start
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>あ、そーそー
+キヨミっち欲しいカードあんだー<k>
+<pl>っちが持ってたら
+コーカンして欲しいなー<k><p>
+<f satoru_n><f3d_wa>持ってるかなー<k><p>
+<f kiyomi_n><f3d_wa>えっとねー<k>
+「%s」あげるから
+「%s」ちょーだい<k><p>
+<f satoru_n><f3d_wa>それなら持ってますよ
+ちょっと待ってください<k><p>
+
+=== ctr_kiyomi_trade_please
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>よろしくっすー<k><p>
+<f satoru_n><f3d_wa>んー<k><p>
+
+=== ctr_kiyomi_trade_ok
+<f3d 0 kiyomi_01><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>ありがとー<k><p>
+<f satoru_n><f3d_wa>こちらこそ<k><p>
+
+=== ctr_kiyomi_trade_ng
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>ありがとー<k><p>
+<f satoru_n><f3d_wa>いや…
+断ったんですけど…<k><p>
+
+=== ctr_kiyomi_byebye_01
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>ねーねー
+<pl>っち<k>
+芸能人誰好きー？<k><p>
+<f satoru_n><f3d_wa>ん～
+特にいないっすね～<k>
+キヨミっちさんは誰か
+好きな人いるんすか？<k><p>
+<f kiyomi_n><f3d_wa>キヨミっちあの人好きー<k>
+名前なんだっけー
+ほらーイケメンのー<k><p>
+<f satoru_n><f3d_wa>誰だろう…<k><p>
+<f kiyomi_n><f3d_wa>イケメンの人いるじゃーん
+なんだっけー名前ー<k><p>
+<f satoru_n><f3d_wa>ちょっとわかんないっす…<k><p>
+<f kiyomi_n><f3d_wa>あとねー、あの人好きー
+えっとねー、なんとかまなみー<k><p>
+<f satoru_n><f3d_wa>あー、何まなみでしたっけ…
+どの辺が好きなんですか？<k><p>
+<f kiyomi_n><f3d_wa>えっとねーかわいーとこー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_01><f3d_wa>はあ<k><p>
+
+
+=== ctr_kiyomi_byebye_02
+
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っち
+アメ食べるー？<k><p>
+<f satoru_n><f3d_wa>あ、じゃあいただきます<k><p>
+<f kiyomi_n><f3d_wa>アメ噛んで食べる人ー？<k><p>
+<f satoru_n><f3d_wa>いや、僕は噛まないですー<k><p>
+<f kiyomi_n><f3d_wa>キヨミも噛まない派ー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>へー…<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っちやっぱ
+キヨミっちのおとーとに似てるー<k><p>
+<f satoru_n><f3d_wa>そうですかー…<k><p>
+<f kiyomi_n><f3d_wa>おとーとの写真見るー？<k>
+こないだ遊園地で
+パンダと撮ったんだってー<k><p>
+<f satoru_n><f3d_wa>あ、見せてください<k><p>
+<f kiyomi_n><f3d_wa>ほらねー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_01><f3d_wa>（全然似てない…）<k><p>
+
+=== ctr_kiyomi_byebye_03
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っちは
+きょーだいいるのー？<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>あ、いないですー
+ひとりっこなんですよー<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>へー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>はい<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>………<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>すみません
+話、終わっちゃって<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>おとーと貸してあげよっかー<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え？<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>おとーと欲しーでしょー<k><p>
+<f satoru_n><f3d_wa>うーん…まあ
+欲しいこともある…かなあ…<k><p>
+<f3d_of 0><f3d_on 1>
+<f kiyomi_n><f3d_wa>じゃーよかったねー<k><p>
+<f satoru_n><f3d_wa>弟さん
+おいくつなんですか？<k><p>
+<f3d_of 1><f3d_on 0>
+<f kiyomi_n><f3d_wa>中３だよー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>（年上…）<k><p>
+
+=== ctr_kiyomi_byebye_04
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っちのママって
+どんな人ー？<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>あー
+専業主婦ですよ<k><p>
+勉強に関しては
+それほどうるさくないですけど<k>
+しつけに関しては
+けっこう厳しいですね<k><p>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa>へー<k><p>
+<f satoru_n><f3d_wa>キヨミっちさんのお母さんは？<k><p>
+<f kiyomi_n><f3d_wa>んっとねー
+パーマかかってるー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_01><f3d_tr 2>
+<f satoru_n><f3d_wa>パーマ…<k><p>
+<f kiyomi_n><f3d_wa><pl>っちのパパは
+どんな人ー？<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>えっと…
+パーマではないですね～<k><p>
+<f kiyomi_n><f3d_wa>へー<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>キヨミっちさんのお父さんは？<k><p>
+<f3d_of 2>
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiyomi_01><f3d_tl 1>
+<f kiyomi_n><f3d_wa>んっとねー
+靴が似合うー<k><p>
+<f satoru_n><f3d_wa>へ、へー…<k><p>
+<f kiyomi_n><f3d_wa>あ、キヨミっち
+そろそろ塾の時間だから帰るね<k>
+<f3d_of 0><f3d_on 1>
+ばいばーい<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+さようなら～<k><p>
+（塾行ってるのかー…）<k><p>
+
+=== ctr_kiyomi_byebye_05
+<f3d 0 kiyomi_n><f3d_i 0><f3d_tl 0>
+<f kiyomi_n><f3d_wa><pl>っち
+またねー<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>さよならー<k><p>

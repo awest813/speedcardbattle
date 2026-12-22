@@ -1,0 +1,18 @@
+=== sc5_7_C_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Gah... a draw!?<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+You're pretty
+good.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+We fight until
+it's settled,<k><p>
+right!?<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+Of course.
+Come at me.<k><p><bgm_stop normal>

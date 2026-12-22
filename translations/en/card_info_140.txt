@@ -1,0 +1,13 @@
+=== c_bat_hlp_140
+A capricious goddess
+protects you from enemy
+attacks. But because she
+is capricious, sometimes
+she won't. Still, when
+you receive her
+blessing, you will
+surely feel her
+presence...
+
+=== c_alias_hlp_140
+Perfect Defense If Lucky

@@ -1,0 +1,319 @@
+=== sc4_1_msg_01
+<bgm 100 0>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -3><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 0><f3d_tl 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 haruka_n><f3d_p 3 -3><f3d_tr 3>
+<f3d 4 satoru_n><f3d_p 4 0><f3d_tr 4>
+<f3d 5 ichijo_n><f3d_p 5 3><f3d_tr 5>
+<f tokita_n><f3d_wa>Hey~~~!<k><p>
+<f3d_o 1><f3d_i 4><wf 10>
+<f3d_o 0><f3d_i 3><wf 4>
+<f3d_o 2><f3d_i 5>
+<f satoru_n>Ah, Makoto-kun.<k><p>
+Tokita's with
+them too.<k><p>
+<f haruka_n>What's wrong?
+You're all out<k><p>
+of<k><p>
+breath.<k><p>
+<f3d_of 3><f3d_of 4><f3d_of 5>
+<f3d 0 makoto_05><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_on 1><f3d_p 1 1><f3d_tl 1>
+<shake 0><f makoto_n><f3d_wa>
+<se 13>Big news!
+It's big news!<k><p>
+<f haruka_n>What?<k><p>
+<f tokita_n><f3d_wa>
+Hey!<k><p>
+"Tokita's with
+them too" is<k><p>
+uncalled for!
+I'm the one who<k><p>
+called you guys!<k><p>
+<f satoru_n>Hurry up and say
+it.<k><p>
+<f3d_of 1>
+<f3d 0 tokita_04><f3d_on 0><f3d_tl 0>
+<f tokita_n>The Card Hero<k><p>
+<se 33><color 1>Super Card<color 0> has
+gone on sale!<k><p>
+<f3d 0 ichijo_03><f3d_on 0><f3d_p 0 2><f3d_tr 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 0><f3d_tr 1>
+<f3d 2 haruka_n><f3d_on 2><f3d_p 2 -3><f3d_tr 2>
+<f ichijo_n><f3d_wa>
+What did you
+say!? Super<k><p>
+Card!?<k><p>
+<f satoru_n>What's that?<k><p>
+<f3d_of 2>
+<f3d 0 makoto_04><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_on 1><f3d_p 1 1><f3d_tl 1><f3d_wa>
+<f makoto_n>Anyway, let's
+hurry to<k><p>
+Maruhige<k><p>
+Shop!<k><p><f3d_oa><f3d_wa>
+<win_off>
+
+=== sc4_1_msg_02
+<se 15>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -3><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 0><f3d_tr 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tr 2>
+<f haruka_n><f3d_wa>
+Whoa! There are
+so many<k><p>
+people...<k><p>
+<f ichijo_n>Everyone
+probably came to<k><p>
+buy Super Cards.<k><p>
+<f3d_of 2>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n><f3d_wa>
+I'll go line up
+at the register!<k><p>
+<f3d_o 0>
+<f tokita_n>You guys better
+hurry too or<k><p>
+they'll sell
+out! See ya!<k><p>
+<f_of><f3d_o 1><f3d_wa>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Is it that
+popular? What<k><p>
+kind of card is
+it?<k><p><se_stop 15 200>
+<bgm_stop normal>
+<j sc4_1_msg_03>
+
+=== sc4_1_msg_03
+<bgm 102 0>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+Hey, you guys.
+Back again, huh.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Ah,
+shopkeeper-san,<k><p>
+hello~<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+Super Cards...<k><p>
+I'd heard rumors
+about them, but<k><p>
+they've finally
+gone on sale!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+That's right!
+Thanks to that,<k><p>
+we're packed
+with people and<k><p>
+it's<k><p>
+hectic...<k><p>
+Well, it's a
+good thing,<k><p>
+business<k><p>
+is booming.<k><p>
+<j sc4_1_msg_03_02>
+
+=== sc4_1_msg_03_02
+<f3d 0 haruka_n><f3d_tr 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 1><f3d_i 1>
+<f haruka_n>
+What exactly
+is a Super Card?<k><p>
+<f satoru_n>
+Where and how
+is it super?<k><p>
+<f3d_ca>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n>
+Super Cards, you
+see!<k><p>
+In all sorts of
+ways, they're<k><p>
+super!<k><p>
+<f satoru_n>
+In all sorts of
+ways, huh.<k><p>
+Amazing!<k><p>
+<j_c sc4_1_msg_04>
+
+=== sc4_1_msg_04
+<f3d_ca>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><f satoru_n>
+I want to buy
+one too!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+A pack of cards
+is <se 33>1 pack for<k><p>
+<color 1>150<color 0> points!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><bgm_silent 0 slow>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+.........<wf 60><f3d_o 0><f3d_i 1><k><p>
+<f3d_of 1>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>What's wrong?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<bgm_silent 100 slow><f satoru_n><f3d_wa>
+I realized I
+don't have even<k><p>
+1 point.<k><p>
+<f haruka_n>
+Ah...<k><p>
+<f3d_of 1>
+<j sc4_1_msg_04_02>
+
+=== sc4_1_msg_04_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr>
+<f haruka_n><f3d_wa>
+Shopkeeper-san,
+does this shop<k><p>
+take cash?<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl>
+<f tencho_n><f3d_wa>
+Cash?<k><p>
+We don't handle
+cash... Sorry<k><p>
+about that...<k><p>
+If you want to
+shop, go save up<k><p>
+points at Center
+Mall and return!<k><p>
+<f3d 0 haruka_01><f3d_on 0><f3d_tr 0>
+<f haruka_n>
+But you do take
+it, right?<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>.........<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n>Ehehe.<wf 30><k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><wf 40>Can't be
+helped... For<k><p>
+Haruka-kun's
+smile, just this<k><p>
+once, <se 13>you can
+draw a pack with<k><p>
+cash!<k><p>
+<f haruka_n>
+As expected of
+the shopkeeper!<k><p>
+So, how much is
+it?<k><p>
+<f tencho_n>
+Hmm...
+Let me see...<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 1><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<pl>, for now,
+just pay<k><p>
+whatever<k><p>
+you have.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>
+O-okay...<k><p>
+<j sc4_1_msg_04_03>
+
+=== sc4_1_msg_04_03
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>W-well then,
+draw whichever<k><p>
+pack<k><p>
+you like.<k><p>
+I hope a Super
+Card comes out.<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n>"I hope it comes
+out"...?<k><p>
+<f haruka_n>You mean there
+are cases where<k><p>
+it doesn't come
+out?<k><p>
+<f3d_of 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_Wa>W-well, yeah...
+This is all up<k><p>
+to<k><p>
+luck, after all.<k><p>
+<f haruka_n>
+Isn't there,
+like, a Super<k><p>
+sold separately?<k><p>
+<f satoru_n>Haruka, that's
+enough...<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+With my abnormal
+good luck,<k><p>
+<se 19>I'll definitely
+draw one!<k><p>
+<f haruka_n>
+Seriously?
+Are you sure?<k><p><win_off>
+<j sc4_1_msg_05>
+
+=== sc4_1_msg_05
+<f_of>
+<excmd lite_shop 20 38 39>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<win_on>
+<f3d 0 satoru_06><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+Look at that!
+It came out!!!<k><p>
+<f haruka_n>Amazing! <pl>,
+so cool! So<k><p>
+popular!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+How is it, the
+Super Card! Its<k><p>
+presence is
+different,<k><p>
+right?<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Totally
+different!<k><p>
+<f3d 0 ichijo_03><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+First time I've
+seen one. So<k><p>
+this<k><p>
+is a Super Card.<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0><f3d_wa>
+<f satoru_n>Whoa! I wanna
+battle right<k><p>
+away!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+All right, then
+I'll do a mini<k><p>
+battle to show
+you how to use<k><p>
+it.<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0><f3d_wa>
+<f satoru_n>Whoa!
+For real!?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<pl>, have
+fun!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+All riiight!
+Here I go!!<k><p><se 20><f3d_oa><f3d_wa>
+<bgm_stop normal>

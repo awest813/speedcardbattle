@@ -1,0 +1,12 @@
+=== sc8_8_C_msg_01
+<bgm 96 normal>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+A draw...!!!<k><p>
+<f3d 0 kiriwo_02><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+That was
+close... Next<k><p>
+time I'll<k><p>
+definitely win!<k><p>
+Rematch!<k><p><bgm_stop normal>

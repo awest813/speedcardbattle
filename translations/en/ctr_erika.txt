@@ -1,0 +1,385 @@
+=== ctr_erika_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>Good day.<k><p>
+<f satoru_n><f3d_wa>Ah, that uniform
+is...<k><p>
+<f erika_n><f3d_wa>Fufufu...<k><p>
+<f satoru_n><f3d_wa>You're rich,
+aren't you.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f erika_n><f3d_wa>Now then, let us
+begin the<k><p>
+battle.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Huh, we're
+starting<k><p>
+already?<k><p>
+<f erika_n><f3d_wa>
+I do not care to
+waste my time.<k><p>
+
+=== ctr_erika_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f erika_n><f3d_wa>
+Good day. I'm
+sorry about the<k><p>
+other day.<k><p>
+<f satoru_n><f3d_wa>What was it
+again?<k><p>
+<f erika_n><f3d_wa>
+To think that I
+would suddenly<k><p>
+shout like
+that...<k><p>
+<f satoru_n><f3d_wa>
+Ah, I don't
+mind at all.<k><p>
+
+=== ctr_erika_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>
+<pl>, I'm
+sorry about the<k><p>
+other<k><p>
+day.<k><p>
+I went and
+shouted again...<k><p>
+<f satoru_n><f3d_wa>
+Ah, I don't
+mind at all.<k><p>
+
+=== ctr_erika_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f erika_n><f3d_wa>Good day.<k><p>
+<f satoru_n><f3d_wa>Well then, shall
+we have a<k><p>
+battle?<k><p>
+<f3d_ca>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>Oh, um...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f erika_n><f3d_wa>No... it's
+nothing.<k><p>
+
+=== ctr_erika_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f erika_n><f3d_wa>
+Good day. Let us
+begin at once.<k><p>
+
+=== ctr_erika_battle_start1
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Well then, shall
+we start!<k><p>
+<f erika_n><f3d_wa>I shall not go
+easy on you!<k><p>
+
+=== ctr_erika_battle_start2_win
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Heheh. That's an
+easy first win!<k><p><f3d_o 0><f3d_i 2>
+<f erika_n><f3d_wa>It is merely one
+win, is it not!<k><p>
+
+=== ctr_erika_battle_start2_lose
+<f3d 0 satoru_13><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+<f erika_n><f3d_wa>
+Fufu...<wf 60><f3d_o 1><f3d_i 2>
+Ohohoho!<k><p>
+
+=== ctr_erika_battle_start3
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>One win, one
+loss. The<k><p>
+deciding match,
+huh...<k><p>
+<f erika_n><f3d_wa>
+Indeed. Please
+go easy on me.<k><p>
+
+=== ctr_erika_battle_draw
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Hm!
+A draw!<k><p>
+<f erika_n><f3d_wa>
+And yet I do not
+care to waste my<k><p>
+time...<k><p>
+
+=== ctr_erika_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_04><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_01><f3d_tｌ 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Yaaay!!!
+I won!!!<k><p><f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>That was sheer
+luck!<k><p>
+
+=== ctr_erika_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_03><f3d_tｌ 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>
+Somehow I feel
+embarrassed...<k><p>
+I went and won
+in such an<k><p>
+immature<k><p>
+manner...<k><p>
+
+=== ctr_erika_trade_start
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+<pl>,<k><p>
+I shall
+graciously trade<k><p>
+cards with you.<k><p>
+My "%s"
+for<k><p>
+your "%s",
+<pl>...<k><p>
+How does that
+sound?<k><p>
+<f satoru_n><f3d_wa>Hmm... I wonder
+what I should<k><p>
+do...<k><p>
+
+=== ctr_erika_trade_please
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+Now then, what
+will you do?<k><p>
+Could you decide
+quickly?<k><p>
+<f satoru_n><f3d_wa>Uh... please
+wait a moment.<k><p>
+
+=== ctr_erika_trade_ok
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+I'm glad for
+you! Please take<k><p>
+good<k><p>
+care of it.<k><p>
+<f satoru_n><f3d_wa>Thank you very
+much!<k><p>
+
+=== ctr_erika_trade_ng
+<f3d 0 erika_04><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>What did you
+say!?<k><p>
+<f satoru_n><f3d_wa>P-please don't
+be angry...<k><p>
+
+=== ctr_erika_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Erika,<k><p>
+why did you
+start playing<k><p>
+Card<k><p>
+Hero?<k><p>
+<f erika_n><f3d_wa>
+Huh...? Why do
+you ask such a<k><p>
+thing?<k><p>
+<f satoru_n><f3d_wa>
+No reason,
+just wondering.<k><p>
+<f3d_ca>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_04><f3d_tl 1>
+<f erika_n><f3d_wa>To establish a
+club.<k><p>
+<f satoru_n><f3d_wa>Why did you want
+to establish a<k><p>
+club?<k><p>
+<f3d_of 0><f3d_on 1>
+<f erika_n><f3d_wa>
+<shake 5>You ask quite
+prying<k><p>
+questions, don't
+you.<wf 20><k><p>
+<shake 5>Let's not talk
+about that!<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>!<k><p>
+<f3d 0 erika_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f erika_n><f3d_wa>
+Oh, e-excuse
+me... It's<k><p>
+nothing.<k><p><f3d_o 0><f3d_i 1>
+Good day.<k><p>
+
+=== ctr_erika_byebye_02
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_03><f3d_tl 2><f3d_p 2 2>
+<f erika_n><f3d_wa>
+Card Hero<k><p>
+was recommended
+to me by a<k><p>
+classmate, and I
+happened to get<k><p>
+my hands on it.<k><p>
+Then, I was
+moved by how fun<k><p>
+it was,<k><p>
+and to share
+that fun with<k><p>
+lots of<k><p>
+people,<k><p>
+I decided to
+establish a<k><p>
+club.<k><p>
+That is the
+reason.<k><p>
+<f satoru_n><f3d_wa>
+Huh, so that's
+the reason.<k><p>
+That's just like
+Kiriwo.<k><p><f3d_o 0><f3d_i 2>
+<f erika_n><f3d_wa><shake 10>Huh!?
+Kiriwo-sama!?<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?<k><p>
+<f3d 0 erika_03><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1>
+<f erika_n><f3d_wa>
+Oh...<wf 30><f3d_o 0><f3d_i 1>No,
+it's nothing...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_04><f3d_tl 2><f3d_p 2 2>
+<f3d 3 erika_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>Did something
+happen with<k><p>
+Kiriwo?<k><p>
+<f3d_of 1><f3d_on 2>
+<f erika_n><f3d_wa><shake 10>I said it's
+nothing!!!<k><p>
+<f3d_of 0><f3d_on 4>
+<f satoru_n><f3d_wa><shake 5>!!!!!<k><p>
+<f3d_o 2><f3d_i 3>
+<f erika_n><f3d_wa>Oh, I'm sorry...<k><p>
+
+=== ctr_erika_byebye_03
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f erika_n><f3d_wa>
+Um... you... Are
+you friends with<k><p>
+Kiriwo-sama?<k><p>
+<f satoru_n><f3d_wa>
+Well, yes, more
+or less.<k><p>
+<f erika_n><f3d_wa>Oh~...<k><p>
+<f satoru_n><f3d_wa>Why do you ask?<k><p>
+<f erika_n><f3d_wa>No, I was just
+asking.<k><p><f3d_o 0><f3d_i 2>
+Ohohoho!<k><p>
+
+=== ctr_erika_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f3d 2 satoru_n><f3d_tr 2>
+<f satoru_n><f3d_wa>
+Good work today~
+Well then, bye!<f3d_o 0><f3d_i 1><k><p>
+<f erika_n><f3d_wa>
+<shake 5>Wait just a
+moment!<k><p>
+Um... If you
+meet<k><p>
+Kiriwo-sama,<k><p>
+there is
+something I<k><p>
+would<k><p>
+like you to tell
+him.<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>What is it?<k><p>
+<f3d_ca>
+<f3d 0 erika_03><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1>
+<f erika_n><f3d_wa><sof><s 4>
+Um... well...
+er... I... about<k><p>
+Kiriwo-sama...<k><p><son><s -1>
+<f satoru_n><f3d_wa>???<k><p>
+<f erika_n><f3d_wa>
+No... um...<wf 90><k><p><f3d_o 0><f3d_i 1>
+Please tell him
+that I have<k><p>
+properly
+inherited his<k><p>
+will...<k><p>
+that there is
+one who has<k><p>
+inherited<k><p>
+it...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 erika_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 erika_02><f3d_tl 4><f3d_p 4 2>
+<f3d 5 erika_04><f3d_tl 5><f3d_p 5 2>
+<f satoru_n><f3d_wa>
+Yes, got it! If
+I remember, I'll<k><p>
+pass it along.<k><p>
+<f3d_of 1><f3d_on 5>
+<f erika_n><f3d_wa><shake 10>"If I remember"
+is not good<k><p>
+enough!!!<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa><shake 5>!!!!!<k><p>
+<f3d_o 5><f3d_i 3>
+<f erika_n><f3d_wa>Oh... I'm sorry.<wf 60><f3d_o 3><f3d_i 4>
+Ohohoho!<k><p>
+
+=== ctr_erika_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Goodbye~<k><p>
+<f erika_n><f3d_wa>
+Um...<wf 40><k><p>
+Good day to you!<f3d_o 1><f3d_i 2>
+Ohohoho!<k><p>

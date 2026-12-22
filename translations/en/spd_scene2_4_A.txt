@@ -1,0 +1,259 @@
+=== sc2_4_A_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+W-we won...
+<pl> won...<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+A-amazing...
+Amazing, <pl>!<k><p>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_03><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+Congratulations.<excmd show_card_p 0 76 0>
+Here's the rare<k><p>
+card I promised.<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_B_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+W-what...?
+That match...<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Did you fight
+seriously!?<k><p>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+The result was
+my win, but you<k><p>
+pushed me
+plenty.<k><p>
+I'll give you
+the card.<k><p><excmd show_card_p 0 76 0>
+Here you go.<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_C_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+W-what...?
+That match...<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Did you fight
+seriously!?<k><p>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+The result was a
+draw, but I'll<k><p>
+give you the
+card.<k><p><excmd show_card_p 0 76 0>
+Here you go.<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_A_msg_01_02
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_12><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_i 2><f3d_p 2 -1><f3d_tl 2>
+<f3d 3 satoru_14><f3d_p 3 -1><f3d_tl 3>
+<f haruka_n><f3d_wa><se 12>
+Th-thank you!<k><p><f3d_of 0><f3d_on 1>
+Hey, what's
+wrong, <pl>!<k><p>
+Show some more
+joy!<k><p>
+<f satoru_n><f3d_wa><bgm_stop 0>Why.<excmd close_card><k><p>
+<f3d_ca>
+<f3d 0 haruka_16><f3d_on 0><f3d_tl 0>
+<f haruka_n><f3d_wa><se 32>Huh!?<k><p>
+<f3d 0 satoru_02><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><bgm 74 0>Why did you go
+easy on me?<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>...I didn't go
+easy.<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>Don't mock me...<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>You don't want
+the card...?<k><p>
+<f3d 0 satoru_14><f3d_on 0><f3d_tl 0>
+<se 25>
+<f satoru_n><f3d_wa>Like I'd take
+this!!!<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+<shake 20>Ah!<k><p>
+What are you
+doing!?<k><p>
+<shake 20><pl>, you
+idiot!!!<k><p><fo_a 90><fw>
+<j sc2_4_A_msg_01_03>
+
+=== sc2_4_A_msg_01_03
+<f_of><f3d_oa><f3d_wa><win_off><fo_m vf><fw><f3d_ca>
+<bgoff_sub><excmd bgload_sub vw_08 3><fi_a 60><fw>
+<f satoru_n><win_on>
+Damn it...! I
+thought this was<k><p>
+a serious
+match...<k><p>
+Did you think I
+wouldn't notice<k><p>
+you going easy
+on me!<k><p>
+<f haruka_n>
+<pl>,
+calm down!!!<k><p>
+<f satoru_n>
+You're the
+absolute worst!<k><p>
+<f haruka_n>
+<shake 10>Hey! What are
+you saying!?<k><p>
+That's way too
+rude!!!<k><p>
+We're leaving!!!<k><p>
+<f satoru_n><f3d_wa>Wha...! Hey...
+let go of me!<k><p>
+<f haruka_n><f3d_wa>
+Kiriwo-kun,
+goodbye! Sorry<k><p>
+about this!<k><p><se 34>
+<f kiriwo_n><f3d_wa>......<k><p><win_off>
+<bgm_stop 240><fout_all 240>
+<fwait>
+<excmd bgoff_sub vw_08 0>
+<bg_main bg_05>
+<bg_sub cardhero>
+<j sc2_4_A_msg_02>
+
+=== sc2_4_A_msg_02
+<fi_a 30><fw>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0><wf 60>
+<f3d 1 haruka_12><f3d_li 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><win_on><f3d_wa>
+<shake 10>Honestly!<k><p>
+Yelling at
+someone you just<k><p>
+met, I can't
+believe it!<k><p>
+<f satoru_n><f3d_wa>
+Sorry... I got
+carried away.<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+I could tell he
+was going easy,<k><p>
+but you didn't
+need to explode!<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+I hate people
+who hold back!<k><p>
+It means they
+mock their foe!<k><p>
+I can't forgive
+that!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Hmm.<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+It kinda...
+burns, doesn't<k><p>
+it... At this
+rate...<k><p>
+Want to go ask
+him to fight<k><p>
+seriously one
+more time?<k><p>
+<f3d 0 satoru_02><f3d_on 0><f3d_tr 0>
+<f satoru_n>
+You're kidding!?<k><p>
+Who'd beg for a
+serious match!?<k><p>
+That's so
+uncool!<k><p>
+<j sc2_4_A_msg_03>
+
+=== sc2_4_A_msg_03
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_16><f3d_tr 1>
+<f haruka_n><f3d_wa><wf 30><f3d_of 0><f3d_on 1><se 26>Ah!<k><p><f3d_ca>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>Hm?<f3d_o 0><f3d_i 1><wf 30><k><p>
+<f3d_of 1>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f3d 1 haruka_06><f3d_tr 1>
+<f3d 2 haruka_05><f3d_tr 2>
+<f haruka_n><f3d_wa><se 19><color 1>National
+Tournament!<color 0><k><p>
+<f satoru_n><f3d_wa><se 32>???<k><p>
+<f haruka_n>We should just
+enter the<k><p>
+National
+Tournament!!!<k><p>
+<f3d_o 0><f3d_i 1>Kiriwo-kun<k><p>
+said on TV he's
+entering it!<k><p>
+<pl> can enter
+the Nationals!<k><p>
+At Nationals,
+he wouldn't<k><p>
+hold back,
+right!?<k><p>
+<j sc2_4_A_msg_04>
+
+=== sc2_4_A_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d 1 satoru_03><f3d_tl 1>
+<f satoru_n><f3d_wa>
+National
+Tournament...<k><p><f3d_of 1>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f3d 2 haruka_11><f3d_tr 2>
+<f haruka_n><f3d_wa>That's right,
+that's right!<k><p>
+Take this rage<k><p>
+and hit him<f3d_of 0><f3d_on 2><shake><se 16>
+in the finals!<k><p>
+<f3d_o 2><f3d_i 1><f3d_wa>
+Yes, you're
+entered<se 12>!!!<k><p>
+<f3d_o 1><f3d_i 0><f3d_wa>
+When I get home,
+I'll call the<k><p>
+tournament
+office!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f3d 1 satoru_03><f3d_tl 1>
+<f satoru_n>
+Y-yeah... Maybe
+I'll enter.<k><p>
+Then,<k><p><f3d_o 0><f3d_i 1>
+let me know what
+they say!<k><p>
+<f haruka_n>
+Okay, okay,
+leave it to me!<k><p><f3d_oa><f3d_wa>
+<bgm_stop normal>

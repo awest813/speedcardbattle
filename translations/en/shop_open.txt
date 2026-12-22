@@ -1,0 +1,817 @@
+=== shop_msg_good1
+<f tencho_n>
+Touch a card to
+see detailed<k><p>
+info.<k><f3d_oa><f3d_wa>
+
+=== shop_msg_good2
+<f tencho_n>
+Touch a card to
+see detailed<k><p>
+info.<k><f3d_oa><f3d_wa>
+
+=== shop_msg_good3
+<f tencho_n>
+Oh, not a bad
+card came out.<k><p>
+Touch<k><p>
+it to see its
+info.<k><f3d_oa><f3d_wa>
+
+=== shop_msg_good4
+<f tencho_n>
+A pretty nice
+card came out.<k><p>
+<pl>-kun, good
+for you!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_good5
+<f tencho_n>
+Oh, "%s"!
+That's a pretty<k><p>
+popular card!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_good6
+<f tencho_n>
+Oh! Looks like a
+really good card<k><p>
+was in there!<k><p>
+I wish you'd
+have listened to<k><p>
+my<k><p>
+passionate
+commentary too.<k><f3d_oa><f3d_wa>
+
+=== shop_msg_same
+<f tencho_n>
+All 3 cards are
+the same!?<k><p>
+That's<k><p>
+rare! I'll give
+you <color 1>150 p<color 0> as a<k><p>
+present!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card11
+<f tencho_n>
+"Fang King
+Basara"!? That's<k><p>
+a rare card!<k><p>
+"Fang King
+Basara" is the<k><p>
+Super Card of
+"Godslayer".<k><p>
+It's a cool
+combination, so<k><p>
+lots of people
+put it in their<k><p>
+decks!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card123
+<f tencho_n>
+Oh! "T3-00"? Now
+that's an<k><p>
+amazing<k><p>
+card!<k><p>
+This is the
+Super Card of<k><p>
+"Polis<k><p>
+Spinner".<k><p>
+Would you
+believe this<k><p>
+"T3-00"<k><p>
+doesn't just act
+twice, but a<k><p>
+terrifying 3
+times!!!<k><p>
+There's probably
+nobody who can<k><p>
+stop it anymore!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card39
+<f tencho_n>
+Whoa! "Holy
+Beast Raffio"!<k><p>
+Amazing!<k><p>
+If I recall,
+<pl>-kun, you<k><p>
+already had this
+card, right?<k><p>
+Actually, it's a
+pretty rare<k><p>
+card,<k><p>
+and it doesn't
+come out of<k><p>
+packs<k><p>
+easily.<k><p>
+Drawing it again
+means you're<k><p>
+really lucky~!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card95
+<f tencho_n>
+<pl>-kun,
+could that be<k><p>
+"Iron Fist
+Sigma"?<k><p>
+Nice! That's a
+rare card!<k><p>
+At first its
+attack power is<k><p>
+low and it has
+no special<k><p>
+moves.<k><p>
+So it might feel
+hard to use, but<k><p>
+Its growth
+potential is No.<k><p>
+1 among all
+cards!<k><p>
+At LV3, its
+attack power is<k><p>
+5<k><p>
+P!<k><p>
+Raise it with
+care!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card112
+<f tencho_n>
+It's
+here-
+"Phoenix"!!!<k><p>
+It's finally
+come,<k><p>
+<pl>-kun!<k><p>
+"Phoenix"'s
+special move<k><p>
+"Flame Spear" is<k><p>
+a spear of flame
+that pierces the<k><p>
+field.<k><p>
+Regardless of
+enemy or ally,<k><p>
+it<k><p>
+can do a
+piercing attack<k><p>
+in a<k><p>
+straight line!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card62
+<f tencho_n>
+Oh my, is that
+"Warp"? You got<k><p>
+a<k><p>
+nice card~.<k><p>
+For 3 stones,
+it's a Magic<k><p>
+Card<k><p>
+that swaps the
+positions of<k><p>
+monsters.<k><p>
+In Card Hero,
+monster<k><p>
+positions are
+very important.<k><p>
+I'm sure it'll
+become a trump<k><p>
+card.<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card34
+<f3d 0 tencho_01><f3d_tl 0><f3d_on 0>
+<f tencho_n>
+<shake 30>It's
+heeeeere!!!!!<k><p>
+<shake 30>Thunder is
+heeeeere!!!!!<k><p>
+<pl>-kun, you
+see,<k><p>
+got Thunder so
+easily that you<k><p>
+probably don't
+know this!<k><p>
+Actually,
+Thunder, you<k><p>
+see!<k><p>
+is an extremely
+rare card!<k><p>
+This proves how
+generous the old<k><p>
+man who gave
+this card to<k><p>
+Haruka-kun<k>
+really is!<k><p>
+<f3d_oa><f3d_wa>
+
+=== shop_msg_card14
+<f tencho_n>
+<pl>-kun! That
+card is<k><p>
+"Jarrett"!?<k><p>
+Isn't it the
+Super Card<k><p>
+"Jarrett" of
+"Jareth"!?<k><p>
+This is a
+powerful card!<k><p>
+Its special move
+"Shine Arrow" is<k><p>
+a piercing
+attack with 5 P<k><p>
+attack<k><p>
+power!<k><p>
+It can mow down
+enemy monsters<k><p>
+one after
+another!!!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card111
+<f tencho_n>
+"Citrus"? Could
+that be<k><p>
+"Citrus"?<k><p>
+You drew a rare
+card!<k><p>
+"Citrus" has 4
+HP and doesn't<k><p>
+level<k><p>
+up...<k><p>
+As a front-row
+monster she<k><p>
+might<k><p>
+seem unreliable,
+but<k><p>
+Her greatest
+feature is the<k><p>
+disposition
+called "Assist"!<k><p>
+She can give her
+right to level<k><p>
+up<k><p>
+to someone else.<k><p>
+With this card,
+a deck<k><p>
+containing<k><p>
+Super Cards is<k><p>
+guaranteed to
+power up many<k><p>
+times over!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card128
+<f tencho_n>
+"Saint
+Sophias"!!! It's<k><p>
+a valuable Super
+Card!<k><p>
+"Saint Sophias"
+can, believe it<k><p>
+or not,<k><p>
+be brought out
+from<k><p>
+"Claire", and
+also<k><p>
+from "Latine"!<k><p>
+A Super Card
+like that...<k><p>
+there are<k><p>
+no others!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card63
+<f tencho_n>
+That Magic Card
+is "Twilight<k><p>
+Wind"! That's a
+handy card!<k><p>
+When an enemy
+monster has a<k><p>
+shield and
+you're in<k><p>
+trouble, or<k><p>
+when your own
+monster has<k><p>
+weird<k><p>
+magic cast on it
+and you don't<k><p>
+know what to
+do...<k><p>
+You've been
+through that,<k><p>
+right?<k><p>
+At times like
+that, use this<k><p>
+"Twilight Wind"!<k><p>
+It can remove
+any kind of<k><p>
+magic.<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card139
+<f tencho_n>
+Is that "Shift
+Change"? It's a<k><p>
+rare card for
+advanced<k><p>
+players!<k><p>
+It can instantly
+swap<k><p>
+an ally monster
+on the field<k><p>
+with a monster
+in your hand.<k><p>
+However, be
+careful, because<k><p>
+it can't act on
+the turn it<k><p>
+appears!<k><p>
+When this card
+is used on you,<k><p>
+it's<k><p>
+really
+surprising!<k><p>
+Because the
+enemy you were<k><p>
+about to<k><p>
+defeat<k><p>
+is suddenly gone
+before you know<k><p>
+it.<k><p>
+Let's surprise
+our opponent<k><p>
+too!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card76
+<f3d 0 tencho_01><f3d_tl 0><f3d_on 0>
+<f tencho_n>
+<shake 10>"True Hero
+Dyne"!?<k><p>
+<shake 10>"True Hero
+Dyne"!?<k><p>
+A-amazing...
+amazing! This is<k><p>
+a big deal!<k><p>
+Finally, this
+card has come<k><p>
+out<k><p>
+from our shop
+too!<k><p>
+The old man is
+happy too!<k><p>
+"True Hero Dyne"
+is the strongest<k><p>
+card!<k><p>
+Put it in your
+deck without<k><p>
+hesitation!<k><p>
+Show it off to
+everyone!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card126
+<f tencho_n>
+That's "War King
+Bridra"!? What a<k><p>
+nice card~!<k><p>
+<pl>-kun, do
+you have "Adra"?<k><p>
+That one is a
+pretty rare card<k><p>
+too, but<k><p>
+"War King
+Bridra" is the<k><p>
+Super Card<k><p>
+of that "Adra"!<k><p>
+It's an even
+rarer and more<k><p>
+powerful card!<k><p>
+It's a shame it
+has no special<k><p>
+moves, but it's
+so strong you<k><p>
+won't mind!<k><p>
+Believe it or
+not, 6 HP, 5 P<k><p>
+attack power!!!
+It's one of the<k><p>
+strongest cards!<k><p>
+Congratulations,
+<pl>-kun!<k><p><f3d_oa><f3d_wa>
+
+=== shop_msg_card150
+<f tencho_n>
+Oh my, that card
+is the old<k><p>
+warrior
+"Gungnir"!<k><p>
+It's a rare card
+for<k><p>
+connoisseurs!<k><p>
+When you place
+this card in the<k><p>
+back row and use
+its special move<k><p>
+"Sweep",<k><p>
+it instantly
+moves to the<k><p>
+front row and
+can attack.<k><p>
+At that time,
+the monster that<k><p>
+was<k><p>
+in front of this
+"Gungnir"<k><p>
+automatically
+moves to the<k><p>
+back<k><p>
+row.<k><p>
+In other words,
+it's a card that<k><p>
+can attack while
+adjusting your<k><p>
+formation.<k><p>
+Truly a
+technique only a<k><p>
+veteran<k><p>
+old warrior
+could perform!<k><p>
+It has its
+quirks, but it's<k><p>
+a good card!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card69
+<f tencho_n>
+That card I just
+caught a glimpse<k><p>
+of... Could it
+be "Zes"?<k><p>
+It's a card that
+rarely comes<k><p>
+out!<k><p>
+You're lucky,
+<pl>-kun!<k><p>
+This monster has
+a disposition<k><p>
+called "Playing
+Dead".<k><p>
+When it takes
+damage,<k><p>
+for that turn,
+it won't accept<k><p>
+any more attacks
+or magic.<k><p>
+It's the perfect
+card for a<k><p>
+"wall"<k><p>
+role!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card138
+<f tencho_n>
+It's finally
+here! "Tree<k><p>
+Saint<k><p>
+Orint"!<k><p>
+It's a card that
+rarely comes<k><p>
+out!<k><p>
+Do you know
+"Oyakodake"?<k><p>
+"Tree Saint
+Orint" is its<k><p>
+Super Card.<k><p>
+"Oyakodake"'s
+special move<k><p>
+is hard to grow
+because you<k><p>
+don't<k><p>
+know where it
+will hit, but<k><p>
+If you can grow
+it into "Tree<k><p>
+Saint<k><p>
+Orint"...<k><p>
+This is amazing!<k><p>
+The whole field
+will become<k><p>
+something
+incredible!<k><p>
+Congratulations,
+<pl>-kun!<k><p><f3d_oa><f3d_wa>
+
+=== shop_msg_card53
+<f tencho_n>
+Oh my... it's
+finally here!<k><p>
+The<k><p>
+Magic-type
+back-row monster<k><p>
+"Opus"!<k><p>
+This is a
+powerful card!<k><p>
+For 3 stones, it
+can use "Warp".<k><p>
+Warping monsters
+every single<k><p>
+turn,<k><p>
+will throw your
+opponent into<k><p>
+total chaos!<k><p>
+Take advantage
+of that opening<k><p>
+and<k><p>
+decide the
+match!<k><p>
+Congratulations,
+<pl>-kun!<k><p><f3d_oa><f3d_wa>
+
+=== shop_msg_card35
+<f tencho_n>
+Whoa---! This is
+the Sword of the<k><p>
+Overlord, "Power
+Up"!<k><p>
+It's a Magic
+Card said to<k><p>
+rival<k><p>
+"Thunder" in<k><p>
+ease of use and
+power!<k><p>
+If you feel your
+deck lacks a<k><p>
+decisive edge,
+put this card<k><p>
+in.<k><p>
+Literally, the
+deck itself will<k><p>
+"power up" too!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card65
+<f tencho_n>
+"Taunt"?<k><p>
+So the time has
+finally come for<k><p>
+you to get that
+card too,<k><p>
+<pl>-kun!<k><p>
+It's a pretty
+unique card.<k><p>
+Though it's hard
+to master.<k><p>
+First,<k><p>
+try setting
+things up so<k><p>
+that<k><p>
+"the opponent's
+monster"<k><p>
+"taunts" "the
+opponent's<k><p>
+Master".<k><p>
+I think you'll
+understand how<k><p>
+big its effect
+is.<k><p>
+It should
+definitely<k><p>
+become a trump
+card!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card114
+<f tencho_n>
+"Death
+Chain"---! This<k><p>
+is a rare Magic
+Card!<k><p>
+You use this
+card on your own<k><p>
+monster and an
+enemy monster.<k><p>
+When you do,
+those 2 monsters<k><p>
+take damage at
+the same time.<k><p>
+You know that
+defeating your<k><p>
+own monster
+causes you to<k><p>
+receive a
+penalty, right?<k><p>
+If you use this
+magic on an<k><p>
+enemy<k><p>
+monster with low
+HP,<k><p>
+the opponent
+will be too<k><p>
+scared of<k><p>
+the penalty to
+attack!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card91
+<f tencho_n>
+"Flamefang
+Agito"!<k><p>
+Among all
+monsters, it's<k><p>
+the only card
+that levels up<k><p>
+to<k><p>
+level 4!<k><p>
+Have you ever
+used "Red Dragon<k><p>
+Kiba"?<k><p>
+"Flamefang
+Agito" is the<k><p>
+Super Card of
+"Red Dragon<k><p>
+Kiba".<k><p>
+At LV3, it can
+counterattack<k><p>
+the opponent who
+attacked it, and<k><p>
+at LV4, believe
+it or not, it<k><p>
+can<k><p>
+attack with 8 P!<k><p>
+The greatest
+attack power,<k><p>
+with nothing to
+match it! You'll<k><p>
+want to try it
+at least once!<k><p>
+Congratulations,
+<pl>-kun!<k><p><f3d_oa><f3d_wa>
+
+=== shop_msg_card75
+<f tencho_n>
+Whoa, isn't that
+rare monster<k><p>
+"Nutsrockle"?<k><p>
+This one's good!
+It's a nice<k><p>
+card!<k><p>
+"Nutsrockle" has
+a disposition<k><p>
+called "Grudge",
+and<k><p>
+when it takes
+damage, it<k><p>
+counterattacks
+forward.<k><p>
+The monster in
+front of this<k><p>
+one<k><p>
+can't take it!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card108
+<f tencho_n>
+Whoa...
+"Scapegoat"!<k><p>
+Now that's a
+rare card you<k><p>
+drew.<k><p>
+<pl>-kun,
+you're really<k><p>
+lucky.<k><p>
+When you use
+this Magic Card,<k><p>
+you can make a
+monster act as a<k><p>
+scapegoat for
+the Master.<k><p>
+Just hearing
+that,<k><p>
+it might seem
+like a defensive<k><p>
+Magic Card, but<k><p>
+That's not all!<k><p>
+Try making "the
+opponent's<k><p>
+back-row
+monster" be the<k><p>
+scapegoat<k><p>
+for the
+opponent's<k><p>
+Master.<k><p>
+You can
+concentrate your<k><p>
+attacks on the
+opponent's<k><p>
+back-row monster<k><p>
+that was so hard
+to defeat!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card107
+<f tencho_n>
+Th-that Magic
+Card might be<k><p>
+"Soul Charge"?<k><p>
+The small trump
+card, "Soul<k><p>
+Charge"!<k><p>
+This card is
+welcome to have<k><p>
+no matter how
+many copies you<k><p>
+have.<k><p>
+After all,<k><p>
+for 1 stone...
+just 1 stone, it<k><p>
+lets you charge
+up!<k><p>
+Try putting it
+in your deck<k><p>
+right<k><p>
+away!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_card120
+<f tencho_n>
+It's here! It's
+finally here!<k><p>
+The<k><p>
+ultimate Magic
+Card,<k><p>
+"Regenerate"!<k><p>
+This card is
+super rare! And<k><p>
+its performance
+is amazing too!<k><p>
+A monster that
+has already<k><p>
+acted<k><p>
+can, believe it
+or not, act one<k><p>
+more time!<k><p>
+However, there
+are some<k><p>
+warnings<k><p>
+too.<k><p>
+A monster this
+magic is cast on<k><p>
+returns to LV1,
+and<k><p>
+is freed from
+all magic.<k><p>
+It completely
+returns to its<k><p>
+original state.<k><p>
+But even so,<k><p>
+even with that
+drawback, it's<k><p>
+definitely a
+very handy card!<k><p>
+Congratulations,
+<pl>-kun!<k><f3d_oa><f3d_wa>
+
+=== shop_msg_open_pack_first
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+Let's open the
+pack!
+
+=== shop_msg_open_pack
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+Let's open the
+pack!
+
+=== shop_msg_donna
+<f tencho_n>
+I wonder what
+cards are here?
+
+=== shop_msg_over
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+Extra cards were
+bought for %dp.

@@ -1,0 +1,42 @@
+=== sc3_5_B_msg_01
+<bgm 115 0>
+<f_of><center>In the end, I
+could never beat<k><p>
+him...<k><p><p>
+<center2>The Card Hero
+Club was<k><p>
+tyrannically run
+by him,<k><p><p>
+and the members
+who joined quit<k><p>
+one after
+another...<k><p><p>
+<center>Before long, we
+too lost our<k><p>
+spirit,<k><p><p>
+<center2>and Card Hero
+itself faded<k><p>
+completely from
+our minds...<k><p><p>
+..............
+..............<k><p><p><l_l>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0><f satoru_n>
+...If that
+happened,<k><p>
+<shake><bgm_stop 0><se 21>what would I
+do!!!!!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d_wa><f haruka_n>
+<pl>, <pl>,
+what are you<k><p>
+spacing out
+for!?<k><p>
+The match is
+about to start!<k><p>
+Focus!<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+<se 26>Oops, I got lost
+in my<k><p>
+imagination...<k><p>
+All right,
+battle start!<k><p>

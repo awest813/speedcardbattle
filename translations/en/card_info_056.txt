@@ -1,0 +1,12 @@
+=== c_bat_hlp_056
+An iron shield bearing a
+hawk crest. It is the
+basis of all defensive
+magic. When you learn
+the weight of the 1
+power it reduces, you
+take the next step as a
+Card Master.
+
+=== c_alias_hlp_056
+Basics of Defense

@@ -1,0 +1,236 @@
+=== tnm_4_msg_01
+<bgm 90 normal>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_04><f3d_tr 2><f3d_p 2 -2>
+<f kurama_n><f3d_wa>
+Congratulations,
+<pl>-kun! The<k><p>
+prize money is
+<color 1>%d p<color 0>!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yay! Thank you
+very much!!!<k><p>
+
+=== tnm_4_msg_02
+<bgm 90 normal>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_04><f3d_tr 2><f3d_p 2 -2>
+<f kurama_n><f3d_wa>
+Congratulations,
+<pl>-kun! The<k><p>
+prize money is
+%d p!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yay! Thank you
+very much!!!<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+...But to think<k><p>
+you'd conquer
+the events %d<k><p>
+times...<k><p>
+You're
+impressive for<k><p>
+someone so
+young.<k><p>
+If I had to
+describe you,<k><p>
+<pl>-kun, in a
+single word,<k><p>
+It would be
+"<color 1>%s<color 0>"<k><p>
+I suppose.<k><p>
+You don't like
+being called<k><p>
+that?<k><p>
+<f satoru_n>
+"<color 1>%s<color 0>"...<k>
+
+=== tnm_4_msg_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+That's right...<k><p>
+For you, who
+achieved your<k><p>
+first event
+conquest,<k><p>
+there's a
+special<k><p>
+surprise!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Here it comes!<k>
+A surprise!<k><p>
+<f kurama_n>
+What do you
+think it is?<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n>
+I wonder... An
+ultimate rare<k><p>
+card or
+something?<k><p>
+<f kurama_n>
+Hahaha!<k><p>
+The surprise
+present is...<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+<shake 10>A new Master!!!<k><p>
+<f satoru_n>
+<shake 10>!!!!!<k><p>
+<f kurama_n>
+A new Master,
+and<k><p>
+its name is
+<se 33><color 1><f3d_o 0><f3d_i 1>Great Master<color 0>.<k><p>
+<j tnm_4_msg_03_02>
+
+=== tnm_4_msg_03_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Great Master...<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Great Master,
+you see,<k><p>
+can use
+<se 33>"<color 1>Binding<color 0>" as a<k><p>
+special<k><p>
+move.<k><p>
+However, the
+remaining <color 1>2<color 0> are<k><p>
+not decided yet.<k><p>
+You can freely
+choose the<k><p>
+combination of
+the other 2.<k><p>
+<f3d_ca>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+Now then,<k><p>
+what will the 2
+be, besides<k><p>
+"<color 1>Binding<color 0>"? You
+can touch to<k><p>
+check details.<k>
+
+=== tnm_4_msg_03r
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><win_on><f3d_wa>
+One of the
+special moves is<k><p>
+"<color 1>Binding<color 0>". What
+will the other 2<k><p>
+be?<k>
+
+=== tnm_4_msg_04
+<f3d_oa><f3d_wa><win_off>
+
+=== tnm_4_msg_05
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Oh...?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+Could it be,
+<pl>-kun...<k><p>
+With this,
+haven't you<k><p>
+conquered all
+the events?<k><p>
+<f satoru_n><wf 30><f3d_o 0><f3d_i 1><f3d_wa>
+Ah.<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f kurama_n><f3d_wa>
+To think a youth
+would appear who<k><p>
+could conquer
+all 14 events...<k><p>
+<f3d_o 0><f3d_i 1>
+Well...
+congratulations.<k><p>
+Congratulations
+from the bottom<k><p>
+of my heart.<k><p>
+<f satoru_n>
+It doesn't
+really feel<k><p>
+real... I<k><p>
+did something
+amazing, right?<k><p>
+<j tnm_4_msg_05_02>
+
+=== tnm_4_msg_05_02
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+You certainly
+did! You<k><p>
+accomplished
+something<k><p>
+amazing!<k><p>
+This calls for a
+celebration<k><p>
+gift!<k><p>
+<f3d_o 0><f3d_i 1>
+I'll send it to
+you later, so<k><p>
+look forward to
+it.<k><p>
+<f satoru_n><f3d_wa>
+Oh!
+Yay<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+By the way, what
+is it? The<k><p>
+celebration
+gift!<k><p>
+<f3d 0 kurama_02><f3d_tl 0><f3d_on 0>
+<f kurama_n><f3d_wa><bgm_m 0>
+I can't tell you
+that.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0><f satoru_n>
+!<k><bgm_c 30><p>
+
+=== tnm_4_msg_06
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Well then, I'll
+take my leave<k><p>
+here. Come play
+again sometime!<k><p>
+<f satoru_n>
+Yes! Thank you
+very much!<k><f3d_oa><f3d_wa><p>
+
+=== tnm_4_msg_07
+<win_on>
+
+=== tnm_4_dw_01
+Will you call me
+that from now
+on?
+
+=== card_select_01
+%s&%s
+
+=== card_dw_01
+Is this okay?
+
+=== card_dw_02
+You can only
+choose once...
+
+Are you sure?

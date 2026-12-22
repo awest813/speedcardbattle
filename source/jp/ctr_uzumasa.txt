@@ -1,0 +1,257 @@
+# ctr_uzumasa.txt: 21 entries, 1156 Japanese chars
+
+=== ctr_uzumasa_greet_01
+<shake 20><f3d 0 uzumasa_n><f3d_tl 0><f3d_on 0>
+<f uzumasa_n><f3d_wa>ははははは！！！<k><p>
+<shake 5><f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>！！！<k><p>
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 uzumasa_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 uzumasa_02><f3d_tl 4><f3d_p 4 2>
+<f3d 5 satoru_01><f3d_tr 5><f3d_p 5 -2>
+<f uzumasa_n><f3d_wa>
+私の名前は太秦右京だ！<f3d_o 1><f3d_i 2><k><p><f3d_o 0><f3d_i 3>
+正確に読める人は少ない！<k><p><f3d_o 3><f3d_i 0>
+「うずまさうきょう」と読むのだ！<k><p><f3d_of 0><f3d_on 4>
+うっきょんと呼んでくれていいぞ！<k><p>
+<f3d_of 2><f3d_on 5>
+<f satoru_n><f3d_wa>
+うずまささんですか
+お仕事は何をされてるんですか？<k><p><f3d_of 4><f3d_on 0>
+<f uzumasa_n><f3d_wa>
+若者よ！
+さっそくバトルを始めるぞ！<k><p>
+<f satoru_n><f3d_wa>
+………<k><p>
+
+=== ctr_uzumasa_greet_02
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>
+ははははは！
+若者よ、<shake 10>また会ったな！<k><p>
+<f satoru_n><f3d_wa>
+こんにちはー<wf 30><f3d_o 1><f3d_i 2>
+相変わらずテンション高いですねー<k><p>
+
+=== ctr_uzumasa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f uzumasa_n><f3d_wa>
+若者よ！
+ウズマＳＵＮは<k>
+インターネット専門チャンネルで
+放送中なのだ！<wf 30>見てくれよ！<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+え！
+ネット限定ですか！<k><p>
+ちょっとうちの<f3d_o 2><f3d_i 3>環境じゃ
+無理かも知れないなぁ<k><p>
+
+=== ctr_uzumasa_greet_04
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 uzumasa_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 uzumasa_01><f3d_tl 4><f3d_p 4 2>
+<f3d 5 satoru_11><f3d_tr 5><f3d_p 5 -2>
+<f uzumasa_n><f3d_wa>
+また会ったな！
+若者よ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ウズマＳＵＮ注文しました！
+一体どんなお話なんですか？<k><p>
+<f uzumasa_n><f3d_wa>
+京都を舞台に活躍する
+ヒーローの話だ！<k><p>
+もちろん主役は<wf 10><f3d_of 0><f3d_on 3>この私！<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+へーっ
+悪者を倒したりとかするんですね！<k><p>
+<f3d_o 3><f3d_i 4>
+<f uzumasa_n><f3d_wa>
+いや、それはちょっと違う！<k><p>
+ウズマＳＵＮの使命は
+京都の景観を守ることだ！<k><p>
+美しい街並みを
+ひたすら守るのだよ！<k><p>
+<f3d_o 1><f3d_i 5>
+<f satoru_n><f3d_wa>へー、面白そー！<k><p>
+
+=== ctr_uzumasa_greet_05
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>
+わはははは！！！！！
+元気か、若者よ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+はい！！！
+ウズマＳＵＮ毎日観てます！！<k><p>
+
+=== ctr_uzumasa_battle_start1
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f uzumasa_n><f3d_wa>さあ！
+メッタ斬りにしてやるぞ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>返り討ちにあいますよ！<k><p>
+
+=== ctr_uzumasa_battle_start2_win
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>勝った！<k><p>
+<f uzumasa_n><f3d_wa>む…<k><p>
+
+=== ctr_uzumasa_battle_start2_lose
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa><shake 30>
+わははははははは！！！！！<k><p>
+<f satoru_n><f3d_wa>さらにテンションあがってる…<k><p>
+
+=== ctr_uzumasa_battle_start3
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>いざ、決戦だ…<k><p>
+<f satoru_n><f3d_wa>男と男の闘いですね…<k><p>
+
+=== ctr_uzumasa_battle_draw
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>引き分けとは珍しいな！<k><p>
+<f satoru_n><f3d_wa>もう１回やりましょう！<k><p>
+
+=== ctr_uzumasa_battle_end_win
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>あはっはっはっ・・・<k><p>
+<f satoru_n><f3d_wa>
+あ<wf 30>
+ちょっとテンションさがってる<k><p>
+
+=== ctr_uzumasa_battle_end_lose
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f uzumasa_n><f3d_wa>
+若者よ！
+気を落とすなよ！！！<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_uzumasa_trade_start
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>
+提案がある！<k><p>
+私の「%s」と
+貴殿の「%s」<k><p>
+トレードするのはいかがだろうか！<k><p>
+<f satoru_n><f3d_wa>トレードですか<k><p>
+
+=== ctr_uzumasa_trade_please
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>
+ききいれてはもらえぬか<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_uzumasa_trade_ok
+<f3d 0 uzumasa_02><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>おお！
+感謝するぞ！<k><p>
+<f satoru_n><f3d_wa>どういたしまして<k><p>
+
+=== ctr_uzumasa_trade_ng
+<f3d 0 uzumasa_01><f3d_tl 0><f3d_i 0>
+<f uzumasa_n><f3d_wa>そうか…
+しかたあるまい<k><p>
+<f satoru_n><f3d_wa>すみません<k><p>
+
+=== ctr_uzumasa_byebye_01
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 uzumasa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f uzumasa_n><f3d_wa>
+「スペース御奉行ウズマＳＵＮ！」<k><p>
+絶賛放映中だ！<wf 30><f3d_of 0><f3d_on 2>
+見てくれよ！<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 3>
+え！
+出てらっしゃるんですか！？<k><p><f3d_o 3><f3d_i 4>
+俳優さんだったんですね！<k><p>
+
+=== ctr_uzumasa_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+ところで「ウズマＳＵＮ！！」って
+いつやってるんですか？<k><p>
+新聞に載ってないですよ？<k><p>
+<f uzumasa_n><f3d_wa>わはははははははは！<k><p>
+
+=== ctr_uzumasa_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 uzumasa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+すみません…
+ウズマＳＵＮ見れそうにないです…<k><p>
+残念ですけど<k><p>
+<f3d_of 1><f3d_on 2>
+<f uzumasa_n><f3d_wa>
+ならばＤＶＤを買って
+見ておくれ！若者よ！<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+え！
+ＤＶＤ化されてるんですか！？<k><p>
+けっこう人気あるんですね！<k><p>
+
+=== ctr_uzumasa_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 uzumasa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 uzumasa_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_04><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+撮影はやっぱり
+太秦でやってるんですか？<k><p>
+<f uzumasa_n><f3d_wa>
+そうだ！
+だがたまにロケもやるぞ！<k>
+この前も四条大橋で撮影してきた
+ばかりなのだ！<k><p>
+<f satoru_n><f3d_wa>特撮とかもあるんですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f uzumasa_n><f3d_wa>
+最新技術のＣＧを
+使っていたりする<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+うぉー！！！
+早く観てー！！！<k><p>
+
+=== ctr_uzumasa_byebye_05
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 uzumasa_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f uzumasa_n><f3d_wa>
+わはははは！！！！！<wf 30><f3d_of 0><f3d_on 1>
+また会おう！！！！！<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+応援してます！！！
+撮影頑張ってください！！！<k><p>

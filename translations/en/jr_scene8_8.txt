@@ -1,0 +1,71 @@
+=== sc8_8_battle_start2_win
+<se 38>
+<f3d 0 kiriwo_02><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_07><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+Ugh...<wf 40><k><f3d_o 0><f3d_i 1>
+<pl>-kun...<k><p>
+You really did
+train yourself<k><p>
+in<k><p>
+order to defeat
+me...<k><p><f3d_of 1><f3d_on 2>
+I could tell
+very well that<k><p>
+you<k><p>
+were serious...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Of course.<k><p><se_s  38 120>
+<f3d 0 kiriwo_08><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+I won't lose
+next time...<k><p>
+<f_of><center><se 19>
+Game 2! Begin!<k><p><bgm_stop normal>
+
+=== sc8_8_battle_start2_lose
+<se 38>
+<f3d 0 satoru_13><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Ugh...<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+It's still only
+game 1...<k><p>
+Whether I win
+like this, or it<k><p>
+goes all the way
+to game 3,<k><p>
+It all comes
+down to the next<k><p>
+match...<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f_of><center><se_s 38 60><fw><se 19>
+Game 2! Begin!<k><p><bgm_stop normal>
+
+=== sc8_8_battle_start3
+<se 38>
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_07><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+What a great
+match...<k><p>
+You're the first
+opponent who's<k><p>
+ever made me get
+this serious...<k><p>
+<f3d_o 0><f3d_i 1>
+<pl>-kun...<se_s 38 60><wf 40><k><p><f3d_o 1><f3d_i 0>
+It's finally
+time...<k><p>
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f_of><center><se 19>
+Final match!
+Begin!<k><p><bgm_stop normal>

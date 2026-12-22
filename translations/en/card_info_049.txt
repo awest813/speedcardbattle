@@ -1,0 +1,11 @@
+=== c_bat_hlp_049
+The Mega Buster cannon
+on its back can easily
+destroy any armor. Once
+within its range, there
+is no escape. Charging
+in at once may be the
+only counter.
+
+=== c_alias_hlp_049
+Heavily Armed Lifeform

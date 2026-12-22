@@ -1,0 +1,11 @@
+=== c_bat_hlp_091
+A phantom animal said to
+be touchable only by
+pure-hearted maidens.
+Its awakening horn on
+its forehead can wake
+any monster instantly
+with a single jab.
+
+=== c_alias_hlp_091
+Awakening Horn

@@ -1,0 +1,13 @@
+=== c_bat_hlp_194
+Heatron, an envoy from
+the peace-loving cosmos.
+He dislikes wearing
+weapons or armor and
+always faces enemies
+with only his body. If
+you heal his body, he
+will surely respond to
+that kindness.
+
+=== c_alias_hlp_194
+Envoy from Space

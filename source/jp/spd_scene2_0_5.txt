@@ -1,0 +1,54 @@
+# spd_scene2_0_5.txt: 2 entries, 242 Japanese chars
+
+=== sc2_0_5_msg_01
+<f3d 0 haruka_03><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f haruka_n><f3d_wa><bgm 109 slow><se 12>
+正解！
+おめでと～<k><p>
+<f satoru_n><f3d_wa>
+なるほどなー<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tl 1>
+レベルアップしてしまうと<k>
+ルージュが攻撃するための
+ストーンが足りなくなる…<k><p>
+<f3d_of 0><f3d_on 1>
+つまりレベルアップは
+しない方がいい場合もあると…<k><p>
+<f3d_of 1><f3d_on 0>
+やっぱり奥が深いゲームだなー
+これも一条先輩にきいたのかー<k><p>
+<j sc2_0_5_msg_02>
+
+=== sc2_0_5_msg_02
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_02><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_13><f3d_p 4 -1><f3d_tr 4>
+<f3d 5 satoru_n><f3d_p 5 1><f3d_tl 5>
+<f3d_i 0><f3d_i 1>
+<f haruka_n><f3d_wa><bgm_stop 180>
+違うよ
+これは私が気がついたの<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>またまた<k><p><f3d_of 0><f3d_on 3>
+<f haruka_n><f3d_wa>え、ほんとだよ<k><p><f3d_of 2><f3d_on 1>
+<f satoru_n><f3d_wa>はいはい<k><p><f3d_o 3><f3d_i 4>
+<f haruka_n><f3d_wa>ほんとだってば！<k><p><f3d_of 1><f3d_on 5>
+<f satoru_n><f3d_wa>わかったよ<k><p>
+<f3d 1 haruka_15><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_n><f3d_p 3 -1><f3d_tl 3>
+<f3d_o 4><f3d_i 1>
+<f haruka_n><f3d_wa><se 17>ほんとだもーん！！！！！<k><p>
+<f3d_of 5><f3d_on 2>
+<f satoru_n><f3d_wa>
+泣くなよ！
+わかったって言ってるだろ！<k><p><f3d_of 2><f3d_on 5>
+あ、おい！先生来たぞ！<k><p><f3d_o 1><f3d_i 3>
+<f haruka_n><f3d_wa>あ、ほんとだ！<wf 45><f3d_t 0><f3d_of 3><f3d_on 0>
+急げー
+<f3d_lo 0><se 34><wf 30><k><p>

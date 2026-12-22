@@ -1,0 +1,141 @@
+# spd_scene1_7.txt: 6 entries, 707 Japanese chars
+
+=== sc1_7_msg_01
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa>
+おめでとう！
+<pl>君！<k><p>
+約束通り、カードが３枚入った
+パックをひかせてあげよう！<k><p>
+好きなパックを選んでおくれ！<k><excmd lite_shop_old 1 17 4>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<p>
+<f3d 0 satoru_04><f3d_i 0><f satoru_n><f3d_wa><win_on><se 14>
+<shake 0>やったぜー！！！
+カードが増えたぞー！！！<k><p>
+ほんとワリィな、ハルカ！<k><p>
+<f3d 0 haruka_04><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+ぶぅ
+私もパックひきたかった…<k><p>
+<j sc1_7_msg_01_02>
+
+=== sc1_7_msg_01_02
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+ははっ
+そんなむくれんなって<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+だって…<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+ハルカ君は、今回は
+ひきが悪かっただけだよ。<k><p>
+後衛モンスターのビヨンドを<k>
+なかなか
+ひいてこれなかったからなぁ。<k><p>
+いいデッキを作っても<k>
+思う通りのカードを
+ひいてこれなかったら<k><p>
+負けてしまうこともある。<k>
+そういうものだよ。<k><p>
+<j sc1_7_msg_02>
+
+=== sc1_7_msg_02
+<f3d 0 haruka_02><f3d 1 haruka_15><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>でも…<wf 30>でも…<wf 30><k><p>
+<wf 60><f3d_o 0><f3d_i 1><f3d_t 1><f3d_wa>
+<shake 60><se 17>うわあああん！！！<k><p>
+<f3d_o 1>
+<f3d 0 tencho_01><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+わかった、わかったよ。<k><p>
+特別にハルカ君にも
+カードをあげよう！<k><p>
+<f3d 0 haruka_15><f3d 1 haruka_03><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 19>！！！<k><p>
+<f3d_of 0><f3d_on 1><f3d_wa>
+<f haruka_n>え、ほんと…？<k><p>
+<f3d_o 1><f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<excmd show_card 132 132 132>
+<f tencho_n>はい。
+<cd 132>３枚。<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_t 0><f3d_wa>
+<f haruka_n><shake 60><se 17>ぶほおおお！！！
+<shake 0>また<cd 132>ーーー！！！<k><p>
+<f3d 0 satoru_06><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>あっははははは！！！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_wa>
+<f tencho_n>はっはっは！
+ウソウソ。<k><p>
+<excmd close_card_r>
+<excmd show_card 1 1 1>
+かわいそうだから
+<cd 1>を３枚あげるよ。<k><p>
+<j sc1_7_msg_03>
+
+=== sc1_7_msg_03
+<f3d 0 haruka_13><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>ほんと？
+…おじさん素敵ですね<k><p>
+<excmd close_card>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f tencho_n>ほほーっ
+そうかい？<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_t 0>
+<f3d 1 haruka_05><f3d_tr 1><f3d_wa>
+<f haruka_n>超素敵っ！<wf 60><f3d_o 0><f3d_i 1>最高ですっ！<k><p><f3d_of 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f tencho_n>そうかい、そうかい。<k><p>
+よしよし、キミはいい子だから
+特別に…<k><p>
+<excmd show_card 32 27 82> 
+<se 14>
+<color 1>マジックカード<color 0>を３枚あげよう！！<k><p>
+<win_off>
+<j sc1_7_msg_03_02>
+
+=== sc1_7_msg_03_02
+<excmd cardinfo3 0>
+<excmd close_card>
+<win_on>
+<f3d 0 tencho_n><f3d_wa>
+<excmd show_card 0 34 0>
+<f tencho_n>ええい！
+さらにもう１枚<se 13>オマケだぁ！！<k><p>
+<f satoru_n>！！！！！<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d 0 haruka_06><f3d 1 haruka_03><f3d_on 0><f3d_t 0>
+<f haruka_n><f3d_wa><win_on>
+<shake 0>えええええっ！？
+<shake 0>ほんとにー！？！？<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<shake 0><se 12>やったぁー！！！
+おじさん大好きー！！！<k><p>
+<shake 0>えへっ！えへっ！<k><p>
+<j sc1_7_msg_04>
+
+=== sc1_7_msg_04
+<f3d 0 satoru_00><f3d_i 0><f3d 1 tencho_n><f3d 2 satoru_10><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f3d_t 1><f3d_wa>
+<f tencho_n>カードをあげると
+言ったとたんに…<k><p>
+わかりやすい性格なんだね。<k><p>
+<f3d_o 0><f3d_i 2><f3d_p 2 -2><f3d_t 2><f3d_wa>
+<f satoru_n>はは…そうですね<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>それじゃ
+行きましょ、<pl>！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_00><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 1><f3d 2 satoru_11><f3d_tl 2><f3d_wa>
+おじさん、また来ますねー
+ばいばーい<k><p>
+<f3d_o 0>
+<wf 30>
+<f3d_o 1><f3d_i 2><f3d_p 2 2><f3d_wa>
+<f satoru_n>あ、お、おい、待てよ
+おじさん、さいなら～<k><p><se 34><f3d_oa><f3d_wa>
+<f3d 0 tencho_01><f3d 1 tencho_n><f3d_i 0><f3d_t 0><f3d_tl 1><f3d_wa>
+<f tencho_n>あ…キミたち
+<cd 17>を返し…て…<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+まあいいか
+サービスしておこう。<k><p><fo_a 60><fw>

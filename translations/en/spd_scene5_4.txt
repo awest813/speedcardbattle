@@ -1,0 +1,77 @@
+=== sc5_4_msg_01
+<bgm 125 slow>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 12>
+The first one,
+beaten easily!<k><p>
+<pl>, you're
+strong! So cool~<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><se 13><bgm_silent 0 0>"Ika"? What did
+you just say!?<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Huh!?<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>I don't know if
+you're a kogal<k><p>
+or<k><p>
+a magogal,<k><p>
+but I'd
+appreciate it if<k><p>
+you didn't call
+me so<k><p>
+casually...<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+S-sorry...<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><bgm_silent 100 normal>
+Um, who are
+you... exactly?<k><p>
+<f3d 0 kurama_n><f3d_ri 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+Let me introduce
+him.<k><p>
+He is a man who
+loves squid,<k><p>
+<se 33>commonly known
+as Ika-san.<k><p>
+<f3d_oa>
+<j sc5_4_msg_02>
+
+=== sc5_4_msg_02
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Why are you
+dressed like<k><p>
+that?<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+In order to know
+about squid,<k><p>
+I concluded that
+first becoming a<k><p>
+squid myself is
+important...<k><p><bgm_silent 65 fast>
+<f_of><center>Daaaddy~<k><p><l_l>
+<f ika_n>What is it, son!<k><p><center>
+<f_of>I can't see in
+front of me~<k><p><l_l>
+<f ika_n>G-get used to it
+already!<k><p>
+<s 4>Ika-n't...<wf 60> I...
+Ika-n't get...<k><p>
+used...<wf 45><s -1>
+Oh... forget<k><p>
+it...<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><bgm_silent 100 normal>.........<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n>Now, battle!
+<se 13>Know the<k><p>
+strength of my<k><p>
+Ika deck!<k><p><bgm_stop normal>

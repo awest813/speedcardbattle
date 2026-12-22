@@ -1,0 +1,305 @@
+# ctr_billy.txt: 19 entries, 1495 Japanese chars
+
+=== ctr_billy_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>
+ビリー山田っす…<k>
+新曲…聴いてください…<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 billy_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>え、あの…<k><p>
+<f billy_n><f3d_wa>バトル…<k><p>
+<f satoru_n><f3d_wa>はい…<k><p>
+<f3d_of 1>
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>やってからにしようか…<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>はい<k><p>
+
+=== ctr_billy_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+………
+山田この前…<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>え？
+山田…あ、はい<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+山田この前<f3d_o 1><f3d_i 2>
+深夜に駅行ったわけ…<k><p>
+そしたら…<k>
+ギター抱えた若者がさ…<k>
+２人でさ…歌ってるわけさ…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+山田その時思ったわけ<k><p>
+こいつら絶対サクセスする<k>
+こいつら絶対星つかむ
+って…<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+…なぜそう思ったんですか？<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f billy_n><f3d_wa>
+なぜって…<k><p><f3d_o 0><f3d_i 2>
+２人ともメガネをかけてたんだぜ…<wf 60><k><f3d_o 2><f3d_i 0>
+それじゃここで１曲聴いてください…<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>え、え、意味がわからない…<k><p>
+
+=== ctr_billy_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f3d 2 billy_02><f3d_tl 2>
+<f billy_n><f3d_wa>
+山田この前
+デパート行ったわけよ…<k><p>
+そしたらさ…<k><p><f3d_o 0><f3d_i 1>
+おもちゃ買ってくれ<wf 60><f3d_o 1><f3d_i 0>って<k>
+親にねだってたベイビーが
+いたわけさ…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f billy_n><f3d_wa>
+その時、山田思ったの<k><p>
+こいつ絶対ビッグにグローする<k><f3d_o 0><f3d_i 2>
+こいつ絶対あの山越える
+って…<k><p>
+<f satoru_n><f3d_wa>はあ<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_13><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+この世の中さ
+欲のあるヤツがのしあがるんだぜ…<k>
+欲の無いヤツはダメよ<k><p>
+だからさ、ユーもさ<k>
+ほんと
+健康には気をつけた方がいいぜ<k><p>
+<f satoru_n><f3d_wa>え？<f3d_o 1><f3d_i 2><wf 60>
+は…はい…<k><p>
+
+=== ctr_billy_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f billy_n><f3d_wa>
+山田、最近
+カードヒーローに夢中なわけよ…<k><p><f3d_o 2><f3d_i 1>
+だから早くバトルを始めるんだぜ…<k><p>
+
+=== ctr_billy_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>始めるぜ…<k><p>
+<f satoru_n><f3d_wa>お願いします…<k><p>
+
+=== ctr_billy_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+俺は過去は
+振り返らない主義なわけよ<k><p>
+<f satoru_n><f3d_wa>じゃ
+すぐ２回戦行きましょう<k><p>
+
+=== ctr_billy_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+勝負ってのはさ…
+気持ちの強い方が勝つんだぜ…<k><p>
+<f satoru_n><f3d_wa>次は負けませんよ…<k><p>
+
+=== ctr_billy_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f billy_n><f3d_wa>
+勝ち負けばかりにこだわらないで…
+もっと試合をエンジョイしようぜ…<k><p>
+<f satoru_n><f3d_wa>俺は勝ちたいです！<k><p>
+
+=== ctr_billy_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+引き分けかい？
+じゃ、ここで１曲…<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>さ、もう１回やりましょう<k><p>
+
+=== ctr_billy_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>やったぜー！！！！！<k><p>
+<f billy_n><f3d_wa>
+負けても試合をエンジョイできたら
+勝ち組なんだぜ…<k><p>
+
+=== ctr_billy_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_o 1><f3d_i 2>
+<f billy_n><f3d_wa>
+負けても負けても
+はいあがってくるヤツが<k>
+残ってくんだぜ…<k><p>
+
+=== ctr_billy_trade_start
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+山田からユーに
+グレートなプレゼントがあるぜ…<k><p>
+俺の「%s」と
+ユーの「%s」を<k><p>
+交換してやるんだぜ…<k><p>
+<f satoru_n><f3d_wa>
+交換して欲しいんですか？
+ちょっと待っててください<k><p>
+
+=== ctr_billy_trade_please
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+願ってもない話だろ？
+ベイベー<k><p>
+<f satoru_n><f3d_wa>どうしようかなぁ…<k><p>
+
+=== ctr_billy_trade_ok
+<f3d 0 billy_02><f3d_tl 0><f3d_i 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f billy_n><f3d_wa>
+礼なんていらないんだぜ…
+なぜなら山田は<wf 40><f3d_o 0><f3d_i 1>スターだからさ…<k><p>
+<f satoru_n><f3d_wa>どうもありがとうございました！<k><p>
+
+=== ctr_billy_trade_ng
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>………………<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_billy_byebye_01
+<f3d 0 billy_n><f3d_i 0><f3d_tl 0>
+<f billy_n><f3d_wa>それでは聴いてください…<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え！？<k>
+あ、は…はい…<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 billy_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f billy_n><f3d_wa>
+<bgm_silent 0 120>聴いてください…新曲…<k><p>
+<f3d_of 1>
+<f3d 0 billy_n><f3d_on 0><f3d_tl 0>
+<f3d 1 billy_01><f3d_tl 1>
+「フォーエバーメモリーズ」<k><p><wf 60><f3d_o 0><f3d_i 1><sof><s 6>
+俺の～心の～奥に～しまってある～<k>
+<f3d_of 1><f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+大切な～大切な～<f3d_o 0><f3d_i 1>それは大切な～<k><p><son><s -1>
+<f3d 2 billy_01><f3d_tl 2>
+<f3d 3 billy_n><f3d_tl 3>
+<f3d 4 billy_02><f3d_tl 4>
+<f satoru_n><f3d_wa><s -1>
+あの…ちょっ<f3d_of 1><f3d_i 2>
+ちょっといいですか<wf 30><k><p>
+<f3d_o 2><f3d_i 3>
+<f billy_n><f3d_wa>
+<bgm_silent 100 slow><wf 40>なんだい…
+今、歌の途中なんだい…<k><p>
+<f satoru_n><f3d_wa>
+楽器…それ、ギター…ですよね
+使わないんですか？<k><p>
+<f billy_n><f3d_wa>
+楽器には頼りたくない…<k>
+俺はそういうスタイルで
+やってきている<k><p>
+<f satoru_n><f3d_wa>え、でも…<k><p>
+<f3d_of 3><f3d_on 4>
+<f billy_n><f3d_wa>
+そういうスタイルで！<wf 70><f3d_o 4><f3d_i 2>
+やってきてるんだぜ…<k><p>
+<f3d_of 2>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>は、はい…<k><p>
+
+=== ctr_billy_byebye_02
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f billy_n><f3d_wa>
+それではニューアルバムの中から
+１曲聴いてください…<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa><bgm_silent 0 120>え…<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_on 0>
+<f3d 1 billy_01><f3d_tl 1>
+<f billy_n><f3d_wa>「あの空の向こうに」<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_o 0><f3d_i 1>
+<f billy_n><f3d_wa><sof><s 6>
+<wf 60>最近～喉のあたりに～
+違和感があるのは～<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+タバコを～吸い過ぎてるせいか～
+それとも～<wf 40><k><p><son><s -1>
+<f satoru_n><f3d_wa>
+ちょ…<bgm_silent 100 slow><wf 30><f3d_o 0><f3d_i 1>ちょっと待ってください！<k><p>
+タイトルと詞の内容に
+違いがあり過ぎませんか…？<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>
+タイトルにはこだわらない
+俺はそういうスタイルなんだぜ<k><p>
+
+=== ctr_billy_byebye_03
+<f3d 0 billy_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f billy_n><f3d_wa>
+それではセカンドアルバムから
+シングルカットされたこの曲<k><p>
+聴いてください…<k><p>
+<f3d_ca>
+<f3d 0 billy_n><f3d_tl 0><f3d_on 0>
+<f3d 1 billy_02><f3d_tl 1>
+<bgm_silent 0 0>「ホットサマー」<wf 72><k><p>
+<f3d_o 0><f3d_i 1>
+夏、<wf 20>夏、<wf 20>夏、<wf 20>夏、<wf 20>暑い夏～<wf 20><k><p>
+<f satoru_n><f3d_wa>
+あ、あの、すみません…<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<bgm_silent 100 slow>ほんとにその曲が
+シングルカットされたんですか？<k><p>
+<f3d 0 billy_n><f3d_tl 0><f3d_i 0>
+<f billy_n><f3d_wa>どういう意味かな…<k><p>
+<f satoru_n><f3d_wa>あ、すみません…<k><p>
+
+=== ctr_billy_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 billy_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 billy_02><f3d_tl 2><f3d_p 2 2>
+<f billy_n><f3d_wa>
+グッバイベイビー<k><p>
+ニューアルバム
+買っておくれよ…<f3d_o 1><f3d_i 2><wf 30>ユー<k><p>
+<f satoru_n><f3d_wa>はい…<k><p>

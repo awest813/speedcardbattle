@@ -1,0 +1,44 @@
+# spd_scene5_2.txt: 2 entries, 241 Japanese chars
+
+=== sc5_2_msg_01
+<bgm 125 normal>
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 komai_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1>
+<f komai_n><f3d_wa>
+お待たせ、クラマさん
+彼らが今日の対戦相手？<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+こんにちはー！<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+紹介しよう。<k><p>
+彼がクラマクラブで３番目に強い<se 33>
+コマイ君だ。<k><p>
+<f satoru_n>よろしくお願いします！<k><p>
+<f komai_n>ははは
+こちらこそよろしく<k><p>
+<f3d_of 1>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0><f3d_wa>
+…なんだかなつかしいな<k><p>
+僕がカードヒーローを始めたのも<k>
+ちょうど君らの年齢くらいだよ<k><p>
+当時は「<cd 15>のコマイ」と
+ちょっとした有名人だったんだ…<k><p>
+<f satoru_n><cd 15>？<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+それでは<pl>君
+デッキの準備をしておくれ。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+はい！<k>
+３番目に強いコマイさん！
+よろしくお願いします！<k><p><bgm_stop normal>
+
+=== sc5_2_msg_vs_komai
+<f komai_n><cd 15>登場！
+出るか？２行動！<k><p>
+<f satoru_n>２行動！！<k><p>

@@ -1,0 +1,153 @@
+# deck.txt: 45 entries, 689 Japanese chars
+
+=== rule_help_speed
+モンスターカード１０まい
+マジックカード４まいの
+デッキでたたかいます。
+スピードかんあふれる
+モンスターのバトルです。
+
+=== rule_help_jr
+カード２０まい
+マスターＨＰ５でおこなう
+おくのふかいルールです！
+じぶんのぶんしんが
+フィールドにたちます。
+
+=== rule_help_sr
+カード２０まい
+マスターＨＰ５でおこなう
+ほんかくてきなルールです！
+マスターもこうげきしたり
+とくぎをつかえたりします。
+
+=== rule_help_pro
+カード３０まい
+マスターＨＰ１０でおこなう
+きゅうきょくのルールです！
+メイクカードという
+きんだんのわざもつかえます…
+
+=== dedit_select_rule
+ルールを選択してください。
+
+=== dedit_select_deck
+編集するデッキを選んでください。
+
+=== dedit_clr
+本当にクリアしますか？
+
+=== dedit_clr_end
+デッキ%dをクリアしました。
+
+=== dedit_not_clr
+そのデッキはクリアできません。
+
+=== dedit_copy_full
+デッキがいっぱいです。
+
+=== dedit_copy_end
+デッキ%dにコピーしました。
+
+=== dedit_menu_00
+デッキへんしゅうメニュー
+
+=== dedit_menu_01
+マスターをへんこうする
+
+=== dedit_menu_02
+カードをならべかえる
+
+=== dedit_menu_03
+デッキをカラにする
+
+=== dedit_menu_04
+ぜんぶおまかせ
+
+=== dedit_menu_05
+あとはおまかせ
+
+=== dedit_menu_06
+もとにもどす
+
+=== dedit_menu_08
+もどる
+
+=== dedit_decksort_00
+どうならべかえますか？
+
+=== dedit_decksort_01
+前→後→マ→Ｓ
+
+=== dedit_decksort_02
+ＨＰ高→ＨＰ低
+
+=== dedit_decksort_03
+レア高→レア低
+
+=== dedit_decksort_04
+ＩＤ順
+
+=== dedit_decksort_05
+あいうえおじゅん
+
+=== dedit_decksort_08
+カードをならべかえました。
+
+=== dedit_empty_00
+デッキをカラにしますか？
+
+=== dedit_empty_01
+デッキをカラにしました。
+
+=== dedit_recall_00
+デッキをもとにもどしますか？
+
+=== dedit_recall_01
+デッキをもどしました。
+
+=== dedit_omakase_00
+おまかせタイプは？
+
+=== dedit_omakase_01
+★８をいれる
+
+=== dedit_omakase_02
+★８をあまりいれない
+
+=== dedit_omakase_08
+デッキが完成しました。
+
+=== dedit_omakase_09
+デッキを組んでもいいですか？
+
+=== dedit_omakase_10
+デッキを仕上げていいですか？
+
+=== dedit_master_00
+どのマスターにしますか？
+
+=== dedit_master_01
+マスターを変更しました。
+
+=== dedit_save_00
+デッキを保存しますか？
+
+=== dedit_save_01
+デッキを保存しました。
+
+=== dedit_save_02
+保存せずにデッキ編集を
+終了しますか？
+
+=== dedit_select_use_deck
+バトルに使うデッキを選んでください。
+
+=== dedit_select_opp_deck
+相手が使うデッキを選んでください。
+
+=== dedit_ask_edit
+デッキを編集しますか？
+
+=== dedit_exit_comp
+デッキを完成させてください。

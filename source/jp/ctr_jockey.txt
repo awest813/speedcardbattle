@@ -1,0 +1,379 @@
+# ctr_jockey.txt: 23 entries, 1909 Japanese chars
+
+=== ctr_jockey_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>やあ、ごきげんいかがかな？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>乗馬をやってらっしゃるんですか？<k><p>
+<f jockey_n><f3d_wa>
+趣味でやっているわけではないぞ。
+現役のジョッキーなのだ。<k><p>
+よく馬主と間違えられるが
+あくまでも乗る方なのである。<k><p>
+<f satoru_n><f3d_wa>
+へーすごいですねー
+是非ご活躍を見てみたいです。<k><p>
+<f jockey_n><f3d_wa>
+子供が一人で
+競馬場へ来てはいかんぞ。<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>じゃあ
+テレビの中継を観ます！<k><p>
+<f3d_ca>
+<f3d 0 jockey_01><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>そんなものは見なくてよろしい。<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>え！？
+なんでですか！？<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f jockey_n><f3d_wa>さあ、始めようではないか。<k><p>
+
+=== ctr_jockey_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>ごきげんよう<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 jockey_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+ジョッキーさ～ん<k>
+なんでレースで勝てないのか
+教えてくださいよ…<k><p>
+<f3d_o 1><f3d_i 3>
+<f jockey_n><f3d_wa>なかなかしつこいな君も…<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>だって気になるじゃないですか～<k><p>
+<f3d_o 3><f3d_i 1>
+<f jockey_n><f3d_wa>
+わかった…<k>
+バトルが終わったら
+話そうではないか…<k><p>
+
+=== ctr_jockey_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>ごきげんよう…<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2><f3d_3 -2>
+<f satoru_n><f3d_wa>元気ないですね<k><p>
+<f jockey_n><f3d_wa>またレースで負けてしまったのだ…<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+あー…でも
+あれは仕方ないですよー<k>
+<f3d_o 2><f3d_i 3>
+だって右隣の馬に思いっきり
+妨害されてたじゃないですかー<k><p>
+<f3d_ca>
+<f3d 0 jockey_01><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>なぜ知っているのだ！<k><p>
+<f satoru_n><f3d_wa>はっ…！<k><p>
+
+=== ctr_jockey_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは！<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>ごきげんよう<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+あの！<k>
+俺、ジョッキーさんが
+レースで勝てるように<k><p>
+神社でお参りしてきました！<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+そうか…
+その気持ちはありがたい。<k><p>
+ちなみにどこの神社だね？<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>深酒神社です！<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+あそこは君…
+受験の神様ではないか…<k><p>
+<f satoru_n><f3d_wa>
+でも勝負事には変わりないんで<f3d_o 1><f3d_i 2>
+おそらく大丈夫かと！<k><p>
+
+=== ctr_jockey_greet_05
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>やあ、君か！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1>
+<f satoru_n><f3d_wa>
+中継観ましたよ！<k><p>
+<f3d_o 0><f3d_i 1>
+やったじゃないですか！
+ジョッキーさん！<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>
+ああ、しかしまさか
+１位でゴールできるとはね。<k><p>
+<f satoru_n><f3d_wa>
+今日のバトルは
+記念のバトルですね！<k><p>
+
+=== ctr_jockey_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f jockey_n><f3d_wa>
+ごきげんよう<k><p><f3d_o 1><f3d_i 2>
+またレースに負けたよ！君！<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>ファイトです！<k><p>
+
+=== ctr_jockey_battle_start1
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>スタンバイはよいか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ＯＫです！
+もうゲートに入りました！<k><p>
+
+=== ctr_jockey_battle_start2_win
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>くっ…鼻差で負けてしまった…<k><p>
+<f satoru_n><f3d_wa>２馬身差くらいありましたよ！<k><p>
+
+=== ctr_jockey_battle_start2_lose
+<f3d 0 jockey_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>大差でゴールといったところだな。<k><p>
+<f satoru_n><f3d_wa>クビ差くらいでしたよ！<k><p>
+
+=== ctr_jockey_battle_start3
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>いよいよ最終レースだ…<k><p>
+<f satoru_n><f3d_wa>ぶるる…<k><p>
+
+=== ctr_jockey_battle_draw
+<f3d 0 jockey_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>ナニ！？
+引き分けか！！<k><p>
+<f satoru_n><f3d_wa>競馬でも引き分けって
+あるんですか？<k><p>
+
+=== ctr_jockey_battle_end_win
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+やったぜー！！！
+１着でゴール！！！<k><p>
+<f jockey_n><f3d_wa>くそっ！
+大穴だ！！！<k><p>
+
+=== ctr_jockey_battle_end_lose
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_05><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa><shake 10>負けた！！！<k><p>
+<f jockey_n><f3d_wa>
+レースでもこんな風に
+勝てたらねぇ…<k><p>
+
+=== ctr_jockey_trade_start
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+提案があるのだが
+きいてもらってもよいか？<k><p>
+私の「%s」と
+君の「%s」を<k>
+交換しないか
+ということなのだ。<k><p>
+<f satoru_n><f3d_wa>
+なるほど
+少々お待ちください…<k><p>
+
+=== ctr_jockey_trade_please
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>いかがかな？<k><p>
+<f satoru_n><f3d_wa>どうしようかな…<k><p>
+
+=== ctr_jockey_trade_ok
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>君とはなかなかウマが合うようだ。<k><p>
+<f satoru_n><f3d_wa>ウマいこと言いますね。<k><p>
+
+=== ctr_jockey_trade_ng
+<f3d 0 jockey_01><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>ウマシカにしておるのか？<k><p>
+<f satoru_n><f3d_wa>ウマシカ？<k><p>
+
+=== ctr_jockey_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+あのー<k>
+なんでテレビ中継
+観ちゃダメなんでしょうか<k><p>
+<f3d_o 1><f3d_i 2>
+<f jockey_n><f3d_wa>
+う…<wf 30>その…<wf 30>つまりだなー<k>
+負け続けているのだよ…<k><p>
+<f satoru_n><f3d_wa>スランプですか？<k><p>
+<f3d_ca>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f3d 1 jockey_02><f3d_tl 1>
+<f3d 2 jockey_01><f3d_tl 2>
+<f jockey_n><f3d_wa>
+違うのだ…<k><p>
+私は優秀なジョッキーでありながら<k>
+どうしても
+勝つことができないのだよ。<k><p>
+<f satoru_n><f3d_wa>なんでですか？<k><p>
+<f3d_o 0><f3d_i 2>
+<f jockey_n><f3d_wa>
+…もうよいではないか！<k>
+私は帰らせてもらうよ。<k><p>
+
+=== ctr_jockey_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>で、なんで勝てないんですか？<k><p>
+<f3d_ca>
+<f3d 0 jockey_02><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>重いのだよ！！！！！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>！？！？！？<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 jockey_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f jockey_n><f3d_wa>
+ジョッキーにしては
+頭が大き過ぎるのだ…<k><p>
+この、妙にデカい頭のせいで<k>
+私は馬の上でバランスをとることが
+できないのだよ！<k>
+天才ジョッキーなのにだぞ！？<k><f3d_o 2><f3d_i 3>
+不幸だとは思わないか！？<k><p>
+<f satoru_n><f3d_wa>
+そうだったんですか…<k>
+そんなに大きくは
+見えませんけどねぇ…<k><p>
+<f3d_o 3><f3d_i 2>
+<f jockey_n><f3d_wa>
+というわけで君<k>
+テレビ中継は
+決して観るんでないぞ！？<k><p>
+よいな？<k><p>
+<f3d_o 0><f3d_i 4>
+<f satoru_n><f3d_wa>
+わかりました<k><p>
+
+=== ctr_jockey_byebye_03
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+あれほど観るなと言ったのに
+君という子は…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+すみません…
+好奇心にあらがえなくて…<k><p>
+<f3d_ca>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+中学生にまで恥をさらして…
+もう私は引退するしかないのかな…<k><p>
+<f satoru_n><f3d_wa>
+そ、そんな…！！！
+頑張りましょうよ！！！<k><p>
+<f jockey_n><f3d_wa>
+いや…しかしねぇ…<k>
+スポンサーからの圧力も
+だいぶ厳しいのだよ…<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+<shake 5>そんな簡単にあきらめちゃ
+ダメですって！<k><p>
+<shake 5>僕がなんとかしますから！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>どのように
+なんとかしてくれるのだ？<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>まかせてください！<k><p>
+
+=== ctr_jockey_byebye_04
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_05><f3d_tr 3><f3d_p 3 -2>
+<f jockey_n><f3d_wa>
+はぁ…
+今日もこれからレースだよ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+僕がお参りしてきたんですから
+絶対大丈夫ですよ！<k><p>
+<f jockey_n><f3d_wa>
+実は今日のレースで負けたら
+引退するつもりでいるのだ…<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>げげっ…！！！<k><p>
+
+=== ctr_jockey_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+それにしてもいいレースでした！<k><p>
+他の馬達が
+のきなみ転倒したおかげとはいえ<k>
+あれは
+ジョッキーさんの実力ですよ！<k><p>
+<f3d_ca>
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1>
+<f jockey_n><f3d_wa>
+いや…<wf 60><f3d_o 0><f3d_i 1>君が
+お参りに行ってくれたおかげだ。<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+そんな…
+へへへっ<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+これからも中継を観ておくれ。<k>
+君みたいに
+応援してくれる子がいるのなら<k>
+私はもう少し
+ジョッキーとして頑張るよ。<k><p>
+<f satoru_n><f3d_wa>
+ほっ…<f3d_o 1><f3d_i 2>
+よかったよかった<k><p>
+
+=== ctr_jockey_byebye_06
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>明日はレースに勝てるだろうか…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ファイト、ファイト！<k><p>

@@ -1,0 +1,27 @@
+# jr_scene8_4_B.txt: 1 entries, 137 Japanese chars
+
+=== sc8_4_B_msg_01
+<f3d 0 fukumen_02><f3d_i 0><f3d_tl 0>
+<f fukumen_n>ふぉーっふぉっふぉっ
+ふぉーっふぉっふぉっ<k><p>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><se 21>うぅぅぅ…<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n>どうしたの？
+<pl><k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0><bgm 96 slow>
+<f satoru_n>あれ？
+俺、負けたんじゃないの？<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n>負けてないよ！
+まだバトル始まってないじゃん<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n>そ、そっか…<k>
+あいつらがあんまり笑うから
+負けた気になっちまったぜ<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n>頑張って、<pl>！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><se 19>おうっ！
+絶対勝つぜ！<k><p><bgm_stop normal>
+<jump sc8_4_B_msg_02>

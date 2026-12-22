@@ -1,0 +1,34 @@
+# spd_scene5_7_B.txt: 1 entries, 179 Japanese chars
+
+=== sc5_7_B_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 31>
+うぅ…ま、負けた…<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+ま、当然の結果ですね。<k><p>
+<f3d 0 haruka_02><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+<pl>、大丈夫？
+勝てそう？<k><p>
+<f satoru_n>
+か、勝てるさ…いつかは<k><p>
+<f haruka_n><f3d_wa>
+デッキに
+スパルタスとか<k>
+入れたままだったり
+するんじゃないの！？<k><p>
+<f satoru_n>
+うるせぇっ！<k><p>
+仮に入ってたとしても<k>
+それが
+俺のバトルスタイルなんだよ！<k><p>
+よけいな口出しするなよな！？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+というわけで
+もう１回、お願いします！<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+何度でもかかってきなさい。<k><p><bgm_stop normal>

@@ -1,0 +1,406 @@
+=== sc3_7_msg_01
+<bgm 109 slow><f3d 0 tokita_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 2>
+<f3d 3 tokita_04><f3d_tr 3><f3d_p 3 -2>
+<f tokita_n><f3d_wa>
+How about it?<k><p>
+Did you
+understand<k><p>
+Bomzo's
+self-destruct a<k><p>
+little?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+I understand now
+that there are<k><p>
+cases where it's
+okay for the<k><p>
+field to be
+empty!<k><p>
+Ichijo-senpai!<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Like <cd 8>,<k><p>
+there are quite
+a few other<k><p>
+monsters that
+disappear from<k><p>
+the field in the
+middle of a<k><p>
+turn.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Whoa!<k><p><f3d_o 0><f3d_i 1>
+Then I'd better
+properly<k><p>
+remember what
+you just taught<k><p>
+me...<k><p>
+<j sc3_7_msg_01_02>
+
+=== sc3_7_msg_01_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>
+Hahaha.<k><p>
+I ended up
+explaining a lot<k><p>
+of things, but
+well, vanishing<k><p>
+from the field
+in the middle of<k><p>
+a turn is a<k><p>
+special case.<k><p>
+Normally,<k><p>
+I think it's
+enough to<k><p>
+remember <color 1>you
+always place as<k><p>
+many cards as
+you can<color 0>!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Yes!
+I understand!<k><p>
+<f3d_ca>
+<f3d 0 haruka_13><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Hey hey, let's
+go to the<k><p>
+teacher's<k><p>
+office already!<k><p>
+If we don't
+hurry, he might<k><p>
+go home!?<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+That'd be bad...
+All right, let's<k><p>
+hurry!<k><p><bgm_stop normal>
+<win_off>
+<j sc3_7_msg_02>
+
+=== sc3_7_msg_02
+<fout_main 15><fw>
+<excmd bgload_main bg_08 3>
+<fin_main 15>
+<se 23>
+<se_wait 45>
+<bgm 112 0>
+<f3d 1 satoru_01><win_on><f3d_ri 1><f3d_p 1 0><f3d_tl 1><f satoru_n><f3d_wa>
+Excuse us!<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 -3><f3d_tl 0><f haruka_n><f3d_wa>
+Excuse uus!<k><p>
+<f3d 2 ichijo_n><f3d_ri 2><f3d_p 2 3><f3d_tl 2><f ichijo_n><f3d_wa>
+Excuse us.<k><p>
+<f3d_of 0><f3d_of 1><f3d_of 2>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+O-oh, it's you
+kids.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+Sensei!<se 33>We
+gathered 5<k><p>
+people! Please
+approve the<k><p>
+club's founding!<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+What did you
+say!?<k><p><bgm_stop veryslow>
+Hmm, I
+see<sof><s 8>.........<k><p><son><s -1>
+I could approve
+it for you,<k><p>
+but in the end,
+we need the<k><p>
+<color 1>vice principal<color 0>'s
+permission.<k><p>
+Go negotiate
+with him now.<k><p>
+<f satoru_n><se 32>The vice
+principal...<k><p>
+Eh, you're not
+coming with us,<k><p>
+sensei?<k><p>
+<f sensei_n>I-I'm busy! Well
+then, excuse me.<k><p><f3d_tl 0><se 34><f3d_lo 0><f3d_wa>
+<bgm_stop slow>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f satoru_n><f3d_wa>
+N-no way...
+Sensei...!!<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -3><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 0><f3d_tl 1>
+<f3d 2 satoru_13><f3d_tl 2>
+<f3d 3 ichijo_02><f3d_i 3><f3d_p 3 3><f3d_tl 3><f haruka_n><f3d_wa><bgm 116>
+What do we do?
+Direct<k><p>
+negotiations
+with the vice<k><p>
+principal...<k><p>
+<f3d_o 1><f3d_i 2><f satoru_n><f3d_wa>
+The vice
+principal...<k><p>
+that
+cold-hearted,<k><p>
+demon teacher...<k><p>
+<f ichijo_n>I-it'll be fine,
+let's go!<k><p>
+<f3d_oa><f3d_wa>
+<win_off>
+<fout_main 10>
+<fwait>
+<bg_main bg_12>
+<j sc3_7_msg_03>
+
+=== sc3_7_msg_03
+<fin_main 15>
+<se 39><bgm_stop veryslow>
+<se_wait 45>
+<w 120>
+<win_on><f3d 1 ichijo_02><f3d_ri 1><f3d_p 1 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Excuse us.<k><p>
+<f3d 0 haruka_02><f3d_ri 0><f3d_p 0 -3><f3d_tl 1><f haruka_n><f3d_wa>
+Excuse us...<k><p>
+<f satoru_n>Ex...cuse... me<wf 30><k><p>
+<f3d 2 satoru_02><f3d_ri 2><f3d_p 2 3><f3d_tl 2><f3d_wa>
+<f3d_of 1><f3d_of 2>
+<bgm 121 0>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f kyoutou_n><f3d_wa>
+The door.<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f3d_wa>
+<se 26>
+<shake 0><f satoru_n>Yes!?<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>Please close the
+door.<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0><f3d_wa>
+<f satoru_n><shake 0>Yes!
+Sorry!<k><p><win_off><se 34><f3d_oa><f3d_wa>
+<se_wait 0><se 40>
+<se_wait 0>
+<j sc3_7_msg_04>
+
+=== sc3_7_msg_04
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0>
+<f kyoutou_n><win_on><f3d_wa>
+What is your
+business? Please<k><p>
+keep it brief.<k><p>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+We've come to
+ask you to<k><p>
+approve<k><p>
+the founding of
+a new club.<k><p>
+<f kyoutou_n>What kind of
+club?<k><p>
+<f ichijo_n>The Card Hero
+Club.<k><p>
+<f3d 0 kyoutou_n><f3d_on 0><f3d_tr 0><f3d_wa>
+<se 26>
+<f kyoutou_n><se 19>!<k><p>
+<f ichijo_n>You know it?<k><p>
+<f kyoutou_n>Yes, <s 8>well...<s -1> I
+know it.<k><p>
+<j sc3_7_msg_05>
+
+=== sc3_7_msg_05
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+We really,
+really want to<k><p>
+make a Card Hero
+Club!<k><p>
+Please, Vice
+Principal!<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f kyoutou_n><f3d_wa>
+And what do you
+intend to do by<k><p>
+creating it?<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f3d_wa>
+<f haruka_n>We want to enter
+the National<k><p>
+Tournament!<k><p>
+<f kyoutou_n>The National
+Tournament? You?<k><p>
+<f haruka_n>Yes! And we want
+to win it!<k><p>
+<f3d 0 kyoutou_02><f3d_i 0><f3d_tr 0>
+<f3d 1 kyoutou_n><f3d_tr 1><f kyoutou_n><f3d_wa>
+Win it, you say.<k><p>
+That's quite a
+big dream you<k><p>
+have there.<k><p>
+But do you have
+the skill to<k><p>
+back it up?<k><p>
+<f haruka_n>Um... w-well...<k><p>
+<f3d_of 0><f3d_on 1>
+<f kyoutou_n>If your skill
+doesn't back it<k><p>
+up, I cannot
+approve founding<k><p>
+your club.<k><p>
+<f haruka_n>No way...<k><p>
+<j sc3_7_msg_06>
+
+=== sc3_7_msg_06
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+What would it
+take for you to<k><p>
+approve us?<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>Let me see...<k><p><wf 60>
+Then, let me
+give you a<k><p>
+condition.<k><p>
+<f ichijo_n><se 26>A condition...?<k><p>
+<f kyoutou_n>I have an old
+acquaintance<k><p>
+named
+<se 33><color 1>Kurama-san<color 0>.<k><p>
+He is a Card
+Hero master.<k><p>
+In the "<color 1>Kurama
+Club<color 0>" he hosts,<k><p>
+there are <color 1>3
+tough opponents<color 0>.<k><p>
+<f haruka_n>Tough
+opponents...<k><p>
+<f kyoutou_n>If even one of
+you can defeat<k><p>
+those 3, I will
+approve your<k><p>
+club!<k><p>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Even one... of
+us...<k><p>
+<f3d 0 kyoutou_02><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>Who will go?<k><p>
+<j sc3_7_msg_07>
+
+=== sc3_7_msg_07
+<bgm_stop 30><f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n><wf 60>...I'll go.<k><p>
+<f haruka_n><pl><se 32>...!?<k><p>
+<f satoru_n>The reason I
+want to enter<k><p>
+the<k><p>
+National
+Tournament...<k><p>
+is that I want
+to defeat that<k><p>
+guy... Vice
+Principal, I'll<k><p>
+show you that I
+can clear that<k><p>
+condition!<k><p>
+<f3d 0 kyoutou_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f kyoutou_n>Very well. Then
+you go and<k><p>
+defeat<k><p>
+them.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>I don't know if
+they're tough,<k><p>
+<se 13>but I'll wipe
+the floor with<k><p>
+them!<k><p><f3d_oa><f3d_wa>
+<win_off>
+<fout_main 10><fwait>
+<bgm_stop normal>
+<bg_main bg_10>
+<j sc3_7_msg_08>
+
+=== sc3_7_msg_08
+<fin_main 15>
+<w 120><f3d 0 satoru_13><f3d_li 0><f3d_tr 0><f satoru_n><win_on><f3d_wa>
+I said all that,
+but is it really<k><p>
+okay? Me...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0><f haruka_n><f3d_wa>
+<pl>...<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_13><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3><f ichijo_n><f3d_wa>
+<bgm 101 0>
+No, that's
+admirable,<k><p>
+<pl>-kun!<k><p>
+I'll back you up
+properly, so<k><p>
+let's do our
+best!<k><p>
+<f3d_o 1><f3d_i 2><se 12>
+<f satoru_n>
+Thank you!<wf 40><k><p><f3d_o 2><f3d_i 3>
+However, with
+things as they<k><p>
+are, we can't do
+anything...<k><p>
+<f ichijo_n>
+Indeed, going
+right now might<k><p>
+be
+unreasonable...<k><p>
+I think it's
+better to buy up<k><p>
+a<k><p>
+few more cards
+first.<k><p><f3d_of 3>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f haruka_n><pl>, do you
+have any<k><p>
+savings?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>Um... in my
+wallet, there's<k><p>
+two 10-yen coins
+and one 5-yen<k><p>
+coin...<k><p>
+<se 17>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0><f3d_wa>
+<f haruka_n><shake 0>
+You have none at
+all!!!<k><p>
+<j sc3_7_msg_09>
+
+=== sc3_7_msg_09
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+There's a good
+way.<k><p>
+Recently, a Card
+Hero specialty<k><p>
+facility called<k><p>
+"<color 1><se 33>Center Mall<color 0>"
+opened near the<k><p>
+station.<k><p>
+If you win
+battles there,<k><p>
+you can get
+points, and<k><p>
+get this, those
+points!<k><p>
+can be used at
+Maruhige Shop!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_03><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 1><f3d_tl 3>
+<f satoru_n><f3d_wa><se 12>
+Whoaaaa!!!
+For real!?<k><p>
+<f3d_o 1><f3d_i 2><f3d_wa>
+<f haruka_n>All right,
+<pl>!<k><p>
+<f3d_o 0><f3d_i 3><f satoru_n><f3d_wa>
+Let's win battle
+after battle!<k><p>
+Earn points like
+crazy and buy<k><p>
+cards like
+crazy!<k><p>
+<bgm_stop normal>

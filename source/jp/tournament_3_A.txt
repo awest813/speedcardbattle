@@ -1,0 +1,61 @@
+# tournament_3_A.txt: 5 entries, 235 Japanese chars
+
+=== tournament_3_A_msg_01
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+やった
+まずは第１回戦突破だぜ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+おめでとう、<pl>君。
+順調なスタートだね。<k><p>
+それでは第２試合を始めるよ。<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_02
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+やった！
+２戦目も勝ち抜いたぜ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+おめでとう、<pl>君。
+その調子だよ。<k><p>
+それでは第３試合を始めよう。<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_03
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+よしっ！
+３回戦突破…！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+おめでとう、<pl>君。
+あと一息だね。<k><p>
+では第４試合を始めてもらおうか。<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+
+=== tournament_3_A_msg_04
+<bgm 90 slow>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+………………
+ついに決勝か<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+制覇目前だね
+<pl>君。<k><p>
+それでは決勝戦開始だ！<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_05
+<bgm 90 slow>
+<f3d 0 satoru_04><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+<shake 30>やったーーーーー！！！！！
+<shake 30>全勝だーーーーー！！！！！<k><p>

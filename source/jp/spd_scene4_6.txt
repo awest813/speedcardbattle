@@ -1,0 +1,135 @@
+# spd_scene4_6.txt: 9 entries, 836 Japanese chars
+
+=== sc4_6_msg_shop_01_01
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n>いい戦いだったよ、<pl>！<k><p>
+<f ichijo_n>うんうん。
+よく頑張ったね！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>へへっ<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>とりあえず<k>
+１パック以上買えるだけの
+ポイントがたまったね！<k><p>
+というわけで
+さっそくマルヒゲ屋に行こう！<k><p>
+
+=== sc4_6_msg_shop_01_02
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><pl>、頑張った！<k><p>
+<f ichijo_n>うんうん。
+エライよ！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>へへっ<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>また１パック以上買えるだけの
+ポイントがたまったね！<k><p>
+もう一度マルヒゲ屋へ行こう！<k><p>
+
+=== sc4_6_msg_shop_01_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><pl>、お疲れ様！<k><p>
+<f ichijo_n>なかなか頑張り屋さんだね！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tl 0>
+<f satoru_n>へへっ<k><p>
+<f3d 0 ichijo_n><f3d_tr 0><f3d_i 0>
+<f ichijo_n>さらに１パック分以上の
+ポイントがたまったね！<k><p>
+マルヒゲ屋へ行こう！<k><p>
+
+=== sc4_6_msg_shop_02
+<bgm 100 slow>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f ichijo_n>あれ？もう帰るの？<k>
+まだカードを買えるだけのポイントが
+残ってるよ？<k><p>
+<f haruka_n>そうだよ<pl>
+買えるだけ買っとこうよ！<k>
+
+=== sc4_6_msg_shop_03
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n>そうだな
+もうちょっと買っていくか<k><p>
+<f haruka_n>そうだよそうだよ！<k>
+
+=== sc4_6_msg_shop_04
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n>いや、なんかポイント全部使うのが
+もったいなくって…<k><p>
+<f ichijo_n>そう？
+じゃ、次来た時に使おうか<k>
+
+=== sc4_6_msg_shop_welcome_01
+<fo_a 15><bgm_s 15><fw>
+<bg_m bg_04>
+<fi_a 15><bgm 102 0><fw>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+やあ、いらっしゃい。
+ポイントがたまったのかい？<k><p>
+<f satoru_n>はい、そうです！<k><p>
+<f tencho_n>そうかそうか。<k><p>
+じゃ、買い物の前に
+ちょっとだけ説明をさせておくれ。<k><p>
+カードはね<k>
+シリーズごとに分類されて
+発売されているんだ。<k><p>
+現在出ているシリーズは
+というと…<k><p>
+<fout_sub fast><fw>
+<bg_sub shop_4>
+<fin_sub fast><fw>
+「<color 2>ワールド・オブ・クエスト<color 0>」
+「<color 2>モンスター・スクワッド<color 0>」<k><p>
+の２種類だよ！<k><p>
+<f satoru_n>
+わーるどおぶくえすと…<k><p>
+そっちにはどんなカードが
+入ってるんですか？<k><p>
+<j_c sc4_6_msg_shop_welcome_01_b>
+
+=== sc4_6_msg_shop_welcome_01_b
+<f tencho_n>
+「<color 2>ワールド・オブ・クエスト<color 0>」には<k>
+基本的で
+使いやすいカードが入ってるよ！<k><p>
+君達がよく知ってる
+<cd 1>や<cd 17>の他<k>
+<cd 8>や<cd 3>なども<k>
+ワールド・オブ・クエストに
+含まれてるね。<k><p>
+もちろん<k>
+まだ見たことの無いカードも
+たくさんつまってるはずだ！<k><p>
+<cd 10>とか…
+<cd 10>は知ってるかな？<k><p>
+<f satoru_n>
+カミキリマル…！<k><p>
+どこかで見たような
+見なかったような…<k><p>
+<f tencho_n>
+「<color 2>モンスター・スクワッド<color 0>」には<k>
+もう少し高度で
+個性的なカードが入っているよ。<k><p>
+こちらは多分<k>
+君達のまだ知らないカードばかり
+入っているだろうね。<k><p>
+冒険したかったら
+こちらを買ってみておくれ！<k><p>
+
+=== sc4_6_msg_shop_welcome_02
+<fo_a 15><bgm_s 15><fw>
+<bg_m bg_04>
+<fi_a 15><bgm 102 0><fw>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+やあ、また来たね。
+いらっしゃい。<k><p>
+たくさん買っていっておくれよ！<k><p>

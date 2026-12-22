@@ -1,0 +1,154 @@
+=== wifi_msg_mode
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Choose a mode.
+
+=== wifi_msg_select_friend_battle
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which friend do
+you
+want to battle?
+
+=== wifi_msg_select_friend_trade
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which friend do
+you
+want to trade
+with?
+
+=== wifi_msg_select_friend_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which friend do
+you
+want
+to swap recipes
+with?
+
+=== wifi_msg_search_friend_battle
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Looking for
+friends
+who
+want to <color 1>battle<color 0>
+
+=== wifi_msg_search_friend_trade
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Looking for
+friends
+who
+want to <color 1>trade<color 0>
+
+=== wifi_msg_search_friend_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Looking for
+friends
+who want
+to <color 1>swap recipes<color 0>
+
+=== wifi_msg_found_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Friend found!
+
+=== wifi_msg_mic
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Choose the voice
+chat setting.
+
+=== wifi_msg_deside_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+The rule is set.
+
+=== wifi_msg_deside_mic
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+The setting is
+set.
+
+=== wifi_msg_recipe_change
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Exchanging
+recipes
+
+=== wifi_msg_recipe_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Recipe exchange
+complete.
+
+=== wifi_msg_save_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Saving friend
+data.
+
+=== wifi_msg_save_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Saving recipe
+data.
+
+=== wifi_dw_rule
+You    %s
+
+Opponent %s
+
+Draw result
+%s
+
+Voice chat
+%s
+
+Let the match
+begin.
+
+=== wifi_dw_voice
+Start the trade
+with
+voice chat
+%s.
+
+=== wifi_dw_voice_enable
+on
+
+=== wifi_dw_voice_disable
+off
+
+=== wifi_dw_get_recipe
+You got %d new
+recipes!
+
+=== wifi_dw_no_recipe
+There were no new
+recipes.
+
+=== wifi_button_battle_friend
+Battle
+
+=== wifi_button_trade_friend
+Trade
+
+=== wifi_button_recipe_friend
+Recipe Swap
+
+=== wifi_button_any_friend
+Anyone
+
+=== wifi_button_select_friend
+Choose from friend
+list
+
+=== wifi_button_voice_off
+OFF
+
+=== wifi_button_voice_on
+ON

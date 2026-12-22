@@ -1,0 +1,77 @@
+=== tournament_3_A_msg_01
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+All right!
+First, I've<k><p>
+cleared<k><p>
+round 1!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Congratulations,
+<pl>-kun. A<k><p>
+smooth start.<k><p>
+Now then, let's
+begin the second<k><p>
+match.<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_02
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+All right! I won
+through the<k><p>
+second match
+too!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Congratulations,
+<pl>-kun. Keep<k><p>
+it up.<k><p>
+Now then, let's
+begin the third<k><p>
+match.<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_03
+<bgm 90 slow>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+All right!
+Cleared round<k><p>
+3...!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Congratulations,
+<pl>-kun. Just<k><p>
+a little more.<k><p>
+Now then, let's
+have you start<k><p>
+the fourth
+match.<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_04
+<bgm 90 slow>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+...... Finally,
+the finals<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+The conquest is
+close at hand,<k><p>
+<pl>-kun.<k><p>
+Now then, the
+final match<k><p>
+begins!<k><f3d_o 1><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_3_A_msg_05
+<bgm 90 slow>
+<f3d 0 satoru_04><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+<shake 30>Yayyyyyy!!!!!
+<shake 30>A complete<k><p>
+victory!!!!!<k><p>

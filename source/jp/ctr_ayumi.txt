@@ -1,0 +1,347 @@
+# ctr_ayumi.txt: 21 entries, 1442 Japanese chars
+
+=== ctr_ayumi_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ayumi_n><f3d_wa>こんにちは<k><p>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>あの私…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>えっと俺…<k><p>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+あ、すみません
+先どうぞ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>いやいや、どうぞどうぞ<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>あ、あの私は…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>えっと俺は…<k><p>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>やだ～<k><p>
+<f satoru_n><f3d_wa>かぶっちゃいますね～<k><p>
+
+=== ctr_ayumi_greet_02
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>こんにちは～<k><p>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f ayumi_n><f3d_wa>なんか今日やたら暑いですよね～<k><p>
+<f satoru_n><f3d_wa>
+うん暑い<k><p><f3d_ca><f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+ねぇねぇ<k>
+学年一緒なんだからさー
+タメ語で話そうよ<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>あ、そっか！
+そうですよね～<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 ayumi_n><f3d_tl 2><f3d_p 2 2><f3d_i 2>
+<f3d 3 ayumi_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 ayumi_02><f3d_tl 4><f3d_p 4 2>
+<f satoru_n><f3d_wa>あ、もう敬語出てるー！<k><p>
+<f3d_o 0><f3d_i 1>
+<f3d_of 2><f3d_on 3>
+<f ayumi_n><f3d_wa>あ！<wf 40><f3d_o 3><f3d_i 4>
+やだ～<k><p>
+
+=== ctr_ayumi_greet_03
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f ayumi_n><f3d_wa>
+<pl>さん、今日
+自転車で来ませんでした？<k><p>
+<f satoru_n><f3d_wa>あ、はい、チャリで来ました。<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>
+あ！
+やっぱり～<k><p><f3d_o 2><f3d_i 0>
+私見たんですよ～<k>
+<pl>さんが
+自転車停めてるとこ～<k><p>
+<f satoru_n><f3d_wa>
+マジですか～<wf 60><f3d_o 1><f3d_i 3>
+あはは！<k><p>
+<f ayumi_n><f3d_wa><wf 50><f3d_o 0><f3d_i 2>あはは！<k><p>
+
+=== ctr_ayumi_greet_04
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>
+あ、この時間だと
+そろそろ「こんばんは」かな？<k><p>
+<f satoru_n><f3d_wa>
+いや、ギリギリ
+「こんにちは」じゃないですか？<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>
+わー
+どっちですかねー<k><p>
+
+=== ctr_ayumi_greet_05
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f ayumi_n><f3d_wa>………<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+
+=== ctr_ayumi_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>始めましょうか<k><p><f3d_o 1><f3d_i 2>
+<f ayumi_n><f3d_wa>よろしくお願いしまーす！<k><p>
+
+=== ctr_ayumi_battle_start2_win
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>勝っちゃいました～<k><p>
+<f ayumi_n><f3d_wa>わー！
+ピンチです～<k><p>
+
+=== ctr_ayumi_battle_start2_lose
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>負けちゃいました～<k><p>
+<f ayumi_n><f3d_wa>わー！
+勝てて嬉し～い<k><p>
+
+=== ctr_ayumi_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>決勝戦ですね～<k><p><f3d_o 1><f3d_i 2>
+<f ayumi_n><f3d_wa>がんばるぞ～！<k><p>
+
+=== ctr_ayumi_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ayumi_n><f3d_wa>引き分けですかー<k><p>
+<f satoru_n><f3d_wa>もう１回ですねー<k><p>
+
+=== ctr_ayumi_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>わーい！
+勝ったー！<k><p>
+<f ayumi_n><f3d_wa>えー！？
+悔し～い！<k><p>
+
+=== ctr_ayumi_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>負けました…<k><p>
+<f ayumi_n><f3d_wa>やった～！<k><p>
+
+=== ctr_ayumi_trade_start
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+あの、お願い
+きいてもらってもいいですか？<k><p>
+私の「%s」と<k>
+<pl>さんの
+「%s」を<k>
+交換して欲しいんですけど
+ダメでしょうか…<k><p>
+<f satoru_n><f3d_wa>
+なるほど
+ちょっと待ってください。<k><p>
+
+=== ctr_ayumi_trade_please
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>お願いします！<k><p>
+<f satoru_n><f3d_wa>
+え～っと
+どうしようかな…<k><p>
+
+=== ctr_ayumi_trade_ok
+<f3d 0 ayumi_02><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+きゃっ！ラッキー！
+ありがとうございます！<k><p>
+<f satoru_n><f3d_wa>どういたしまして！<k><p>
+
+=== ctr_ayumi_trade_ng
+<f3d 0 ayumi_02><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+あ、いいんです！
+気にしないでください！<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_ayumi_byebye_01
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>歳いくつですか？<k><p>
+<f satoru_n><f3d_wa>１４歳です。<k><p>
+<f ayumi_n><f3d_wa>
+今年１４歳ですか？
+今年１５…？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>えっと…<wf 40><f3d_o 2><f3d_i 1>
+今年１４歳です。<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1>
+<f ayumi_n><f3d_wa>
+あ、じゃ学年一緒かな？<k><p>
+<f satoru_n><f3d_wa>へ～っ、同い年？<k><p>
+<f ayumi_n><f3d_wa>
+今年って、１２月３１日まで
+のことですよね？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あー…<k>
+早生まれのこととか
+気にされてます？<k><p>
+じゃ、無難に
+今年度１４歳って言っておきます。<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>あ、じゃあ
+一緒ですねー<k><p>
+<f satoru_n><f3d_wa>そっかー、奇遇だねー<k><p>
+<f ayumi_n><f3d_wa>………<wf 50><f3d_o 1><f3d_i 2>あはは！<k><p>
+
+=== ctr_ayumi_byebye_02
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>
+<pl>さんは
+何型ですか？<k><p>
+<f satoru_n><f3d_wa>何型に見えますか？<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1>
+<f ayumi_n><f3d_wa>
+Ａ型…？<wf 30><k>
+あ、いや、でも
+どうだろ～<wf 30><f3d_o 0><f3d_i 1>意外とＢかな？<k><p><f3d_o 1><f3d_i 0>
+正解は？<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>実は
+ちゃんと調べてないんですよね<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f ayumi_n><f3d_wa>
+え、そうなんですか？<k><f3d_o 0><f3d_i 2>
+やだ～<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>あゆみさんはＡですか？<k><p>
+<f3d_o 2><f3d_i 0>
+<f ayumi_n><f3d_wa>はい<k>
+Ａなんですけど
+ＯっぽいＡですかね～<k><p>
+<f satoru_n><f3d_wa>
+へ～<wf 60><f3d_o 3><f3d_i 4>
+あはは！<k><p><f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>あはは！<k><p>
+
+=== ctr_ayumi_byebye_03
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+<pl>さんの学校って
+チャリ通オッケーですか？<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+あ、えっと、一応
+オッケーなんですけどー<k>
+うちからけっこう近いんで<f3d_o 0><f3d_i 1>
+学校へは歩いて行ってます。<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+へー
+自転車って指定とかあります？<k><p>
+<f satoru_n><f3d_wa>いや、ないですけど<k><p>
+<f ayumi_n><f3d_wa>うちの学校
+変速ダメなんですよー<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>えー？
+マジですかー？<k><p>
+<f ayumi_n><f3d_wa>はい、ひどくないですかー？<k><p>
+<f3d_o 2><f3d_i 0>
+<f satoru_n><f3d_wa>ひどいですねー<k><p>
+<f ayumi_n><f3d_wa>ねー<k><p>
+
+=== ctr_ayumi_byebye_04
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+趣味とかって
+きいちゃってもいいですか？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+う～ん…しいて言うなら
+サイクリングですかね～<k><p><f3d_of 2><f3d_on 1>
+あゆみさんは？<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1>
+<f3d 2 ayumi_02><f3d_tl 2>
+<f ayumi_n><f3d_wa>
+えっとあゆみは～<wf 60><f3d_o 0><f3d_i 1>
+あ！すみません…<k>
+私、家で自分のこと
+あゆみって呼んでるんです…<k><p><f3d_o 1><f3d_i 2>
+やだ～恥ずかしい～<k><p>
+<f3d_ca>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<pl>さんと
+うちとけ過ぎちゃって<k>
+地が出ちゃったみたいです～
+あはは！<k><p>
+<f satoru_n><f3d_wa><wf 30><f3d_o 1><f3d_i 2>ははは<k><p>
+
+=== ctr_ayumi_byebye_05
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+それじゃあゆみ帰りますね～
+さようなら～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><pl>も帰ります～<k><p>
+<f3d 0 ayumi_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>
+え！？<wf 30><k>
+あ…！<f3d_o 0><f3d_i 2>もうやだ～
+<pl>さんたら～<k><p>

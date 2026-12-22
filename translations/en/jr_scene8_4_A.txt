@@ -1,0 +1,40 @@
+=== sc8_4_A_msg_01
+<bgm 96 slow>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n>All riiight!
+I won!<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n>Fo-fo-fo-fo.<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n>I can't really
+tell if they're<k><p>
+frustrated<k><p>
+or happy...<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n>Never once
+showing emotion<k><p>
+on our faces.
+That is our<k><p>
+pride, yes it
+is.<k><p>
+<f satoru_n>You're just
+wearing masks!<k><p>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n>We've safely
+cleared round 1!<k><p>
+<f tokita_n>Piece of cake!<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n>Everyone! Don't
+let your guard<k><p>
+down!<k><p>
+The further we
+go,<k><p>
+the stronger our
+opponents are<k><p>
+bound to get!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n>That's right...!<k><p>
+We've got to
+stay sharp...<k><p><fo_m 60><fw><bgm_stop normal>

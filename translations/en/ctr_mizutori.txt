@@ -1,0 +1,444 @@
+=== ctr_mizutori_greet_01
+<f3d 0 mizutori_n><f3d_i 0><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_tl 1>
+<f mizutori_n><f3d_wa>Hel...<wf 20>lo...<wf 30>
+<f3d_o 0><f3d_i 1>Guh...<k><p>
+<f3d 0 mizutori_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Those are some
+terrible<k><p>
+injuries. Were
+you in an<k><p>
+accident or
+something?<k><p>
+<f mizutori_n><f3d_wa>It's a stress
+fracture...<k><p>
+<f satoru_n><f3d_wa>Whaa!?<k><p>
+<f mizutori_n><f3d_wa>On top of that,
+I'm sick...<k><p>
+<f satoru_n><f3d_wa>With what?<k><p>
+<f mizutori_n><f3d_wa>Eye strain...<k><p>
+<f satoru_n><f3d_wa>You must be
+pretty worn<k><p>
+out...<k><p>
+
+=== ctr_mizutori_greet_02
+<f3d 0 mizutori_n><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_tl 1>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>Hel...<f3d_of 0><f3d_on 1>cough...<k><p>
+<f satoru_n><f3d_wa>
+H-hello...<k><p>
+Um...<f3d_of 1><f3d 0 satoru_02><f3d_tr 0><f3d_i 0>How did it
+go? The results<k><p>
+of the detailed
+exam...<k><p>
+<f3d 0 mizutori_01><f3d_tl 0><f3d_i 0>
+<f mizutori_n><f3d_wa>
+I'll tell you
+after the<k><p>
+battle...<k><p>
+
+=== ctr_mizutori_greet_03
+<f3d 0 mizutori_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>Hello...<k><p>
+<f satoru_n><f3d_wa>Hello...<k><p>
+Um... I mean,
+everyone lying<k><p>
+to<k><p>
+me...<f3d_o 1><f3d_i 2> Maybe I
+really am just<k><p>
+imagining
+things...<k><p>
+<f3d 0 mizutori_02><f3d_tl 0>
+<f3d 1 mizutori_n><f3d_tl 1>
+<f3d 2 mizutori_01><f3d_tl 2>
+<f3d_on 0>
+<f mizutori_n><f3d_wa>
+No, that can't
+be...<k><p>
+<f3d_o 0><f3d_i 1>
+I... I just
+thought of<k><p>
+something...<k><p>
+<f3d_o 1><f3d_i 2>
+Please ask me
+about it<k><p>
+later...<k><p>
+
+=== ctr_mizutori_greet_04
+<f3d 0 mizutori_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 2>
+<f mizutori_n><f3d_wa>Hello...<k><p>
+<f satoru_n><f3d_wa>
+Um... Did you
+find the medical<k><p>
+chart?<k><p>
+Do you know the
+truth about your<k><p>
+illness?<k><p>
+<f3d_o 0><f3d_i 1>
+<f mizutori_n><f3d_wa>.........<k><p>
+<f satoru_n><f3d_wa>..............<k><p>
+<f mizutori_n><f3d_wa>...............<k><p>
+<f satoru_n><f3d_wa>
+An...<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+Anyway, let's
+just battle!<k><p>
+
+=== ctr_mizutori_greet_05
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mizutori_n><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Hello... How are
+you feeling?<k><p>
+<f mizutori_n><f3d_wa>
+Even so, I'm
+doing pretty<k><p>
+well<k><p>
+today...<k><p>
+
+=== ctr_mizutori_battle_start1
+<f3d 0 mizutori_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f mizutori_n><f3d_wa>Let's
+beg...<wf 20><f3d_o 0><f3d_i 1>cough,<k><p>
+cough<f3d_o 2><f3d_i 3><k><p>
+<f satoru_n><f3d_wa>A-are you okay!?<k><p>
+
+=== ctr_mizutori_battle_start2_win
+<f3d 0 mizutori_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f mizutori_n><f3d_wa>
+N... next
+time... next<k><p>
+time for sure...
+<f3d_o 0><f3d_i 1>
+No... will I<k><p>
+even have a next<k><p>
+time...?<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Y-you shouldn't
+be so<k><p>
+pessimistic!<k><p>
+
+=== ctr_mizutori_battle_start2_lose
+<f3d 0 mizutori_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mizutori_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f mizutori_n><f3d_wa>
+I... won...<f3d_of 0><f3d_on 1> It
+hurts!!!<f3d_of 2><f3d_on 3>It<k><p>
+hurts, it hurts,
+it hurts!!!<k><p>
+<f satoru_n><f3d_wa>Th-that looks
+rough...<k><p>
+
+=== ctr_mizutori_battle_start3
+<f3d 0 mizutori_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mizutori_n><f3d_wa>
+If I win this
+match,<k><p>
+I...<f3d_oa><f3d_wa><f3d 0 mizutori_n><f3d_tl 0><f3d 1 mizutori_01><f3d_tl 1><f3d_i 0>No...<wf 60><f3d_o 0><f3d_i 1>Never
+mind...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_mizutori_battle_draw
+<f3d 0 mizutori_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>Sharing the
+pain, huh...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>It's a draw, a
+draw.<k><p>
+
+=== ctr_mizutori_battle_end_win
+<f3d 0 satoru_10><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mizutori_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mizutori_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+I ended up
+winning...<k><p>
+Sorry...<k><p>
+<f3d_o 1><f3d_i 2>
+<f mizutori_n><f3d_wa>
+It's all
+right...<k><p>
+Compared to
+injury or<k><p>
+illness, a wound
+to the heart is<k><p>
+nothing...<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>A wound to the
+heart...<k><p>
+
+=== ctr_mizutori_battle_end_lose
+<f3d 0 mizutori_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>
+Now I have no
+regrets left...<k><p>
+I've got a nice
+souvenir...<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>A souvenir to
+where, exactly!?<k><p>
+
+=== ctr_mizutori_trade_start
+<f3d 0 mizutori_n><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+Um... could you
+trade my<k><p>
+"%s"<k><p>
+for your
+"%s"?<k><p>
+I want to gaze
+at it in my<k><p>
+hospital<k><p>
+room...<k><p>
+<f satoru_n><f3d_wa>Huh? In your
+hospital room...<k><p>
+
+=== ctr_mizutori_trade_please
+<f3d 0 mizutori_n><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+Please! Think of
+it as saving a<k><p>
+sick person!<k><p>
+<f satoru_n><f3d_wa>Th-that's kind
+of heavy...<k><p>
+
+=== ctr_mizutori_trade_ok
+<f3d 0 mizutori_02><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+Thank you very
+much! I feel a<k><p>
+little better
+now!<k><p>
+<f satoru_n><f3d_wa>It wasn't an
+atmosphere where<k><p>
+I could refuse,
+so...<k><p>
+
+=== ctr_mizutori_trade_ng
+<f3d 0 mizutori_02><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+It's over...
+This is the<k><p>
+end...<k><p>
+<f satoru_n><f3d_wa>
+N-no... I'm
+sorry...<k><p>
+
+=== ctr_mizutori_byebye_01
+<f3d 0 mizutori_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>Sigh... I have
+to go back to<k><p>
+the<k><p>
+hospital...<k><p>
+<f satoru_n><f3d_wa>
+Please get home
+safely.<k><p>
+Be careful not
+to get in an<k><p>
+accident on the
+way.<k><p>
+<f3d_of 1>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+Today, the
+detailed exam<k><p>
+results are
+coming out...<k><p>
+<f3d 0 satoru_02><f3d_tr 0>
+<f3d_on 0>
+<f satoru_n><f3d_wa>!<k><p>
+<f3d 0 mizutori_n><f3d_tl 0>
+<f3d 1 mizutori_01><f3d_tl 1>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+I... made a
+certain promise<k><p>
+with my
+girlfriend...<k><p>
+If the results
+of the exam are<k><p>
+good...<k><p>
+<f3d_o 0><f3d_i 1>
+No... never
+mind. Please<k><p>
+pretend<k><p>
+you didn't hear
+that...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_ca>
+<f3d 0 mizutori_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mizutori_n><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>I hope they
+don't find<k><p>
+anything<k><p>
+wrong...<k><p>
+<f satoru_n><f3d_wa>I really hope
+so...<k><p>
+<f3d_o 0><f3d_i 2>
+<f mizutori_n><f3d_wa>I'll report back
+to you on how it<k><p>
+went!<k><p>
+
+=== ctr_mizutori_byebye_02
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mizutori_01><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+So, how did it
+go? The detailed<k><p>
+exam<k><p>
+results...<k><p>
+<f3d_of 1>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>They're hiding
+it...<k><p>
+<f3d 0 satoru_n><f3d_tr 0>
+<f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_on 0>
+<f mizutori_n><f3d_wa>
+<shake 10>The doctor, the
+nurses, my<k><p>
+family, my
+girlfriend, and<k><p>
+the patient next
+to<k><p>
+me--<shake 10>everyone's
+hiding it!<k><p>
+They're saying
+that no<k><p>
+abnormalities
+were found, but<k><p>
+it's definitely
+a lie!<k><p>
+<shake 10>I can tell
+because their<k><p>
+eyes were fixed
+and staring!<k><p>
+<f satoru_n><f3d_wa>
+(I think he
+means "their<k><p>
+eyes were<k><p>
+darting
+around"...)<k><p>
+
+=== ctr_mizutori_byebye_03
+<f3d 0 mizutori_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mizutori_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mizutori_n><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_10><f3d_p 4 -2><f3d_tr 4>
+<f3d 5 satoru_11><f3d_p 5 -2><f3d_tr 5>
+<f3d_i 0><f3d_i 3>
+<f mizutori_n><f3d_wa>
+I... I'm
+thinking of<k><p>
+secretly<k><p>
+looking for it
+next time...<k><p>
+The medical
+chart...<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>L-let's not do
+that...<k><p>
+<f3d_of 0><f3d_on 1>
+<f mizutori_n><f3d_wa>
+I<f3d_of 4><f3d_on 5> want to know!
+The truth...<k><p>
+<f satoru_n><f3d_wa>I-I see...<k><p>
+<f3d_o 1><f3d_i 0>
+<f mizutori_n><f3d_wa>I'll report back
+to you on how it<k><p>
+went!<k><p>
+
+=== ctr_mizutori_byebye_04
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>I saw it...<k><p>
+<f satoru_n><f3d_wa>Saw what...?<k><p>
+<f3d 0 mizutori_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>
+I saw it...<k><p>
+There was a
+circle marked on<k><p>
+it...<k><p>
+<f satoru_n><f3d_wa>.........A
+circle?<k><p>
+<f3d_of 1>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>
+It had rows for
+Normal, Bad, and<k><p>
+Pretty Bad,<k><p>
+and the circle
+was marked next<k><p>
+to Pretty Bad...<k><p>
+<f3d 0 satoru_11><f3d_tr 0>
+<f3d_on 0>
+<f satoru_n><f3d_wa>
+What!? It's
+Pretty Bad!?<k><p>
+What is it!?<k><p>
+<f3d 0 mizutori_01><f3d_tl 0>
+<f3d_i 0>
+<f mizutori_n><f3d_wa>A cavity...<k><p>
+It's apparently
+reached C3...<k><p>
+
+=== ctr_mizutori_byebye_05
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mizutori_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mizutori_01><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f mizutori_n><f3d_wa>
+Thank you very
+much... I should<k><p>
+be getting back
+to the<k><p>
+hospital...<f3d_o 1><f3d_i 2>cough<k><p>
+<f satoru_n><f3d_wa>T-take care of
+yourself...<k><p>

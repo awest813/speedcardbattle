@@ -1,0 +1,34 @@
+=== sc8_8_B_msg_01
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>UWAAAAAAH!!!!!<k><p>
+<f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+W-what's wrong!?
+<pl>!!!<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><bgm 96 slow>
+No...<k><p>
+I just vividly
+imagined what<k><p>
+it'd be like if
+I lost,<k><p>
+and it got a
+little scary...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+What are you
+doing getting so<k><p>
+timid!? You're
+definitely gonna<k><p>
+beat Kiriwo-kun,
+right!?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Y-yeah... All
+right, battle<k><p>
+start!!!<k><p>
+<f3d 0 kiriwo_02><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+I'm going all
+out! Let's<k><p>
+battle!!!<k><p><bgm_stop normal>

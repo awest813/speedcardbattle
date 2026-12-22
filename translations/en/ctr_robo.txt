@@ -1,0 +1,421 @@
+=== ctr_robo_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Ah, I guess
+robots can't<k><p>
+talk.<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1>
+<f robo_n><f3d_wa>I CAN TALK...<k><p>
+<f satoru_n><f3d_wa>Oh?<k><p>
+<f3d_o 0><f3d_i 1>
+<f robo_n><f3d_wa>IT'S HOT...<k><p>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 satoru_11><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f robo_n><f3d_wa>
+SOMEHOW, IT'S
+REALLY MUGGY<k><p>
+TODAY...<k><p>
+<f satoru_n><f3d_wa>Y-yeah.<k><p>
+
+=== ctr_robo_greet_02
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 robo_03><f3d_p 3 2><f3d_tr 3>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>AFFIRMATIVE...<k><p>
+<f satoru_n><f3d_wa>I came up with a
+riddle.<k><p>
+<f robo_n><f3d_wa>GIVE IT TO ME,
+GIVE IT TO ME<k><p>
+<f satoru_n><f3d_wa>
+Um... It's
+barley, but...<k><p>
+<f robo_n><f3d_wa>
+AH... WAIT A
+MOMENT...<k><p>
+<f3d_o 2><f3d_i 3>
+IT ITCHES...<k><p>
+
+=== ctr_robo_greet_03
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>HELLOOO...<k><p>
+<f satoru_n><f3d_wa>I came up with a
+different<k><p>
+riddle.<k><p>
+<f robo_n><f3d_wa>GIVE IT TO ME<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Um...<k><p>
+I drank some
+soda from the<k><p>
+fridge<k><p>
+without asking,
+and I got<k><p>
+scolded.<k><p>
+Why is that?<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+WHAT'S THAT?
+WAY TOO HARD...<k><p>
+<f satoru_n><f3d_wa>You think so?<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f robo_n><f3d_wa>
+LET ME THINK
+ABOUT IT UNTIL<k><p>
+THE BATTLE IS
+OVER.<k><p>
+
+=== ctr_robo_greet_04
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f robo_n><f3d_wa>
+HELLO, HELLO...<k><p>
+<f satoru_n><f3d_wa>
+I've got a
+riddle for you!<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+Um... I properly
+asked before<k><p>
+drinking<k><p>
+the soda in the
+fridge, and yet<k><p>
+I<k><p>
+got scolded.<k><p>
+Why is that?<k><p>
+<f robo_n><f3d_wa>
+HMM...? I'LL
+THINK ABOUT<k><p>
+IT...<k><p>
+
+=== ctr_robo_greet_05
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 robo_01><f3d_p 3 2><f3d_tl 3><f3d_i 3>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f robo_n><f3d_wa>AAAH...<k><p>
+<f satoru_n><f3d_wa>What's wrong?<k><p>
+<f robo_n><f3d_wa>I FEEL KINDA
+SLUGGISH...<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>Huh...?<k><p>
+<f robo_n><f3d_wa>
+EVERY JOINT IN
+MY BODY ACHES...<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Are you okay?<k><p>
+
+=== ctr_robo_greet_06
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f robo_n><f3d_wa>
+THANKS FOR THE
+OTHER DAY.<k><p>
+<f satoru_n><f3d_wa>
+You're welcome~
+C batteries are<k><p>
+surprisingly
+hard to find~<k><p>
+<f robo_n><f3d_wa>
+IF POSSIBLE,<k><p>
+ALKALINE
+BATTERIES WOULD<k><p>
+HAVE BEEN
+BETTER...<k><p>
+
+=== ctr_robo_greet_07
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_02><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>EHE...<k><p>
+
+=== ctr_robo_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Time for our
+battle!<k><p>
+<f robo_n><f3d_wa>ROGER<k><p>
+
+=== ctr_robo_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Heh heh,
+I won.<k><p>
+<f robo_n><f3d_wa>AFFIRMATIVE<k><p>
+
+=== ctr_robo_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Nngh.<k><p>
+<f robo_n><f3d_wa>IT ITCHES...<k><p>
+
+=== ctr_robo_battle_start3
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+All right! I'm
+definitely<k><p>
+winning the last
+one!<k><p>
+<f robo_n><f3d_wa>
+I'M GETTING
+TIRED...<k><p>
+
+=== ctr_robo_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+It's a draw, so
+let's go again!<k><p>
+<f robo_n><f3d_wa>AH, I SEE<k><p>
+
+=== ctr_robo_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I did it!<k><p>
+<f robo_n><f3d_wa>AAAW...<k><p>
+
+=== ctr_robo_battle_end_lose
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost.<k><p>
+<f robo_n><f3d_wa>
+YOU DON'T LOOK
+ALL THAT<k><p>
+FRUSTRATED TO
+ME.<k><p>
+
+=== ctr_robo_trade_start
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+HEY...<k><p>
+I HAVE A
+"%s". WANT<k><p>
+IT?<k><p>
+WILL YOU TRADE
+YOUR "%s"<k><p>
+FOR IT?<k><p>
+<f satoru_n><f3d_wa>
+Oh, really?
+Wait a moment.<k><p>
+
+=== ctr_robo_trade_please
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>WHAT WILL YOU
+DO?<k><p>
+<f satoru_n><f3d_wa>Hmm...<k><p>
+
+=== ctr_robo_trade_ok
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>THAT'S GOOD<k><p>
+<f satoru_n><f3d_wa>Yeah.<k><p>
+
+=== ctr_robo_trade_ng
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>OH, I SEE<k><p>
+<f satoru_n><f3d_wa>Sorry.<k><p>
+
+=== ctr_robo_byebye_01
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>Since you're a
+robot, are you<k><p>
+smart?<k><p>
+<f robo_n><f3d_wa>GIVE ME A
+QUESTION<k><p>
+<f satoru_n><f3d_wa>
+What is bread,
+but also bread<k><p>
+you can't eat?<k><p>
+<f robo_n><f3d_wa>
+HMM... THAT'S
+HARD...<k><p>
+ROTTEN
+BREAD...<wf 45><f3d_o 1><f3d_i 2>NO...<k><p>
+NEVER MIND.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f robo_n><f3d_wa>IS THAT WRONG?<k><p>
+<f satoru_n><f3d_wa>The answer is
+panda.<k><p>
+<f robo_n><f3d_wa>
+GIVE ME
+SOMETHING<k><p>
+EASIER.<k><p>
+<f satoru_n><f3d_wa>
+Got it. I'll
+think of one by<k><p>
+next time...<k><p>
+
+=== ctr_robo_byebye_02
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>Can I give you a
+riddle?<k><p>
+<f robo_n><f3d_wa>OKAY<k><p>
+<f satoru_n><f3d_wa>
+Um~ What's a
+barley that's<k><p>
+barley, and yet
+a drink...<k><p>
+barley<k><p>
+tea?<k><wf 20><p>
+<f3d_o 0><f3d_i 2>Ah... I said
+"barley tea"...<k><p>
+
+=== ctr_robo_byebye_03
+<f3d 0 robo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tr 2>
+<f robo_n><f3d_wa>
+I FIGURED OUT
+THE ANSWER FROM<k><p>
+BEFORE.<k><p>
+<f satoru_n><f3d_wa>What is it, what
+is it?<k><p>
+<f3d_ca>
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+WAS IT ONLY
+SODA?<k><p>
+WASN'T THE
+PROBLEM THAT YOU<k><p>
+DRANK IT WITHOUT
+ASKING?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_03><f3d_p 2 2><f3d_tr 2>
+<f robo_n><f3d_wa>
+IF YOU HAD JUST
+SAID "MAY I HAVE<k><p>
+SOME?",<k><p>
+YOU COULD HAVE
+DRUNK IT WITHOUT<k><p>
+GETTING
+SCOLDED...<k><p>
+<f satoru_n><f3d_wa>Huh, um...<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>AH... IT
+ITCHES...<k><p>
+
+=== ctr_robo_byebye_04
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>Did you figure
+out the answer?<k><p>
+<f robo_n><f3d_wa>THE ANSWER TO
+WHAT?<k><p>
+<f satoru_n><f3d_wa>Huh, the riddle
+from earlier.<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>
+AAH...
+I FORGOT...<k><p>
+<f satoru_n><f3d_wa>
+Wha... Then I'll
+say it again,<k><p>
+okay?<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+The cola in the
+fridge--<k><p><wf 20><f3d_o 0><f3d_i 1>
+Ah, I said
+"cola"...<k><p>
+
+=== ctr_robo_byebye_05
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>Do you have a
+slight fever or<k><p>
+anything?<k><p>
+<f robo_n><f3d_wa>
+MY TEMPERATURE
+ISN'T THAT HIGH,<k><p>
+BUT...<k><p>
+<f satoru_n><f3d_wa>Any other
+symptoms?<k><p>
+<f robo_n><f3d_wa>.....<wf 30>.....<wf 40>.....<wf 50><k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?<k><p><win_off>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><wf 120>
+<f satoru_n><f3d_wa><win_on>Huh?
+What's wrong?<k><p>
+<f3d_o 0><f3d_i 1>
+<f robo_n><f3d_wa>
+<wf 60>AH... SOMEHOW...
+I THINK MY<k><p>
+BATTERY IS
+RUNNING LOW.<k><p>
+<f satoru_n><f3d_wa>Huh!?
+Seriously!?<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2><f3d_i 2>
+<f robo_n><f3d_wa>
+GO BUY ME A
+BATTERY...<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Huh!? They sell
+those!?<k><p>
+<f3d_ca>
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+A C BATTERY<wf 30><k>
+PLEASE...<k><p>
+
+=== ctr_robo_byebye_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Let's battle
+again.<k><p>
+<f3d 0 robo_02><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+HEH...
+GUHEHE...<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Wh-what's
+wrong!?<k><p>
+<f3d 0 robo_02><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>EHE... EHE...
+EHE...<k><p>
+<f3d 0 satoru_13><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_02><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>
+Maybe the
+manganese<k><p>
+batteries didn't
+agree with your<k><p>
+body...<k><p>
+
+=== ctr_robo_byebye_07
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_02><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>See ya~<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>GUHEHE...<k><p>

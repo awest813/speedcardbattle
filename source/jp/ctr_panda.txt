@@ -1,0 +1,271 @@
+# ctr_panda.txt: 19 entries, 996 Japanese chars
+
+=== ctr_panda_greet_01
+<f3d 0 satoru_01><f3d_tr 0>
+<f3d_i 0>
+<f satoru_n><f3d_wa>
+あ
+パンダだ<k><p>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>ふごふご<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+着ぐるみか？
+ホンモノか？<k><p>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0> 
+<f panda_n><f3d_wa>ふご<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 panda_n><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+ホンモノか…
+そりゃすごい<k><p>
+でもどっちでもいいや
+俺、別にパンダ好きじゃないし<k><p>
+<f3d_ca>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+な、なんだ…？<k>
+目で語りかけてきてる…<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>お…<wf 8>ぼ…<wf 8>え…<wf 8>と…<wf 8>け…<wf 8>？<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_on 0>
+<f panda_n><f3d_wa><shake 10>ふごーっ！<k><p>
+<f satoru_n><f3d_wa>呪ったりするなよ！？<k><p>
+
+=== ctr_panda_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+よっ！パンダ！
+元気か！？<k><p>
+<f panda_n><f3d_wa>ばうばう<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+パンダってさー<k>
+一見かわいいけど
+よく見ると目とか怖いよなー<k><p>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>ばうー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2>
+<f3d 4 panda_02><f3d_tl 4><f3d_p 4 2>
+<f3d_i 0><f3d_i 4>
+<wf 20><f3d_o 4><f3d_i 1>
+<f3d 2 panda_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_06><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>はははっ！
+こえー<k><p>
+<f panda_n><wf 60><f3d_o 1><f3d_i 2>
+<f3d_wa>ばうー<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>ははははは！<k><p>
+
+=== ctr_panda_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tl 2><f3d_p 2 2>
+<f panda_n><f3d_wa>ばうー<k><p>
+<f satoru_n><f3d_wa>
+ねぇねぇ
+なぞなぞ出すよ<k><p>
+パンはパンでも<k>
+とっても人気のあるパンって
+なーんだ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>ばふふふふ…<k><p>
+<f satoru_n><f3d_wa>正解はパンナコッタでしたー<k><p>
+<f panda_n><f3d_wa>………<k><p>
+
+=== ctr_panda_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+おっすパンダ！
+元気にしてたか？<k><p>
+<f3d_of 1><f3d_on 2>
+<f panda_n><f3d_wa>ばふ…<k><p>
+
+=== ctr_panda_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>ふっふごふごふごっごふごふ<k><p>
+<f satoru_n><f3d_wa>
+「笹ってうまいなー」
+って言ってるのかな？<k><p>
+
+=== ctr_panda_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tr 2><f3d_p 2 2>
+<f panda_n><f3d_wa>ごふ！ごふっ<f3d_of 1><f3d_on 2>ごふっ！<k><p>
+<f satoru_n><f3d_wa>
+「笹もっと食わせろ」
+って言ってるのかな？<k><p>
+
+=== ctr_panda_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>ごふふ<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_panda_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>ふごふごふー<k><p>
+<f satoru_n><f3d_wa>
+「タイヤに乗りたい」
+って言ってるのかな？<k><p>
+
+=== ctr_panda_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>パンダだけに引き分けか<k><p>
+<f panda_n><f3d_wa>ばう？<k><p>
+
+=== ctr_panda_battle_end_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>ばう…<k><p>
+<f satoru_n><f3d_wa>
+「負けた…笹食って寝よう」
+って言ってるのかな？<k><p>
+
+=== ctr_panda_battle_end_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>ぼふふふふ<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_panda_trade_start
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>
+ばふばふばばばふ
+ばふばふぼーぼー<k><p>
+<f satoru_n><f3d_wa>
+え、交換？<k><p>
+俺の「%s」と
+お前の「%s」を<k><p>
+トレードしろだって？<k><p>
+どうしようかなー<k><p>
+
+=== ctr_panda_trade_please
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f3d 1 panda_03><f3d_tl 1>
+<f panda_n><f3d_wa>ふご<wf 8><f3d_of 0><f3d_on 1>っ<wf 8><f3d_of 1><f3d_on 0><k><p>
+<f satoru_n><f3d_wa>どうしよっかなー<k><p>
+
+=== ctr_panda_trade_ok
+<f3d 0 panda_01><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>ぼぼぼぼぼー<k><p>
+<f satoru_n><f3d_wa>感謝しろよー<k><p>
+
+=== ctr_panda_trade_ng
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>………<k><p>
+<f satoru_n><f3d_wa>目が怖いよ<k><p>
+
+=== ctr_panda_byebye_01
+<f3d 0 panda_n><f3d_tl 0><f3d_p 0 2>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2>
+<f3d_i 0><f3d_i 1>
+<f panda_n><f3d_wa>ばふばふ<k><p>
+<f satoru_n><f3d_wa>
+「お友達になってください」かー
+どうしようかなー<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa><shake 10>勝手なことばっかり
+言いやがって…！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0> 
+<f satoru_n><f3d_wa>しゃべった！！！<k><p>
+<f3d 0 panda_01><f3d_tl 0><f3d_i 0>
+<f3d 1 panda_01><f3d_tr 1>
+<f panda_n><f3d_wa>あ、<wf 16><f3d_of 0><f3d_on 1>ば、<wf 16><f3d_of 1><f3d_on 0>ばうー<wf 16><f3d_of 0><f3d_on 1>ばうー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 panda_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 panda_n><f3d_tl 3><f3d_p 3 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+んなわけないか…
+気のせいだよな…<k><p><f3d_of 1><f3d_on 3><wf 8>
+<f panda_n><f3d_wa>ば<wf 12><f3d_of 3><f3d_on 2>うっ！<wf 12><f3d_of 2><f3d_on 3>ば<wf 12><f3d_of 3><f3d_on 2>うっ！<wf 12><f3d_of 2><f3d_on 3><k><p>
+
+=== ctr_panda_byebye_02
+<f3d 0 panda_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f panda_n><f3d_wa>ばふばふ<k><p>
+<f3d_of 2><f3d_on 1>
+<f satoru_n><f3d_wa>
+え？
+なになに？<k><p>
+「今度遊園地でショーやるから
+　観に来い？」<k><p><f3d_of 1><f3d_on 2>
+へー！
+なんか芸とかするの？<k><p>
+<f panda_n><f3d_wa>ふごふご<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+え…
+立ってるだけ！？<wf 30><k><p>
+<f3d_o 3><f3d_i 4>
+それでチヤホヤされるなんて
+うらやましいなぁ<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>
+<shake 10>オイ！
+お前なー<k><p>
+これ、けっこう暑いんだぞ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tr 2><f3d_p 2 2>
+<f3d 3 panda_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>え！？
+今しゃべった！？<k><p>
+<f3d_of 1><f3d_on 2>
+<f panda_n><f3d_wa>ば…<wf 20><f3d_of 2><f3d_on 3>ばうー<wf 20><f3d_of 3><f3d_on 2>ばうー<k><p>
+
+=== ctr_panda_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+パンダは
+パンだったら何が好き？<k><p>
+俺はぶどうパンかなー<k><f3d_o 0><f3d_i 2>
+あ、でも
+メロンパンも捨てがたいなー<k><p>
+<f panda_n><f3d_wa>クロワッサン<k><p>
+<f3d_ca>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>え！？<k><p>
+<f panda_n><f3d_wa>クロワッサン<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>今しゃべったでしょ？<k><p><f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>ば！
+ばふっばふっ！！！<k><p>
+
+=== ctr_panda_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+じゃーな！パンダ！
+暑さに負けるなよ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>ふごー<k><p>

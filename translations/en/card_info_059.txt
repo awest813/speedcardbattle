@@ -1,0 +1,12 @@
+=== c_bat_hlp_059
+Use it when your hand is
+terrible. But remember,
+this card can also be
+used by your opponent.
+If you can handle that,
+you're an advanced
+battler. Note the card
+count doesn't change.
+
+=== c_alias_hlp_059
+Turn the Tide

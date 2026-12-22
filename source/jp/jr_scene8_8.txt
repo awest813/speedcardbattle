@@ -1,0 +1,57 @@
+# jr_scene8_8.txt: 3 entries, 206 Japanese chars
+
+=== sc8_8_battle_start2_win
+<se 38>
+<f3d 0 kiriwo_02><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_07><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+うっ…<wf 40><k><f3d_o 0><f3d_i 1>
+<pl>君…<k><p>
+本当に、僕を倒すために
+腕をあげてきたんだね…<k><p><f3d_of 1><f3d_on 2>
+本気だってことが
+よくわかった…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あたりまえだ<k><p><se_s  38 120>
+<f3d 0 kiriwo_08><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kiriwo_n><f3d_wa>
+次は負けないよ…<k><p>
+<f_of><center><se 19>
+２本目！開始！<k><p><bgm_stop normal>
+
+=== sc8_8_battle_start2_lose
+<se 38>
+<f3d 0 satoru_13><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+うっ…<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+まだ１本目だ…<k><p>
+このまま僕が勝つか
+３本目までもつれこむか<k><p>
+次の試合にかかってる…<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f_of><center><se_s 38 60><fw><se 19>
+２本目！開始！<k><p><bgm_stop normal>
+
+=== sc8_8_battle_start3
+<se 38>
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_07><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+なんていい試合…<k><p>
+僕をここまで本気にさせた相手は
+君が初めてだよ…<k><p>
+<f3d_o 0><f3d_i 1>
+<pl>君…<se_s 38 60><wf 40><k><f3d_o 1><f3d_i 0>
+いよいよだね…<k><p>
+<f3d 0 kiriwo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f_of><center><se 19>
+最終試合！開始！<k><p><bgm_stop normal>

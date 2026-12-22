@@ -1,0 +1,512 @@
+=== ctr_jockey_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Hey there, how
+are you doing?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>Do you ride
+horses?<k><p>
+<f jockey_n><f3d_wa>
+It's not a hobby
+for me. I'm a<k><p>
+professional
+jockey.<k><p>
+People often
+mistake me for a<k><p>
+horse owner, but
+I'm strictly the<k><p>
+riding kind.<k><p>
+<f satoru_n><f3d_wa>
+Whoa, that's
+amazing~ I'd<k><p>
+love<k><p>
+to see you in
+action.<k><p>
+<f jockey_n><f3d_wa>
+A child
+shouldn't go to<k><p>
+the<k><p>
+racetrack all
+alone.<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Then I'll watch
+the TV<k><p>
+broadcast!<k><p>
+<f3d_ca>
+<f3d 0 jockey_01><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>There's no need
+for you to watch<k><p>
+that.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Huh!?
+Why not!?<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f jockey_n><f3d_wa>Come now, let us
+begin.<k><p>
+
+=== ctr_jockey_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Good day.<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 jockey_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+Jockey-saaan<k><p>
+please tell me
+why you can't<k><p>
+win<k><p>
+races...<k><p>
+<f3d_o 1><f3d_i 3>
+<f jockey_n><f3d_wa>You're quite
+persistent,<k><p>
+aren't you...<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Well, I can't
+help being<k><p>
+curious~<k><p>
+<f3d_o 3><f3d_i 1>
+<f jockey_n><f3d_wa>
+All right...<k><p>
+Once the battle
+is over, I'll<k><p>
+tell you...<k><p>
+
+=== ctr_jockey_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Good day...<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2><f3d_3 -2>
+<f satoru_n><f3d_wa>You look down.<k><p>
+<f jockey_n><f3d_wa>I lost a race
+again...<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+Ah... but that
+couldn't be<k><p>
+helped, right?<k><p>
+<f3d_o 2><f3d_i 3>
+I mean, the
+horse right next<k><p>
+to you<k><p>
+was blocking you
+with everything<k><p>
+it had!<k><p>
+<f3d_ca>
+<f3d 0 jockey_01><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>How do you know
+that!<k><p>
+<f satoru_n><f3d_wa>Hah...!<k><p>
+
+=== ctr_jockey_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Good day.<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Um!<k><p>
+I went to a
+shrine to pray<k><p>
+that<k><p>
+you'd win a
+race!<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+I see... I
+appreciate the<k><p>
+sentiment.<k><p>
+By the way,
+which shrine was<k><p>
+it?<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Fukazake Shrine!<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+That's... the
+god of exam<k><p>
+success,<k><p>
+isn't it...<k><p>
+<f satoru_n><f3d_wa>
+But a contest is
+still a contest,<k><p>
+so<f3d_o 1><f3d_i 2> it'll
+probably be<k><p>
+fine!<k><p>
+
+=== ctr_jockey_greet_05
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Hey there, it's
+you!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1>
+<f satoru_n><f3d_wa>
+I saw the
+broadcast!<k><p>
+<f3d_o 0><f3d_i 1>
+You did great,
+Jockey!<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>
+Ah, but to think
+I could actually<k><p>
+finish the race
+in first place.<k><p>
+<f satoru_n><f3d_wa>
+Today's battle
+is a<k><p>
+commemorative<k><p>
+one!<k><p>
+
+=== ctr_jockey_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f jockey_n><f3d_wa>
+Good day.<k><p><f3d_o 1><f3d_i 2>
+I lost a race
+again! You<k><p>
+there!<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Keep at it!<k><p>
+
+=== ctr_jockey_battle_start1
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>Are you ready at
+the gate?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+OK! I'm already
+in the gate!<k><p>
+
+=== ctr_jockey_battle_start2_win
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>Ugh... I lost by
+a nose...<k><p>
+<f satoru_n><f3d_wa>There was about
+a two-horse gap!<k><p>
+
+=== ctr_jockey_battle_start2_lose
+<f3d 0 jockey_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>I'd say that was
+a finish by a<k><p>
+wide<k><p>
+margin.<k><p>
+<f satoru_n><f3d_wa>It was only by a
+neck!<k><p>
+
+=== ctr_jockey_battle_start3
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>At last, the
+final race...<k><p>
+<f satoru_n><f3d_wa>Brrr...<k><p>
+
+=== ctr_jockey_battle_draw
+<f3d 0 jockey_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f jockey_n><f3d_wa>What!?
+A draw!!<k><p>
+<f satoru_n><f3d_wa>Do horse races
+even have draws?<k><p>
+
+=== ctr_jockey_battle_end_win
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+All right!!! A
+first-place<k><p>
+finish!!!<k><p>
+<f jockey_n><f3d_wa>Darn it!
+What an upset!!!<k><p>
+
+=== ctr_jockey_battle_end_lose
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_05><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa><shake 10>I lost!!!<k><p>
+<f jockey_n><f3d_wa>
+If only I could
+win races like<k><p>
+this...<k><p>
+
+=== ctr_jockey_trade_start
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+I have a
+proposal. Would<k><p>
+you hear me out?<k><p>
+I'm wondering if
+you'd be up for<k><p>
+trading my
+"%s" for<k><p>
+your "%s".<k><p>
+That's what I
+wanted to ask.<k><p>
+<f satoru_n><f3d_wa>
+I see. Just a
+moment,<k><p>
+please...<k><p>
+
+=== ctr_jockey_trade_please
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>What do you say?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_jockey_trade_ok
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>You and I seem
+to get along<k><p>
+like a<k><p>
+horse and
+carriage.<k><p>
+<f satoru_n><f3d_wa>That was a
+neigh-ce pun.<k><p>
+
+=== ctr_jockey_trade_ng
+<f3d 0 jockey_01><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>Are you playing
+horse-and-deer<k><p>
+with me?<k><p>
+<f satoru_n><f3d_wa>Horse-and-deer?<k><p>
+
+=== ctr_jockey_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Um~<k><p>
+why can't I
+watch the TV<k><p>
+broadcast?<k><p>
+<f3d_o 1><f3d_i 2>
+<f jockey_n><f3d_wa>
+Ugh... <wf 30>well...
+<wf 30>the thing is...<k><p>
+I keep losing...<k><p>
+<f satoru_n><f3d_wa>Are you in a
+slump?<k><p>
+<f3d_ca>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f3d 1 jockey_02><f3d_tl 1>
+<f3d 2 jockey_01><f3d_tl 2>
+<f jockey_n><f3d_wa>
+That's not it...<k><p>
+I am an
+outstanding<k><p>
+jockey, and yet<k><p>
+somehow I just
+cannot win.<k><p>
+<f satoru_n><f3d_wa>Why is that?<k><p>
+<f3d_o 0><f3d_i 2>
+<f jockey_n><f3d_wa>
+...Let's leave
+it at that!<k><p>
+I'll be taking
+my leave.<k><p>
+
+=== ctr_jockey_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>So, why can't
+you win?<k><p>
+<f3d_ca>
+<f3d 0 jockey_02><f3d_tl 0><f3d_on 0>
+<f jockey_n><f3d_wa><shake 5>It's heavy!!!!!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>!?!?!?<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 jockey_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 jockey_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f jockey_n><f3d_wa>
+For a jockey, my
+head is just too<k><p>
+big...<k><p>
+Because of this
+strangely huge<k><p>
+head,<k><p>
+I can't keep my
+balance on top<k><p>
+of<k><p>
+a horse!<k><p>
+And I'm a genius
+jockey, too!?<k><p><f3d_o 2><f3d_i 3>
+Don't you think
+that's tragic!?<k><p>
+<f satoru_n><f3d_wa>
+Is that how it
+is...<k><p>
+It doesn't look
+that big to me,<k><p>
+though...<k><p>
+<f3d_o 3><f3d_i 2>
+<f jockey_n><f3d_wa>
+So then, you<k><p>
+never, ever
+watch the TV<k><p>
+broadcast!?<k><p>
+Understood?<k><p>
+<f3d_o 0><f3d_i 4>
+<f satoru_n><f3d_wa>
+Understood.<k><p>
+
+=== ctr_jockey_byebye_03
+<f3d 0 jockey_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+After I told you
+so many times<k><p>
+not<k><p>
+to watch, you
+really are<k><p>
+something...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+I'm sorry... I
+just couldn't<k><p>
+resist my
+curiosity...<k><p>
+<f3d_ca>
+<f3d 0 jockey_n><f3d_tl 0><f3d_i 0>
+<f jockey_n><f3d_wa>
+Showing my shame
+even to a middle<k><p>
+schooler...
+Maybe I have no<k><p>
+choice but to
+retire...<k><p>
+<f satoru_n><f3d_wa>
+N-no way!!!
+Let's keep<k><p>
+trying!!!<k><p>
+<f jockey_n><f3d_wa>
+No... but you
+see...<k><p>
+The pressure
+from the<k><p>
+sponsors is<k><p>
+pretty severe,
+too...<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+<shake 5>You can't just
+give up that<k><p>
+easily!<k><p>
+<shake 5>I'll do
+something about<k><p>
+it!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>And just how do
+you plan to do<k><p>
+something about
+it?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Leave it to me!<k><p>
+
+=== ctr_jockey_byebye_04
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_05><f3d_tr 3><f3d_p 3 -2>
+<f jockey_n><f3d_wa>
+Sigh... There's
+a race coming up<k><p>
+today...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+I went and
+prayed for you,<k><p>
+so it'll<k><p>
+definitely be
+fine!<k><p>
+<f jockey_n><f3d_wa>
+Actually, if I
+lose today's<k><p>
+race, I intend
+to retire...<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Yikes...!!!<k><p>
+
+=== ctr_jockey_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Still, that was
+a great race!<k><p>
+Even if it was
+only thanks to<k><p>
+all the other
+horses falling<k><p>
+over one after
+another,<k><p>
+that was all
+your skill,<k><p>
+Jockey!<k><p>
+<f3d_ca>
+<f3d 0 jockey_02><f3d_tl 0><f3d_i 0>
+<f3d 1 jockey_n><f3d_tl 1>
+<f jockey_n><f3d_wa>
+No...<wf 60><f3d_o 0><f3d_i 1>it's thanks
+to you going to<k><p>
+pray for me.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Aw...
+Hehehe<k><p>
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>
+Keep watching
+the broadcasts<k><p>
+from<k><p>
+now on.<k><p>
+If there's a kid
+like you<k><p>
+cheering<k><p>
+for me,<k><p>
+I'll keep
+working a little<k><p>
+harder<k><p>
+as a jockey.<k><p>
+<f satoru_n><f3d_wa>
+Phew...<f3d_o 1><f3d_i 2> Thank
+goodness, thank<k><p>
+goodness.<k><p>
+
+=== ctr_jockey_byebye_06
+<f3d 0 jockey_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f jockey_n><f3d_wa>Will I be able
+to win<k><p>
+tomorrow's<k><p>
+race, I
+wonder...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Fight, fight!<k><p>

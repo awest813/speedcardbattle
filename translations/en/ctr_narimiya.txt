@@ -1,0 +1,308 @@
+=== ctr_narimiya_greet_01
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>
+Oh my~<k><p>
+You're
+Honda-san's boy,<k><p>
+ain't ya~<k><p>
+Hello there,
+dearie~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f narimiya_n><f3d_wa>
+You're the
+spittin' image<k><p>
+of<k><p>
+your dad~<k><p>
+You're gonna
+grow up into a<k><p>
+real<k><p>
+looker~<k><p><f3d_o 1><f3d_i 2>
+Instead of
+datin' all them<k><p>
+young<k><p>
+girls,<k><p>
+invite your
+auntie too~<k><p><f3d_of 0><f3d_on 4>
+<f satoru_n><f3d_wa>Um, I think you
+have me<k><p>
+confused...<k><p>
+<f narimiya_n><f3d_wa>
+You're
+Honda-san's<k><p>
+Mitsugu-kun,
+aren't ya?<k><p>
+<f3d_o 4><f3d_i 3>
+<f satoru_n><f3d_wa>I'm not...<k><p>
+<f3d_ca>
+<f3d 1 narimiya_02><f3d_tl 1><f3d_i 1>
+<f3d 0 narimiya_n><f3d_tl 0>
+<f narimiya_n><f3d_wa>Oh my,
+<f3d_o 1><f3d_i 0>wrong person,<k><p>
+was it...<k><p>
+
+=== ctr_narimiya_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+Oh my~ if it
+isn't<k><p>
+Mitsugu-kun~<k><p>
+Long time no
+see, dearie<k><p><f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Huh, no, I keep
+telling you, I'm<k><p>
+not him...<k><p>
+<f narimiya_n><f3d_wa>
+Oh my... You're
+not Mitsugu-kun?<k><p>
+<f3d_ca>
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+My, you really
+do look alike<k><p>
+
+=== ctr_narimiya_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+Oh my~ If it
+isn't<k><p>
+Mitsugu-kun~<k><p>
+Long time no
+see~ How's your<k><p>
+dad<k><p>
+doin'?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Ah, yes- He's
+doing well,<k><p>
+thanks.<k><p>
+
+=== ctr_narimiya_battle_start1
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f narimiya_n><f3d_wa>Now then, go
+easy on me,<k><p>
+dearie~<k><p>
+<f satoru_n><f3d_wa>I won't hold
+back!<k><p>
+
+=== ctr_narimiya_battle_start2_win
+<f3d 0 narimiya_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Yay! That's one
+win to start!<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>How many tsubo
+is your lot,<k><p>
+dearie?<k><p>
+
+=== ctr_narimiya_battle_start2_lose
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Ugh... not
+good...<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+You went and let
+your auntie win,<k><p>
+didn't ya~<k><p>
+Thank you
+kindly~<k><p>
+
+=== ctr_narimiya_battle_start3
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>The next one
+decides it!<k><p>
+<f narimiya_n><f3d_wa>
+Don't much care
+either way, but<k><p>
+hurry it up,
+dearie~<k><p>
+
+=== ctr_narimiya_battle_draw
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+A draw, huh...
+One more round,<k><p>
+then.<k><p>
+<f narimiya_n><f3d_wa>
+Make it snappy,
+dearie~<k><p>
+I've got a
+dentist<k><p>
+appointment
+after this, you<k><p>
+see...<k><p>
+
+=== ctr_narimiya_battle_end_win
+<f3d 0 narimiya_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>I won!!!!!<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+How much savings
+has your family<k><p>
+got?<k><p>
+
+=== ctr_narimiya_battle_end_lose
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Gah...<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+Thanks for
+lettin' me win~<k><p>
+Here's a candy
+for ya, so<k><p>
+forgive your
+auntie~<k><p>
+
+=== ctr_narimiya_trade_start
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>
+Say<k><p>
+your auntie's
+got a "%s"<k><p>
+that<k><p>
+you'd like,
+dearie!<k><p>
+I don't mind
+tradin' it for<k><p>
+your "%s",<k><p>
+What do ya say?<k><p>
+<f satoru_n><f3d_wa>Huh?
+Hmm...<k><p>
+
+=== ctr_narimiya_trade_please
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>Sounds like a
+fine deal to me~<k><p>
+<f satoru_n><f3d_wa>What should I
+do~<k><p>
+
+=== ctr_narimiya_trade_ok
+<f3d 0 narimiya_02><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>Use it lots and
+lots, ya hear!<k><p>
+<f satoru_n><f3d_wa>Thanks!<k><p>
+
+=== ctr_narimiya_trade_ng
+<f3d 0 narimiya_01><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>..............<k><p>
+<f satoru_n><f3d_wa>
+You really
+wanted my card,<k><p>
+didn't<k><p>
+you...<k><p>
+
+=== ctr_narimiya_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 narimiya_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+That's some
+outfit, ma'am...<k><p>
+Is that a tiger?<k><p>
+<f narimiya_n><f3d_wa>
+This? I can't
+tell if it's a<k><p>
+tiger or a
+leopard<k><p>
+It's cheap, I
+tell ya It's<k><p>
+Channel, I tell
+ya, Channel<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Channel!? That's
+super<k><p>
+high-class!<k><p>
+<f3d_o 1><f3d_i 3>
+<f narimiya_n><f3d_wa>
+High-class, you
+say, but...<k><p>
+that's about all
+it's worth~<k><p>
+At our house, we
+use Channel for<k><p>
+pajamas<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Channel as
+pajamas!?<k><p>
+<f narimiya_n><f3d_wa>My husband wears
+it too<k><p>
+
+=== ctr_narimiya_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+And you're
+wearing some<k><p>
+amazing jewelry,
+too~<k><p>
+<f narimiya_n><f3d_wa>
+Ah, this one~<k><p>
+This is cheap
+stuff Just plain<k><p>
+glass, I tell
+ya, glass<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Huh~
+Is that so~?<k><p>
+It sure looks
+expensive,<k><p>
+though~<k><p>
+<f3d_ca>
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f3d 1 narimiya_02><f3d_tl 1>
+<f narimiya_n><f3d_wa>You really
+thought it was<k><p>
+glass?<k><p>
+<f satoru_n><f3d_wa>Huh?<k><p><f3d_o 0><f3d_i 1>
+<f narimiya_n><f3d_wa>You really are a
+riot~<k><p>
+<f3d 0 narimiya_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f narimiya_n><f3d_wa>
+You're a fun
+kid~ Come play<k><p>
+with<k><p>
+your auntie
+again~<k><p>
+Well then,
+thanks kindly<k><p>
+
+=== ctr_narimiya_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+Well then,
+Mitsugu-kun<k><p>
+Give my regards
+to your dad, ya<k><p>
+hear~<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yes~ I'll pass
+that along~<k><p>

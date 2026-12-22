@@ -1,0 +1,203 @@
+# ctr_sugiyama.txt: 17 entries, 922 Japanese chars
+
+=== ctr_sugiyama_greet_01
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+やあ
+よろしく頼むよ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>よろしくお願いします。<k><p>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 sugiyama_02><f3d_tl 2><f3d_p 2 2>
+<f sugiyama_n><f3d_wa>君は中学生かい？<k><p>
+<f satoru_n><f3d_wa>はい、そうです。<k><p>
+<f3d_o 0><f3d_i 2>
+<f sugiyama_n><f3d_wa>
+ははっ、若さ全開！
+って感じだな！<k><p>
+こっちまで元気をもらえるよ！<k><p>
+<f satoru_n><f3d_wa>へへへっ<k><p>
+
+=== ctr_sugiyama_greet_02
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 sugiyama_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f sugiyama_n><f3d_wa>やあ！<k><p>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f sugiyama_n><f3d_wa>
+なあ君…<f3d_o 0><f3d_i 2><k><p>
+最近のコマイ、なんだか
+元気無い気がするんだ…<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+ん…<k>
+あ～…<k><p>
+でも、わりと
+いつもそうなんじゃないんですか？<k><p>
+<f3d_ca>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sugiyama_02><f3d_tl 1>
+<f sugiyama_n><f3d_wa>
+まあ、たしかにそうだけど
+ちょっと心配なんだよなぁ…<k><p>
+って言っててもしょうがない…<f3d_o 0><f3d_i 1>
+とりあえずバトル始めるか！<k><p>
+
+=== ctr_sugiyama_greet_03
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>やあ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは！
+いつもさわやかですね！<k><p>
+
+=== ctr_sugiyama_battle_start1
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>始めようか<k><p>
+<f satoru_n><f3d_wa>よろしくお願いします！<k><p>
+
+=== ctr_sugiyama_battle_start2_win
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>うわっ！
+まずいな…<k><p>
+<f satoru_n><f3d_wa>へへへ<k><p>
+
+=== ctr_sugiyama_battle_start2_lose
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>うっ…<k><p>
+<f sugiyama_n><f3d_wa>このまま一気に勝たせてもらうよ！<k><p>
+
+=== ctr_sugiyama_battle_start3
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f sugiyama_n><f3d_wa>いよいよ次で決まるな…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+真剣勝負です！
+お願いします！<k><p>
+
+=== ctr_sugiyama_battle_draw
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>引き分けかー！<k><p>
+<f satoru_n><f3d_wa>もう１回やりましょう<k><p>
+
+=== ctr_sugiyama_battle_end_win
+<f3d 0 sugiyama_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>よしっ！
+決まった！<k><p>
+<f sugiyama_n><f3d_wa>いてーっ！<k><p>
+
+=== ctr_sugiyama_battle_end_lose
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f sugiyama_n><f3d_wa>また何度でも挑戦してくれよ！<k><p>
+
+=== ctr_sugiyama_trade_start
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+そうだ！<k>
+よかったらさ
+記念にカードを交換しないか？<k><p>
+僕の「%s」と<k>
+君の「%s」で
+どうだろう！<k><p>
+<f satoru_n><f3d_wa>
+ん！
+ちょっと待っててください！<k><p>
+
+=== ctr_sugiyama_trade_please
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+どうだい？
+悪くない提案だろう？<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_sugiyama_trade_ok
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+サンキュー
+いい思い出ができたな！<k><p>
+<f satoru_n><f3d_wa>はいっ！
+大事にします！<k><p>
+
+=== ctr_sugiyama_trade_ng
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+ははっ
+いいんだよ！<k><p>
+君にとって
+大事なカードだったんだろ？<k><p>
+<f satoru_n><f3d_wa>はい…すみません…<k><p>
+
+=== ctr_sugiyama_byebye_01
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>
+僕も君達ぐらいの時からずっと
+カードヒーローをやっているんだ<k><p>
+<f satoru_n><f3d_wa>そうなんですかー<k><p>
+<f sugiyama_n><f3d_wa>
+特にコマイとは
+いいライバル関係でね<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+君にはライバルはいるかい？<k><p>
+<f satoru_n><f3d_wa>
+ライバルですか？<k><f3d_o 0><f3d_i 1>
+えーと…<k><p>
+<f3d_ca>
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_i 0>
+<f3d 1 sugiyama_n><f3d_tl 1>
+<f sugiyama_n><f3d_wa>
+ライバルは絶対にいた方がいいよ！
+その方が伸びるからね<k><p>
+僕が今こうして<f3d_o 0><f3d_i 1>
+バトルを続けていられるのも<k>
+コマイのおかげなんだ<k><p>
+アイツは偉大だよ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 sugiyama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 sugiyama_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+なんかカッコイイっすね！<k><p>
+<f3d_o 1><f3d_i 2>
+<f sugiyama_n><f3d_wa>
+君にも
+いいライバルが現れるといいな！<k><p>
+
+=== ctr_sugiyama_byebye_02
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_i 0>
+<f sugiyama_n><f3d_wa>
+コマイには元気でいて欲しいなぁ<k><p>
+やっぱりライバルが元気ないと
+自分も元気になれないだろ？<k><p>
+<f3d 0 sugiyama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+君、もしコマイに会ったら
+元気づけてやってくれないかなぁ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+オッケーです！
+まかせてください！<k><p>
+スギヤマさん優しいっすね！<k><p>
+
+=== ctr_sugiyama_byebye_03
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f sugiyama_n><f3d_wa>
+楽しかったよ
+また遊んでくれな！<k><p>
+<f satoru_n><f3d_wa>
+こちらこそ！
+ありがとうございました！<k><p>

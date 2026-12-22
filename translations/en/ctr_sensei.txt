@@ -1,0 +1,705 @@
+=== ctr_sensei_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>Oh... it's you.<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 sensei_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 sensei_02><f3d_p 4 2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+So you've
+started Card<k><p>
+Hero too,<k><p>
+sensei!<k><p>
+Until just the
+other day, you<k><p>
+didn't even know
+the name!<k><p>
+<f sensei_n><f3d_wa>
+That's right.<k><p>
+I thought it was
+a kids' game,<k><p>
+and at first,
+honestly, I<k><p>
+looked down on
+it a little.<k><p>
+But I've become
+the club<k><p>
+advisor,<k><p>
+so I bought some
+and tried it<k><p>
+out.<k><p>
+And it turned
+out to be<k><p>
+surprisingly
+fun.<k><p>
+<f satoru_n><f3d_wa>Right?<k><p>
+<f3d_o 1><f3d_i 2>
+<f sensei_n><f3d_wa>
+The thing is,<k><p>
+the Vice
+Principal found<k><p>
+out that I'd
+started Card<k><p>
+Hero...<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+What's wrong
+with that?<k><p>
+Is there some
+kind of problem?<k><p>
+<f3d_o 2><f3d_i 4>
+<f sensei_n><f3d_wa>I'll tell you
+later...<k><p>
+
+=== ctr_sensei_greet_02
+<f3d 0 satoru_01><f3d_tr 0>
+<f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 sensei_01><f3d_p 3 2><f3d_tl 3>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+You, huh. Did
+you finish your<k><p>
+homework?<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+Sensei, about
+the club budget,<k><p>
+any<k><p>
+luck? Can you
+get it raised?<k><p>
+<f3d_o 1><f3d_i 3>
+<f sensei_n><f3d_wa>
+Well...
+just wait a bit.<k><p>
+Right now I'm
+trying to figure<k><p>
+out how to
+phrase the<k><p>
+request...<k><p>
+<f3d_of 2><f3d_on 0>
+<f satoru_n><f3d_wa>I'm counting on
+you!<k><p>
+
+=== ctr_sensei_greet_03
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 sensei_01><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Hello!<k><p>
+About the club
+budget,<k><p>
+did you think of
+what to say to<k><p>
+the<k><p>
+Vice Principal?<k><p>
+<f3d_o 1><f3d_i 2>
+<f sensei_n><f3d_wa>
+Ah...<wf 30>hmm...<k><p>
+At this point,
+I'm thinking<k><p>
+the only way
+left is to go<k><p>
+through<k><p>
+the Principal...<k><p>
+<f satoru_n><f3d_wa>So you'll attack
+from the top?<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+But you see...<k><p>
+The Principal is
+basically<k><p>
+someone who
+doesn't think<k><p>
+about anything.<k><p>
+<f satoru_n><f3d_wa>
+Ah... at our
+school, the Vice<k><p>
+Principal is
+basically the<k><p>
+Principal, after
+all.<k><p>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f sensei_n><f3d_wa>
+Well, just wait
+a little longer.<k><p>
+
+=== ctr_sensei_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello, sensei!<k><p>
+About the club
+budget, did you<k><p>
+get to talk to
+the Principal?<k><p>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>You told a lie.<k><p>
+<f3d 0 satoru_11><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_02><f3d_tr 2>
+<f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f sensei_n><f3d_wa>
+Chilling El Vice
+in the<k><p>
+refrigerator to
+make ice-type<k><p>
+monsters
+stronger...<k><p>
+That's just
+nonsense!<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>I-it's not a
+lie...<k><p>
+<f sensei_n><f3d_wa>What a reckless
+thing to say!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Sensei, did you
+chill it<k><p>
+properly<k><p>
+in the chilled
+compartment?<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_on 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>!!!<k><p>
+<f satoru_n><f3d_wa>It works if you
+chill it in the<k><p>
+chilled
+compartment!<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>O-oh, I see...
+I'll give it a<k><p>
+try.<k><p>
+
+=== ctr_sensei_greet_05
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f sensei_n><f3d_wa>
+Ah... you.<k><p>
+I have to thank
+you.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+Yes? What is
+it...?<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>
+It's about that
+trick.<k><p>
+You told me that
+if I chilled El<k><p>
+Vice in the
+refrigerator,<k><p>
+monsters would
+get stronger,<k><p>
+right?<k><p>
+<f3d_o 0><f3d_i 1>
+When I tried
+chilling it in<k><p>
+the vegetable
+compartment,<k><p>
+its defense
+really went up,<k><p>
+and I was
+amazed!<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+What!?
+No way!!!!!<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Now I might even
+have a chance of<k><p>
+beating the Vice
+Principal...<k><p>
+Thank you!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Maybe I'll try
+chilling mine<k><p>
+too...<k><p>
+
+=== ctr_sensei_greet_06
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Hey, you!<k><p>
+So when are you
+going to tell me<k><p>
+the secret to
+getting<k><p>
+stronger!?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Huh? But the
+club budget<k><p>
+hasn't<k><p>
+been raised
+yet...<k><p>
+<f3d_ca>
+<f3d 0 sensei_02><f3d_tl 0><f3d_on 0>
+<f sensei_n><f3d_wa>
+Whether it's
+been raised or<k><p>
+not,<k><p>
+I did everything
+I could, didn't<k><p>
+I!?<k><p>
+<f satoru_n><f3d_wa>
+Whaaat!?<k><p>
+Fine, I get it.
+Then, after our<k><p>
+battle...<k><p>
+
+=== ctr_sensei_greet_07
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f sensei_n><f3d_wa>
+Well, it's you.
+Did you finish<k><p>
+your homework?<k><p>
+
+=== ctr_sensei_battle_start1
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>Let's begin.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Just because
+you're my<k><p>
+teacher, doesn't
+mean I'll go<k><p>
+easy!<k><p>
+
+=== ctr_sensei_battle_start2_win
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Hmm... I still
+don't really<k><p>
+understand the
+strategy...<k><p>
+<f satoru_n><f3d_wa>Heheh.<k><p>
+
+=== ctr_sensei_battle_start2_lose
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+How about that!
+Your teacher's<k><p>
+pretty good, eh?<k><p>
+<f satoru_n><f3d_wa>Grrr...<k><p>
+
+=== ctr_sensei_battle_start3
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Listen up!?<k><p>
+This isn't a
+match between<k><p>
+teacher and
+student!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>It's a match
+between men,<k><p>
+right!?<k><p>
+
+=== ctr_sensei_battle_draw
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+What!? A draw is
+a rare thing!<k><p>
+<f satoru_n><f3d_wa>Let's go again!<k><p>
+
+=== ctr_sensei_battle_end_win
+<f3d 0 satoru_04><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_01><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>Yessss!!!!!<k><p>
+<f sensei_n><f3d_wa>
+Could you show a
+little more<k><p>
+consideration
+for your<k><p>
+teacher?<k><p>
+
+=== ctr_sensei_battle_end_lose
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Losing to me,
+when I've only<k><p>
+just started!
+Study more!<k><p>
+<f satoru_n><f3d_wa>
+Ugh... I might
+never recover<k><p>
+from this...<k><p>
+
+=== ctr_sensei_trade_start
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+Actually,
+there's a card<k><p>
+I've had my eye
+on...<k><p>
+How about my
+"%s"<k><p>
+for that
+"%s" of<k><p>
+yours?<k><p>
+<f satoru_n><f3d_wa>
+Oh! Hold on a
+moment.<k><p>
+
+=== ctr_sensei_trade_please
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+Please.<k><p>
+This month my
+allowance is<k><p>
+short, so I
+can't afford to<k><p>
+buy<k><p>
+it...<k><p>
+<f satoru_n><f3d_wa>Aren't cards
+bought with<k><p>
+points, not
+cash...?<k><p>
+
+=== ctr_sensei_trade_ok
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+You saved me,
+thank you!<k><p>
+<f satoru_n><f3d_wa>
+Not at all.
+You're welcome.<k><p>
+
+=== ctr_sensei_trade_ng
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+Honestly, you
+really have no<k><p>
+consideration
+for your<k><p>
+teacher...<k><p>
+<f satoru_n><f3d_wa>That's a
+different matter<k><p>
+entirely.<k><p>
+
+=== ctr_sensei_byebye_01
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>
+Why would it be
+bad if the Vice<k><p>
+Principal found
+out you play<k><p>
+Card<k><p>
+Hero?<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f3d_i 0>
+<f sensei_n><f3d_wa>
+She comes at me,
+challenging<k><p>
+me... to a
+battle with me,<k><p>
+who just<k><p>
+started?<k><p>
+<f satoru_n><f3d_wa>Why not just
+battle her<k><p>
+normally?<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+She says if I
+lose, my salary<k><p>
+gets cut by
+30%...<k><p>
+<f satoru_n><f3d_wa>
+That's harsh.<k><p>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 sensei_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_01><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Hey, I'm begging
+you, once in a<k><p>
+lifetime!<k><p>
+Won't you tell
+me the secret to<k><p>
+getting
+stronger?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Hmm, let's see~
+Then how about<k><p>
+raising the club
+budget~...<k><p>
+<f3d_o 0><f3d_i 3>
+<f sensei_n><f3d_wa>
+I-I got it...<k><p>
+I'll ask the
+Vice Principal<k><p>
+to raise the
+club budget...<k><p>
+That's fine,
+right?<k><p>
+<f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>
+Heheh. I'm
+counting on you!<k><p>
+
+=== ctr_sensei_byebye_02
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+By the way, what
+will you use the<k><p>
+bigger club
+budget for?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Um... Buying
+cards, for<k><p>
+one...<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 sensei_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f sensei_n><f3d_wa>
+Aren't cards
+bought with the<k><p>
+points you get
+for winning<k><p>
+battles?<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Ah, right.<k><p>
+<f3d_o 0><f3d_i 2>
+<f sensei_n><f3d_wa>Oh boy.<k><p>
+<f satoru_n><f3d_wa>
+Let's see...<k><p>
+We want that,
+you know. A<k><p>
+little<k><p>
+refrigerator...<k><p><f3d_ca>
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+You kids aren't
+thinking about<k><p>
+drinking juice
+in the clubroom,<k><p>
+are<k><p>
+you?<k><p>
+<f satoru_n><f3d_wa>
+No, no, it's
+nothing like<k><p>
+that! I'll
+explain the<k><p>
+reason properly
+next time!<k><p>
+
+=== ctr_sensei_byebye_03
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f sensei_n><f3d_wa>
+So, what are you
+going to do with<k><p>
+a<k><p>
+refrigerator?<k><p>
+<f satoru_n><f3d_wa>Well...<k><p>
+We're going to
+chill El Vice.<k><p>
+<f sensei_n><f3d_wa>Why do you need
+to chill it?<k><p>
+<f3d_ca>
+<f3d 0 satoru_13><f3d_tr 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f3d_i 0>
+<f satoru_n><f3d_wa>
+Let's see...<wf 30><k><p>
+<f3d_o 0><f3d_i 1>
+Apparently,
+chilling it<k><p>
+boosts the
+defense of<k><p>
+ice-type
+monsters.<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_on 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>What!?
+Is that true!?<k><p>
+<f satoru_n><f3d_wa>Y... yes...<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+What a great
+thing to hear!<k><p>
+Now it looks
+like I can avoid<k><p>
+having my salary
+cut!<k><p>
+<f satoru_n><f3d_wa>That's great...<k><p>
+
+=== ctr_sensei_byebye_04
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+Well then... I'd
+better hurry to<k><p>
+the electronics
+store...<k><p>
+<f satoru_n><f3d_wa>Huh? Electronics
+store?<k><p>
+<f sensei_n><f3d_wa>
+If I recall, our
+refrigerator at<k><p>
+home didn't have
+a chilled<k><p>
+compartment.<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_13><f3d_tr 2>
+<f3d 3 satoru_03><f3d_tr 3>
+<f satoru_n><f3d_wa>
+!!!!!<wf 60><k><p><f3d_o 0><f3d_i 1>
+Um, you don't
+have to buy<k><p>
+anything...<k><p>
+<f sensei_n><f3d_wa>
+If it's to get
+stronger, that<k><p>
+much expense
+can't be helped.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Um.........<wf 60><f3d_o 2><f3d_i 3>The
+vegetable<k><p>
+compartment!<k><p>
+The vegetable
+compartment<k><p>
+works too!<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>
+What!?
+Is that true!?<k><p>
+<f3d_o 0><f3d_i 1>
+We do have a
+vegetable<k><p>
+compartment!<k><p>
+You saved me...
+thank you!<k><p>
+<f satoru_n><f3d_wa>Hahaha...<k><p>
+
+=== ctr_sensei_byebye_05
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>By the way,
+sensei, about<k><p>
+the<k><p>
+club budget...<k><p>
+<f sensei_n><f3d_wa>Ah, I did put in
+a proper word<k><p>
+for<k><p>
+you.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+Really!? What
+did you say?<k><p>
+<f sensei_n><f3d_wa>I submitted it
+anonymously.<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_14><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Anonymously!?<k><p>
+W-wait a<wf 45><f3d_o 0><f3d_i 1> second!
+Please do your<k><p>
+job properly!<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+I thought it
+over, and that<k><p>
+was the only
+way...<k><p>
+<f satoru_n><f3d_wa>This is
+hopeless...<k><p>
+
+=== ctr_sensei_byebye_06
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+Come on, tell
+me! The secret<k><p>
+to<k><p>
+getting
+stronger!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+To get stronger,
+you should just<k><p>
+play lots and
+lots of battles.<k><p>
+<f3d 0 sensei_02><f3d_tl 0><f3d_on 0>
+<f sensei_n><f3d_wa>!!!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>That's all.<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>I can't argue
+with that.<k><p>
+<f satoru_n><f3d_wa>Right?<k><p>
+
+=== ctr_sensei_byebye_07
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f satoru_n><f3d_wa>Goodbye~<k><p>
+<f sensei_n><f3d_wa>Don't go
+loitering on the<k><p>
+way home!?<k><p>

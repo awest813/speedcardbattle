@@ -1,0 +1,902 @@
+# tournament_2.txt: 73 entries, 4240 Japanese chars
+
+=== tnm_2_msg_02
+<f3d 0 haruka_01><f3d_tl 0><f3d_ri 0>
+<f3d 1 haruka_02><f3d_tl 1>
+<f haruka_n><f3d_wa>
+あ、<pl>だ<k><f3d_o 0><f3d_i 1>
+私の優勝のジャマしないでよね！？<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ハルカか
+優勝は俺のものだ<k><p>
+
+=== tnm_2_msg_03
+<f3d 0 ichijo_02><f3d_tl 0><f3d_ri 0>
+<f3d 1 ichijo_n><f3d_tl 1>
+<f ichijo_n><f3d_wa>
+<pl>君か…まいったな…<k><f3d_o 0><f3d_i 1>
+よろしく頼むよ。<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こちらこそ
+よろしくお願いします！<k><p>
+
+=== tnm_2_msg_04
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_ri 0>
+<f kiriwo_n><f3d_wa>
+<pl>君じゃないか
+もちろん優勝狙ってるんだよね…？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あたりまえじゃん
+悪いけど勝たせてもらうぜ<k><p>
+
+=== tnm_2_msg_06
+<f3d 0 haha_n><f3d_tl 0><f3d_ri 0>
+<f haha_n><f3d_wa>
+あら、<pl>じゃない！
+息子だからって手加減しないからね<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+俺も　母親だからって
+手加減しないぞ！<k><p>
+
+=== tnm_2_msg_07
+<f3d 0 ika_n><f3d_tl 0><f3d_ri 0>
+<f ika_n><f3d_wa>
+また君か
+イカしちゃおけんな<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+イカにもな
+コメントですね<k><p>
+
+=== tnm_2_msg_08
+<f3d 0 kiyomi_n><f3d_tl 0><f3d_ri 0>
+<f kiyomi_n><f3d_wa>
+あれー？
+こんなとこで何してんのー？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+えっと…トーナメントに
+出てるんですー<k><p>
+
+=== tnm_2_msg_09
+<f3d 0 komai_n><f3d_tl 0><f3d_ri 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+<pl>君か…<k><f3d_o 0><f3d_i 1>
+僕の優勝はもう消えたかな…<k><p>
+<f3d_ca>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+やってみなきゃ
+わかりませんよ！<k><p>
+
+=== tnm_2_msg_10
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_ri 0>
+<f kyoutou_n><f3d_wa>
+ごきげんよう
+私と当たるなんて不運ですね<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+教頭先生か…
+確かにヤバいかも…<k><p>
+
+=== tnm_2_msg_11
+<f3d 0 makoto_05><f3d_tl 0><f3d_ri 0>
+<f makoto_n><f3d_wa>
+<pl>さんじゃないですか！
+よろしくお願いします！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ああ！
+楽しくバトルしような！<k><p>
+
+=== tnm_2_msg_12
+<f3d 0 mariko_01><f3d_tl 0><f3d_ri 0>
+<f mariko_n><f3d_wa>
+勝利の女神さんの笑いジワ
+けっこう深い…<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+それはまさに
+深刻な問題ですね…<k><p>
+
+=== tnm_2_msg_13
+<f3d 0 mustafa_n><f3d_tl 0><f3d_ri 0>
+<f mustafa_n><f3d_wa>
+あ、どうもー
+優勝狙ってますー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+奇遇ですね！
+僕も優勝狙ってるんです！<k><p>
+
+=== tnm_2_msg_14
+<f3d 0 sensei_n><f3d_tl 0><f3d_ri 0>
+<f sensei_n><f3d_wa>
+君か…先生に勝たせておくれよ
+給料をカットされてしまうんだよ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いえ
+全力で戦いますっ！<k><p>
+
+=== tnm_2_msg_15
+<f3d 0 sugiyama_02><f3d_tl 0><f3d_ri 0>
+<f sugiyama_n><f3d_wa>
+やあ！お互い
+悔いのない戦いをしような！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はい！
+さわやかに戦います！<k><p>
+
+=== tnm_2_msg_16
+<f3d 0 tawarada_02><f3d_tl 0><f3d_ri 0>
+<f tawarada_n><f3d_wa>
+あざーッス！！！
+優勝はいただいてくッス！！！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+そうはさせるか！
+勝負だ！<k><p>
+
+=== tnm_2_msg_18
+<f3d 0 tokita_n><f3d_tl 0><f3d_ri 0>
+<f tokita_n><f3d_wa>
+よう！お前じゃん
+まさか優勝狙ってんじゃないよな？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+さ、
+始めようぜ！<k><p>
+
+=== tnm_2_msg_19
+<f3d 0 tomoya_n><f3d_tl 0><f3d_ri 0>
+<f tomoya_n><f3d_wa>
+チーッス！俺、今、優勝賞品
+解体したくてウズウズしてんだ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+壊すんなら
+俺にくれ<k><p>
+
+=== tnm_2_msg_20
+<f3d 0 usami_n><f3d_tl 0><f3d_ri 0>
+<f usami_n><f3d_wa>
+こんにちは
+内緒で参加しちゃってます！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+その制服で参加して
+問題にならないんですか？<k><p>
+
+=== tnm_2_msg_21
+<f3d 0 yuki_n><f3d_tl 0><f3d_ri 0>
+<f yuki_n><f3d_wa>
+こんにちは！
+優勝目指して頑張りましょう！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+おうっ！
+よろしくな！<k><p>
+
+=== tnm_2_msg_22
+<f3d 0 billy_02><f3d_tl 0><f3d_ri 0>
+<f billy_n><f3d_wa>
+ユー…スターダムに
+のしあがるつもりかい？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+そうですね…
+のしあがりたいです…<k><p>
+
+=== tnm_2_msg_23
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_ri 0>
+<f bobokofu_n><f3d_wa>
+優シク勝ツト書イテ
+優勝シマス<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+情けは無用ですからね！
+全力でお願いしますよ！<k><p>
+
+=== tnm_2_msg_24
+<f3d 0 fukumen_n><f3d_tl 0><f3d_ri 0>
+<f fukumen_n><f3d_wa>
+我が校の名にかけて
+優勝旗を持って帰るものナリ<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+息苦しくない？
+大丈夫？<k><p>
+
+=== tnm_2_msg_25
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_ri 0>
+<f hiirachan_n><f3d_wa>
+あたしヒイラちゃん…
+優勝するの…<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+マジで…？
+俺も優勝するよ<k><p>
+
+=== tnm_2_msg_26
+<f3d 0 mutsugorou_n><f3d_tl 0><f3d_ri 0>
+<f mutsugorou_n><f3d_wa>
+今朝、なっちゃんが顔を洗ったので
+優勝は間違いないでしょう～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+せいぜい
+雨が降る程度じゃないですか？<k><p>
+
+=== tnm_2_msg_27
+<f3d 0 panda_02><f3d_tl 0><f3d_ri 0>
+<f panda_n><f3d_wa>
+ふごふご
+ふっふごふ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+優勝は、いただいた！だって？
+いただくのは笹で充分だろ！？<k><p>
+
+=== tnm_2_msg_28
+<f3d 0 racer_n><f3d_tl 0><f3d_ri 0>
+<f racer_n><f3d_wa>
+表彰台の一番上を空けておけ…
+そしてシャンパンを用意するんだ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+僕は未成年なんで
+炭酸ジュースをかけてもらいます！<k><p>
+
+=== tnm_2_msg_29
+<f3d 0 ranko_02><f3d_tl 0><f3d_ri 0>
+<f ranko_n><f3d_wa>
+あら…トーナメントなんかやめて
+遊びに行かない？<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+行くならせめて
+終わってからにしましょう<k><p>
+
+=== tnm_2_msg_30
+<f3d 0 reggae_n><f3d_tl 0><f3d_ri 0>
+<f reggae_n><f3d_wa>
+どうも～おおきにです～
+自分に優勝なんてできるんすかね～<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+最後まであきらめないことが
+カンジンかと！<k><p>
+
+=== tnm_2_msg_31
+<f3d 0 sennin_n><f3d_tl 0><f3d_ri 0>
+<f sennin_n><f3d_wa>
+ワシは最年長なのじゃぞ
+空気を読むように<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+すみません
+全力でいかせてもらいます！<k><p>
+
+=== tnm_2_msg_32
+<f3d 0 tameko_n><f3d_tl 0><f3d_ri 0>
+<f tameko_n><f3d_wa>
+優勝したら、レコード会社の札が
+いっぱいあがるんじゃねーべかー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+オーディションじゃないから！
+トーナメントだから！<k><p>
+
+=== tnm_2_msg_33
+<f3d 0 tameo_n><f3d_tl 0><f3d_ri 0>
+<f tameo_n><f3d_wa>
+優勝という名のお宝があると聞いて
+やってきたとです～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+優勝を目指す心こそが宝なんじゃ…
+って、俺、今なんかいいこと言った<k><p>
+
+=== tnm_2_msg_35
+<f3d 0 jockey_n><f3d_tl 0><f3d_ri 0>
+<f jockey_n><f3d_wa>
+優勝は私のものだ
+勝ち馬に乗らせてもらうよ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+なんか、使い方が
+違うような気がするけど…<k><p>
+
+=== tnm_2_msg_36
+<f3d 0 ayumi_02><f3d_tl 0><f3d_ri 0>
+<f ayumi_n><f3d_wa>
+こんにちは～
+トーナメント頑張るぞ～<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは～
+トーナメント頑張りましょ～<k><p>
+
+=== tnm_2_msg_37
+<f3d 0 mizutori_n><f3d_tl 0><f3d_ri 0>
+<f mizutori_n><f3d_wa>
+この大会で優勝したらきっと
+僕の病気は…<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+病院に戻った方が
+いいと思いますけど…<k><p>
+
+=== tnm_2_msg_38
+<f3d 0 piero_n><f3d_tl 0><f3d_ri 0>
+<f piero_n><f3d_wa>
+バイト休んできましたー
+よろしくお願いしまーす！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+わりと簡単に休めるんですねー
+よろしくですー<k><p>
+
+=== tnm_2_msg_39
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_ri 0>
+<f wariorosu_n><f3d_wa>
+僕なんかと対戦してくださるなんて
+すみません…恐縮です…<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いえいえ
+ファイトですよ！ファイト！<k><p>
+
+=== tnm_2_msg_40
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_ri 0>
+<f usamimisa_n><f3d_wa>
+こんにちは！
+私が誰だかわかりますか？<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+…あれ？
+受け付けの…じゃなくて…<k><p>
+
+=== tnm_2_msg_41
+<f3d 0 mario_n><f3d_tl 0><f3d_ri 0>
+<f mario_n><f3d_wa>
+ダンスヒーローの座は
+いただいていくわよ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+それは
+別の大会だと思いますけど…<k><p>
+
+=== tnm_2_msg_42
+<f3d 0 kurama_n><f3d_tl 0><f3d_ri 0>
+<f kurama_n><f3d_wa>
+と見せかけて次の対戦相手は
+この私だ。よろしく頼むよ。<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+おおっと！
+主催者が自ら参加ですか！<k><p>
+
+=== tnm_2_msg_43
+<f3d 0 erika_n><f3d_tl 0><f3d_ri 0>
+<f erika_n><f3d_wa>
+ごきげんよう…そしてさようなら<wf 40>
+ここで消えていただきますわ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+そうはいきませんよ
+消えるのはあなたの方です！<k><p>
+
+=== tnm_2_msg_44
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_ri 0>
+<f kisaragi_n><f3d_wa>
+僕のせいで他の人が優勝できない…
+罪深い男だよ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは～
+始めましょっか<k><p>
+
+=== tnm_2_msg_45
+<f3d 0 kazuma_n><f3d_tl 0><f3d_ri 0>
+<f kazuma_n><f3d_wa>
+お前か…相変わらず
+彼女とよろしくやってんのかよ<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+別に…
+早く始めようぜ<k><p>
+
+=== tnm_2_msg_46
+<f3d 0 uzumasa_n><f3d_tl 0><f3d_ri 0>
+<f uzumasa_n><f3d_wa>
+わはははは！！！！！
+若者よ、頂点を極めたいか！？<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！極めたいです！
+絶対優勝しますっ！<k><p>
+
+=== tnm_2_msg_47
+<f3d 0 narimiya_n><f3d_tl 0><f3d_ri 0>
+<f narimiya_n><f3d_wa>
+これ、優勝したら
+なんぼほどもらえるんかいな<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+けっこうもらえるみたいなことを
+最初にきいた気がします…<k><p>
+
+=== tnm_2_msg_48
+<f3d 0 takumi_n><f3d_tl 0><f3d_ri 0>
+<f takumi_n><f3d_wa>
+絶対優勝するからね！
+僕のノレージュたん…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+よろしくお願いしま～す…
+全然聞こえてないみたいだ<k><p>
+
+=== tnm_2_msg_49
+<f3d 0 robo_01><f3d_tl 0><f3d_ri 0>
+<f robo_n><f3d_wa>
+アー…
+イマ…ナンシアイメ…？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+えっと…<k>
+あ、<f3d_o 0><f3d_i 1>俺も忘れた…<k><p>
+
+=== tnm_2_msg_52
+<f3d 0 rina_01><f3d_tl 0><f3d_ri 0>
+<f rina_n><f3d_wa>
+時田リナでーす！
+よろしくお願いしまーす！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+よろしくー
+負かしちゃっていいのかな…<k><p>
+
+=== tnm_2_msg_53
+<f3d 0 kasumi_n><f3d_tl 0><f3d_ri 0>
+<f3d 1 kasumi_01><f3d_tl 1>
+<f3d 2 kasumi_02><f3d_tl 2>
+<f kasumi_n><f3d_wa><sof><s 4>
+………<f3d_o 0><f3d_i 1>私………負けない<wf 40>
+あなた<f3d_o 1><f3d_i 2>には………………<k><p><son><s -1>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+どうも～
+よろしくです～<k><p>
+
+=== tnm_2_msg_55
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ためお<color 0>君の
+デッキで勝負だ！<k><p>
+<color 1>ためお<color 0>君が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「イカイカいうヤツはふるいぜい
+　おとこはだまってタコだぜい！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+タコかー…<k><p>
+
+=== tnm_2_msg_56
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>トトリデ<color 0>の
+デッキで勝負だ！<k><p>
+<color 1>トトリデ<color 0>が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「わるものがでてこないはなしは
+　つまんないんだじょー！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+確かに<k><p>
+
+=== tnm_2_msg_57
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>昔のまりこ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>昔のまりこ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「さみしそうな　はっぱをみたら
+　おもいだしてね　きたかぜさん」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ポエムかー…<k><p>
+
+=== tnm_2_msg_58
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ゆういち<color 0>君の
+デッキで勝負だ！<k><p>
+<color 1>ゆういち<color 0>君が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ぼく　ひそかに　あこがれてる
+　おにいちゃんがいるんだ」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+誰のことですかね…<k><p>
+
+=== tnm_2_msg_59
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ノリコ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>ノリコ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ぼうや　ぼうやはいつまでも
+　ぼうやのままで　いてね」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ぼうや…<k><p>
+
+=== tnm_2_msg_60
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>昔のこまい<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>昔のこまい<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「だいがくせいになっても
+　カードヒーローやってるかな」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+やってますね…<k><p>
+
+=== tnm_2_msg_61
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ナルシー<color 0>
+デッキで勝負だ！<k><p>
+<color 1>ナルシー<color 0>が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「きみは　ねんりきを
+　しんじるかい？　くっくっく」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+念力かー…<k><p>
+
+=== tnm_2_msg_62
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>シロウ<color 0>君の
+デッキで勝負だ！<k><p>
+<color 1>シロウ<color 0>君が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ぼく　おとなになっても
+　だいじょうぶかなあ・・・」<color 0><k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+何が心配なんだろう…<k><p>
+
+=== tnm_2_msg_63
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>昔の杉山<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>昔の杉山<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「おとなになっても
+　コマイとバトっていたいぜ！<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いいですね…友情<k><p>
+
+=== tnm_2_msg_64
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>あみ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>あみ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ルールを　おしえるのって
+　けっこう　おもしろいのよ！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+そうなのか…<k><p>
+
+=== tnm_2_msg_65
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>きのした<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>きのした<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「デッキのでっきが　わるいから
+　かてないのかな～？　ってか！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+お！
+おやじギャグだ！<k><p>
+
+=== tnm_2_msg_66
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ためこ<color 0>ちゃんの
+デッキで勝負だ！<k><p>
+<color 1>ためこ<color 0>ちゃんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「おにいちゃんは　ほんとは
+　とってもやさしいひとなんです」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いいですね…兄弟愛<k><p>
+
+=== tnm_2_msg_67
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ますよ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>ますよ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ふふふ・・・
+　リニューアル・・・ふふふ」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こわ…<k><p>
+
+=== tnm_2_msg_68
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>旧うずまさ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>旧うずまさ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「こうはいに　しゅやくのざを
+　うばわれそうでござる・・・」<color 0><k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+後輩…
+同じ名前の人がいたような…<k><p>
+
+=== tnm_2_msg_69
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ジェニー<color 0>ちゃんの
+デッキで勝負だ！<k><p>
+<color 1>ジェニー<color 0>ちゃんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「きーっ　きゃっきゃっ
+　きゃきーっ」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+猿だー…<k><p>
+
+=== tnm_2_msg_70
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>だいすけ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>だいすけ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「せいしゅんとは　エナジーを
+　もやすことだ！　わはははは」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+アツいなー…<k><p>
+
+=== tnm_2_msg_71
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>らっきぃズ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>らっきぃズ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「どうも～らっふぃズで～す」
+「きゃん！きゃん！って…おい！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+お！
+ノリツッコミ…<k><p>
+
+=== tnm_2_msg_72
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>いでがわ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>いでがわ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「こどもを　あいてにするのも
+　なかなかたいへんだよ　ボウヤ」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+子供扱い…<k><p>
+
+=== tnm_2_msg_73
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>旧エリカ<color 0>様の
+デッキで勝負だ！<k><p>
+<color 1>旧エリカ<color 0>様が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「すきなカードなど　ありません」
+「おじょうさま！しつれいですぞ」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いいですねー…強気<k><p>
+
+=== tnm_2_msg_74
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>けにしき<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>けにしき<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「すもうのけいこはしんどいっす
+　ベリーハード　ってカンジっす」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+なかなかカルいなー…<k><p>
+
+=== tnm_2_msg_75
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>旧ボボコフ<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>旧ボボコフ<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「ニホンゴノ　ベンキョウヲ
+　ハジメラレマシタ　サイキン」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ワビサビデスネ…<k><p>
+
+=== tnm_2_msg_76
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>おばちゃん<color 0>の
+デッキで勝負だ！<k><p>
+<color 1>おばちゃん<color 0>が
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「こんど　うちのジュンにも
+　あいにきたってや！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+なんかタコヤキ
+食べたくなってきたなー…<k><p>
+
+=== tnm_2_msg_77
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>クミ<color 0>ちゃんの
+デッキで勝負だ！<k><p>
+<color 1>クミ<color 0>ちゃんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「むくちなオトコって
+　あんがいみりょくてきだわよ！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+（俺って
+　普段しゃべり過ぎかなぁ…）<k><p>
+
+=== tnm_2_msg_78
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>としお<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>としお<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「いっしょうけんめいはたらいて
+　じいちゃんにらくさせてえな！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いいですねー…親思い<k>
+あ…祖父か<k><p>
+
+=== tnm_2_msg_79
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ため<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>ため<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「まだまだ　げんえき
+　なんだじぇい！」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+いいですねー…生涯現役<k><p>
+
+=== tnm_2_msg_80
+<f3d 0 master_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f master_n><f3d_wa>
+<color 1>ざだい<color 0>さんの
+デッキで勝負だ！<k><p>
+<color 1>ざだい<color 0>さんが
+残したコメントはこうだ…<k><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0><f3d_i 0><color 2>
+「おわりだ・・・」<color 0><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+………<k><p>

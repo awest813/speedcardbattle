@@ -1,0 +1,479 @@
+=== wifi_msg_top
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Please choose a
+menu.
+
+=== wifi_msg_menu
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Welcome to Wi-Fi
+mode!
+Please choose a
+menu.
+
+=== wifi_msg_menu_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Welcome to Wi-Fi
+mode!
+Downloading is
+available.
+
+=== wifi_msg_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+You can check
+and
+register
+friend codes
+here.
+
+=== wifi_msg_connect
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Connecting to
+Wi-Fi
+Connection.
+
+=== wifi_msg_connect_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Connecting
+
+=== wifi_msg_connect_stop_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Cancelling
+connection
+
+=== wifi_msg_connect_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Looking for
+files
+to download
+
+=== wifi_dw_connect
+Connect?
+
+=== wifi_dw_cut
+End communication?
+
+=== wifi_button_battle
+Wi-Fi Battle
+
+=== wifi_button_friend_code
+Friend Code
+
+=== wifi_button_setting
+Wi-Fi Settings
+
+=== wifi_button_free_battle
+Free Battle
+
+=== wifi_button_friend
+Friends
+
+=== wifi_button_download
+Download
+
+=== wifi_button_friend_check
+Check
+
+=== wifi_button_friend_add
+Register
+
+=== wifi_button_friend_list
+List
+
+=== wifi_msg_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Here are the
+downloads.
+
+=== wifi_msg_download_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Downloading
+
+=== wifi_msg_download_cancel_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Cancelling
+the download
+
+=== wifi_msg_download_cancel
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Returning to the
+Wi-Fi menu.
+
+=== wifi_msg_download_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Download
+complete.
+
+=== wifi_dw_download_card
+A card can be
+received.
+Download it?
+
+=== wifi_dw_download_deck
+A deck can be
+received.
+Download it?
+
+=== wifi_dw_download_recipe
+Download the
+recipe
+for %s?
+
+=== wifi_dw_download_mail
+You have new mail.
+Download it?
+
+=== wifi_dw_download_cancel
+Download
+cancelled.
+
+=== wifi_dw_download_failure
+Download failed.
+
+=== wifi_dw_download_deck_ok
+You got %s!
+Check it under
+"Decks Received"
+in "Options".
+
+=== wifi_dw_download_recipe_ok
+You got the recipe
+for %s!
+Check it under
+"Blend-kun"
+in "Card Shop".
+
+=== wifi_dw_download_mail_ok
+New mail received!
+Check it under
+"Mail"
+in "Options".
+
+=== wifi_dw_download_card_over
+Cards you couldn't
+carry
+were bought by
+Maruhige Shop.
+
+=== wifi_dw_download_deck_over
+Your received
+decks
+are full.
+Delete some data,
+then
+download again.
+
+=== wifi_msg_check_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+That is <color 1>your
+friend
+code<color 0>.
+
+=== wifi_dw_no_userdata
+You don't have a
+friend code.
+Connect to Wi-Fi
+Connection
+to create one.
+
+=== wifi_msg_add_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Enter the <color 1>friend
+code<color 0>
+a friend gave
+you.
+
+=== wifi_dw_add_fail
+Wrong friend code.
+
+=== wifi_dw_add_success
+Registered at list
+%d.
+
+=== wifi_dw_add_multiple
+Already
+registered.
+
+=== wifi_dw_add_mine
+You can't register
+your own
+friend code.
+
+=== wifi_msg_list_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Here you can
+check
+friends
+or clear them
+from
+the list.
+
+=== wifi_dw_clear_ask
+Really clear it?
+
+=== wifi_dw_clear
+Cleared.
+
+=== wifi_flow_delete_info
+The DS's Wi-Fi
+user
+information
+may have been
+lost.
+Check the
+connection
+settings
+in Wi-Fi
+Connection
+Settings.
+
+=== wifi_flow_connect_check
+Connect to Wi-Fi
+Connection?
+
+=== wifi_flow_save_info_check
+Wi-Fi Connection
+treats the DS Card
+and the DS as a
+set.
+Save the DS's
+Wi-Fi
+user info
+to the DS Card and
+connect?
+
+=== wifi_flow_save_info_ok
+Saved this DS's
+Wi-Fi user info
+to the DS Card.
+Use this DS for
+future
+Wi-Fi Connection
+sessions.
+
+=== wifi_flow_difference_info
+The DS and DS Card
+Wi-Fi user
+information
+differ,
+so you
+cannot connect to
+Wi-Fi Connection.
+
+=== wifi_flow_update_check
+Update the Wi-Fi
+user info
+saved on the DS
+Card?
+Updating will
+erase
+the data
+you've used on
+Wi-Fi
+Connection
+until now.
+
+=== wifi_dw_update_check
+Updating will
+erase
+your Wi-Fi
+Connection data
+and
+friend list.
+You'll also need
+to
+exchange
+your new friend
+code
+with
+friends again.
+
+=== wifi_flow_update_check2
+Really update?
+
+=== wifi_flow_connect_wait
+Connecting to
+Wi-Fi
+Connection.
+Please wait a
+moment.
+
+=== wifi_flow_disable_name
+That name cannot
+be
+used
+with Wi-Fi
+Connection.
+Change your name
+and
+connect again.
+
+=== wifi_flow_disconnect_check
+Disconnect from
+Wi-Fi Connection?
+
+=== wifi_flow_disconnect_wait
+Disconnecting from
+Wi-Fi Connection.
+
+=== wifi_flow_disconnect_ok
+Disconnected from
+Wi-Fi Connection.
+
+=== wifi_msg_error_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+An error
+occurred.
+Please touch
+"OK".
+
+=== wifi_msg_error_fatal
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+An error
+occurred.
+Please turn off
+the
+power.
+
+=== wifi_msg_error_name
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Could not log
+in.
+Please touch
+"OK".
+
+=== wifi_error_00
+Cannot connect to
+Wi-Fi Connection.
+See the guidebook
+for details.
+Error code: %d
+
+=== wifi_error_01
+Wi-Fi Connection
+is
+busy or the
+service is down,
+so
+you cannot
+connect. Wait a
+while and retry.
+Error code: %d
+
+=== wifi_error_02
+Your Wi-Fi
+Connection ID was
+deleted
+because it went
+unused for a long
+time.
+See the guidebook
+for details.
+Error code: %d
+
+=== wifi_error_03
+The Wi-Fi
+Connection service
+for this game has
+ended.
+Thank you for
+using
+it.
+Error code: %d
+
+=== wifi_error_04
+The access point
+is
+busy, so you
+cannot connect.
+Wait a while
+and retry.
+Error code: %d
+
+=== wifi_error_05
+No access point
+found.
+Move closer to the
+access point
+and try again.
+Error code: %d
+
+=== wifi_error_06
+No connectable
+access point
+found.
+Check the
+connection
+settings
+in
+Wi-Fi Connection
+Settings.
+Error code: %d
+
+=== wifi_error_07
+Cannot connect to
+the Nintendo
+Wi-Fi Connector.
+Check the
+Nintendo Wi-Fi
+Connector
+connection
+in Wi-Fi
+Connection
+Settings.
+Error code: %d
+
+=== wifi_error_08
+Cannot connect to
+Wi-Fi Connection.
+Check the
+connection
+settings
+in
+Wi-Fi Connection
+Settings.
+Error code: %d
+
+=== wifi_error_09
+No response from
+the
+other player.
+They may already
+be
+offline, or
+they may have
+removed you from
+their friend list.
+Error code: %d
+
+=== wifi_error_10
+You were
+disconnected from
+Wi-Fi Connection
+due to a
+communication
+error.
+Error code: %d
+
+=== wifi_error_11
+A communication
+error occurred.
+Error code: %d

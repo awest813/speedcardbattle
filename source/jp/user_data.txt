@@ -1,0 +1,236 @@
+# user_data.txt: 69 entries, 868 Japanese chars
+
+=== userdata_menu_01
+マイデータ
+
+=== userdata_menu_02
+モラッタデッキ
+
+=== userdata_menu_03
+パスワード
+
+=== userdata_menu_04
+メール
+
+=== userdata_menu_05
+ナマエヘンコウ
+
+=== userdata_menu_06
+セッテイ
+
+=== userdata_dw_msg_01
+モラッタデッキはありません。
+
+=== userdata_dw_msg_02
+メールはありません。
+
+=== mydata_00
+バトルデータ
+
+=== mydata_01
+かち
+
+=== mydata_02
+まけ
+
+=== mydata_03
+ひきわけ
+
+=== mydata_04
+トータル
+
+=== mydata_05
+つうしん
+
+=== mydata_06
+%d月%d日生まれ
+
+=== mydata_07
+プロフィール
+
+=== userdata_msg_01
+<f satoru_n><f3d 0 satoru_01><f3d_ri 0><f3d_wa><s 0>
+データの確認や変更ができるぜ。
+
+=== userdata_haruka_01
+<f haruka_n><f3d 0 haruka_01><f3d_ri 0><f3d_wa><s 0>
+今の<pl>は
+こんなカンジ！
+
+=== receive_00
+ここには、ワイヤレスやＷｉ－Ｆｉで
+対戦した相手のデッキが保存されます。
+
+リストがいっぱいになると古いデッキ
+から順番に上書きされていきますので、
+大切なデッキは保護しておきましょう。
+
+=== receive_01
+上書きされないようにしますか？
+
+=== receive_02
+%sへの
+上書きを禁止するようにしました。
+
+=== receive_03
+上書きできるようにしますか？
+
+=== receive_04
+%sに
+上書きできるようにしました。
+
+=== receive_05
+本当にクリアしますか？
+
+=== receive_06
+%sを
+クリアしました。
+
+=== rename_00
+名前の変更ができます。
+
+=== rename_01
+名前を保存しました。
+
+=== password_00
+ひらがな１０文字の
+パスワードを入力してください。
+
+=== password_01
+パスワード入力完了！
+
+=== password_02
+パスワードが違います。
+
+=== option_00
+メッセージ
+
+=== option_01
+メッセージスピード
+
+=== option_02
+サウンド
+
+=== option_03
+ＢＧＭ
+
+=== option_04
+ＳＥ
+
+=== option_05
+セーブデータ
+
+=== option_06
+漢字まじり
+
+=== option_07
+ひらがな
+
+=== option_08
+ふつう
+
+=== option_09
+はやい
+
+=== option_10
+スピーカー
+
+=== option_11
+ヘッドフォン
+
+=== option_12
+データ消去
+
+=== option_13
+設定を変更しました。
+
+=== option_14
+これまでのデータが全て失われて
+しまいますが、よろしいですか？
+
+=== option_15
+データを消去しました。
+
+=== option_16
+明るさ
+
+=== option_17
+ふつう
+
+=== option_18
+明るい
+
+=== option_19
+本当にデータを
+消去しますか？
+
+=== option_20
+マイクテスト
+
+=== option_21
+変更した設定を保存しますか？
+
+=== option_msg
+ゲームの設定を変更できます。
+
+=== nameentry_00
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+なまえをおしえてください。<l_l><color 0>
+
+=== nameentry_01
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+たんじょうびをおしえてください。<l_l><color 0>
+
+=== nameentry_02
+<f3d 0 satoru_01><f3d_i 0><s 0><f satoru_n>
+俺は<color 1><pl><color 0>…で、あってる？
+名前は後でも変更できるみたいだ！
+
+=== nameentry_02_sub
+名　　　前　：　%s
+誕　生　日　：　%d月%d日
+メッセージ　：　%s
+
+=== nameentry_03
+<f3d 0 satoru_01><f3d_i 0><s 0><f_of><center><color 2>
+メッセージをどちらでよみますか？<l_l><color 0>
+
+=== nameentry_03_item1
+漢字まじり
+
+=== nameentry_03_item2
+ひらがな
+
+=== nameentry_03_info1
+読みやすい、漢字モード。
+たまに、少し難しい字も出てきます。
+
+=== nameentry_03_info2
+こちらをえらぶと　ひらがなばかりの
+やさしい　ぶんしょうが　よめるよ！
+
+=== deckname_00
+デッキ名を変更しました。
+
+=== mictest_00
+マイクに向かって声を出して！
+
+=== mictest_01
+　・　マイクが反応していません。
+
+=== mictest_02
+　・　声が小さいです。
+　　（うまく反応しない場合があります。）
+
+=== mictest_03
+　・　音を感知するのに適度な声量です。
+
+=== mictest_04
+　・　音を感知するのに十分な声量です。
+
+=== mictest_05
+マイクを準備しています。
+しばらくお待ちください。
+
+
+　

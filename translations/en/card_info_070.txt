@@ -1,0 +1,14 @@
+=== c_bat_hlp_070
+Its divine mane makes it
+known as the legendary
+sacred beast that guards
+the Master. Its sturdy
+fangs and sharp claws
+send most enemies to
+their graves in one
+blow. Its flaming breath
+reaches distant foes.
+
+=== c_alias_hlp_070
+Crimson Flame, Fierce
+Claws

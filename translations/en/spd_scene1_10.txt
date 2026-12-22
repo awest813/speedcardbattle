@@ -1,0 +1,45 @@
+=== sc1_10_msg_01
+<f3d 0 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Hmm... I lost.<k><p>
+I still don't
+get Magic Cards.<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Heheh! Pretty
+slick, huh?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+Great match,
+you two!<k><p>
+<f3d 0 haruka_01><f3d 1 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Thank you!<k><p>
+<f3d_of 0><f3d_on 1><f3d_tr 1><f3d_wa>
+Sigh... okay,
+a deal's a deal.<k><p>
+Those Magic
+Cards are yours.<k><p><f3d_of 1>
+<f3d 0 satoru_04><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa><se 14>
+Yay! Thanks!
+You're so fair!<k><p>
+<j sc1_10_msg_02>
+
+=== sc1_10_msg_02
+<@><f3d 0 ichijo_02><f3d_i 0><f ichijo_n><f3d_wa>
+Time I taught
+you the official<k><p>
+rules, maybe...<k><p>
+<f3d 0 satoru_00><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Official rules?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Come over to my
+house right now.<se 19><k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Eh! Really? We
+can come?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Of course.
+Welcome anytime.<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d 1 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f haruka_n><f3d_wa>
+Yay! I love
+visiting houses!<k><p>
+Let's go,
+<pl>!<k><p>
+<f satoru_n>Yeah!<k><p><win_off><f3d_oa><f3d_wa>

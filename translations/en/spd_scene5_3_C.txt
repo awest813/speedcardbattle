@@ -1,0 +1,24 @@
+=== sc5_3_C_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+A draw...<k><p>
+What happens
+in a draw?
+<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+We'll fight as
+many times as it<k><p>
+takes until it's
+settled!<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+Then, battle
+once more! Are<k><p>
+you<k><p>
+ready with your
+decks?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Please!<k><p><bgm_stop normal>

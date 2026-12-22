@@ -1,0 +1,263 @@
+=== sc1_6_msg_01
+<f tencho_n>Now!<k><p>
+First, 3 cards
+are drawn<k><p>
+automatically!<k><p>
+<f haruka_n>Okay!<k><p>
+
+=== sc1_6_msg_02
+<f satoru_n>
+Hm!<k><p>
+Only Beyond has
+a different card<k><p>
+color...<k><p>
+<f tencho_n>
+Oh, <pl>!<k><p>
+Cards are <se 33><color 1>color
+coded by type<color 0>!<k><p>
+<f satoru_n>
+Type?<k><p>
+<f tencho_n>
+Yes!<k><p>
+<s_c 31 15 0>Front is orange!<k><p>
+<set_color2 0 15 31>Back is light
+blue!<k><p><color 0>
+Easy to spot,
+right?<k><p>
+<f satoru_n>
+Colors show me
+where to play!<k><p>
+<f tencho_n>
+Place 2 cards
+now!<k><p>
+<f satoru_n>
+Okay!<k><p>
+
+=== sc1_6_msg_02_help
+#C0~Quick
+Advice~
+
+#C1Put Back
+monsters in the
+back!!
+
+=== sc1_6_msg_02_err
+<f tencho_n>
+It won't be able
+to do much<k><p>
+there!<k><p>
+
+=== sc1_6_msg_03
+<color 0><l_l><f tencho_n>Oops, who goes
+first here?<k><p>
+Then let's play
+RPS...<k><p>
+<f haruka_n><shake 0><se 19>Hold it right
+there! <pl>!<k><p>
+Sorry, but this
+time I'll go<k><p>
+first!<k><p>
+<f satoru_n>Is it 'cause you
+lost after<k><p>
+letting me go
+first?<k><p>
+<f haruka_n>It's not that...<k><p>
+
+=== sc1_6_msg_04
+<f tencho_n><pl>, look at
+the attack range<k><p>
+of <cd 17>.<k><p>
+
+=== sc1_6_msg_04_help
+#C0~How to Read
+Attack Range~
+
+#C1Hold the L or
+R button #C2and
+touch the attack
+range icon
+
+=== sc1_6_msg_04_err
+<f tencho_n>Not that one!
+Look at the<k><p>
+attack range of
+<cd 17>.<k><p>
+
+=== sc1_6_msg_04_02
+<excmd arrow_on 3 7 2>
+<l_l><color 0><f tencho_n>
+<color 1><cd 17> skips a
+space<color 0> to attack!<k><p>
+Even from back,
+it hits the<k><p>
+enemy's front!<k><p>
+<excmd arrow_off>
+<f satoru_n>If it teams up
+with <cd 132>...<k><p>
+we can KO them
+in one turn!<k><p>
+<f tencho_n>
+Think about who
+attacks first!<k><p>
+
+=== sc1_6_msg_05
+<f tencho_n>
+Level up a hurt
+card to heal HP!<k><p>
+Pure basics!<k><p>
+
+=== sc1_6_msg_05_err
+<f tencho_n>Oops, close!
+Only the card<k><p>
+that gets the KO
+levels up!<k><p>
+<color 1>Leveling up also
+heals to full<color 0>!<k><p>
+Mind the order
+of your attacks.<k><p>
+
+=== sc1_6_msg_06
+<shake 0><f haruka_n>Kyaaa! Knocked
+out alreadyy!<k><p>
+
+=== sc1_6_msg_06_02
+<f tencho_n>
+Nice, <pl>!<k><p>
+<f satoru_n>
+Thanks! Trouble,
+Haruka?<k><p>
+<shake 0><f haruka_n>Grrrrrr!<k><p>
+<f satoru_n>I end my turn!<k><p>
+
+=== sc1_6_msg_07
+<excmd ui_select 0 0>
+<f satoru_n>
+!<k><p>
+<excmd hpanm_on 7 3>
+<excmd powanm_on 0 3>
+I got this one!<k><p><excmd powanm_off><excmd hpanm_off>
+
+=== sc1_6_msg_07_err
+<f tencho_n>LV2 <cd 132> hits
+for 3 power!<k><p>
+KO <cd 132> now!<k><p>
+Go, <pl>!<k><p>
+
+=== sc1_6_msg_07_err_2
+<f tencho_n>End your turn!<k><p>
+
+=== sc1_6_msg_08
+<f haruka_n><shake 0>Wha-, <shake 10>again!?
+<shake 10>What is this!?<k><p>
+<jump sc1_6_msg_09>
+
+=== sc1_6_msg_09
+<f tencho_n>Keep it up,
+<pl>!<k><p>
+<excmd spot_on 44 98 100>
+<excmd cam_lookat 0>
+See? <cd 132> did
+not level up?<k><p>
+<f satoru_n>Huh? Why not?<k><p>
+<f tencho_n>Leveling up has
+a max cap.<k><p>
+<cd 132> tops
+out at level 2.<k><p>
+Check each new
+card's max LV!<k><p>
+<excmd spot_off>
+<excmd cam_default>
+<jump sc1_6_msg_09_b>
+
+=== sc1_6_msg_09_b
+<f satoru_n>
+How do I check
+card details?<k><p>
+<f tencho_n>
+<se 33><color 1>Hold L or R<color 0>,
+<color 1>touch the<color 0> card!<k><p>
+Or <color 1>tap<color 0> it!
+<se 33><color 1>Pick<color 0>, press <color 1>L/R<color 0>!<k><p>
+Use <color 1>L or R<color 0> to
+<color 1>flip pages<color 0> too!<k><p>
+Some cards have
+extra pages.<k><p>
+Remember this
+trick!<k><p>
+<f satoru_n>Got it! <color 1>L/R for
+card details<color 0>!<k><p>
+<f tencho_n>
+Now, <pl>,
+end your turn.<k><p>
+
+=== sc1_6_msg_10
+<excmd cam_default>
+<f satoru_n>Whoa!<k><p>
+<f haruka_n>How's that!
+Counterattack!<k><p>
+
+=== sc1_6_msg_11
+<excmd cam_lookat 0>
+<f tencho_n><cd 17> moved up
+to the front.<k><p>
+<f satoru_n>Eager monsters!<k><p>
+<f tencho_n>Pull <cd 17>
+back!<k><p>
+<excmd arrow_on 0 3 0>
+<cd 17> back,
+<cd 1> in lead.<k><p>
+<excmd arrow_off>
+<excmd cam_default>
+
+=== sc1_6_msg_11_help
+#C0~How to Move~
+
+#C1 1 Touch the
+monster! #C2 2
+Slide it to the
+destination...
+#C3 3 Lift the
+stylus... #C4 4
+Touch "OK" to
+finish!
+
+=== sc1_6_msg_11_err
+<f tencho_n><cd 17> back,
+<cd 1> in lead!<k><p>
+
+=== sc1_6_msg_11_02
+<l_l><color 0><f satoru_n>Nice tactic!<k><p>
+<jump sc1_6_msg_12>
+
+=== sc1_6_msg_12
+<f tencho_n>Careful! Front
+<cd 1> attacks,<k><p>
+but back <cd 17>
+cannot now.<k><p>
+<f satoru_n>Oh, <cd 17> used
+up its action?<k><p>
+<f tencho_n>Sharp! <color 1>One
+<se 33>action per turn<color 0>.<k><p>
+Remember that!
+Keep going!<k><p>
+
+=== sc1_6_msg_12_err
+<f tencho_n>Attack
+with <cd 1>.<k>
+
+=== sc1_6_msg_12_02
+<f satoru_n>This is...
+coming... maybe?<k><p>
+<f haruka_n>What...? Hey...
+stop it...<k><p>
+
+=== sc1_6_msg_13
+<bgm_stop vf><se 17>
+<f haruka_n><shake 60>
+Uggyaaaaaa!!!
+I've had<k><p>
+enough!!!<k><p>
+
+=== sc1_6_msg_13_err
+<f tencho_n>What are you
+doing!?<k><p>

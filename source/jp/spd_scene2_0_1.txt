@@ -1,0 +1,189 @@
+# spd_scene2_0_1.txt: 7 entries, 832 Japanese chars
+
+=== sc2_0_1_msg_01
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1><f3d_wa>
+<f haruka_n><pl>～っ！！<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 1><f3d_tl 0><f3d_wa>
+<f3d_t 1><f3d 2 satoru_02><f3d_p 2 -1><f3d_tr 2><f satoru_n><f3d_wa>
+おぅハルカ！
+ホームルーム終わったか？<k><p>
+<f haruka_n>うんっ
+先生のとこ、行こ！<k><p>
+<f3d_of 1><f3d_on 2><f satoru_n><f3d_wa>
+ん…ちょっと緊張するな…
+よし、行くか！<k><p><f3d_oa><f3d_wa>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_03 0>
+<fwait>
+<j sc2_0_1_msg_02>
+
+=== sc2_0_1_msg_02
+<excmd bgload_main bg_08 0>
+<fin_main 15>
+<se 23>
+<se_wait 45>
+<bgm 112 0>
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tl 0><f3d_ri 0>
+<f3d 2 haruka_01><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tr 3>
+<f3d 4 satoru_02><f3d_p 4 1><f3d_tl 4>
+<f haruka_n><f3d_wa><win_on>
+失礼しま～す。<k><p>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1><f3d_ri 1>
+<f satoru_n><f3d_wa>
+失礼します。<k><p>
+<f haruka_n><f3d_wa>
+<f3d_o 0><f3d_i 2>えーっと<wf 60>
+先生は<f3d_o 2><f3d_i 0>どこかな<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 3>いないなぁ<k><p>
+<f haruka_n><f3d_wa>ちょっときいてくる<f3d_o 3><f3d_i 1><wf 30><f3d_lo 0><k><p>
+<f haruka_n><f3d_wa>
+あのーすみません
+ユルギ先生は…<k><p>
+<f_of><center><f3d_wa>
+ユルギ君ならさっき<k><p><p><center2>
+黄色のチョークがなくなったから
+補充しに行くって出てったけど…<k><p><p>
+<center>
+まだ戻ってきてないなぁ<k><p><l_l>
+<f3d 5 haruka_n><f3d_p 5 -1><f3d_tr 5><f3d_li 5>
+<f haruka_n><f3d_wa>ユルユル今いないってさ！<k><p>
+<f3d_of 1><f3d_on 4>
+<f satoru_n><f3d_wa>マジ？<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_03 0>
+<fwait>
+<j sc2_0_1_msg_03>
+
+=== sc2_0_1_msg_03
+<bgm_s f><excmd bgload_main bg_10 0>
+<fin_main 15>
+<f3d 0 satoru_02><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_02><f3d_p 2 -1><f3d_tr 2>
+<f3d_li 0><f3d_wa><f3d_t 0>
+<f satoru_n><f3d_wa><win_on>
+まいったなー<f3d_li 1>
+一刻も早く部活の話したいのに<k><p>
+<f haruka_n><f3d_wa>ほんと<k><p>
+<f satoru_n><f3d_wa>
+まだかなー<wf 60><f3d_t 0>
+もう帰ってきたかなー<k><p>
+<f3d_of 1><f3d_on 2>
+<f haruka_n><f3d_wa>
+はやいよ！
+さすがにまだだよー<k><p>
+<f satoru_n><f3d_wa>もーっ<k><p>
+<f haruka_n><f3d_wa>
+待とう！
+ゆっくり待とう！<k><p>
+<j sc2_0_1_msg_04>
+
+=== sc2_0_1_msg_04
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0><bgm 109 slow>
+<f haruka_n><f3d_wa>
+ねえねえ<k>
+この時間を利用して
+きのうのおさらいしとこうよ<k><p>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？
+おさらい？<k><p>
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_12><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 satoru_02><f3d_p 4 1><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+きのう一条先輩に
+もらったカードの中に<k><p>
+私に似たやつあったじゃん<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+え、どれ！？どれ！？
+ないよ！？<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+ちょっと！<k><p>
+これだよ！<excmd show_card 0 18 0>
+ルージュ！<wf 30><f3d_o 3><f3d_i 0><k><p>
+これさ<k>
+レベルが３まで上がるって
+知ってる？<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+知ってるよ！
+話きいてたもん<k><p><excmd close_card>
+<f haruka_n><f3d_wa>
+じゃあさじゃあさ<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+一気に<se 33>３まで上げる方法
+知ってる？<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_on 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa><se 19>！！！！！<k><p>
+<f haruka_n><f3d_wa>…知ってる？<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>…それは知らない<k><p>
+<j sc2_0_1_msg_05>
+
+=== sc2_0_1_msg_05
+<f3d 0 haruka_03><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+ハルカちゃんが
+教えてあげようか<k><p>
+<f3d_ca>
+<f3d 0 haruka_03><f3d_p 0 -1><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_01><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_02><f3d_p 4 -1><f3d_tr 4>
+<f satoru_n><f3d_wa>
+それは是非
+教えて欲しいですけどー…<k><f3d_of 1><f3d_on 2>
+ってゆーか
+なんでお前が知ってんだよ<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+きいたんだもん
+一条先輩に<k><p>
+<f satoru_n><f3d_wa>いつ？<k><p>
+<f haruka_n><f3d_wa>きのうメールできいたの<k><p>
+<f satoru_n><f3d_wa>
+え…なんで？
+すっかりメルトモなの？<k><p>
+<f3d_of 3><f3d_on 4>
+<f haruka_n><f3d_wa>
+いいでしょ、別にー<wf 60><f3d_of 4><f3d_on 3>
+はい！問題出すよ！<k><p><bgm_stop normal>
+
+=== sc2_0_2_msg_01
+<f haruka_n><f3d_wa>
+この状態から<k><p>
+ルージュを一気に<k>
+<se 13>レベル３まで
+上げる方法があります！<k><p>
+さて、どうすれば
+いいでしょうか！！<k><p>
+<f satoru_n><f3d_wa>んー…？<k><p>
+
+=== sc2_0_2_msg_02
+<f haruka_n><f3d_wa>
+残念でした！
+やり直し～！<k><p>
+<f satoru_n>
+えーっ！だめなのー？<k>
+ヒントは？<k><p>
+<f haruka_n>
+ヒント？<k>
+んーっと…<k><p>
+敵の２体は、よく見ると
+<color 1>何かが違う<color 0>ってことかな！<k><p>
+<f satoru_n>
+何かが…っていうか
+見た目が明らかに違うじゃん<k><p>
+<f haruka_n>
+そういうことじゃないんだなー…<k><p>

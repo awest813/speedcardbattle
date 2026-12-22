@@ -1,0 +1,84 @@
+# jr_scene8_6_A.txt: 4 entries, 295 Japanese chars
+
+=== sc8_6_A_msg_01
+<bgm 96 normal>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+ほらな
+勝っただろ？<k><p>
+<f haruka_n><f3d_wa>ほっ<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>ぐぐぐぐぐ…<k><p><bgm_stop slow>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+というわけなんで
+ごめんなさいね<k><p>
+さようなら<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+俺は…<k>
+俺は<f3d_of 0><f3d_on 1><bgm 94 0>あきらめないからな！<k><p>
+<jump sc8_6_A_msg_02>
+
+=== sc8_6_A_msg_02
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>行こうぜ<f3d_t 0><w 8><f3d_t 1><k><p>
+<f3d_of 1>
+<f3d 0 kazuma_03><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>せめて文通してくれ！！！<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 32>文通！？<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+手紙を書いて
+切手を貼って出す、あれだ<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>いや、それはわかってるけど…<k><p>
+<f3d 0 kazuma_n><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+頼む！
+必ず毎日出すから！<k><p>
+<f haruka_n><f3d_wa>逆に困る<k><p>
+<f kazuma_n><f3d_wa>じゃあ隔週で出す！<k><p>
+<jump sc8_6_A_msg_03>
+
+=== sc8_6_A_msg_03
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -1><f3d_tr 2>
+<f haruka_n><f3d_wa><bgm_stop slow>
+うーん、どうしよっかなー…<k>
+<f3d_o 0><f3d_i 1>
+どうしたらいいと思う？
+<pl><k><p>
+<f satoru_n><f3d_wa>俺にきくなよ<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><bgm 109 0>
+じゃあ、いいわよ
+<se 33>文通しましょ<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f3d 1 kazuma_02><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+ほんとか！？<k>
+<f3d_of 0><f3d_on 1>
+<se 12>やった！！！！！<k><p>
+<jump sc8_6_A_msg_04>
+
+=== sc8_6_A_msg_04
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>で、<f3d_t 0>いいのよね？
+<pl><k><p>
+<f satoru_n><f3d_wa>俺にきくなって<k><p>
+<f haruka_n><f3d_wa>…妬かないの？<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+なんとか準決勝も
+勝ち抜いたね…<k><p><fo_m 120><bgm_stop 120>
+<jump sc8_6_A_msg_05>

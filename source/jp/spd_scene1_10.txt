@@ -1,0 +1,48 @@
+# spd_scene1_10.txt: 2 entries, 293 Japanese chars
+
+=== sc1_10_msg_01
+<f3d 0 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+う～ん…
+負けちゃった…<k><p>
+マジックカードの使い時が
+まだよくわからなかった…<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+へへへっ<k><p>
+俺の使いこなしっぷり
+見事だったろ？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+見ごたえのある
+いい戦いだったよ、２人とも！<k><p>
+<f3d 0 haruka_01><f3d 1 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+ありがとうございます！<k><p>
+<f3d_of 0><f3d_on 1><f3d_tr 1><f3d_wa>
+う～ん…
+仕方ない…<k><p>
+約束だから
+そのマジックカードはあげる<k><p><f3d_of 1>
+<f3d 0 satoru_04><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa><se 14>
+いえーい！サンキュー！<k>
+意外と素直なんだな！<k><p>
+<j sc1_10_msg_02>
+
+=== sc1_10_msg_02
+<@><f3d 0 ichijo_02><f3d_i 0><f ichijo_n><f3d_wa>
+…そろそろ君達に<k>
+正式なルールを教えなくちゃ
+いけない時が来たかも…。<k><p>
+<f3d 0 satoru_00><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+正式なルール？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+ちょうどいい、２人とも
+今からうちへ<se 19>おいでよ。<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+え！
+行っていいんですか？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+もちろん。
+大歓迎だよ。<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d 1 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f haruka_n><f3d_wa>
+わーい！
+私、人のおうち見るの大好きー！！！<k><p>
+行きましょ、<pl>！<k><p>
+<f satoru_n>ああ！<k><p><win_off><f3d_oa><f3d_wa>

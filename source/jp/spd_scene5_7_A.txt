@@ -1,0 +1,113 @@
+# spd_scene5_7_A.txt: 5 entries, 521 Japanese chars
+
+=== sc5_7_A_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<shake 10><se 13>よっしゃぁぁぁあ！！！
+<shake 10>勝ったぜーーー！！！<k><p>
+<f3d 0 haruka_11><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<shake 30><se 12>やったぁぁぁあああああ！！！<k><p>
+<bgm_stop normal>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+ふっふっふ<k><p><bgm 121 0>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 32>………<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+ふっふっふっふっふ<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<se 32>………<k><p>
+<f3d 0 kyoutou_04><f3d_i 0><f3d_tl 0>
+<se 13><f kyoutou_3><f3d_wa>
+よくやりました。
+見事です。<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa><se 26>
+きょ、教頭先生！？<wf 30><k><p>
+<f3d_o 0><f3d_i 1>
+（ホラ、<pl>も驚いて！）<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n>え！
+教頭先生だったんですか！？<k><p>
+<j sc5_7_A_msg_02>
+
+=== sc5_7_A_msg_02
+<f3d 0 kyoutou_04><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 kurama_n><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f kyoutou_3><f3d_wa>
+ふっ、驚きましたか？<k><p>
+あなた達の実力が
+どの程度のものか<k>
+自分自身で確かめたいと思い<k>
+クラマさんにお願いして<k>
+このような場を
+設けてもらったのです。<k><p>
+<f kurama_n>その通り。<k><p>
+<f satoru_n>そうだったんですか<k><p>
+<j sc5_7_A_msg_03>
+
+=== sc5_7_A_msg_03
+<f3d 0 kyoutou_04><f3d_i 0><f3d_tl 0>
+<f kyoutou_3><f3d_wa>
+あなたは強いです。<k><p>
+そしてあなたを支えた
+仲間も立派です。<k><p>
+<se 12>部の発足を認めましょう。<k><p>
+全国大会で、優秀な成績を
+おさめるのですよ！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+ほんとですか！？<k><p>
+<bgm_stop 0><se 28>
+<f_of><center>パン！パン！パーン！<wf 60><p><l_l>
+<j sc5_7_A_msg_04>
+
+=== sc5_7_A_msg_04
+<f3d 1 makoto_05><f3d_li 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 0 tokita_n><f3d_p 0 1><f3d_tr 0>
+<bgm 103 slow>
+<f makoto_n><f3d_wa>
+おめでとうございます！
+やりましたね！<k><p>
+<f3d_li 0>
+<f tokita_n>ふっ
+なかなかやるじゃねーか<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa><se 26>
+みんな！
+来てくれたの！？<k><p>
+<f3d 0 tokita_n><f3d_i 0><f3d_p 0 3><f3d_tr 0>
+<f3d 1 ichijo_n><f3d_p 1 0><f3d_tr 1>
+<f3d 2 makoto_05><f3d_i 2><f3d_p 2 -3><f3d_tr 2><f3d_wa><f3d_li 1>
+<f ichijo_n><f3d_wa>
+カードヒーロー部誕生の瞬間を
+みんなで祝いたいと思ってね<k><p>
+急いで２人を連れてきたんだ。<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_03><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+急用って
+そのことだったんですね！<k><p>
+<f haruka_n>一条先輩さっすがー！<wf 60><win_off><fo_a 120><fw>
+<j sc5_7_A_msg_05>
+
+=== sc5_7_A_msg_05
+<ex bgload_256 ed_01 ed_02><wf 60>
+<f satoru_n><win_on>よっしゃ！<k><p>
+それじゃ<k>
+部の発足を祝って
+５人で円陣組むぞ！<k><p>
+<f haruka_n>オッケー！<k><p>
+<f_of><center><wf 30><s 0><se 13>カードヒーロー部、行くぜー！<wf 45><p><p>
+<se 12>オー！！！！！<l_l><wf 120><p><p><win_off><bgm_stop 240><fw><fo_a 300><fw>

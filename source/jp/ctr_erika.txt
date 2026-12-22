@@ -1,0 +1,308 @@
+# ctr_erika.txt: 21 entries, 1393 Japanese chars
+
+=== ctr_erika_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>ごきげんよう<k><p>
+<f satoru_n><f3d_wa>あ、その制服は…<k><p>
+<f erika_n><f3d_wa>ふふふ…<k><p>
+<f satoru_n><f3d_wa>お金持ちなんですねー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f erika_n><f3d_wa>さ、バトルを始めましょう<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>え、もう始めるんですか？<k><p>
+<f erika_n><f3d_wa>
+わたくし、時間を無駄にするのが
+好きじゃありませんの<k><p>
+
+=== ctr_erika_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f erika_n><f3d_wa>
+ごきげんよう
+このあいだはごめんなさいね<k><p>
+<f satoru_n><f3d_wa>なんでしたっけ<k><p>
+<f erika_n><f3d_wa>
+私としたことが
+突然どなったりしてしまって…<k><p>
+<f satoru_n><f3d_wa>
+ああ
+別に気にしてませんよ<k><p>
+
+=== ctr_erika_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>
+<pl>さん
+このあいだはごめんなさいね<k><p>
+私、またどなってしまって…<k><p>
+<f satoru_n><f3d_wa>
+ああ
+全然気にしてませんよ<k><p>
+
+=== ctr_erika_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f erika_n><f3d_wa>ごきげんよう<k><p>
+<f satoru_n><f3d_wa>じゃ
+バトルやりましょっか<k><p>
+<f3d_ca>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>あ、あの…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f erika_n><f3d_wa>いえ…なんでもありません<k><p>
+
+
+=== ctr_erika_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f erika_n><f3d_wa>
+ごきげんよう
+さっそく始めましょう<k><p>
+
+=== ctr_erika_battle_start1
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>じゃ、始めますか！<k><p>
+<f erika_n><f3d_wa>手加減はいたしませんわよ！<k><p>
+
+=== ctr_erika_battle_start2_win
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+へへへっ
+まずは軽く１勝！<k><p><f3d_o 0><f3d_i 2>
+<f erika_n><f3d_wa>たかだか１勝じゃありませんか！<k><p>
+
+=== ctr_erika_battle_start2_lose
+<f3d 0 satoru_13><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>うっ…<k><p>
+<f erika_n><f3d_wa>
+ふふっ…<wf 60><f3d_o 1><f3d_i 2>
+おほほ！<k><p>
+
+=== ctr_erika_battle_start3
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>１勝１敗、決勝戦か…<k><p>
+<f erika_n><f3d_wa>
+ですわね
+どうぞお手やわらかに<k><p>
+
+=== ctr_erika_battle_draw
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+ん！
+引き分けか！<k><p>
+<f erika_n><f3d_wa>
+わたくし<k>
+時間を無駄にするのが
+好きじゃありませんのに…<k><p>
+
+=== ctr_erika_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_04><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_01><f3d_tｌ 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+いえーい！！！
+勝ったぜー！！！<k><p><f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>たまたまですわ！<k><p>
+
+=== ctr_erika_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_03><f3d_tｌ 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f3d_o 1><f3d_i 2>
+<f erika_n><f3d_wa>
+なんだか恥ずかしいですわ…<k>
+大人気ない勝ち方を
+してしまいまして…<k><p>
+
+=== ctr_erika_trade_start
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+<pl>さん<k>
+カードを交換してさしあげますわ<k><p>
+私の「%s」と<k>
+<pl>さんの
+「%s」で<k><p>
+いかがかしら？<k><p>
+<f satoru_n><f3d_wa>う～ん…
+どうしようかな…<k><p>
+
+=== ctr_erika_trade_please
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+さ、どうなさいますの？
+早く決めていただけます？<k><p>
+<f satoru_n><f3d_wa>え…ちょっと待ってください<k><p>
+
+=== ctr_erika_trade_ok
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>
+よかったですわね！
+大切になさってくださいね<k><p>
+<f satoru_n><f3d_wa>ありがとうございます！<k><p>
+
+=== ctr_erika_trade_ng
+<f3d 0 erika_04><f3d_tl 0><f3d_i 0>
+<f erika_n><f3d_wa>なんですって！？<k><p>
+<f satoru_n><f3d_wa>お、怒らないでください…<k><p>
+
+=== ctr_erika_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+エリカさんは<k>
+なぜカードヒーローを
+始められたんですか？<k><p>
+<f erika_n><f3d_wa>
+え…？
+なぜそんなことをきくのです？<k><p>
+<f satoru_n><f3d_wa>
+いや、別に
+ただなんとなく<k><p>
+<f3d_ca>
+<f3d 0 erika_n><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_04><f3d_tl 1>
+<f erika_n><f3d_wa>部を設立するためです。<k><p>
+<f satoru_n><f3d_wa>なぜ、部を設立しようと？<k><p>
+<f3d_of 0><f3d_on 1>
+<f erika_n><f3d_wa>
+<shake 5>ずいぶんつっこんだこときくわね<wf 20>
+<shake 5>いいじゃない、そんなこと！<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>！<k><p>
+<f3d 0 erika_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f erika_n><f3d_wa>
+あ、し…失礼…
+なんでもありませんの<k><p><f3d_o 0><f3d_i 1>
+ごきげんよう<k><p>
+
+=== ctr_erika_byebye_02
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_03><f3d_tl 2><f3d_p 2 2>
+<f erika_n><f3d_wa>
+カードヒーローは<k>
+クラスメートに勧められて
+たまたま手にしたのです。<k>
+そこで、その面白さに感動し
+この面白さを多くの人に伝えようと<k>
+部を設立することにした
+というわけなのです。<k><p>
+<f satoru_n><f3d_wa>
+へー
+そういう理由ですかー<k><p>
+まるでキリヲみたいだなー<k><p><f3d_o 0><f3d_i 2>
+<f erika_n><f3d_wa><shake 10>え！？
+キリヲ様！？<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f3d 0 erika_03><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1>
+<f erika_n><f3d_wa>
+あ…<wf 30><f3d_o 0><f3d_i 1>いえ
+なんでもありませんわ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_04><f3d_tl 2><f3d_p 2 2>
+<f3d 3 erika_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>キリヲがどうかしたんですか？<k><p>
+<f3d_of 1><f3d_on 2>
+<f erika_n><f3d_wa><shake 10>なんでもないって言ってるでしょ！！！<k><p>
+<f3d_of 0><f3d_on 4>
+<f satoru_n><f3d_wa><shake 5>！！！！！<k><p>
+<f3d_o 2><f3d_i 3>
+<f erika_n><f3d_wa>あ、ごめんなさい…<k><p>
+
+=== ctr_erika_byebye_03
+<f3d 0 erika_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f erika_n><f3d_wa>
+あの…あなた…
+キリヲ様とお友達なのですか？<k><p>
+<f satoru_n><f3d_wa>
+ええ、まあ、はい<k><p>
+<f erika_n><f3d_wa>へぇ～…<k><p>
+<f satoru_n><f3d_wa>なんでですか？<k><p>
+<f erika_n><f3d_wa>いえ
+きいてみただけですわ<k><p><f3d_o 0><f3d_i 2>
+おほほ！<k><p>
+
+=== ctr_erika_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f3d 2 satoru_n><f3d_tr 2>
+<f satoru_n><f3d_wa>
+お疲れ様でした～
+ではまた！<f3d_o 0><f3d_i 1><k><p>
+<f erika_n><f3d_wa>
+<shake 5>ちょっとお待ちになって！<k><p>
+あの…
+キリヲ様にお会いされたら<k>
+お伝えして欲しいことが
+ございますの<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>なんですか？<k><p>
+<f3d_ca>
+<f3d 0 erika_03><f3d_tl 0><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1>
+<f erika_n><f3d_wa><sof><s 4>
+えっと…その…あの…
+私…キリヲ様のこと…<k><p><son><s -1>
+<f satoru_n><f3d_wa>？？？<k><p>
+<f erika_n><f3d_wa>
+いや…あの…<wf 90><k><p><f3d_o 0><f3d_i 1>
+あなたの意志を<k>
+しっかり受けつぎました、と
+お伝えください…<k><p>
+受けついだ者がいます、と…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 erika_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 erika_02><f3d_tl 4><f3d_p 4 2>
+<f3d 5 erika_04><f3d_tl 5><f3d_p 5 2>
+<f satoru_n><f3d_wa>
+はい、わかりました！
+覚えてたら伝えておきます。<k><p>
+<f3d_of 1><f3d_on 5>
+<f erika_n><f3d_wa><shake 10>覚えてたらとかじゃ困るのよ！！！<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa><shake 5>！！！！！<k><p>
+<f3d_o 5><f3d_i 3>
+<f erika_n><f3d_wa>あ…ごめんなさい<wf 60><f3d_o 3><f3d_i 4>
+おほほ！<k><p>
+
+=== ctr_erika_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 erika_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 erika_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>さようなら～<k><p>
+<f erika_n><f3d_wa>
+あの…<wf 40><k><p>
+ごきげんようですわ！<f3d_o 1><f3d_i 2>
+おほほ！<k><p>

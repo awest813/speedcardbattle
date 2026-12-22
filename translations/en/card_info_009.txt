@@ -1,0 +1,9 @@
+=== c_bat_hlp_009
+Stands on the field as
+the player's avatar and
+can use these actions:
+Attack, Binding,
+Kamaitachi, Refresh.
+
+=== c_alias_hlp_009
+Great Master

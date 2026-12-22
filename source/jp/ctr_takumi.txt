@@ -1,0 +1,258 @@
+# ctr_takumi.txt: 21 entries, 1029 Japanese chars
+
+=== ctr_takumi_greet_01
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>ぶつぶつぶつ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>あの～<k><p>
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>ぶつぶつぶつぶつぶつ…<k><p>
+<f satoru_n><f3d_wa>あの～こんにちは<k><p>
+<f3d 0 takumi_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 takumi_n><f3d_tl 3><f3d_p 3 2><f3d_i 3>
+<f takumi_n><f3d_wa>はっ<f3d_of 3><f3d_on 0>…<k><p>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f takumi_n><f3d_wa>
+あ、これはどうも！<k><p>
+お初にお目にかかりますです！<wf 2><f3d_of 0><f3d_on 2>
+ぴしっ<k><p>
+<f satoru_n><f3d_wa>よ、よろしくお願いします…<k><p>
+
+=== ctr_takumi_greet_02
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 takumi_02><f3d_tl 3><f3d_p 3 2>
+<f takumi_n><f3d_wa>ぶつぶつぶつ…<k><p>
+<f satoru_n><f3d_wa>あ、あの～<k><p>
+<f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa>
+はっ！<pl>殿
+こんにちはでござる、<wf 10><f3d_of 2><f3d_on 3>ぴしっ<k><p>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+
+=== ctr_takumi_greet_03
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 takumi_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2><f3d_i 3>
+<f takumi_n><f3d_wa>
+<wf 30><f3d_of 0><f3d_on 2><pl>氏！<k>
+今日もおつとめご苦労様です！<f3d_of 1><f3d_on 2>
+ぴしっ！<k><p>
+<f satoru_n><f3d_wa>お疲れ様です…<k><p>
+
+=== ctr_takumi_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f takumi_n><f3d_wa>
+こんにちわわでござる
+きゃんきゃん！<k><p>
+
+=== ctr_takumi_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは<k><p><f3d_o 1><f3d_i 2>
+<f takumi_n><f3d_wa>こんにちわっかないでござる<k><p>
+
+=== ctr_takumi_battle_start1
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>タクミ１号、<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>出動！<k><p>
+<f satoru_n><f3d_wa>！！！<k><p>
+
+=== ctr_takumi_battle_start2_win
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>タクミ２号、<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>出動！<k><p>
+<f satoru_n><f3d_wa>！！！<k><p>
+
+=== ctr_takumi_battle_start2_lose
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>タクミ２号、<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>出動！<k><p>
+<f satoru_n><f3d_wa>！！！<k><p>
+
+=== ctr_takumi_battle_start3
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>タクミ３号、<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>出動！<k><p>
+<f satoru_n><f3d_wa>！！！<k><p>
+
+=== ctr_takumi_battle_draw
+<f3d 0 takumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_01><f3d_tl 2><f3d_p 2 2>
+<f takumi_n><f3d_wa>
+タクミ…<wf 20>えっと…<f3d_o 0><f3d_i 2><wf 20>
+何号を出したらいいのかな？<k><p>
+<f satoru_n><f3d_wa>
+もう１回
+同じの出したらどうでしょう<k><p>
+
+=== ctr_takumi_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+いえ～い！！！
+勝った勝った～！！！<k><p>
+<f takumi_n><f3d_wa>ごめんね…
+ルージュたん…<k><p>
+
+=== ctr_takumi_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>負けてしまった…<k><p>
+<f takumi_n><f3d_wa>
+ルージュたん…
+見ててくれた？<k><p>
+
+=== ctr_takumi_trade_start
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+提案でござる
+提案でござる<k><p>
+わたくしの「%s」と<k>
+<pl>氏の
+「%s」を<k>
+トレード致すのは
+どうでござるか！<k><p>
+<f satoru_n><f3d_wa>
+トレードか
+ちょっと待っててください<k><p>
+
+=== ctr_takumi_trade_please
+<f3d 0 takumi_02><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>お願いしまっす！<k><p>
+<f satoru_n><f3d_wa>え～と…<k><p>
+
+=== ctr_takumi_trade_ok
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+ありがとうなのだー<k><p>
+<f satoru_n><f3d_wa>ども…<k><p>
+
+=== ctr_takumi_trade_ng
+<f3d 0 takumi_02><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+参考までに…<k>
+このカードの
+何がご不満だったのでしょうか…<k><p>
+<f satoru_n><f3d_wa>話すと長くなるので…<k><p>
+
+=== ctr_takumi_byebye_01
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>
+<pl>氏は<k>
+思い入れのあるモンスターって
+いるでござるか？<k><p>
+<f satoru_n><f3d_wa>
+<pl>氏…<wf 20><k><p>
+あ、えっと…う～ん…
+タクミさんはいるんですか？<k><p>
+<f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa><shake 30>俄然ルーーーーージュ！！！<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+あ…ルージュが…
+そうですかー<k><p>
+<f takumi_n><f3d_wa>ひいてます？<k><p>
+<f satoru_n><f3d_wa>いえいえ…
+大丈夫です…はは<k><p>
+
+=== ctr_takumi_byebye_02
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>頑張ってくれて、ありがとね。<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>え？<k><p>
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>あ、こっちの話ですー<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f takumi_n><f3d_wa>
+バトル終わった後は
+必ずほめてあげるです。<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+誰を？<wf 30><k><p>
+…あ、<wf 10><f3d_o 2><f3d_i 3>そっか
+いや、なんでもないです！<k><p>
+<f3d_ca>
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 takumi_02><f3d_tl 1>
+<f takumi_n><f3d_wa>
+さよなら<pl>さん！
+また会う日まで！<wf 20><f3d_of 0><f3d_on 1>でしたっ！<k><p>
+
+=== ctr_takumi_byebye_03
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_13><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_03><f3d_tr 5><f3d_p 5 -2>
+<f takumi_n><f3d_wa>
+<pl>氏は
+ルージュのどこが好きなりか？<k><p>
+<f satoru_n><f3d_wa>
+え？
+いや…僕は別に…<k><p><f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa>第３位から<f3d_o 1><f3d_i 3>お願いします！<k><p>
+<f satoru_n><f3d_wa><f3d_o 3><f3d_i 4>
+え、え、え、
+………<wf 60><f3d_o 4><f3d_i 5>髪がピンクなところ！<k><p>
+
+=== ctr_takumi_byebye_04
+<f3d 1 takumi_n><f3d_tl 1><f3d_i 1>
+<f3d 0 takumi_02><f3d_tl 0>
+<f takumi_n><f3d_wa>
+はい<f3d_of 1><f3d_on 0>！
+<wf 30>わたくし<k>
+<pl>氏のお友達に<k>
+ルージュに似た子がいるのを
+知っているでございます！<k><p>
+<f satoru_n><f3d_wa>え、誰ですか？<k><p>
+<f3d_ca>
+<f3d 0 takumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f takumi_n><f3d_wa>
+はっきり申しまして
+尾之上遥女史でございます！<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+あー…
+ハルカか<k><p>
+<f3d_ca>
+<f3d 0 takumi_02><f3d_tl 0><f3d_on 0>
+<f takumi_n><f3d_wa>
+しかし！<k><p>
+<shake 10>ルージュはルージュ！<k><p>
+<shake 10>あの子とは似ても似つきません！<k><p>
+<shake 10>そこのところを勘違いされては
+困りますので<k><p>
+よろしくお願いします！<k><p>
+<f satoru_n><f3d_wa>はい…<k><p>
+
+=== ctr_takumi_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>さようなら<k><p><f3d_o 1><f3d_i 2>
+<f takumi_n><f3d_wa>さようなラベンダーでござる<k><p>

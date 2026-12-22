@@ -1,0 +1,63 @@
+# ctr_fukumen.txt: 13 entries, 227 Japanese chars
+
+=== ctr_fukumen_greet_01
+<f3d 0 fukumen_n><f3d_i 0><f3d_wa>
+<f fukumen_n>
+あなたには負けないわ！<k><p>
+覚悟なさい！<k>0
+
+=== ctr_fukumen_battle_start1
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+手加減しないわよ！<k>
+
+=== ctr_fukumen_battle_start2_win
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+次は負けないわ！<k>
+
+=== ctr_fukumen_battle_start2_lose
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+この勝負もいただきね！<k>
+
+=== ctr_fukumen_battle_start3
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+最後に勝つのは私よ！<k>
+
+=== ctr_fukumen_battle_draw
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+引き分けだったね。
+もう１回バトルだよ！<k>
+
+=== ctr_fukumen_battle_end_win
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+く～～～！
+くやしいわ！！<k>
+
+=== ctr_fukumen_battle_end_lose
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+お～ほっほっ
+おちゃのこさいさいだわ！！<k>
+
+=== ctr_fukumen_trade_start
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+私の「%s」と
+あなたの「%s」を
+交換しない？<k>
+
+=== ctr_fukumen_trade_please
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+交換してくれる？<k>
+
+=== ctr_fukumen_trade_ok
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+ありがとう！
+大切にするわ！<k>
+
+=== ctr_fukumen_trade_ng
+<f fukumen_n> <f3d 0 fukumen_n> <f3d_i 0> <f3d_wa>
+そうなの。
+残念だわ。<k>
+
+=== ctr_fukumen_byebye_01
+<f3d 0 fukumen_n><f3d_i 0><f3d_wa>
+<f fukumen_n>
+またバトルしましょうね！<k>

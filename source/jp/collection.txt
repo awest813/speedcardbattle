@@ -1,0 +1,7 @@
+# collection.txt: 2 entries, 14 Japanese chars
+
+=== col_info_00
+%3d／全%3d種類
+
+=== col_info_01
+%4d枚

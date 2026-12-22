@@ -1,0 +1,113 @@
+=== sc3_5_A_msg_01
+<f3d 0 tokita_02><f3d_i 0><f3d_tr 0><f3d_wa>
+<f_hat tokita_n>...<se 26>!!!<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_01><f3d_ri 1><f3d_p 1 2><f3d_tl 1><bgm 118 normal>
+<f haruka_n><f3d_wa>
+Too bad!<k><p>
+So, you can't be
+president, but<k><p>
+what'll you do?<k><p>
+<f_hat tokita_n>Grr...<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0><f ichijo_n><f3d_wa><bgm_stop 0><se 33>
+Hey, you two!
+Did you find the<k><p>
+members?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Ah,
+Ichijo-senpai.<k><p>
+We found one
+person, but<k><p>
+there's still
+one more...<k><p>
+<j sc3_5_A_msg_02>
+
+=== sc3_5_A_msg_02
+<bgm 109 0>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0><f_hat tokita_n><f3d_wa>
+Tch. I'll join,
+I'll join!<k><p>
+If I join, we'll
+have all 5<k><p>
+people, right!?<k><p>
+<f haruka_n><f3d_wa>
+But the
+president is<k><p>
+Ichijo-senpai,
+you know?<k><p>
+<f_hat tokita_n>Fine, fine...
+I'm the<k><p>
+president<k><p>
+behind the
+scenes...<k><p>
+<f satoru_n>
+He really cares
+about titles...<k><p>
+<j sc3_5_A_msg_03>
+
+=== sc3_5_A_msg_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Anyway, now we
+have <se 12>all 5!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+All right, let's
+hurry to the<k><p>
+teacher!<k><p>
+<f_hat tokita_n><se 26>Ah! Hold on a
+moment!<k><p>
+<f3d_o 0><f3d_i 1><f satoru_n><f3d_wa><se 32>
+Hm?<wf 30><k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1><f3d_wa>
+<f_hat tokita_n>
+Here, take
+this...<k><p><f_of>
+<excmd show_card 0 8 0>
+<center><color 2><se 14>Got <cd 8>!<color 0><k><p>
+<f3d_of 0>
+<win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d_i 0><l_l>
+<f satoru_n><f3d_wa><win_on><se 26>"<cd 8>"...
+Are you sure?<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<f_hat tokita_n>Heh.<wf 30><k><p>
+<j sc3_5_A_msg_04>
+
+=== sc3_5_A_msg_04
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+You're a good
+guy!<k><p>
+What's your
+name?<k><p>
+<f tokita_n>I'm Tokita!
+Shunsuke Tokita!<k><p>
+Don't forget it!<k><p>
+<f satoru_n>
+I see!<se 12>
+Thanks, Tokita!<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+<pl>-kun!<k><p>
+You got quite a
+nice card!<k><p>
+Now that you
+have <cd 8>,<k><p>
+there's one
+thing I want to<k><p>
+tell you.<k><p>
+Do you have a
+moment?<k><p>
+<f satoru_n>
+Hm?
+What is it...<k><p><win_off><fout_main n>
+<bgm_stop normal><wf normal>

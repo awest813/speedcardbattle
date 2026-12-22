@@ -1,0 +1,61 @@
+=== sc2_0_3_msg_01
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1><f3d_i 1>
+<f3d 2 haruka_05><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 1><f3d_tl 3>
+<f3d 4 haruka_03><f3d_p 4 -1><f3d_tr 4>
+<f3d 5 satoru_n><f3d_p 5 1><f3d_tl 5>
+<bgm 109 slow><f haruka_n><f3d_wa><se 33>Correct,
+congrats~<k><p>
+<f satoru_n><f3d_wa>
+KO a high-LV
+foe to jump<k><p>
+extra levels!<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_wa>
+How's that?
+Learn anything?<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Yeah, thanks.<k><p>
+<f3d_o 2><f3d_i 4>
+<f haruka_n><f3d_wa>
+One more handy
+tip for you~<k><p>
+<f3d_of 3><f3d_on 5>
+<f satoru_n><f3d_wa>There's more?<k><p>
+<j sc2_0_3_msg_02>
+
+=== sc2_0_3_msg_02
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Ever wondered
+about this?<k><p>
+It always asks
+if you want to<k><p>
+level up...<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Hm?<wf 30><f3d_of 0><f3d_on 1> Oh yeah,
+good point.<k><p>
+<f haruka_n><f3d_wa>
+Why ask when
+LV up is good?<k><p>
+<f satoru_n><f3d_wa>
+Yeah, why?<k><p>
+<f3d_ca>
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Try this next
+question!<k><p><bgm_stop normal>
+
+=== sc2_0_4_msg_01
+<f haruka_n><f3d_wa>
+Win the match
+this turn!<k><p>
+<f satoru_n><f3d_wa>Hmmm???<k><p>
+
+=== sc2_0_4_msg_02
+<f haruka_n><f3d_wa>Too bad! Once
+more!<k><p>

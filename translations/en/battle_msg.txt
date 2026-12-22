@@ -1,0 +1,340 @@
+=== btl_help_msg_001
+Thinking
+
+=== dlg_turnend
+End your turn?
+
+=== dlg_lvup
+Level up?
+
+=== dlg_lvupsuper
+Use a Super Card?
+
+=== dlg_lvassign
+Assist the Level
+Up?
+
+=== dlg_lvassignsuper
+Choose an Assist
+Super.
+
+=== dlg_lvuppena
+Take a Penalty
+and
+level up?
+
+=== dlg_lvupsuperpena
+Take a Penalty
+and
+use a Super Card?
+
+=== dlg_lvassignpena
+Take a Penalty
+and
+assist the Level
+Up?
+
+=== dlg_lvassignsuperpena
+Take a Penalty
+and
+choose an Assist
+Super?
+
+=== dlg_rotation
+Which way do you
+want to rotate?
+
+=== dlg_search
+Which type of
+card
+do you want?
+
+=== dlg_refresh
+Choose a card
+to discard.
+
+=== dlg_narabekae
+Arrange the cards
+in any order.
+
+=== dlg_drawchance
+Draw Chance!
+You may redraw
+once!
+
+=== dlg_fix
+Is this okay?
+
+=== dlg_turnover_ch
+Turn Over!
+The side with
+more
+HP wins.
+
+=== dlg_turnover_sp
+Turn Over!
+The side that
+defeated more
+monsters wins.
+
+=== dlg_conditionflag
+Condition met!
+Defeat the enemy.
+
+=== dlg_discardtefuda
+Too many cards in
+hand.
+Choose 1 card to
+discard.
+
+=== dlg_tomblooter
+Which graveyard
+do you choose?
+
+=== dlg_wshield
+Choose another
+target?
+
+=== dlg_darega
+Who is the
+target?
+
+=== dlg_dareni
+Who will it be?
+
+=== dlg_ppt
+Which monster
+becomes
+a Manatot?
+
+=== dlg_ppk
+Which Master's
+stone
+do you increase?
+
+=== dlg_hel
+Which monster
+do you heal?
+
+=== dlg_hsd
+Which monster
+do you use it on?
+
+=== dlg_pwd
+Whose attack
+do you lower?
+
+=== dlg_den
+Which Master
+do you use it on?
+
+=== dlg_thn
+Who do you use it
+on?
+
+=== dlg_ymy
+Which Master's
+stone
+do you take?
+
+=== dlg_ggr
+Which monster's
+level
+do you lower?
+
+=== dlg_dgr
+Which monster's
+level
+do you raise?
+
+=== dlg_chm
+Who do you taunt?
+
+=== dlg_tlp
+Which monsters do
+you
+swap positions
+with?
+
+=== dlg_ltn
+Who do you heal?
+
+=== dlg_kmi
+Which field
+do you use it on?
+
+=== dlg_akb1
+Who will be
+the decoy?
+
+=== dlg_akb2
+Who do you taunt?
+
+=== dlg_kst
+Which Master's
+stone
+do you reduce?
+
+=== dlg_yuw1
+Which monster
+lures them in?
+
+=== dlg_yuw2
+Choose who to
+lure.
+
+=== dlg_mig1
+Which Master
+do you protect?
+
+=== dlg_mig2
+Choose the
+monster
+that will take
+the
+hit.
+
+=== dlg_hen1
+Which monster
+do you transform?
+
+=== dlg_hen2
+Choose the
+monster's
+transformed form.
+
+=== dlg_dth1
+Choose the first
+monster.
+
+=== dlg_dth2
+Choose the second
+monster.
+
+=== dlg_mmt
+Which Spartas
+do you use it on?
+
+=== dlg_shc1
+Which monster do
+you
+remove from the
+field?
+
+=== dlg_shc2
+Choose the
+monster
+to
+bring onto the
+field.
+
+=== dlg_pena
+Take a Penalty.
+Okay?
+
+=== btl_cmd_set
+Set
+
+=== btl_cmd_use
+Use
+
+=== btl_cmd_move
+Move
+
+=== btl_cmd_tsuihou
+Flee
+
+=== btl_cmd_taiki
+Wait
+
+=== bmenu_title
+Battle Menu
+
+=== bmenu_info
+%2d Turn %s
+
+=== bmenu_senkou
+First
+
+=== bmenu_koukou
+Second
+
+=== bmenu_yamafudacnt_head
+Deck
+
+=== bmenu_yamafudacnt
+%2d cards
+
+=== bmenu_makecard
+Make Card
+
+=== bmenu_partnerchg
+Let the CPU play
+
+=== bmenu_condition
+Win/Lose
+Conditions
+
+=== bmenu_giveup
+Give Up
+
+=== bmenu_suspend
+Suspend for now
+
+=== bmenu_end
+Return to Battle
+
+=== bmenu_makecard_confirm
+Your Master's HP
+drops
+by 1. Is that
+okay?
+
+=== bmenu_giveup_confirm
+Really give up?
+
+=== bmenu_suspend_confirm
+The battle will
+be
+saved.
+
+After saving, you
+must turn
+off the power. Is
+that okay?
+
+=== bmenu_condition_win_head
+Win Conditions
+
+=== bmenu_condition_lose_head
+Lose Conditions
+
+=== btl_wifi_msg_001
+Time is up.
+The CPU will take
+over
+for this turn.
+
+=== btl_wifi_msg_002
+Connection lost.
+The opponent's
+CPU
+will continue the
+battle.
+
+=== bmenu_partnerchg_talk
+<f satoru_n>
+This is rough...
+let me leave
+it to the CPU
+and
+see.<w 180>
+
+=== btl_fuseji
+?????
+
+=== btl_summon_first
+You go first.
+
+=== btl_summon_second
+You go second.

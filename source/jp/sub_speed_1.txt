@@ -1,0 +1,25 @@
+# sub_speed_1.txt: 2 entries, 191 Japanese chars
+
+=== sub_speed_1_msg_01
+<f3d 0 racer_n><f3d_i 0><f3d_tr 0>
+<f_nm racer_n>俺は音速の貴公子。<k>
+いや、光速の貴公子。<k>
+確か光は音より速かったはずだ。<k><p>
+<f_nm racer_n>俺より速い者などこの世にはいない。<k>
+いてはならないのだ。<k><p>
+<j sub_speed_1_msg_02>
+
+=== sub_speed_1_msg_02
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tr 1>
+<f_nm racer_n>おや、
+俺の前に俺がいる。<k>
+どういうことだ。<k>
+コイツは俺より速いが、俺である。<k>
+許してもいいのだろうか。<k><p>
+<f_nm racer_n>いや、許すわけにはいかない。<k>
+俺の前に立つ者は全力で潰すのみ。<k><p>
+<f_nm racer_n>５ターンだ。<k>
+５ターンで勝負を決めてみせる。<k>
+なぜなら俺は光速だからだ。<k><p>
+<j sub_speed_1_msg_03>

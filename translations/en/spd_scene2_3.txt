@@ -1,0 +1,197 @@
+=== sc2_3_msg_01
+<bgm 114 0><se 37>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 kiriwo_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 haruka_03><f3d_p 2 2><f3d_tl 2>
+<f haruka_n><f3d_wa>
+Um...
+Hello!<k><p>
+<f kiriwo_n><f3d_wa>
+?<wf 40>
+Hello.<k><p>
+<f haruka_n><f3d_wa>
+You were on TV
+yesterday...<k><p>
+Na... Nasu...<wf 30><k><p>
+Nasuka Kiriwo-
+kun, right?<k><p>
+<f kiriwo_n><f3d_wa>That's right.<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_wa><se 12>
+Kyaa! It really
+is you!<k><p>
+<f3d_of 1><f3d_of 2>
+<j sc2_3_msg_01_02>
+
+=== sc2_3_msg_01_02
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+Hey hey,
+Kiriwo-kun.<k><p>
+Are you filming
+TV today too?<k><p>
+Where's the
+camera?<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+No, I'm not
+filming today.<k><p>
+I just happened
+to pass by.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+Oh, I see~<k><p>
+(Tch, no
+luck...)<k><p>
+<f satoru_n><f3d_wa>Heyy!
+Haruka!<k><p><se 37>
+<f3d 0 satoru_02><f3d_ri 0><f3d_tl 0>
+<f haruka_n><f3d_wa>Ah, <pl>...<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0><se 26>
+<se 19>(Ah!!!)<k><p>
+<j sc2_3_msg_02>
+
+=== sc2_3_msg_02
+<f3d 0 haruka_05><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Hey, <pl>.<k><p>
+Wanna battle
+Kiriwo-kun?<k><p>
+<f3d_of 1>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><se 32>
+Huh!? What're
+you saying!?<k><p>
+<f3d 0 haruka_05><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_02><f3d_p 3 -1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+It's fine!<k><p>
+A rare match
+with a celeb!?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+If you love
+celebs so much,<k><p>
+you do it,
+Haruka!<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+I'm doing this<k><p>
+for <pl>'s
+sake!<k><p>
+Can't you feel
+my kindness?<k><p>
+<f satoru_n><f3d_wa>Yeah right.<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_tl 1>
+<f haruka_n><f3d_wa>Okay, decided!<k><p>
+I'll go ask him
+for you!<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa><f3d_lo 1><se 34>
+<f satoru_n><f3d_wa>H-hey!<k><p>
+<j sc2_3_msg_03>
+
+=== sc2_3_msg_03
+<f3d 0 haruka_05><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 kiriwo_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f haruka_n><f3d_wa>
+Hey hey hey hey,
+Kiriwo-kun!<k><p>
+Wanna take on<k><p>
+the <pl>
+battler here?<k><p>
+<f kiriwo_n><f3d_wa>
+<pl>
+battler???<k><p>
+So you two play
+Card Hero too...<k><p>
+How long have
+you played?<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+We just started
+yesterday!<k><p>
+Heheh.<k><p>
+<f kiriwo_n><f3d_wa>Yesterday...<k><p>
+<f3d_o 1><f3d_i 0>
+<f haruka_n><f3d_wa>
+But <pl>'s
+got good sense!<k><p>
+How about it?
+Will you play?<k><p>
+<f kiriwo_n><f3d_wa><bgm_mute 60>..........Sure.<k><p>
+<f satoru_n><f3d_wa><se 26>!!!<k><p>
+<f3d_of 2>
+<j sc2_3_msg_03_02>
+
+=== sc2_3_msg_03_02
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>Let's battle.<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>
+(F-for real!?<k><p><f3d_o 0><f3d_i 1>
+For real!?)<k><p>
+<f3d_of 1>
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_05><f3d_tl 1>
+<f haruka_n><f3d_wa>
+<se 12>Yayyy!!!<k><p>
+<bgm_continue 60>Hey Kiriwo-kun,
+I have a favor~<k><p>
+<f3d_o 0><f3d_i 1>
+If <pl> wins,
+give rare cards!<k><p>
+<color 1><se 19>For two!<color 0><k><p>
+<f3d_of 1>
+<f3d 0 satoru_05><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa>That was your
+goal!?<k><p>
+<j sc2_3_msg_04>
+
+=== sc2_3_msg_04
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+Rare cards,
+huh...<k><p>
+Sure. If you
+win, take one.<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><se 12>
+Kyaa! Rare card,
+rare card!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_ri 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Hey, Haruka!
+That's too much!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+(Still, I wanna
+test myself...)<k><p>
+<f3d 0 satoru_03><f3d_ri 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 kiriwo_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 kiriwo_01><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+H-hey! Kiri...
+what's the name?<k><p>
+If we're doing
+this, it's a<k><p>
+serious match!<k><p>
+<f3d_of 1><f3d_on 2>
+<f kiriwo_n><f3d_wa>
+You're <pl>,
+right? I'm<k><p>
+Kiriwo.<k><p>
+Nice to meet
+you.<k><p>
+<f satoru_n><f3d_wa>
+Let's go!
+Battle Start!<k><p>
+<bgm_stop normal>

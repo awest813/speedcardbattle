@@ -1,0 +1,86 @@
+# jr_scene6_2_A.txt: 4 entries, 454 Japanese chars
+
+=== sc6_2_A_msg_01
+<bgm 109 veryslow>
+<f3d 0 haruka_04><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_16><f3d_p 3 -1><f3d_tr 3>
+<f3d 4 haruka_15><f3d_p 4 -1><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+せっかくレベルアップしたのに<k>
+気合いだめで
+あっさり倒されちまったな…<wf 30><f3d_o 1><f3d_i 2>プッ<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><f3d_wa>
+あ…笑った…<wf 30><k><f3d_o 3><f3d_i 4>
+<se 31>うわあああ………ん<wf 60><k><p>
+<f3d 0 satoru_11><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_12><f3d_p 1 -1><f3d_tr 1>
+<f3d 3 satoru_05><f3d_p 3 1><f3d_tl 3>
+<f3d_of 4><f3d_on 1><shake 10><f3d_of 2><f3d_on 3><se 35>
+ちょっと！！！
+もう１回やらせてよ！！！！！<k><p>
+<jump sc6_2_A_msg_02>
+
+=== sc6_2_A_msg_02
+<f3d 0 ichijo_01><f3d_tl 0>
+<f3d 1 ichijo_n><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f ichijo_n><f3d_wa>
+はは…<k>
+気合いだめの効力って
+けっこうあなどれないんだよね。<k><p>
+<f3d_of 0><f3d_on 1>
+マスターにダメージを与えるには
+最低でも３パワーないといけない。<k><p>
+だから、レベルアップをしたり
+気合いだめを利用したりして<k>
+なんとかダメージを
+与える方法を考えるんだよ！<k><p>
+<f3d_ca>
+<f3d 0 haruka_13><f3d_tr 0><f3d_on 0>
+<f haruka_n><f3d_wa>
+わかりました！<k><p>
+わかりましたから
+早くもう１回やらせてください！<k><p>
+<jump sc6_2_A_msg_03>
+
+=== sc6_2_A_msg_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+よし！
+君達は飲み込みが早いから<k>
+さっそく
+正式ルールでやってみようか！<k><p>
+<f3d 0 satoru_n><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_13><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 haruka_14><f3d_p 3 -1><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>今のは
+正式じゃなかったんですか？<k><p>
+<f ichijo_n><f3d_wa>
+正式ルールは
+<se 33>マスターＨＰが<color 1>５<color 0>なんだよ。<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n><f3d_wa>他に違いは？<k><p>
+<f ichijo_n><f3d_wa>違いはそれだけ。<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n><f3d_wa>早く！
+早くバトルを！<k><p>
+<jump sc6_2_A_msg_04>
+
+=== sc6_2_A_msg_04
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+ＯＫ！<k><p>
+じゃあ<k>
+正式なジュニアルールで
+バトルできるデッキを<k>
+レンタルするよ！<k><p>
+中身は、君達のよく知っている
+カードばかり<color 1>２０枚<color 0>！<k><p><bgm_stop normal>
+準備はいいかな？
+それじゃ、バトルスタート！<k><p>

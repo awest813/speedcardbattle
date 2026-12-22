@@ -1,0 +1,310 @@
+=== sc6_1_msg_01
+<bgm 100 0>
+<f3d 0 haruka_01><f3d_li 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<pl>! Sorry to
+keep you<k><p>
+waiting!
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+Oh, Haruka! You<k><p>
+said the<k><p>
+National<k><p>
+Tournament
+invitation<k><p>
+arrived?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa>
+That's right!
+Hehehe<k><p>
+I came right
+away!<f3d_of 0><f3d_on 1> But, you<k><p>
+see...<k><p>
+<f satoru_n><f3d_of 2><f3d_on 3><f3d_wa>
+<se 32>Hm?
+What's wrong?<k><p>
+<f haruka_n><f3d_wa>
+There's
+something on my<k><p>
+mind... Here,
+take a look at<k><p>
+this.<k><p><bgm_silent 60 normal>
+<f satoru_n><f3d_wa>
+What part
+bothers you?<k><p>
+<face3d_out_all>
+<jump sc6_1_msg_02>
+
+=== sc6_1_msg_02
+<win_off><fo_m vf><fw>
+<excmd bgload_sub vw_10 3>
+<fi_m f><fw>
+<excmd touch>
+<f haruka_n><f3d_wa><win_on>
+Here!
+The rules part!<k><p>
+<se 33>J... R...
+Dot... rules...<k><p>
+I wonder what
+that means...<k><p>
+<f satoru_n><f3d_wa>
+Maybe it's
+"<color 1>Junior Rules<color 0>"?<k><p>
+Never heard of
+it, though.<k><p>
+<excmd bgoff_sub vw_10 3>
+<f haruka_n><f3d_wa>
+And also, this
+thing came with<k><p>
+it.<excmd show_card_lb 0 2 0><k><p>
+<f satoru_n><f3d_wa>
+<se 33>It says "<color 1>Master
+Card<color 0>"<k><p>
+What the heck is
+this?<k><p>
+<excmd close_card>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa><bgm_stop normal>
+At a time like
+this, as<k><p>
+expected...?<k><p>
+<se 19><f satoru_n><f3d_wa><se 19>It's
+Ichijo-senpai,<k><p>
+right!<k><p>
+<fout_main 15>
+<excmd bgoff_main bg_01 3>
+<fwait>
+<jump sc6_1_msg_03>
+
+=== sc6_1_msg_03
+<bgm 101 0>
+<excmd bgload_main bg_07 0>
+<fin_main 15>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+Hey, welcome!<k><p>
+I heard the
+National<k><p>
+Tournament
+invitation<k><p>
+already arrived?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_02><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+Yes, that's
+right!<wf 40><k><p>
+<f3d_of 0><f3d_on 1>
+But... there's
+something we<k><p>
+don't
+understand.<k><p>
+<f ichijo_n><f3d_wa>
+What is it?<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>
+Apparently the
+tournament will<k><p>
+be held under
+"Junior Rules".<k><p>
+What are "Junior
+Rules"?<k><p>
+<jump sc6_1_msg_04>
+
+=== sc6_1_msg_04
+<f3d 0 ichijo_03><f3d_on 0><f3d_tl 0>
+<f3d 1 ichijo_02><f3d_tl 1>
+<f3d 2 ichijo_n><f3d_tl 2>
+<f ichijo_n><f3d_wa><se 26>
+What!?
+Junior Rules!?<wf 60><k><p>
+<f3d_o 0><f3d_i 1>
+Hmm, hmm, I see.
+Is that so...<k><p>
+<f haruka_n><f3d_wa>
+Is it different
+from what we've<k><p>
+been doing so
+far?<k><p><f ichijo_n><f3d_wa>
+<f3d_of 1><f3d_on 2>
+Yeah...
+actually,<k><p>
+I deliberately
+didn't mention<k><p>
+it, but<k><p>
+The Speed
+Battles you've<k><p>
+been<k><p>
+playing up to
+now<k><p>
+were, after all,<k><p>
+just one battle
+format<k><p>
+within Card
+Hero.<k><p>
+<j_c sc6_1_msg_04_02>
+
+=== sc6_1_msg_04_02
+<f satoru_n><f3d_wa>
+<se 32>!?<k><p>
+<f ichijo_n><f3d_wa>
+Speed Battle is<k><p>
+a new battle
+format developed<k><p>
+in the last few
+years.<k><p>
+Because matches
+are decided<k><p>
+quickly and it's
+simple and easy<k><p>
+to learn,<k><p>
+lately more
+people have been<k><p>
+playing with
+these rules,<k><p>
+but...<k><p>
+Actually,<k><p>
+there's a much
+more authentic<k><p>
+set of rules
+that exists.<k><p>
+You could say
+mastering Card<k><p>
+Hero<bgm_stop 0><se 13> starts from
+here!<k><p>
+<f haruka_n><f3d_wa><se 26>
+<se 26>!!!<k><p>
+<j sc6_1_msg_05>
+
+=== sc6_1_msg_05
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+What exactly is
+the difference<k><p>
+between Speed
+and Junior?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa><bgm 109 slow>
+Yeah.
+Well, you see...<k><p>
+For example,
+during Speed<k><p>
+Battle,<k><p>
+on the battle
+field,<k><p>
+you could only
+place 2<k><p>
+monsters,<k><p>
+right?<k><p>
+But in Junior
+Rules,<k><p>
+you can place up
+to <se 33> <color 1>4<color 0> monsters!<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+<se 26>Eh!? 4
+monsters!?<k><p>
+Th-that's<k><p>
+amazing...!<k><p>
+<j_c sc6_1_msg_05_02>
+
+=== sc6_1_msg_05_02
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+Being able to
+place 4 broadens<k><p>
+your strategic
+options that<k><p>
+much<k><p>
+more.<k><p>
+And also,<k><p>
+this might be
+called the<k><p>
+biggest
+difference of<k><p>
+all...<k><p>
+Believe it or
+not, on the<k><p>
+field,
+<bgm_silent 0 fast><se 13>you yourselves<k><p>
+will appear!!!<bgm_silent 100 normal><k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_on 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+<se 26><se_wait 20><se 26>Ehhhh!?!?!?<k><p>
+<f satoru_n><f3d_wa>
+We stand on the
+field together<k><p>
+with the
+monsters!?<k><p>
+<f ichijo_n><f3d_wa>
+<se 33>That's right!
+As <color 1>Masters<color 0>!<k><p>
+<jump sc6_1_msg_06>
+
+=== sc6_1_msg_06
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 26>
+Ah! Could that
+be the thing<k><p>
+from<k><p>
+earlier...<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><se 19>
+<color 1>Master Card<color 0>!!!<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+No way... Does
+this card mean<k><p>
+that it's us...?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+That's exactly
+it!<k><p>
+By setting the
+Master Card into<k><p>
+your Player
+Terminal,<k><p>
+you yourselves
+also appear on<k><p>
+the battle
+field!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><bgm_stop normal><se 12>
+No way! Amazing!<k><p>
+I'm getting all
+excited!<k><p>
+<jump sc6_1_msg_07>
+
+=== sc6_1_msg_07
+<bgm 123 normal>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f3d 1 ichijo_01><f3d_tl 1>
+<f ichijo_n><f3d_wa>
+Rather than
+explaining in<k><p>
+words, it's
+faster to<k><p>
+actually try it,
+right?<k><p>
+Let's go ahead
+and <se 33>battle using<k><p>
+Junior Rules!<k><p>
+For now, I'll
+rent you a<k><p>
+practice deck.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+All right!
+Haruka! Are you<k><p>
+mentally ready!?<k><p>
+<f haruka_n><f3d_wa>
+OK!<k>
+Battle start!<k><p><bgm_stop normal>

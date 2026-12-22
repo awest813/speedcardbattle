@@ -1,0 +1,194 @@
+=== wls_msg_top
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Please choose a
+wireless
+communication
+method.
+
+=== wls_msg_recruit
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Waiting for
+battlers to join
+
+=== wls_msg_search
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Looking for
+battlers
+recruiting
+
+=== wls_msg_join
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Who do you want
+to battle?
+
+=== wls_msg_connect
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Connect with
+this battler?
+
+=== wls_msg_find
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Battler found!
+Connect with
+this
+battler?
+
+=== wls_msg_select_parent
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Waiting for the
+other
+player to choose
+
+=== wls_msg_trans_data
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Sending data
+
+=== wls_msg_save
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Saving data.
+
+=== wls_msg_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Disconnecting
+
+=== wls_msg_recipe_change
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Exchanging
+recipes
+
+=== wls_msg_recipe_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Recipes
+exchanged.
+
+=== wls_msg_mode
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which mode do
+you
+want to play?
+
+=== wls_msg_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which rule do
+you
+want to battle
+with?
+
+=== wls_msg_error
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Communication
+with
+the
+other player was
+lost.
+
+=== wls_msg_error2
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Communication
+was
+lost.
+
+=== wls_msg_push_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Touch "OK" to
+continue.
+
+=== wls_msg_opp_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+The other player
+is
+disconnecting
+
+=== wls_msg_end
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Quit Wireless
+mode?
+
+=== wls_msg_off
+<win_off><f3d_oa><f3d_wa>
+
+=== wls_dw_wait
+Please wait a
+moment.
+
+=== wls_dw_cut
+End communication?
+
+=== wls_dw_get_recipe
+You got %d new
+recipes!
+
+=== wls_dw_no_recipe
+There were no new
+recipes.
+
+=== wls_dw_friend_many
+Your friend list
+is
+full.
+Could not add to
+the
+list.
+
+=== wls_dw_error
+A communication
+error occurred.
+Please touch "OK".
+
+=== wls_dw_cancel_parent
+Communication
+refused.
+
+=== wls_dw_cancel_child
+Communication was
+refused.
+
+=== wls_dw_stop
+Communication
+disconnected.
+
+=== wls_top_recruit
+Recruit
+
+=== wls_top_join
+Join
+
+=== wls_mode_battle
+Battle
+
+=== wls_mode_trade
+Trade
+
+=== wls_mode_recipe
+Recipe Swap
+
+=== wls_rule_spd
+Speed Battle
+
+=== wls_rule_jr
+Junior Rule
+
+=== wls_rule_sr
+Senior Rule
+
+=== wls_rule_pro
+Pro Rule

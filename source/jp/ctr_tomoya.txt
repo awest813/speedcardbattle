@@ -1,0 +1,231 @@
+# ctr_tomoya.txt: 21 entries, 1077 Japanese chars
+
+=== ctr_tomoya_greet_01
+<f3d 0 tomoya_02><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>チーッス<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんちは<k><p>
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>
+俺、トモヤってんだ！
+よろしくな！<k><p>
+こう見えても俺んち
+車の整備工場なんだぜ！<k><p>
+スゲーだろ！<k><p>
+機械の修理なら任せてくれよ！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>うん
+見た目でわかる<k><p>
+
+=== ctr_tomoya_greet_02
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>オッス！
+自転車の調子はどう？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>なんかサドルがすぐ
+後ろ向いちゃうんだけど<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>マジー！？<k><p>
+おっかしーなー
+ちゃんと直したんだけどなー<k><p>
+
+=== ctr_tomoya_greet_03
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>オッス！
+ヘッドフォンの調子はどう？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>なんか左耳から
+常に女の人の声が聴こえるんだけど<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>マジー！？<k><p>
+おっかしーなー
+ちゃんと直したんだけどなー<k><p>
+
+=== ctr_tomoya_greet_04
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>オッス！
+デジカメの調子はどう？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>やっぱり何写しても
+真っ暗だよ？<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>マジー！？<k><p>
+おっかしーなー
+ちゃんと直したんだけどなー<k><p>
+
+=== ctr_tomoya_greet_05
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n>オッス！
+今日は何を修理して欲しいんだ？<k><p>
+<f satoru_n><f3d_of 1><f3d_on 2>
+いや…
+今日はいいや<k><p>
+
+=== ctr_tomoya_battle_start1
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>デッキの整備はバッチリだぜ！<k><p>
+<f satoru_n><f3d_wa>俺のも整備してくれ<k><p>
+
+=== ctr_tomoya_battle_start2_win
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>ありゃ…
+整備が甘かったかな？<k><p>
+<f satoru_n><f3d_wa>やっぱり自分で整備する<k><p>
+
+=== ctr_tomoya_battle_start2_lose
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n><f3d_wa>へへへっ<k>
+ロボモンスターを解体して
+組み立て直したのがよかったかな？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>え！？
+そんなことできんの！？<k><p>
+
+=== ctr_tomoya_battle_start3
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_05><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n><f3d_wa>
+俺が勝ったら
+デッキ解体させてくれよな！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>げ！！！<k><p>
+
+=== ctr_tomoya_battle_draw
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>なんだなんだ！？<k><p>
+<f satoru_n><f3d_wa>引き分けだってさ
+もう１回やろうぜ<k><p>
+
+=== ctr_tomoya_battle_end_win
+<f3d 0 tomoya_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_04><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>勝った～！！！
+解体されるとこだった～<k><p>
+<f tomoya_n><f3d_wa>俺のデッキも
+まだ解体の余地ありってことか…<k><p>
+
+=== ctr_tomoya_battle_end_lose
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>がっくし<k><p>
+<f tomoya_n><f3d_wa>デッキバラバラになっちゃった！？<k><p>
+
+=== ctr_tomoya_trade_start
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>あのさー<k><p>
+俺の自慢の「%s」と
+その「%s」<k><p>
+トレードしてやってもいいぜ！<k><p>
+<f satoru_n><f3d_wa>トレードか…
+ちと考えさせて<k><p>
+
+=== ctr_tomoya_trade_please
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>どうする？
+悪い話じゃないと思うぜ！？<k><p>
+<f satoru_n><f3d_wa>どーしよっかな<k><p>
+
+=== ctr_tomoya_trade_ok
+<f3d 0 tomoya_02><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>へへへっ
+それ俺が改造したやつ！<k><p>
+大事にしろよ！<k><p>
+<f satoru_n><f3d_wa>改造済み！？<k><p>
+
+=== ctr_tomoya_trade_ng
+<f3d 0 tomoya_01><f3d_i 0><f3d_tl 0>
+<f tomoya_n><f3d_wa>ちぇっ！
+ノリ悪いなー<k><p>
+<f satoru_n><f3d_wa>ノリじゃ決められないよー<k><p>
+
+=== ctr_tomoya_byebye_01
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>
+なんか<k>
+修理して欲しいものとかあったら
+なんでも持って来てよ！<k><p>
+<f satoru_n><f3d_wa>じゃあ
+俺の自転車を頼むわ<k><p>
+
+=== ctr_tomoya_byebye_02
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>今度は自転車以外のモノも
+持って来てよ！<k><p>
+<f satoru_n><f3d_wa>じゃあ
+ヘッドフォンの修理もお願いするわ<k><p>
+
+=== ctr_tomoya_byebye_03
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tomoya_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f tomoya_n><f3d_wa>他に直して欲しいものないの？<k><p>
+<f satoru_n><f3d_wa>うーん、直してもらうと
+よけいおかしくなるからなぁ<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>えー？
+そんなはずないんだけどなー<k><p>
+<f satoru_n><f3d_wa>じゃあ、今度は
+デジカメを直してよ<k><p>
+何写しても真っ暗なんだよね<k><p>
+<f3d_of 3><f3d_on 2>
+<f tomoya_n><f3d_wa>オッケー
+まかしとけ！<k><p>
+
+=== ctr_tomoya_byebye_04
+<f3d 0 tomoya_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tomoya_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_02><f3d_p 4 -2><f3d_tr 4>
+<f tomoya_n><f3d_wa>あのさー
+さっきのデジカメの話だけど<k><p>
+それは多分、レンズのフタを
+閉めっぱなしなんじゃない？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>あ、そうかも<k><p>
+<f3d_o 0><f3d_i 3>
+<f tomoya_n><f3d_wa>おいー
+よく確認してくれよなー<k><p>
+<f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>じゃあ、君は一体
+何を直してくれたんだ？<k><p>
+<f3d_oa>
+<f3d 0 tomoya_n><f3d_i 0><f3d_tl>
+<f tomoya_n><f3d_wa>ん？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tomoya_n><f3d_wa>へへへっ<k>
+（解体して組み立て直しただけ）<k><p>
+
+=== ctr_tomoya_byebye_05
+<f3d 0 tomoya_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f tomoya_n>修理して欲しいものがあったら
+遠慮なく持ってきてくれよな！<k><p>
+<f satoru_n><f3d_o 1><f3d_i 2>
+うん<k><p>

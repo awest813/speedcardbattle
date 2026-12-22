@@ -1,0 +1,132 @@
+=== sc3_1_msg_01
+<bgm 100 0>
+<f3d 1 satoru_n><f3d_p 1 -1><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_p 2 -1><f3d_tr 2>
+<f haruka_n><f3d_wa><pl>~<k><p>
+<f3d 0 haruka_01><se 37><f3d_ri 0><f3d_p 0 1><f3d_tl 0><f3d_wa>
+Sorry to keep<f3d_tl 1>
+you waiting!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n>Alright, then
+let's go to the<k><p>
+teacher's office
+again!<k><p><f3d_oa><f3d_wa>
+<win_off>
+<fout_main 10><fwait><bgm_stop normal>
+<bg_main bg_08>
+<j sc3_1_msg_02>
+
+=== sc3_1_msg_02
+<fin_main 15>
+<se 23>
+<se_wait 45>
+<bgm 112 0>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 -1><f3d_tl 0><f haruka_n><f3d_wa><win_on>
+Excuse uuus!<k><p>
+<f3d 1 satoru_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1><f satoru_n><f3d_wa>
+Excuse us!<k><p>
+<f3d_of 0><f3d_of 1>
+<f3d 2 sensei_n><f3d_i 2><f3d_tr 2><f sensei_n><f3d_wa>
+You two again!
+What is it this<k><p>
+time?<k><p>
+<f3d_of 2>
+<f3d 0 haruka_13><f3d_i 0><f3d_p 0 -1><f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f haruka_n><f3d_wa>
+Sensei, about
+the Card Hero<k><p>
+Club,<k><p>
+please think
+about it again!<k><p>
+<f3d_of 0><f3d_of 1>
+<f3d 2 sensei_n><f3d_i 2><f sensei_n><f3d_wa>
+That again? You
+still haven't<k><p>
+given up?<k><p>
+<f3d_of 2>
+<f3d 0 satoru_02><f3d_i 0><f3d 1 satoru_03><f3d_tl 1><f satoru_n><f3d_wa>
+We're serious!
+We have a goal!<k><p>
+<f sensei_n>
+A goal?
+What is it?<k><p>
+<f satoru_n>
+<f3d_o 0><f3d_i 1><se 19>
+We're going to
+enter the<k><p>
+National
+Tournament!<k><p>
+<j sc3_1_msg_03>
+
+=== sc3_1_msg_03
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa><se 32>
+The National
+Tournament!?<k><p>
+Hmm, well,
+having high<k><p>
+ambitions is<k><p>
+a good thing.<k><p>
+If that's the
+case, I could<k><p>
+approve it for
+you, but...<k><p>
+<f haruka_n>
+Really!?<k><p>
+<f sensei_n>
+The thing is,
+the number of<k><p>
+members...<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+<se 19>Members...?<k><p>
+<f3d 0 sensei_n><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 haruka_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 3><f3d_tl 3>
+<f3d_i 0><f3d_i 1><f3d_i 3><f sensei_n><f3d_wa>
+How many are
+there, including<k><p>
+you, who say
+they want to do<k><p>
+this<k><p>
+Card Hero Club?<k><p>
+<f satoru_n>
+Three.<k><p>
+<f sensei_n>
+With three, no
+matter how you<k><p>
+look at it, it
+can't be called<k><p>
+a<k><p>
+club.<k><p>
+<f3d_of 1><f3d_on 2><f haruka_n>
+No way...<k><p>
+<j sc3_1_msg_04>
+
+=== sc3_1_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f satoru_n><f3d_Wa>
+How many would
+be enough?<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+Hmm, well, at
+minimum you'd<k><p>
+need <color 1><se 33>5 people<color 0>.<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f haruka_n><color 1>5 people<color 0>?<k><p>
+If we gather <color 1>5
+people<color 0>, you'll<k><p>
+approve the
+club's founding?<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+W-well, yes.<k><p>
+<f3d 2 sensei_n><f3d_i 2><f3d_tr 2><f3d_p 2 -2>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 3><f3d_tl 1>
+<f satoru_n><f3d_wa>Understood!
+Excuse us!<k><f3d_tr 1><f3d_ro 1><wf 30><f3d_tr 0><se 34><f3d_ro 0><f3d_ro 0><se 23><p>
+<f sensei_n><f3d_wa>Ah, you two,
+study too!<wf 30><k><p>
+...I guess
+they're not<k><p>
+listening
+anymore.<k><p>
+<bgm_stop normal>
+<sc scene3_2>

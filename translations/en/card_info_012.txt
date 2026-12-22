@@ -1,0 +1,14 @@
+=== c_bat_hlp_012
+A sea creature that has
+lived with and been
+loved by humans since
+ancient times. Its
+friendly, cute looks
+make people let their
+guard down, but its
+power is in no way
+inferior to other
+monsters.
+
+=== c_alias_hlp_012
+Everyone's Mascot

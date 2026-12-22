@@ -1,0 +1,127 @@
+# spd_scene4_3.txt: 6 entries, 803 Japanese chars
+
+=== sc4_3_msg_01
+<bgm 102 normal>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+うおー！！！<k>
+スーパーカードの威力って
+すげぇな～！！！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 ichijo_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+すごいすごーい！<pl>
+いいものゲットしたね！<k><p>
+<f ichijo_n>よかったね、<pl>君！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+よーし、スーパーカードも
+手に入れたことだし<k>
+センターモールでのバトル
+勝って勝って勝ちまくるぜ！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+たくさんポイントをかせいで
+また買いに来ておくれよ！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -3><f3d_tr 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tr 2>
+<f satoru_n><f3d_wa>
+はいっ！<k><p>
+<f haruka_n>
+それじゃ、おじさん
+また来るね～、バイバイ！<k><p>
+<bgm_stop normal>
+<f3d_t 1><f3d_lo 1><wf 10>
+<f3d_t 0><f3d_lo 0><wf 10>
+<f3d_t 2><f3d_lo 2><wf 10>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_13 0>
+<fwait>
+
+=== sc4_3_msg_02
+<excmd bgload_main bg_05 0>
+<fin_main 15>
+<win_on>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+貴重なスーパーカードを
+手に入れられてよかったね！<k><p>
+<se 33>せっかくだから、さっそく
+新しいカードをデッキに入れよう！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>わかりました！
+さっそく入れてみます！<k><p><bgm 109 slow>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+あ！<l>
+その前に１ついいことを
+教えておくよ。<k><p>
+デッキを編集する時<k>
+自動的に<k>
+バランスのいいデッキを
+組んでもらえる機能があるんだ。<k><p>
+<f satoru_n><f3d_wa>
+え！
+自動的に！？<k><p>
+<f ichijo_n><f3d_wa>
+うん。<k><p>
+慣れないうちは
+けっこう役立つと思うから<k>
+試しに１度
+使ってみたらどうかな？<k><p>
+<j_c sc4_3_msg_03>
+
+=== sc4_3_msg_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+デッキ編集画面に入ったら<k>
+<color 1>メニュー<color 0>の中に<k>
+おまかせボタンがあるから
+押してみて！<k><p>
+「<color 1>ぜんぶおまかせ<color 0>」は<k>
+ほんとに全部おまかせ。<k><p>
+「<color 1>あとはおまかせ<color 0>」は<k>
+途中まで組んで
+残りをどうしようかな…<k><p>
+って時に使うといいよ。<k><p>
+もちろん、どちらも
+できた後で調整するのは自由！<k><p>
+<f satoru_n>
+へー！<k>
+途中から組んでくれたりもするのか<k><p>
+なかなか便利そうだなあ<k><p>
+<j_c sc4_3_msg_04>
+
+=== sc4_3_msg_04
+<f ichijo_n>
+今までのデッキは
+とりあえず置いておいて…<k><p>
+別の全く新しいデッキを<k>
+おまかせ機能を使って
+作ってみない？<k><p>
+作ってみて、もし<k><p>
+今まで使ってきたデッキの方が
+使い慣れててよかったな…<k><p>
+と思ったら<k>
+バトルの時に
+そちらのデッキを選べばいいし！<k><p>
+<f satoru_n><f3d_wa>
+なるほど！<k><p>
+今までのは今までので
+ちゃんとあるんですね！<k><p>
+じゃ、とりあえず<k>
+新しいデッキを
+おまかせ機能で作ってみます！<k><p>
+
+=== sc4_3_hlp_01
+おまかせ関連ボタンは
+「メニュー」の中です。
+試してみてください！
+
+=== dedit_exit_dialog
+聖獣ラフィオーが入っていませんが
+これでよろしいですか？

@@ -1,0 +1,58 @@
+# jr_scene8_1.txt: 2 entries, 289 Japanese chars
+
+=== sc8_1_msg_01
+<f3d 0 haha_n><f3d_ri 0><f3d_tl 0><bgm 100 0>
+<f haha_n><f3d_wa>
+<pl>
+お弁当できたわよ～<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>サンキュー<k><p>
+<f3d 0 haha_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f haha_n><f3d_wa>
+一体、今日は何があるのー？
+こんな朝早くから出かけるなんて<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>ん…ちょっとね
+へへ…<k><p>
+<f haha_n><f3d_wa>
+<pl>はお母さんに
+何にも話してくれないんだから…<k>
+まあいいわ！
+あんまり遅くなっちゃダメよ！<k><p>
+<f satoru_n><f3d_wa>はーい<k><p>
+<center>
+<se 27><f_of>ピンポーン<k><p>
+<f3d_of 2><l_l>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あ、ハルカだな！<k><p>
+んじゃ、行ってきまーす！<k><p><f3d_ro 0><f3d_wa>
+
+=== sc8_1_msg_02
+<bgm 100 slow><f3d 0 haruka_01><f3d_li 0><f3d_tr 0>
+<f haruka_n><f3d_wa>おはよー<pl><k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>おぅ、おはよう<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_02><f3d_p 3 -1><f3d_tr 3>
+<f haruka_n><f3d_wa>あれ？
+なんか顔がこわばってるよ<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+んなことねーよ！
+ハルカだって目の下青いぜ！<k>
+夕べ全然
+寝れなかったんじゃねーの！？<k><p>
+<f3d_of 0><f3d_on 3>
+<f haruka_n><f3d_wa>
+そんなことないもんっ！<k><p>
+ちゃんと大会にそなえて
+１３時間寝てきたよ！<k><p>
+<f satoru_n><f3d_wa>寝過ぎだろ！！！<k><p>
+<f3d_of 3><f3d_on 0>
+<f haruka_n><f3d_wa><se 30>あ、バスが来るよ！
+急ご！<k><p><bgm_stop normal>

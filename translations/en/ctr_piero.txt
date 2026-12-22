@@ -1,0 +1,397 @@
+=== ctr_piero_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Oh!
+A clown!<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Ah, hello there,
+nice to meet ya~<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Huh, he's kind
+of normal...<k><p>
+<f piero_n><f3d_wa>
+That's how it
+is.<k><p>
+The people who
+act all goofy<k><p>
+like that are
+surprisingly<k><p>
+normal in
+private.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Don't go
+crushing my<k><p>
+dreams~<k><p>
+
+=== ctr_piero_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f piero_n><f3d_wa>
+Ah, thanks~
+nice to meet ya~<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Um... For people
+who aren't<k><p>
+amateurs,<k><p>
+what circus act
+do they like<k><p>
+best?<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Shall I tell you
+straight?<k><p>
+It's bamboo
+walking!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Bamboo...?
+Not a tightrope?<k><p>
+Then it must be
+pretty thin<k><p>
+bamboo.<k><p>
+<f piero_n><f3d_wa>No, it's quite
+thick.<k><p>
+<f satoru_n><f3d_wa>Huh?
+Ah... I see...<k><p>
+
+=== ctr_piero_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>Thanks~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Um... are there
+any other<k><p>
+recommended
+highlights?<k><p>
+In the circus?<k><p>
+<f piero_n><f3d_wa>
+Hmm... if I had
+to say, the<k><p>
+animal<k><p>
+show, I guess~<k><p>
+We borrow a ton
+of animals from<k><p>
+Yamaguchi-
+sensei's place~<k><p>
+<f satoru_n><f3d_wa>
+Huh,
+an animal show.<k><p>
+
+=== ctr_piero_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Hello~<k><p>
+Um... excuse me.<k><p>
+Where was the
+circus<k><p>
+<f3d_o 0><f3d_i 1>being held
+again?<k><p>
+<f3d_ca>
+<f3d 0 piero_02><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Huh~?<k><p>
+Hey, hey,
+give me a break~<k><p>
+The amusement
+park, of course!<k><p>
+<f3d 0 piero_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 piero_n><f3d_tl 2><f3d_p 2 2>
+It's two stops
+from here on the<k><p>
+train!<k><p>
+You can get
+there for 210<k><p>
+yen, so<f3d_o 0><f3d_i 2><k><p>
+please come!<k><p>
+<f satoru_n><f3d_wa>
+Two stops on the
+train! Got it!<k><p>
+
+=== ctr_piero_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f piero_n><f3d_wa>
+Ah, thanks~
+nice to meet ya~<k><p>
+
+=== ctr_piero_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Shall we start
+right away?<k><p>
+<f piero_n><f3d_wa>
+The circus
+opening is where<k><p>
+a clown shows
+off his skills!<k><p>
+
+=== ctr_piero_battle_start2_win
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>All right! I'm
+winning the next<k><p>
+one too!<k><p>
+<f piero_n><f3d_wa>That was a real
+tightrope<k><p>
+walk...<k><p>
+
+=== ctr_piero_battle_start2_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f piero_n><f3d_wa>
+The flying
+trapeze transfer<k><p>
+was a success!
+That's about the<k><p>
+size of it, I
+guess.<k><p>
+
+=== ctr_piero_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>It's dragged on
+all the way to<k><p>
+round three.<k><p>
+<f piero_n><f3d_wa>Three jumps
+through the ring<k><p>
+of fire in a
+row, I'd say.<k><p>
+
+=== ctr_piero_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+A draw, huh~
+I've got a<k><p>
+part-time<k><p>
+shift after
+this, though~<k><p>
+<f satoru_n><f3d_wa>
+Let's do it one
+more time.<k><p>
+
+=== ctr_piero_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Yaaay!!! A full
+spin on the<k><p>
+trapeze!!!<k><p>
+<f piero_n><f3d_wa>That's
+dangerous,<k><p>
+seriously...<k><p>
+
+=== ctr_piero_battle_end_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+Whoa!
+I'm so happy~!<k><p>
+On a bike, you
+know...<k><p>
+Somehow... I
+feel like<k><p>
+spinning<k><p>
+around and
+around inside a<k><p>
+sphere~<k><p>
+<f satoru_n><f3d_wa>You didn't even
+finish your<k><p>
+sentence.<k><p>
+
+=== ctr_piero_trade_start
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Ah, sorry, I've
+got a favor to<k><p>
+ask~<k><p>
+I'd like to
+trade cards, you<k><p>
+see.<k><p>
+My "%s"<k><p>
+for your
+"%s",<k><p>
+<pl>...<k><p>
+How about it~<k><p>
+<f satoru_n><f3d_wa>
+Hmm, let me
+think. Hold on a<k><p>
+moment.<k><p>
+
+=== ctr_piero_trade_please
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>I'm counting on
+you~<k><p>
+<f satoru_n><f3d_wa>Hmm...<k><p>
+
+=== ctr_piero_trade_ok
+<f3d 0 piero_02><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Yaaay!
+I really did it!<k><p>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_piero_trade_ng
+<f3d 0 piero_01><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Whaaat...? Come
+on, think it<k><p>
+over~<k><p>
+<f satoru_n><f3d_wa>Acting cute
+won't work on<k><p>
+me.<k><p>
+
+=== ctr_piero_byebye_01
+<f3d 0 piero_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+Ah, um...<k><p>
+What was your
+name again...<k><p>
+Sorry.<k><p>
+<pl>... was
+it...?<k><p>
+<f satoru_n><f3d_wa>Yes.<k><p>
+<f piero_n><f3d_wa>
+<pl>,<k><p>
+what's your
+favorite circus<k><p>
+act?<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Huh?<k><p>
+Hmm... let's
+see...<k><p>
+I guess the
+trapeze after<k><p>
+all.<k><p><f3d_o 0><f3d_i 1>
+It feels like
+the star<k><p>
+attraction.<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Ah, you really
+are an amateur.<k><p>
+Sorry to say.<k><p>
+<f satoru_n><f3d_wa>Huh... I see.<k><p>
+<f3d 0 piero_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+Oh!
+Sorry!<k><p>
+I've got to get
+going soon!<k><p>
+My troupe is
+strict about<k><p>
+being on time!
+Excuse me!<k><p>
+
+=== ctr_piero_byebye_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+Can I come watch
+sometime? The<k><p>
+circus.<k><p>
+<f piero_n><f3d_wa>Oh, please do
+come!<k><p>
+<f satoru_n><f3d_wa>
+I want to see
+that bamboo<k><p>
+walking<k><p>
+thing!<k><p>
+<f piero_n><f3d_wa>I think you'll
+be surprised!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>I can't wait.<k><p>
+
+=== ctr_piero_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+What's the main
+attraction of<k><p>
+the<k><p>
+animal show?<k><p>
+<f piero_n><f3d_wa>The zebras, of
+course~<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Zebras?<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1>
+<f piero_n><f3d_wa>
+There are all
+kinds of<k><p>
+animals,<k><p>
+but~<k><p>
+Teaching a zebra
+a trick is said<k><p>
+to<k><p>
+be the hardest
+thing of all!<k><p>
+And those zebras
+<f3d_o 0><f3d_i 1>all walk in the<k><p>
+same direction!?<k><p>
+I mean, you can
+only call this a<k><p>
+miracle!<k><p>
+<f satoru_n><f3d_wa>Huh, huh...<k><p>
+
+=== ctr_piero_byebye_04
+<f3d 0 piero_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+If you're
+coming, shall I<k><p>
+give you a<k><p>
+discount ticket?<k><p>
+<f satoru_n><f3d_wa>
+Thank you very
+much!<k><p>
+You'll be
+performing too,<k><p>
+right, Piero?<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+Ah, I'm an usher
+for the audience<k><p>
+seats!<k><p>
+If you see me at
+the venue, say<k><p>
+hi, okay!<k><p>
+<f satoru_n><f3d_wa>Whaaaat!?<k><p>
+
+=== ctr_piero_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+Ah, it's about
+time for my<k><p>
+part-time shift,
+so I'll be<k><p>
+going!<k><p>
+<f satoru_n><f3d_wa>
+Ah, thanks.
+Goodbye~<k><p>

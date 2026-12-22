@@ -1,0 +1,358 @@
+# ctr_yuki.txt: 25 entries, 1775 Japanese chars
+
+=== ctr_yuki_greet_01
+<f3d 0 yuki_01><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>はじめまして！<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>うわ！
+ずいぶん若いね！<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 yuki_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_01><f3d_p 4 -2><f3d_tr 4>
+<f yuki_n><f3d_wa>
+僕、洲山裕樹って言います！<k>
+１０歳になったばっかりです！<k><p>
+一応、このセンターモールでは
+最年少バトラーなんですよ。<k><p>
+<f3d_o 0><f3d_i 1>
+未熟者ですけど
+よろしくお願いします！<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>俺は<pl><k>
+こちらこそよろしく<k><p>
+ずいぶんしっかりしてるね<k><p>
+<f yuki_n><f3d_wa>そんなことないです。<k><p>
+<f3d_of 1><f3d_on 3>
+日々、先輩方に
+教えていただくことばかりです。<k><p>
+<f satoru_n><f3d_wa>（ほんとにしっかりしてるなー…）<k><p>
+
+=== ctr_yuki_greet_02
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 yuki_02><f3d_p 4 2><f3d_tl 4>
+<f yuki_n><f3d_wa>あ！
+<pl>さんだ！<k><p>
+<f3d_o 0><f3d_i 4>
+またお会いできて嬉しいです！<k>
+<f3d_of 4><f3d_on 1>
+よろしくお願いします！<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>相変わらず礼儀正しいね<k><p>
+
+
+=== ctr_yuki_greet_03
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>あ、<pl>さん！
+こんにちは！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>おーっす<k><p>
+<f3d 0 yuki_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f yuki_n><f3d_wa>実は社会科の件で
+ききたいことがあるんですよ。<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>な、なに？<k><p>
+<f3d_of 0><f3d_on 1>
+<f yuki_n><f3d_wa>バトル終わったら教えてください。<k><p>
+
+=== ctr_yuki_greet_04
+<f3d 0 yuki_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>
+こんにちは
+<pl>さん！<k><p>
+また今日もバトル終わったら
+勉強教えてくださいね！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>お、おう、いいぜ！<k><p>
+
+=== ctr_yuki_greet_05
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>こんにちは！<k><p>
+年号の覚え方
+考えてくださいました？<k><p>
+<f satoru_n><f3d_wa>お、おう
+バトルの後に発表するぜ！<k><p>
+
+=== ctr_yuki_greet_06
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>こんにちは！<k><p>
+新しい年号の覚え方
+考えてくださいました？<k><p>
+<f satoru_n><f3d_wa>お、おう
+今度こそ大丈夫だ！<k><p>
+バトルの後に発表するぜ！<k><p>
+
+=== ctr_yuki_greet_07
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>
+こんにちは！<k>
+家庭教師の件
+考えてくださいました？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>か、考え中…<k><p>
+
+=== ctr_yuki_battle_start1
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>ではバトルを始めましょう！<k><p>
+<f satoru_n><f3d_wa>よーし！<k><p>
+
+=== ctr_yuki_battle_start2_win
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>
+うわ～、ピンチです！
+次の試合は負けられません！<k><p>
+<f satoru_n><f3d_wa>へへへっ<k><p>
+
+=== ctr_yuki_battle_start2_lose
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f yuki_n><f3d_wa>２勝してしまったらすみません…<k><p>
+<f satoru_n><f3d_wa>うっ…<k><p>
+
+=== ctr_yuki_battle_start3
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tl 2>
+<f yuki_n><f3d_wa>決勝戦ですね！<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>（最年少には負けられないぞ…！）<k><p>
+
+=== ctr_yuki_battle_draw
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>引き分けですかー
+珍しいですねー<k><p>
+ある意味
+勝つより嬉しいです。<k><p>
+<f satoru_n><f3d_wa>そうか？<k>
+とりあえず、もう１回やるか！<k><p>
+
+=== ctr_yuki_battle_end_win
+<f3d 0 yuki_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2> 
+<f yuki_n><f3d_wa>負けちゃいました…！
+<pl>さん、強いんですね！<k><p>
+<f satoru_n><f3d_wa>いや～、たいしたことないよ<k><p>
+
+=== ctr_yuki_battle_end_lose
+<f3d 0 yuki_03><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 yuki_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_12><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>勝っちゃった！<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>負け…た…<k><p>
+
+=== ctr_yuki_trade_start
+<f yuki_n><f3d_wa>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+あの～
+あつかましいお願いなんですけど<k><p>
+よかったら<k>
+僕の「%s」と<k>
+<pl>さんの
+「%s」<k><p>
+トレードしてもらえませんか？<k><p>
+<f satoru_n><f3d_wa>トレードか…
+ちょっと待ってね<k><p>
+
+=== ctr_yuki_trade_please
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>どうしても欲しいんです！
+お願いします！<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_yuki_trade_ok
+<f3d 0 yuki_03><f3d_i 0><f3d_tl 0>
+<f3d 1 yuki_01><f3d_tl 1>
+<f3d 2 yuki_02><f3d_tl 2>
+<f yuki_n><f3d_wa>ほんとですか！？<k>
+<f3d_o 0><f3d_i 1>
+ありがとうございます！！<k><p>
+<f3d_o 1><f3d_i 2>
+<pl>さん
+優しいですね！<k><p>
+<f satoru_n><f3d_wa>喜んでもらえて
+俺も嬉しいよ<k><p>
+
+=== ctr_yuki_trade_ng
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>そうですよね…
+ダメですよね…<k><p>
+<f satoru_n><f3d_wa>ごめんな…
+大事なカードだったんだ<k><p>
+
+=== ctr_yuki_byebye_01
+<f3d 0 yuki_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>勉強になりました！
+また戦ってください！<k><p>
+<f satoru_n><f3d_wa>こちらこそ！
+またバトろうな！<k><p>
+
+=== ctr_yuki_byebye_02
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>ところで<pl>さんて<k>
+小学校の頃
+何の科目が得意でした？<k><p>
+<f3d 0 satoru_n><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>え…<wf 30><k><p>
+んー…
+社会かなー<k><p>
+<f yuki_n><f3d_wa>社会ですか！
+シブイですね！<k><p>
+<f3d_of 1>
+<f3d 0 yuki_01><f3d_i 0><f3d_tl 0>
+僕は逆に社会が苦手なんで
+今度是非、教えてください！<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>え！？<wf 40>
+<f3d_o 0><f3d_i 1>
+教えられるほど得意じゃないぜ…！？<k><p>
+
+=== ctr_yuki_byebye_03
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>
+<pl>さん
+きかせてください！<k><p>
+<f3d_of 1>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+邪馬台国の建立地に関しては
+九州、近畿など諸説ありますが<k><p>
+どの説を支持されますか？<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_02><f3d_tr 2>
+<f satoru_n><f3d_wa>え…俺？<k>
+やま…やまたいこくですか？<k><p>
+<f yuki_n><f3d_wa>はい！<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+えーっと
+えーっと<k><p>
+………………<wf 60><f3d_of 1><f3d_on 2>千葉<k><p>
+<f yuki_n><f3d_wa>え！
+千葉ですか！？<k><p>
+<f satoru_n><f3d_wa>うん<k><p>
+<f yuki_n><f3d_wa>千葉説を支持される理由は？<k><p>
+<f satoru_n><f3d_wa>なんか…
+貝とかいっぱい埋まってそうだから<k><p>
+
+=== ctr_yuki_byebye_04
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>
+<pl>さん、実は<k>
+鎌倉幕府の設立は１１８５年だ
+という説があるんだそうです。<k><p>
+<f3d_of 1>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え、ウソ！
+イイクニじゃないの！？<k><p>
+<f yuki_n><f3d_wa>真相は
+僕にはわかりませんけど…<k><p>
+<f3d 0 yuki_02><f3d_i 0><f3d_tl 0>
+<f3d 1 yuki_n><f3d_tl 1>
+で、もし１１８５年なんだとしたら<k>
+新しい年号の覚え方で
+いいのないかなーって…<k><p>
+<f satoru_n><f3d_wa>…いい…ヤツに…<k><p>
+<f yuki_n><f3d_wa>いいヤツに？<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>「ごめん…」
+…と言わせたい鎌倉幕府<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>他にはないでしょうか。<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+つ、次までに考えておくよ…<k><p>
+
+=== ctr_yuki_byebye_05
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f yuki_n><f3d_wa>教えてください！
+新しい年号の覚え方！<k><p>
+<f satoru_n><f3d_wa>えっと、１１８５年だろ？
+だから、えっと…えっと…<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+いいヤツに…<k>
+ゴリ押し<f3d_o 0><f3d_i 1>したい鎌倉幕府<k><p>
+<f yuki_n><f3d_wa>あの、１ついいですか？<k><p>
+<f3d_of 1><f3d_on 0>
+<f satoru_n><f3d_wa>なになに？<k><p>
+<f yuki_n><f3d_wa>その…<k><p>
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+「ゴリ押し」と鎌倉幕府は
+全く関係ないというか…<k><p>
+１１８５は覚えられるけど…<k>
+なんのことだったかわからない
+みたいな…<k><p>
+<f satoru_n><f3d_wa>
+だよね！だよね！わかってる！
+次までにちゃんと考えとくから！<k><p>
+<jump ctr_yuki_byebye_05_02>
+
+=== ctr_yuki_byebye_06
+<f3d 0 yuki_n><f3d_i 0><f3d_tl 0>
+<f yuki_n><f3d_wa>教えてください！
+１１８５年の鎌倉幕府の覚え方！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>「いいハコ作ろう鎌倉幕府」<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 yuki_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 yuki_03><f3d_p 3 2><f3d_tl 3>
+<f yuki_n><f3d_wa>ハコってなんですか？<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+ハコって言うじゃんか…
+ライブハウスのこととかさ<k><p>
+<f3d_o 1><f3d_i 3>
+<f yuki_n><f3d_wa>あー！<k><p>
+<f satoru_n><f3d_wa>
+つまりそういう感覚というか
+ノリで作っちゃおうぜっていう…<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 yuki_n><f3d_i><f3d_tl 0>
+<f yuki_n>
+<pl>さん！<k><p>
+<f satoru_n>なに？<k><p>
+<f yuki_n>
+あの…<k><p>
+僕の家庭教師に
+なっていただけませんか？<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f satoru_n><f3d_wa>！！！<wf 60><k>
+か、<f3d_o 0><f3d_i 1>考えとくよ…<k><p>
+
+=== ctr_yuki_byebye_07
+<f3d 0 yuki_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f yuki_n><f3d_wa>家庭教師の件
+考えといてくださいね！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>う、うん<k><p>

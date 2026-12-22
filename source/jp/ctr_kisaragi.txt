@@ -1,0 +1,256 @@
+# ctr_kisaragi.txt: 19 entries, 1202 Japanese chars
+
+=== ctr_kisaragi_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1>
+<f kisaragi_n><f3d_wa>ごきげんよう<k><p>
+<f satoru_n><f3d_wa>あ、その制服は…<k><p>
+<f kisaragi_n><f3d_wa>ふ…<k><p>
+<f satoru_n><f3d_wa>頭いいんですねー<k><p>
+<f3d_o 0><f3d_i 1>
+<f kisaragi_n><f3d_wa>頭が良過ぎるのも困りものだよ…<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_kisaragi_greet_02
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f kisaragi_n><f3d_wa>
+やあ、ごきげんよう<wf 30><f3d_o 0><f3d_i 2>
+君はいつも幸せそうでいいね<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_kisaragi_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+やあ<k>
+君は過去、愛する人に<k>
+振り向いてもらえなかったことが
+あるかい？<k><p>
+<f satoru_n><f3d_wa>
+僕、まだ中学２年生なんで<k>
+その辺のことはよく
+わからないんですけど…<k><p>
+<f3d_o 0><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+君も経験すればわかるよ…
+この苦しみが…<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_i 0>
+まあ君を見ている限りだと<k>
+いずれ必ず
+経験することになると思うけど…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_kisaragi_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d_o 1><f3d_i 2>
+<f kisaragi_n><f3d_wa>はあ…エリカ…<k><p>
+
+=== ctr_kisaragi_battle_start1
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>始めようか<k><p>
+<f satoru_n><f3d_wa>お願いしまーす！<k><p>
+
+=== ctr_kisaragi_battle_start2_win
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+君…なかなかやるじゃないか…
+この僕を追いつめるなんて…<k><p>
+<f satoru_n><f3d_wa>それほどでも<k><p>
+
+=== ctr_kisaragi_battle_start2_lose
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+気を落とさないでくれよ…<k><f3d_o 0><f3d_i 2>
+君と僕とでは<k>
+もともと持っているものが
+違うんだからね…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_kisaragi_battle_start3
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+決勝戦か…<k><f3d_o 0><f3d_i 2>
+お手やわらかに頼むよ<k><p>
+<f satoru_n><f3d_wa>いえ、全力でいきます！<k><p>
+
+=== ctr_kisaragi_battle_draw
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+引き分けとはまいったな…
+僕にはあまり時間が無いのだが…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_kisaragi_battle_end_win
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>よしっ！<k><p>
+<f kisaragi_n><f3d_wa>
+今日はちょっと
+疲れていたのだよ…<k><p>
+
+=== ctr_kisaragi_battle_end_lose
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+まあ、こんなものだよ…<k>
+もともと持っているものの差…<k>
+それは努力では
+どうすることもできないからね…<k><p>
+<f satoru_n><f3d_wa>なんとでも言ってください…<k><p>
+
+=== ctr_kisaragi_trade_start
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+君にいい知らせがあるよ！<k><p>
+今なら
+僕の「%s」を<k>
+特別に君の
+「%s」と<k><p>
+交換してあげることができるんだ<k><p>
+<f satoru_n><f3d_wa>
+トレードですね
+ちょっとお待ちください<k><p>
+
+=== ctr_kisaragi_trade_please
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+どうだい？
+いい話だろう？<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_kisaragi_trade_ok
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>君は幸せ者だね<k><p>
+<f satoru_n><f3d_wa>どうも…<k><p>
+
+=== ctr_kisaragi_trade_ng
+<f3d 0 kisaragi_01><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+こんないい話を断るのかい！？<k><p>
+<f satoru_n><f3d_wa>
+今は別にいいかなーって…<k><p>
+
+=== ctr_kisaragi_byebye_01
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+小学生の頃、よく<k>
+カンニングをしているのではないか
+と、疑いをかけられてね…<k><p>
+<f satoru_n><f3d_wa>はあ<k><p>
+<f3d_o 0><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+僕より頭のいい生徒は
+いなかったから<k>
+カンニングをしたところで
+正しい答が書けるわけもないのに…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_o 2><f3d_i 0>
+<f kisaragi_n><f3d_wa>僕は不幸だよ<k><p>
+<f satoru_n><f3d_wa>そうなんですか…<k><p>
+
+=== ctr_kisaragi_byebye_02
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+不幸なのは<k>
+頭が良過ぎること以外にも
+あってね…<k><p>
+<f satoru_n><f3d_wa>…なんでしょうか<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_i 0>
+<f3d 1 kisaragi_01><f3d_tl 1>
+<f3d 2 kisaragi_n><f3d_tｌ 2>
+<f kisaragi_n><f3d_wa>
+君は僕のこと<wf 20><k><p><f3d_of 0><f3d_on 1>
+なんて
+ルックスに恵まれているんだ！<wf 30><k><p>
+って<f3d_o 1><f3d_i 2>思っているだろう？<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>
+え<f3d_o 0><f3d_i 1>！？<wf 60><k>
+あ、はい…<k><p>
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+ところがだよ<k><p>
+こんなにルックスに恵まれていても<k>
+たった一人の女性にすら<k>
+振り向いてもらうことが
+できないのだよ…<k><p>
+<f satoru_n><f3d_wa>はあ<k><p>
+<f3d_o 0><f3d_i 1>
+<f kisaragi_n><f3d_wa><sof><s 4>
+エリカ………<wf 40><k><p><son><s -1>
+いや<f3d_o 1><f3d_i 0>
+聞かなかったことにしておくれ<k><p>
+<f satoru_n><f3d_wa>
+思いっきり
+聞いてしまいましたけど…<k><p>
+
+=== ctr_kisaragi_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>いろいろつらそうですね<k><p>
+<f3d_o 1><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+あぁ…なぜなんだ！<k><p>
+こんなに愛しているのに！<k>
+僕に何が欠けているというんだ！<k><p>
+<f satoru_n><f3d_wa>
+欠けてるとかじゃなくて<k>
+彼女…他に好きな人でも
+いるんじゃないですか？<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_01><f3d_tl 0><f3d_on 0>
+<f3d 1 kisaragi_03><f3d_tl 1>
+<f3d 2 kisaragi_02><f3d_tl 2>
+<f kisaragi_n><f3d_wa>
+！！！<wf 40><k><p><f3d_o 0><f3d_i 1>
+ま、まあいい…<k>
+そういうわけだから君
+あまり落ち込まないでくれよ<k><p>
+<f satoru_n><f3d_wa>え？<k><p>
+<f kisaragi_n><f3d_wa>
+僕のようなルックスの持ち主でも
+失恋することがあるほどだ<k><p><f3d_o 1><f3d_i 2>
+…だから君は落ち込むことないよ<k><p>
+<f satoru_n><f3d_wa>それはどうも…<k><p>
+
+=== ctr_kisaragi_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tl 2><f3d_p 2 -2>
+<f kisaragi_n><f3d_wa>
+エリカ…
+いつか僕のことを…<k><p>
+<f satoru_n><f3d_wa>さような<f3d_o 0><f3d_i 2>ら～<k><p>

@@ -1,0 +1,62 @@
+# sub_rujyu_1.txt: 4 entries, 409 Japanese chars
+
+=== sub_rujyu_1_msg_01
+<f3d 0 takumi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 takumi_01><f3d_tl 0>
+<f3d 2 takumi_02><f3d_tl 2.
+<f_nm takumi_n>はぁ…
+ルージュ…<k>
+かわいいなぁ…
+つきあいたいなぁ…<k>
+カードの中から
+出てきてくれないかなぁ…<k><p>
+<f_mon 18>タクミさん…
+タクミさん…<k><p>
+<f3d_of 0><f3d_on 1>
+<f_nm takumi_n>！？<k><p>
+<f_mon 18>ここよ、ここ<k><p>
+<f_nm takumi_n>カードがしゃべった！<k><p>
+<f_mon 18>毎日話しかけられてたら
+そりゃ一言、言いたくもなるわ<k><p>
+<j_c sub_rujyu_1_msg_02>
+
+=== sub_rujyu_1_msg_02
+<f_nm takumi_n>ぼ、僕に言いたいことがあるの？<k><p>
+<f_mon 18>あなたは私を好きだというけど、
+それって本気で言ってるの？<k><p>
+<f3d_of 1><f3d_on 0>
+<f_nm takumi_n>もちろんだよ！<k><p>
+<f_mon 18>じゃあ、ききたいんだけど、<k>
+いざっていう時、
+私を守ってくれるのかしら<k><p>
+<f_nm takumi_n>命をかけて守るとも！<k><p>
+<f_mon 18>本当かしら<k><p>
+<f_nm takumi_n>本当だとも！<k><p>
+<j_c sub_rujyu_1_msg_03>
+
+=== sub_rujyu_1_msg_03
+<f_mon 18>じゃ証明して<k><p>
+<f3d_of 0><f3d_on 1>
+<f_nm takumi_n>証明…<k><p>
+<f_mon 18>私を守るって証明して<k><p>
+<f_nm takumi_n>どうやって…<k><p>
+<f_mon 18>バトルで私が敵に倒されないように
+守って欲しいの<k><p>
+<f3d_of 1><f3d_on 0>
+<f_nm takumi_n>い、いいとも！<k>
+<f3d_of 0><f3d_on 2>
+しかし、
+対戦する相手がいないからなぁ…<k><p>
+<f_mon 18>いるじゃない<k>
+あなたの作った自作のマシーンと
+戦えばいいでしょ<k><p>
+<f3d_of 2><f3d_on 0>
+<f_nm takumi_n>おおっ！そうか！<k><p>
+<j_c sub_rujyu_1_msg_04>
+
+=== sub_rujyu_1_msg_04
+<f_mon 18>絶対に守ってよ！？<k>
+守れなかったらどういうことになるか
+わかってるわね<k><p>
+<f_nm takumi_n>守る…必ず守り抜いてみせる…！<k><p>
+<j sub_rujyu_1_msg_05>

@@ -1,0 +1,161 @@
+=== sc1_1_msg_01
+<wf 30><fi_m 0><fw><sof>
+<center>The end...<wf 40><p>
+<center>THUNDER!!!<se 49><wf 120>
+<win_off><p>
+<fo_m vf><fw>
+<excmd bgoff_sub vw_01 0>
+
+<excmd bgload_sub vw_02 0>
+<fi_m vf><fw>
+<f announcer_n><win_on>
+<l_l>A fierce battle
+on the edge!<wf 90><p>
+How will this
+match end?<wf 120><p>
+<win_off>
+<bg_sub cardhero><excmd bgoff_sub vw_02 0><son>
+<bgm_silent 25 vf><f3d 0 satoru_09><f3d_p 0 1><f3d 1 satoru_07><f3d_p 1 1><f3d_i 0><f satoru_1><f3d 2 announcer_01><f3d_i 2><f3d_p 2 -2><f3d_wa>
+<f3d_of 1>
+<win_on>
+(Huh? A battle?
+Who's that?<k><p>
+What's going
+on?)<k><p>
+<f haha_n>
+<pl>! <pl>!<k><p>
+Still watching
+that TV?<k><p>
+You'll be late!<k><p>
+<f satoru_1>Well, something
+cool's on TV...<k><p>
+<f haha_n>
+Come on, hurry!
+Forgot anything?<k><p>
+<f satoru_1><f3d_of 0><f3d_on 1><f3d_wa>
+Tch.
+I'm off!<k><p><win_off><f3d_o 1><f3d_wa><fo_a 180><fw>
+
+=== sc1_1_msg_02
+<bgm 100 0>
+<f3d 0 haruka_07><f3d 1 haruka_10><f3d_ri 0>
+<f haruka_1><f3d_wa>
+<pl>~
+Mornin'!<k><p>
+<f3d 0 satoru_08><f3d_i 0><f3d_tr 0><f satoru_1><f3d_wa>
+Oh, Haruka.
+Hey.<k><p>
+<f3d 0 haruka_07><f3d_i 0><f3d_tl 0><f haruka_1><f3d_wa>
+Did you see TV
+this morning?<k><p>
+Kiriwo looked
+so cool~!<k><p>
+<f satoru_1>
+Ah, so that's
+what it was...<k><p>
+<f haruka_1>
+<f3d_o 0><f3d_i 1><f3d_wa>
+Yeah, yeah!
+<color 1>Card<se 19> Hero!<color 0><k><p>
+<f satoru_1>
+Huh...?
+Card Hero?<k><p>
+<jump sc1_1_msg_03>
+
+=== sc1_1_msg_03
+<f3d 0 satoru_09><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_07><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_10><f3d_tl 2><f3d_p 2 2>
+<f haruka_1><f3d_wa>
+Huh? Weren't you
+watching TV?<k><p>
+<f3d_o 1><f3d_i 2><f3d_wa>
+It's called
+Card Hero!<k><p>
+Never heard of
+it? It's huge<k><p>
+right now!<k><p>
+<f satoru_1>
+Is it?<k><p>
+<f3d_oa><f3d_wa><win_off><fo_m f><fw>
+<excmd bgload_sub vw_03 0>
+<fi_m 60><fw>
+<l_l><f haruka_1><wf 30><win_on>
+Ta-daaa! These
+are the cards!<k><p>
+<f satoru_1>
+Whoa.
+That's cool.<k><p>
+<jump sc1_1_msg_04>
+
+=== sc1_1_msg_04
+<f haruka_1>
+That kid on TV
+is Kiriwo.<k><p>
+And guess what!<k><p>
+He made Japan's
+very first<k><p>
+<se 33>Card Hero Club
+at his school!<k><p>
+<f satoru_1>Huh.<k><p>
+<f haruka_1>
+"Share this fun
+game with pals!"<k><p>
+I get wanting
+to do that!<k><p>
+Starting a real
+school club,<k><p>
+though... That's
+pretty wild!<k><p>
+<f satoru_1>
+Yeah... I agree.<k><p>
+<j sc1_1_msg_04_02>
+
+=== sc1_1_msg_04_02
+<f haruka_1>
+They aired a TV
+special on it~<k><p>
+The station got
+flooded with<k><p>
+phone calls!<k><p>
+Now kids all
+over copied him<k><p>
+and started
+clubs in town!<k><p>
+Amazing, right!<k><p>
+<f satoru_1>
+Amazing~<k><p>
+<f haruka_1>
+And~!
+Now at last~<k><p>
+<shake 10><se 19>A national
+tournament is<k><p>
+being held!<k><p>
+Kiriwo is the
+top favorite!<k><p>
+<f satoru_1>
+Huh.
+Really.<k><p><win_off><wf 40>
+<excmd bgoff_sub vw_03 3>
+<jump sc1_1_msg_05>
+
+=== sc1_1_msg_05
+<f3d 0 haruka_10><f3d 1 haruka_09><f3d 2 haruka_07><f3d_i 0><f3d_t 0><f haruka_1><f3d_wa><win_on>
+So, listen...
+I was thinking~<k><p><win_off>
+<bgm_set_silent_vol 0>
+<se 10><se_w 180>
+<l_l><win_on>
+.........<k><p>
+<f sensei_n>All right, take
+your seats!<k><p>
+<f haruka_1>
+<f3d_o 0><f3d_i 1><f3d_wa>
+Whaaat? It was
+getting good~<k><p>
+<f3d_o 0><f3d_i 2><f3d_wa>
+<pl>, more
+after school.<k><p><f3d_oa><f3d_wa>
+<f3d 0 satoru_09><f3d_i 0><f3d_t 0><f satoru_1><f3d_wa>
+O-okay.<k><p><win_off><fo_a 120><fw>
+<bgm_stop 120>

@@ -1,0 +1,8 @@
+=== tournament_3_C_msg_01
+<bgm 90 slow>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1>
+<f satoru_n><f3d_wa>
+A draw.........<k><wf 40><p>
+<f3d_o 0><f3d_i 1>
+One more time!<k><p>

@@ -1,0 +1,135 @@
+# spd_scene1_4.txt: 5 entries, 647 Japanese chars
+
+=== sc1_4_msg_01
+<bgm 109 slow>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0><f haruka_n><f3d_wa>
+<shake 0>
+ちょっと
+ひどーーーいっ！！！！！<k><p><f3d_of 0><f3d_wa>
+<f3d 0 satoru_04><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+<se 13>やったぜ！
+初試合でイキナリ勝利！！！<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_14><f3d_i 0><f3d_tr 0><f haruka_n><f3d_wa>
+<f3d 2 haruka_02><f3d_tr 2>
+<f3d 1 haruka_01><f3d_tr 1>
+<shake 0>本気でクヤシーーーっ！！！<k><p><f3d_wa>
+<f satoru_n><f3d_Wa>相手が悪かったな<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_Wa>
+あーあ…<f3d_of 2><f3d_on 1><k>
+でも面白いねコレ<k><p>
+<j sc1_4_msg_01_02>
+
+=== sc1_4_msg_01_02
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl>
+<f3d 2 haruka_05><f3d_p 2 -1><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_Wa>やったことあったんじゃないの？<k><p>
+<f haruka_n><f3d_Wa>あ…あるある
+前から面白いと思ってた<k><p>
+<f3d_o 0><f3d_i 2>
+ってかさー
+モンスターがビヨーン！とか<k>
+<se 33>すごくない！？
+感動した！！<k><p><bgm_stop normal>
+<f satoru_n><f3d_wa>どう考えても初めてだろ<k><p><f3d_of 2>
+<jump sc1_4_msg_01_03>
+
+=== sc1_4_msg_01_03
+<f3d 0 satoru_n><f3d 2 satoru_01><f3d_i 0><f3d 1 ichijo_n><f3d_ri 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f ichijo_n><f3d_wa>
+<f ichijo_n><f3d_Wa>喜んでもらえて嬉しいよ！<k><p>
+さてと…<bgm_s 120>それじゃ<k>
+勝った<pl>君には
+カードをプレゼントしようかな。<k><p>
+<@>
+<f3d_o 0><f3d_i 2><f3d_tr 2><f3d_p 2 -2><f satoru_n><f3d_wa>
+え！
+マジですか！？<k><p>
+<f ichijo_n>はい、これ。<k><p>
+<f satoru_n>
+おっ！
+なんだろー<k><p>
+<f_of>
+<se 14><excmd show_card 0 1 0>
+<center><color 2><cd 1>をＧＥＴした！<k><p><color 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_04><f3d_i 0><f3d_t 0>
+<l_l><f satoru_n><f3d_wa><win_on><se 12>やったぜ！
+新しいカードだー！<k><p>
+ワリィな、ハルカ！<k><p><f3d_of 0><f3d_wa>
+<jump sc1_4_msg_02>
+
+=== sc1_4_msg_02
+<f3d 0 haruka_04><f3d 1 haruka_14><f3d_i 0><f haruka_n><f3d_wa>
+<shake 0>ちょっとぉー
+私もカード欲しい<k><p>
+<f satoru_n>お前は負けたんだから
+しょうがねえだろ<k><p>
+<f haruka_n>
+<se 31>そんなぁー<wf 40><k><p>
+<f3d_of 0><f3d_on 1><f3d_tr 1><f3d_wa><se 17>
+<shake 0>欲しい<shake 0>欲しい<shake 0>欲しい！！！<k><p><f3d_of 1><f3d_wa>
+<f3d 0 ichijo_01><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+そっかそっか<k>
+いいよ！<k><p>
+ハルカ君にも<k>
+初試合の記念に<se 33>
+<cd 1>をあげちゃおう！<k><p>
+<f3d 0 haruka_16><f3d 1 haruka_03><f3d_on 0><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+え！
+ほんとですか！？<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+やったぁー！！！<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+マナトットは<k>
+スパルタスより
+１つＨＰが高いんだよ。<k><p>
+是非使ってみてね。<k><p>
+<j sc1_4_msg_03>
+
+=== sc1_4_msg_03
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0><f satoru_n><f3d_wa>
+へ～え！<k><p>
+カードって実は
+いろんなのがあるのかな？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+うん、他にもね
+いっぱい種類があるよ！<k><p>
+駅前の商店街に<k>
+<color 1><se 33>マルヒゲ屋<color 0>っていう
+カードショップがあるから<k>
+今から２人で
+行ってみたらどうかな？<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_05><f3d 2 haruka_01><f3d_i 0>
+<f3d 1 satoru_00><f3d 3 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1>
+<f haruka_n><f3d_wa>
+行く行く！行きます！<k>
+<f3d_o 0><f3d_i 2><f3d_p 2 -1><f3d_wa>
+行こ！<pl>！<k><p>
+<f3d_o 1><f3d_i 3><f3d_p 3 1><f satoru_n><f3d_wa>
+よし、行くか！<k><p><f3d_oa><f3d_wa><bgm_st 25 4>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 2>
+んっ！<k><p>
+<f3d 0 haruka_n><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+どしたの？<k><p>
+<f satoru_n>
+<se 33>メールがきたっぽい…<k><p>
+<f haruka_n>
+誰から？<k><p>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n>
+…まあいいや、あとで見るわ<k><f3d_o 0><f3d_i 1>
+早くお店、行きたいし！<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+よし！
+じゃ、急ご！<k><p><fo_a 120><fw>

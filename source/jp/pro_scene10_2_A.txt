@@ -1,0 +1,74 @@
+# pro_scene10_2_A.txt: 3 entries, 316 Japanese chars
+
+=== sc10_2_A_msg_01
+<bgm 124 0>
+<f3d 0 usami_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 usami_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f usami_n><f3d_wa>
+おめでとうございます！
+<pl>様！<k><p>
+ついに<k>
+<se 33>マスターＸへの挑戦権を
+獲得されましたね！<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+幻のマスターを
+手に入れるチャンス…か！<k><p>
+<f3d_of 0><f3d_on 1>
+<f usami_n><f3d_wa>
+特別ルームはこの奥です！
+どうぞお進みください！<k><p><bgm_stop_normal>
+
+=== sc10_2_A_msg_02
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>………<k><p>
+<bgm 77 slow><f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_14><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+お、お前がマスターＸか！
+ぶっ倒してやるから覚悟しろよ！<k><p>
+………
+………<k>
+<f3d_o 0><f3d_i 1>
+なんちゃって
+へへ…こんにちは<k><p>
+<f3d_of 1>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あ、あれ…？
+こんにちは<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>（しゃべらないのか！）<k><p>
+<jump sc10_2_A_msg_03>
+
+=== sc10_2_A_msg_03
+<f3d 0 master_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f master_n><f3d_wa>………<k><p>
+<f satoru_n><f3d_wa>
+（う～ん…<k>
+　一言もしゃべらないのに
+　すごい存在感だ…<k><p>
+　さすが世界最強だけあるな）<k><p>
+<f master_n><f3d_wa>………<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+あの…バトル…
+始めていいんでしょうか…<k><p>
+<f3d_of 2>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+よくわかんねーけど
+始めちまうか！<k><p>
+バトルスタートだ！<k><p><bgm_stop normal>

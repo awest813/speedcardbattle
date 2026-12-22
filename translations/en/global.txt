@@ -1,0 +1,1991 @@
+=== c_nm_000
+Opponent
+
+=== c_nm_001
+Master
+
+=== c_nm_002
+Black Master
+
+=== c_nm_003
+White Master
+
+=== c_nm_004
+Wonder Master
+
+=== c_nm_005
+Wonder Master
+
+=== c_nm_006
+Wonder Master
+
+=== c_nm_007
+Wonder Master
+
+=== c_nm_008
+Great Master
+
+=== c_nm_009
+Great Master
+
+=== c_nm_010
+Great Master
+
+=== c_nm_011
+Great Master
+
+=== c_nm_012
+Manatot
+
+=== c_nm_014
+Papatot
+
+=== c_nm_015
+Geira
+
+=== c_nm_018
+Popple
+
+=== c_nm_020
+Raga Popple
+
+=== c_nm_021
+El Sol
+
+=== c_nm_023
+Takokke
+
+=== c_nm_025
+Bomzo
+
+=== c_nm_027
+Bomb King
+
+=== c_nm_028
+Godslayer
+
+=== c_nm_030
+Fang King Basara
+
+=== c_nm_031
+Assassin
+
+=== c_nm_033
+Jareth
+
+=== c_nm_035
+Jarrett
+
+=== c_nm_036
+Polis Spinner
+
+=== c_nm_038
+El Spinner
+
+=== c_nm_039
+Beyond
+
+=== c_nm_041
+Rouge
+
+=== c_nm_044
+Manx
+
+=== c_nm_045
+Yanbaru
+
+=== c_nm_047
+Gantas
+
+=== c_nm_049
+Megantas
+
+=== c_nm_050
+Maverick
+
+=== c_nm_051
+Killer Bee
+
+=== c_nm_054
+Zeck
+
+=== c_nm_055
+Healing
+
+=== c_nm_056
+Iron Shield
+
+=== c_nm_057
+Power Down
+
+=== c_nm_058
+Wake Up
+
+=== c_nm_059
+Re-Shuffle
+
+=== c_nm_060
+Draw 5
+
+=== c_nm_061
+Level Change
+
+=== c_nm_062
+Berserk Power
+
+=== c_nm_063
+Thunder
+
+=== c_nm_064
+Power Up
+
+=== c_nm_065
+Kamuro
+
+=== c_nm_067
+Witch Yoshino
+
+=== c_nm_068
+Raffy
+
+=== c_nm_070
+Holy Beast Raffio
+
+=== c_nm_071
+Yummy
+
+=== c_nm_073
+Tetoka
+
+=== c_nm_075
+Donga Donga
+
+=== c_nm_076
+Ganp
+
+=== c_nm_078
+Adra
+
+=== c_nm_080
+Ice King Coldra
+
+=== c_nm_081
+Fool
+
+=== c_nm_083
+Lambda
+
+=== c_nm_085
+Count Blood
+
+=== c_nm_086
+Barbas
+
+=== c_nm_088
+Puff
+
+=== c_nm_090
+Fleur
+
+=== c_nm_091
+Unifone
+
+=== c_nm_093
+Claire
+
+=== c_nm_095
+Opus
+
+=== c_nm_096
+Latine
+
+=== c_nm_098
+Kamaitachi
+
+=== c_nm_099
+Escape
+
+=== c_nm_100
+Plus Stone
+
+=== c_nm_101
+Skill Seal
+
+=== c_nm_102
+Power 2
+
+=== c_nm_103
+Devil's Dance
+
+=== c_nm_104
+Earth's Wrath
+
+=== c_nm_105
+Warp
+
+=== c_nm_106
+Twilight Wind
+
+=== c_nm_107
+Healing Light
+
+=== c_nm_108
+Taunt
+
+=== c_nm_109
+Gospel Bell
+
+=== c_nm_110
+Din
+
+=== c_nm_111
+Wild Bull
+
+=== c_nm_112
+Zes
+
+=== c_nm_113
+Centurias
+
+=== c_nm_116
+Raon
+
+=== c_nm_118
+Leon
+
+=== c_nm_120
+Lord Mantis
+
+=== c_nm_122
+Messiah
+
+=== c_nm_123
+Nutsrockle
+
+=== c_nm_124
+True Hero Dyne
+
+=== c_nm_127
+Oyakodake
+
+=== c_nm_129
+Val Cannon
+
+=== c_nm_131
+Mad Dummy
+
+=== c_nm_132
+Low Stone
+
+=== c_nm_133
+Card Search
+
+=== c_nm_134
+Spark
+
+=== c_nm_135
+Sort Card
+
+=== c_nm_136
+Mad Fire
+
+=== c_nm_137
+Temptation
+
+=== c_nm_138
+Steel Shield
+
+=== c_nm_139
+Rotation
+
+=== c_nm_140
+Goddess' Grace
+
+=== c_nm_141
+Shamura
+
+=== c_nm_142
+Red Dragon Kiba
+
+=== c_nm_144
+Flamefang Agito
+
+=== c_nm_146
+Gaunt
+
+=== c_nm_148
+Unknown
+
+=== c_nm_150
+Pure
+
+=== c_nm_152
+Iron Fist Sigma
+
+=== c_nm_155
+Loboon
+
+=== c_nm_156
+Pygmy
+
+=== c_nm_158
+Margis
+
+=== c_nm_159
+Refresh
+
+=== c_nm_160
+Dark Hole
+
+=== c_nm_161
+Black Rain
+
+=== c_nm_162
+Curse Bind
+
+=== c_nm_163
+Return
+
+=== c_nm_164
+Bi Stone
+
+=== c_nm_165
+Dragon Shield
+
+=== c_nm_166
+Purify
+
+=== c_nm_167
+Soul Charge
+
+=== c_nm_168
+Scapegoat
+
+=== c_nm_169
+Phantom Mirror
+
+=== c_nm_170
+Morgan
+
+=== c_nm_172
+Citrus
+
+=== c_nm_173
+Phoenix
+
+=== c_nm_175
+Anywhere
+
+=== c_nm_176
+Death Chain
+
+=== c_nm_177
+Double Shield
+
+=== c_nm_178
+Grave Robber
+
+=== c_nm_179
+Fuyou
+
+=== c_nm_181
+Mutan
+
+=== c_nm_183
+Level Lock
+
+=== c_nm_184
+Regenerate
+
+=== c_nm_185
+Griffin
+
+=== c_nm_187
+Crystal Wall
+
+=== c_nm_188
+T3-00
+
+=== c_nm_189
+Gigantas
+
+=== c_nm_190
+Ganga Ganga
+
+=== c_nm_191
+War King Bridra
+
+=== c_nm_192
+Fareina
+
+=== c_nm_193
+Saint Sophias
+
+=== c_nm_194
+Heatron
+
+=== c_nm_196
+Zombie
+
+=== c_nm_197
+Zombie Again
+
+=== c_nm_200
+Evil God Janus
+
+=== c_nm_201
+Spartas
+
+=== c_nm_203
+Spartas Awakened
+
+=== c_nm_204
+Exchange
+
+=== c_nm_205
+Shadow Curse
+
+=== c_nm_206
+Ara Popple
+
+=== c_nm_207
+Glass Shield
+
+=== c_nm_208
+Tree Saint Orint
+
+=== c_nm_209
+Shift Change
+
+=== c_nm_210
+Daros
+
+=== c_nm_211
+Ghost Sheep
+
+=== c_nm_213
+Byogle
+
+=== c_nm_214
+Phantom
+
+=== c_nm_216
+Valter
+
+=== c_nm_217
+Hollow Dyne
+
+=== c_nm_220
+Noir
+
+=== c_nm_223
+Octolos
+
+=== c_nm_226
+Death Sheep
+
+=== c_nm_228
+Ash & Lolo
+
+=== c_nm_230
+Ash
+
+=== c_nm_232
+Gungnir
+
+=== c_atk_nm_00
+Attack
+
+=== c_atk_nm_01
+Fang King Slash
+
+=== c_atk_nm_02
+Shot
+
+=== c_atk_nm_03
+Big Blast
+
+=== c_atk_nm_04
+Dyne Slash
+
+=== c_atk_nm_05
+Fire Soul
+
+=== c_atk_nm_06
+Sonic Punch
+
+=== c_atk_nm_07
+Self-Destruct
+
+=== c_atk_nm_08
+Heat Blade
+
+=== c_atk_nm_09
+Holy Hand
+
+=== c_atk_nm_10
+Megido Flame
+
+=== c_atk_nm_11
+Tiger King Fist
+
+=== c_atk_nm_12
+Astro Horn
+
+=== c_atk_nm_13
+Dragon Tail
+
+=== c_atk_nm_14
+Life Drain
+
+=== c_atk_nm_15
+Hollow Slash
+
+=== c_spec_nm_00
+Mana Change
+
+=== c_spec_nm_01
+Dark Breath
+
+=== c_spec_nm_02
+Jackpot
+
+=== c_spec_nm_03
+Smart Beam
+
+=== c_spec_nm_04
+Storm Bomb
+
+=== c_spec_nm_05
+Tornado Bomb
+
+=== c_spec_nm_06
+Shockwave
+
+=== c_spec_nm_07
+Flash Strike
+
+=== c_spec_nm_08
+Through Shot
+
+=== c_spec_nm_09
+Shine Arrow
+
+=== c_spec_nm_10
+Aero Shoot
+
+=== c_spec_nm_11
+Love Flash
+
+=== c_spec_nm_12
+Ki Blast
+
+=== c_spec_nm_13
+Wild Claw
+
+=== c_spec_nm_14
+Bazooka
+
+=== c_spec_nm_15
+Mega Buster
+
+=== c_spec_nm_16
+Bullet
+
+=== c_spec_nm_17
+Killer Needle
+
+=== c_spec_nm_18
+Death Boomerang
+
+=== c_spec_nm_19
+Bone Shot
+
+=== c_spec_nm_20
+Sonic Flare
+
+=== c_spec_nm_21
+Gimme That
+
+=== c_spec_nm_22
+Level Down
+
+=== c_spec_nm_23
+Level Move
+
+=== c_spec_nm_24
+Heaven's Door
+
+=== c_spec_nm_25
+White Breath
+
+=== c_spec_nm_26
+Cold Breath
+
+=== c_spec_nm_27
+Taunt
+
+=== c_spec_nm_28
+Omega Beam
+
+=== c_spec_nm_29
+Blood Drain
+
+=== c_spec_nm_30
+Gospel Flower
+
+=== c_spec_nm_31
+Dream Light
+
+=== c_spec_nm_32
+Wake Horn
+
+=== c_spec_nm_33
+Break Horn
+
+=== c_spec_nm_34
+Wash
+
+=== c_spec_nm_35
+Warp
+
+=== c_spec_nm_36
+Healing
+
+=== c_spec_nm_37
+Healing Light
+
+=== c_spec_nm_38
+Thunder Blast
+
+=== c_spec_nm_39
+Power Horn
+
+=== c_spec_nm_40
+Gemini Lance
+
+=== c_spec_nm_41
+Drill Break
+
+=== c_spec_nm_42
+Cursed Blade
+
+=== c_spec_nm_43
+Healing Wings
+
+=== c_spec_nm_44
+Burst Mushroom
+
+=== c_spec_nm_45
+Rail Cannon
+
+=== c_spec_nm_46
+Mad Hole
+
+=== c_spec_nm_47
+Power Charge
+
+=== c_spec_nm_48
+Level Up
+
+=== c_spec_nm_49
+Spike Ball
+
+=== c_spec_nm_50
+True Name Book
+
+=== c_spec_nm_51
+Arc Drive
+
+=== c_spec_nm_52
+Flame Spear
+
+=== c_spec_nm_53
+Twinblade　Yang
+
+=== c_spec_nm_54
+Twinblade　Yin
+
+=== c_spec_nm_55
+Back Claw
+
+=== c_spec_nm_56
+Life Drain
+
+=== c_spec_nm_57
+Regenerate
+
+=== c_spec_nm_58
+Final Cry
+
+=== c_spec_nm_59
+Mystic Mushroom
+
+=== c_spec_nm_60
+Draw Force
+
+=== c_spec_nm_61
+Level Lock
+
+=== c_spec_nm_62
+Aero Turn
+
+=== c_spec_nm_63
+Soul Switch
+
+=== c_spec_nm_64
+Magic Bullet
+
+=== c_spec_nm_65
+Love Flare
+
+=== c_spec_nm_66
+Wyvern Lolo
+
+=== c_spec_nm_67
+Sweep
+
+=== c_act_nm_00
+Null
+
+=== c_act_nm_01
+Turn Reset
+
+=== c_act_nm_02
+End Turn
+
+=== c_act_nm_03
+Auto Advance
+
+=== c_act_nm_04
+Draw Card
+
+=== c_act_nm_05
+Place Master
+
+=== c_act_nm_06
+Level Up
+
+=== c_act_nm_07
+Super Up
+
+=== c_act_nm_08
+Attack Cleanup
+
+=== c_act_nm_09
+Summon
+
+=== c_act_nm_10
+Move
+
+=== c_act_nm_11
+Normal Atk/Master
+
+=== c_act_nm_12
+Normal Attack
+
+=== c_act_nm_13
+Normal Attack
+
+=== c_act_nm_14
+Normal Attack
+
+=== c_act_nm_15
+Normal Attack
+
+=== c_act_nm_16
+Skill Attack
+
+=== c_act_nm_17
+Skill Atk/Leave
+
+=== c_act_nm_18
+Skill Atk/Chance
+
+=== c_act_nm_19
+Skill Atk/Cross
+
+=== c_act_nm_20
+Skill Atk/Area
+
+=== c_act_nm_21
+Skill Atk/Move
+
+=== c_act_nm_22
+Column Attack
+
+=== c_act_nm_23
+Pierce Attack
+
+=== c_act_nm_24
+Fading Line Atk
+
+=== c_act_nm_25
+Power Up
+
+=== c_act_nm_26
+Kamaitachi
+
+=== c_act_nm_27
+Attack All
+
+=== c_act_nm_28
+Drain Attack
+
+=== c_act_nm_29
+D Attack
+
+=== c_act_nm_30
+D Attack/Drain
+
+=== c_act_nm_31
+D Atk/Lost HP
+
+=== c_act_nm_32
+Level D Attack
+
+=== c_act_nm_33
+D Attack/Chance
+
+=== c_act_nm_34
+HP Recovery
+
+=== c_act_nm_35
+Warp
+
+=== c_act_nm_36
+Rotation
+
+=== c_act_nm_37
+Iron Shield
+
+=== c_act_nm_38
+Double Shield
+
+=== c_act_nm_39
+Steel Shield
+
+=== c_act_nm_40
+Dragon Shield
+
+=== c_act_nm_41
+Power Up
+
+=== c_act_nm_42
+Power 2
+
+=== c_act_nm_43
+Power Down
+
+=== c_act_nm_44
+Berserk Power
+
+=== c_act_nm_45
+Level Up
+
+=== c_act_nm_46
+Level Down
+
+=== c_act_nm_47
+Level Change
+
+=== c_act_nm_48
+Bye-Bye
+
+=== c_act_nm_49
+Wash
+
+=== c_act_nm_50
+Goddess' Grace
+
+=== c_act_nm_51
+Temptation
+
+=== c_act_nm_52
+Phantom Mirror
+
+=== c_act_nm_53
+Mana Change
+
+=== c_act_nm_54
+Papa Copy
+
+=== c_act_nm_55
+Regenerate
+
+=== c_act_nm_56
+Freeze
+
+=== c_act_nm_57
+Bind Damage
+
+=== c_act_nm_58
+Taunt
+
+=== c_act_nm_59
+Skill Seal
+
+=== c_act_nm_60
+Bi Stone
+
+=== c_act_nm_61
+Dark Hole
+
+=== c_act_nm_62
+Curse Bind
+
+=== c_act_nm_63
+Anywhere
+
+=== c_act_nm_64
+Death Chain
+
+=== c_act_nm_65
+Crystal Wall
+
+=== c_act_nm_66
+Twilight Wind
+
+=== c_act_nm_67
+Purify
+
+=== c_act_nm_68
+Merge
+
+=== c_act_nm_69
+Level Move
+
+=== c_act_nm_70
+Level Lock
+
+=== c_act_nm_71
+Grave Robber
+
+=== c_act_nm_72
+Damage Curse
+
+=== c_act_nm_73
+Stone Curse
+
+=== c_act_nm_74
+Damage Curse
+
+=== c_act_nm_75
+Stone Curse
+
+=== c_act_nm_76
+Trait Level Gift
+
+=== c_act_nm_77
+Trait Gift(Super)
+
+=== c_act_nm_78
+Awaken
+
+=== c_act_nm_79
+Glass Shield
+
+=== c_act_nm_80
+Random Effect
+
+=== c_act_nm_81
+Shift Change
+
+=== c_act_nm_82
+Skill Atk/Rotate
+
+=== c_act_nm_83
+Lv Up/Vanish if MAX
+
+=== c_act_nm_84
+Warp Attack
+
+=== c_act_nm_85
+End Special Act
+
+=== c_act_nm_86
+AI Score Eval
+
+=== c_act_nm_87
+Card Search
+
+=== c_act_nm_88
+Draw 5
+
+=== c_act_nm_89
+Exchange
+
+=== c_act_nm_90
+Low Stone
+
+=== c_act_nm_91
+Plus Stone
+
+=== c_act_nm_92
+Refresh
+
+=== c_act_nm_93
+Re-Shuffle
+
+=== c_act_nm_94
+Return
+
+=== c_act_nm_95
+Scapegoat
+
+=== c_act_nm_96
+Wake Up
+
+=== c_act_nm_97
+Draw 1
+
+=== c_act_nm_98
+Charge Up
+
+=== c_act_nm_99
+Perori Stone
+
+=== c_act_nm_100
+Power Up
+
+=== c_act_nm_101
+Shadow Curse
+
+=== c_act_nm_102
+W Attack
+
+=== c_act_nm_103
+Transform
+
+=== c_act_nm_104
+Sort
+
+=== c_act_nm_105
+Summon/No Cost
+
+=== c_act_nm_106
+Summon/Wake Up
+
+=== c_act_nm_107
+Speed Place Cancel
+
+=== c_act_nm_108
+Redraw
+
+=== c_act_nm_109
+Skill Atk/Reloc
+
+=== c_act_nm_110
+Skill Atk/Once
+
+=== c_act_nm_111
+Sort(Execute)
+
+=== c_act_nm_112
+Banish
+
+=== c_act_nm_113
+Wait
+
+=== c_act_nm_114
+Make Card
+
+=== c_act_nm_115
+Give Up
+
+=== c_act_nm_116
+Discard Hand
+
+=== c_act_nm_117
+Gimme That
+
+=== c_act_nm_118
+Wake Up+Attack
+
+=== c_hlp_014
+Turns a monster into
+Manatot for good,
+but HP stays the same.
+
+"Manatot"
+Level Up from LV2.
+
+=== c_hlp_020
+Adds 4 stones to
+the Master.
+
+
+"Popple"
+Level Up from LV2.
+
+=== c_hlp_027
+"Bomzo"
+Level Up from LV2.
+
+=== c_hlp_030
+"Godslayer"
+Level Up from LV2.
+
+=== c_hlp_035
+"Jareth"
+Level Up from LV2.
+
+=== c_hlp_038
+"Polis Spinner"
+Level Up from LV2.
+
+=== c_hlp_049
+"Gantas"
+Level Up from LV2.
+
+=== c_hlp_055
+[Heal Magic]
+
+Restores 2 HP to
+a monster.
+
+=== c_hlp_056
+[Shield Magic]
+
+Protects 1 monster
+with a shield that
+cuts power taken
+by 1.
+
+=== c_hlp_057
+[Power Magic]
+
+Lowers power by 1.
+
+=== c_hlp_058
+[Card Magic]
+
+Brings out a
+preparing monster.
+
+=== c_hlp_059
+[Card Magic]
+
+Returns your hand
+to the deck,
+shuffles, and
+redraws.
+
+=== c_hlp_060
+[Card Magic]
+
+Draw cards until
+you have 5 in hand.
+
+=== c_hlp_061
+[Level Magic]
+
+Randomly changes
+a monster's level
+by 1.
+
+=== c_hlp_062
+[Power Magic]
+Raises a monster's
+power by 1, but it
+takes 1 damage
+when attacking.
+
+=== c_hlp_063
+[Attack Magic]
+
+Drops a 3-power
+bolt anywhere
+you like.
+
+=== c_hlp_064
+[Power Magic]
+
+Raises power by 1.
+
+=== c_hlp_067
+"Kamuro"
+Level Up from LV2.
+
+=== c_hlp_070
+"Raffy"
+Level Up from LV2.
+
+=== c_hlp_072
+Absorbs 2 of the
+Master's stones.
+
+=== c_hlp_074
+Levels a monster
+down.
+
+=== c_hlp_075
+Levels 1 monster
+down and another
+monster up.
+
+"Tetoka"
+Level Up from LV2.
+
+=== c_hlp_077
+Removes a monster
+from the field.
+
+=== c_hlp_079
+The foe can't act
+until it takes
+damage.
+
+=== c_hlp_080
+Freezes a Master or
+monster in place
+until it takes
+damage.
+
+"Adra"
+Level Up from LV2.
+
+=== c_hlp_082
+Draws 1 foe in and
+becomes a decoy.
+
+=== c_hlp_085
+Deals 1 damage to
+1 foe, then drains
+1 HP to heal.
+
+=== c_hlp_089
+Levels a monster
+up, then leaves
+the field.
+
+=== c_hlp_090
+Levels a monster
+up, but ones at
+max level vanish.
+
+"Barbas & Puff"
+Level Up from LV2.
+
+=== c_hlp_092
+Brings out a
+preparing monster.
+LV2 also attacks.
+
+=== c_hlp_094
+Erases all effects
+on 1 monster.
+
+=== c_hlp_095
+Swaps the places of
+2 foes or 2 allies.
+
+=== c_hlp_097
+Restores HP.
+At LV2, can heal
+the Master too.
+
+=== c_hlp_098
+[Attack Magic]
+
+Hits a foe's or
+ally's front row
+with 1 power.
+
+=== c_hlp_099
+[Special Magic]
+
+Removes your own
+monster from
+the field.
+
+=== c_hlp_100
+[Stone Magic]
+
+Adds 1-3 stones
+to the Master.
+
+=== c_hlp_101
+[Special Magic]
+
+Seals 1 skill so
+it can't be used.
+
+=== c_hlp_102
+[Power Magic]
+
+Sets power to 2.
+
+=== c_hlp_103
+[Level Magic]
+
+Levels a monster
+down.
+
+=== c_hlp_104
+[Attack Magic]
+
+Hits the whole
+field with
+3 power.
+
+=== c_hlp_105
+[Space Magic]
+Swaps the places of
+2 foes or 2 of your
+own monsters.
+
+=== c_hlp_106
+[Special Magic]
+
+Erases all effects
+on everyone on
+the field.
+
+=== c_hlp_107
+[Heal Magic]
+
+Restores 1 HP to
+a Master or
+monster.
+
+=== c_hlp_108
+[Special Magic]
+A taunted monster
+must attack its
+taunter if it can,
+and can't do
+anything else.
+
+=== c_hlp_109
+[Supreme Magic]
+
+Levels a monster
+up.
+
+=== c_hlp_110
+Hits a monster for
+2-5 damage, then
+takes the same
+damage itself.
+
+=== c_hlp_111
+The attacked foe's
+power rises by 1.
+
+=== c_hlp_117
+With Leon on the
+left, can use a
+combined-power
+skill attack.
+
+=== c_hlp_119
+With Raon on the
+right, can use a
+combined-power
+skill attack.
+
+=== c_hlp_122
+Restores HP of a
+Master or monster.
+
+"Lord Mantis"
+Level Up from LV2.
+
+=== c_hlp_128
+Hits 1 spot on the
+foe's field. The
+attack spreads to
+the area around it.
+
+=== c_hlp_131
+Removes an ally
+monster from the
+field. You heal
+1 HP and gain
+1 power.
+
+=== c_hlp_132
+[Stone Magic]
+
+Halves the
+Master's stones.
+
+=== c_hlp_133
+[Card Magic]
+
+Choose front, back,
+magic, or super,
+and put 1 such card
+in your hand.
+
+=== c_hlp_134
+[Attack Magic]
+
+Zaps anywhere you
+like with 1 power.
+
+=== c_hlp_135
+[Card Magic]
+Look at the next
+5 cards you'd draw
+and reorder them.
+
+=== c_hlp_136
+[Attack Magic]
+Hits anywhere you
+like with 2 power.
+May also hit the
+area around it.
+
+=== c_hlp_137
+[Special Magic]
+
+Removes 1 foe and
+1 ally monster.
+May fail.
+
+=== c_hlp_138
+[Shield Magic]
+
+Protects 1 monster
+with a shield that
+halves power taken.
+
+=== c_hlp_139
+[Space Magic]
+
+Rotates all
+monsters' spots on
+the field by one.
+
+=== c_hlp_140
+[Spec. Guard Magic]
+
+Sometimes dodges
+attacks cleanly.
+
+=== c_hlp_141
+Swaps the places of
+2 foes or 2 allies.
+
+=== c_hlp_145
+"Red Dragon Kiba"
+Level Up from LV2.
+
+=== c_hlp_151
+Raises the Master's
+power, then leaves
+the field.
+
+=== c_hlp_158
+Deals damage equal
+to the foe's level.
+
+=== c_hlp_159
+[Card Magic]
+Discard cards, then
+draw that many
+new ones.
+
+=== c_hlp_160
+[Space Magic]
+If it doesn't move
+from its spot by
+next turn, it's
+erased.
+
+=== c_hlp_161
+[Attack Magic]
+
+Hits the whole
+field with 1 power.
+
+=== c_hlp_162
+[Space Magic]
+
+1 monster can no
+longer move or
+escape.
+
+=== c_hlp_163
+[Card Magic]
+
+Returns a preparing
+monster to the
+bottom of the deck.
+
+=== c_hlp_164
+[Special Magic]
+
+Doubles the stones
+skills cost.
+
+=== c_hlp_165
+[Shield Magic]
+Cuts power taken
+by 1 and strikes
+back.
+
+=== c_hlp_166
+[Special Magic]
+Erases all effects
+except shields and
+power on one side's
+whole field.
+
+=== c_hlp_167
+[Special Magic]
+
+Makes 1 monster
+charge up.
+
+=== c_hlp_168
+[Special Magic]
+An ally monster
+takes attacks
+aimed at the
+Master instead.
+
+=== c_hlp_169
+[Supreme Magic]
+Copies a foe
+monster's form and
+abilities, but HP
+stays the same.
+
+=== c_hlp_175
+[Special Magic]
+Normal attacks can
+reach any monster,
+wherever it is.
+
+=== c_hlp_176
+[Special Magic]
+Links 1 foe and
+1 ally: if either
+is attacked, both
+take the damage.
+
+=== c_hlp_177
+[Shield Magic]
+
+Uses "Iron Shield"
+on 2 monsters
+at once.
+
+=== c_hlp_178
+[Special Magic]
+
+Returns 1 defeated
+monster to the top
+of the deck.
+
+=== c_hlp_180
+With Mutan around,
+skills can reach
+anywhere.
+
+=== c_hlp_182
+With Fuyou around,
+skills can reach
+anywhere.
+
+=== c_hlp_183
+[Level Magic]
+
+A monster's level
+can no longer
+change.
+
+=== c_hlp_184
+[Supreme Magic]
+
+Resets a monster
+to how it was
+when it appeared.
+
+=== c_hlp_187
+[Spec. Guard Magic]
+Blocks all attacks,
+but only works on
+monsters that
+haven't acted.
+
+=== c_hlp_188
+"Polis Spinner"
+Level Up from LV2.
+
+=== c_hlp_189
+"Gantas"
+Level Up from LV2.
+
+=== c_hlp_190
+"Tetoka"
+Level Up from LV2.
+
+=== c_hlp_191
+"Adra"
+Level Up from LV2.
+
+=== c_hlp_192
+Drains HP from a
+Master or monster.
+
+"Lord Mantis"
+Level Up from LV2.
+
+=== c_hlp_193
+Resets a monster
+to how it was
+when it appeared.
+
+"Claire"
+"Latine"
+Level Up from LV2.
+
+=== c_hlp_200
+Hits back for the
+damage it took,
+then leaves the
+field.
+
+"Zombie"
+Level Up from LV2.
+
+=== c_hlp_203
+[Power Magic]
+Only works on
+Spartas. Unleashes
+its true power.
+
+=== c_hlp_204
+[Special Magic]
+
+Swaps your Master's
+skill with the foe
+Master's skill.
+
+=== c_hlp_205
+[Curse Seal Magic]
+Curses a monster:
+when it leaves the
+field, the Master
+takes 1 damage.
+
+=== c_hlp_206
+"Popple"
+Level Up from LV2.
+
+=== c_hlp_207
+[Shield Magic]
+Protects 1 monster
+with a shield that
+halves power taken,
+but only once.
+
+=== c_hlp_208
+Heals your whole
+field, or hits the
+foe's whole field
+with damage.
+"Oyakodake"
+Level Up from LV2.
+
+=== c_hlp_209
+[Space Magic]
+Swaps a monster on
+the field with one
+in your hand.
+
+=== c_hlp_210
+If you have 4 or
+fewer cards, you
+may draw 1.
+
+=== c_hlp_212
+A monster's level
+can no longer
+change.
+
+=== c_hlp_213
+Rotates the foe
+monsters' spots
+by one.
+
+"Beyond"
+Level Up from LV2.
+
+=== c_hlp_215
+Swaps with a monster
+in your hand at
+the same level.
+
+=== c_hlp_228
+Skill can be used
+only once.
+
+=== c_hlp_229
+Skill can be used
+only once.
+
+=== c_hlp_230
+Skill can be used
+only once.
+
+=== c_hlp_231
+Skill can be used
+only once.
+
+=== c_hlp_233
+Teleports forward
+and attacks.
+
+=== NameTbl_000
+Master
+
+=== NameTbl_001
+Satoru
+
+=== NameTbl_002
+Haruka
+
+=== NameTbl_003
+Ichijo
+
+=== NameTbl_004
+Kiriwo
+
+=== NameTbl_005
+Airi
+
+=== NameTbl_006
+Mom
+
+=== NameTbl_007
+Ika
+
+=== NameTbl_008
+Kiyomi
+
+=== NameTbl_009
+Komai
+
+=== NameTbl_010
+V.Prin.
+
+=== NameTbl_011
+Makoto
+
+=== NameTbl_012
+Mariko
+
+=== NameTbl_013
+Timothy
+
+=== NameTbl_014
+Teacher
+
+=== NameTbl_015
+Sugiyama
+
+=== NameTbl_016
+Tawarada
+
+=== NameTbl_017
+Owner
+
+=== NameTbl_018
+Tokita
+
+=== NameTbl_019
+Tomoya
+
+=== NameTbl_020
+Miyo
+
+=== NameTbl_021
+Yuki
+
+=== NameTbl_022
+Billy
+
+=== NameTbl_023
+Bobokofu
+
+=== NameTbl_024
+Kasukabe
+
+=== NameTbl_025
+Hiira
+
+=== NameTbl_026
+Kansuke
+
+=== NameTbl_027
+Panda
+
+=== NameTbl_028
+Hayami
+
+=== NameTbl_029
+Ranko
+
+=== NameTbl_030
+Molly
+
+=== NameTbl_031
+Kotobuki
+
+=== NameTbl_032
+Fusako
+
+=== NameTbl_033
+Yasushi
+
+=== NameTbl_034
+V.Prin.
+
+=== NameTbl_035
+Jockey
+
+=== NameTbl_036
+Ayumi
+
+=== NameTbl_037
+Mondori
+
+=== NameTbl_038
+Piero
+
+=== NameTbl_039
+Warioros
+
+=== NameTbl_040
+Misa
+
+=== NameTbl_041
+Carlo
+
+=== NameTbl_042
+Kurama
+
+=== NameTbl_043
+Erika
+
+=== NameTbl_044
+Kisaragi
+
+=== NameTbl_045
+Kazuma
+
+=== NameTbl_046
+Uzumasa
+
+=== NameTbl_047
+Narimiya
+
+=== NameTbl_048
+Takumi
+
+=== NameTbl_049
+N2007
+
+=== NameTbl_050
+Reporter
+
+=== NameTbl_051
+Blendkun
+
+=== NameTbl_052
+Rina
+
+=== NameTbl_053
+Kasumi
+
+=== NameTbl_054
+MasterX
+
+=== NameTbl_055
+Tameo
+
+=== NameTbl_056
+Totoride
+
+=== NameTbl_057
+Mariko
+
+=== NameTbl_058
+Yuichi
+
+=== NameTbl_059
+Noriko
+
+=== NameTbl_060
+Komai
+
+=== NameTbl_061
+Narcy
+
+=== NameTbl_062
+Shiro
+
+=== NameTbl_063
+Sugiyama
+
+=== NameTbl_064
+Ami
+
+=== NameTbl_065
+Kinoshta
+
+=== NameTbl_066
+Tameko
+
+=== NameTbl_067
+Masuyo
+
+=== NameTbl_068
+Uzumasa
+
+=== NameTbl_069
+Jenny
+
+=== NameTbl_070
+Daisuke
+
+=== NameTbl_071
+Luckies
+
+=== NameTbl_072
+Idegawa
+
+=== NameTbl_073
+Erika
+
+=== NameTbl_074
+Kenshiki
+
+=== NameTbl_075
+Bobokofu
+
+=== NameTbl_076
+Auntie
+
+=== NameTbl_077
+Kumi
+
+=== NameTbl_078
+Toshio
+
+=== NameTbl_079
+Tame
+
+=== NameTbl_080
+Zadai
+
+=== NameTbl_Unknown
+???
+
+=== NameTbl_AI
+AI

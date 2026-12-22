@@ -1,0 +1,142 @@
+=== sc1_4_msg_01
+<bgm 109 slow>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0><f haruka_n><f3d_wa>
+<shake 0>
+That's so
+meeeaaan!!!<k><p><f3d_of 0><f3d_wa>
+<f3d 0 satoru_04><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+<se 13>Yes! An instant
+win in my first<k><p>
+match!!!<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_14><f3d_i 0><f3d_tr 0><f haruka_n><f3d_wa>
+<f3d 2 haruka_02><f3d_tr 2>
+<f3d 1 haruka_01><f3d_tr 1>
+<shake 0>I'm seriously
+frustrated!!!<k><p><f3d_wa>
+<f satoru_n><f3d_Wa>You had a bad
+matchup.<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_Wa>
+Aw man...<f3d_of 2><f3d_on 1>
+Fun game tho!<k><p>
+<j sc1_4_msg_01_02>
+
+=== sc1_4_msg_01_02
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl>
+<f3d 2 haruka_05><f3d_p 2 -1><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_Wa>You've played
+before, right?<k><p>
+<f haruka_n><f3d_Wa>Well, I always
+knew it was fun!<k><p>
+<f3d_o 0><f3d_i 2>
+Monsters going
+"boing!" and<k><p>
+all is <se 33>so cool!
+I'm hooked!!<k><p><bgm_stop normal>
+<f satoru_n><f3d_wa>No way was that
+not your first.<k><p><f3d_of 2>
+<jump sc1_4_msg_01_03>
+
+=== sc1_4_msg_01_03
+<f3d 0 satoru_n><f3d 2 satoru_01><f3d_i 0><f3d 1 ichijo_n><f3d_ri 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f ichijo_n><f3d_wa>
+<f ichijo_n><f3d_Wa>I'm glad you
+enjoyed it!<k><p>
+Well then...<bgm_s 120>
+For winning,<k><p>
+here's a card,
+<pl>!<k><p>
+<@>
+<f3d_o 0><f3d_i 2><f3d_tr 2><f3d_p 2 -2><f satoru_n><f3d_wa>
+Eh!
+Really!?<k><p>
+<f ichijo_n>Here you go.<k><p>
+<f satoru_n>
+Oh!
+What is it~?<k><p>
+<f_of>
+<se 14><excmd show_card 0 1 0>
+<center><color 2>Got <cd 1>!<k><p><color 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_04><f3d_i 0><f3d_t 0>
+<l_l><f satoru_n><f3d_wa><win_on><se 12>All right!
+A new card!<k><p>
+Sorry 'bout
+that, Haruka!<k><p><f3d_of 0><f3d_wa>
+<jump sc1_4_msg_02>
+
+=== sc1_4_msg_02
+<f3d 0 haruka_04><f3d 1 haruka_14><f3d_i 0><f haruka_n><f3d_wa>
+<shake 0>Heyyy~ I want a
+card too.<k><p>
+<f satoru_n>You lost, so
+no card for you.<k><p>
+<f haruka_n>
+<se 31>Awww~<wf 40><k><p>
+<f3d_of 0><f3d_on 1><f3d_tr 1><f3d_wa><se 17>
+<shake 0>Want one!<shake 0> Want
+one!<shake 0> Want one!<k><p><f3d_of 1><f3d_wa>
+<f3d 0 ichijo_01><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Okay, okay!
+For your first<k><p>
+match, <se 33>take
+<cd 1> too!<k><p>
+<f3d 0 haruka_16><f3d 1 haruka_03><f3d_on 0><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+Eh!
+Really!?<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+Yaaay!!!<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Manatot has 1
+more HP than<k><p>
+Spartas. Give it
+a try!<k><p>
+<j sc1_4_msg_03>
+
+=== sc1_4_msg_03
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0><f satoru_n><f3d_wa>
+Whoa! Are there
+lots of cards?<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Yeah, tons of
+other types!<k><p>
+Try <color 1><se 33>Maruhige
+Shop<color 0> near the<k><p>
+station! Go
+check it out!<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_05><f3d 2 haruka_01><f3d_i 0>
+<f3d 1 satoru_00><f3d 3 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Let's go, let's
+go!<k><p>
+<f3d_o 0><f3d_i 2><f3d_p 2 -1><f3d_wa>
+Come on, <pl>!<k><p>
+<f3d_o 1><f3d_i 3><f3d_p 3 1><f satoru_n><f3d_wa>
+Yeah, let's go!<k><p><f3d_oa><f3d_wa><bgm_st 25 4>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 2>
+Hm!<k><p>
+<f3d 0 haruka_n><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+What's wrong?<k><p>
+<f satoru_n>
+<se 33>I think I got
+a mail...<k><p>
+<f haruka_n>
+From who?<k><p>
+<f3d 0 satoru_n><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n>
+I'll check it
+later.<k><f3d_o 0><f3d_i 1><p>
+Shop first!<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Okay! Then let's
+hurry!<k><p><fo_a 120><fw>

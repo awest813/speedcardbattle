@@ -1,0 +1,64 @@
+=== sc9_3_msg_01
+<bgm 109 slow>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+So? How did they
+feel to use!<k><p><f3d_oa>
+<win_off>
+<excmd bgload_sub vw_23 0>
+<fi_m f><fw>
+<win_on>
+Black and White<k><p>
+only exist one
+copy each right<k><p>
+now, so share
+them nicely<k><p>
+between you two.<k><p>
+<pl>-kun,
+which one do you<k><p>
+want?<k><p>
+<f satoru_n><f3d_wa>
+Huh!?<k><p>
+H-hmmm... Which
+one's better, I<k><p>
+wonder...<k><p>
+<f kiriwo_n><f3d_wa>What about you,
+Haruka-chan?<k><p>
+<f haruka_n><f3d_wa>Ehh? That's a
+tough one...<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd bgoff_sub vw_23 3>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa><win_on>
+How about
+deciding after<k><p>
+you've tried
+using the other<k><p>
+one too?<k>
+
+=== sc9_3_msg_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+I'd definitely
+rather try both<k><p>
+before deciding!<k><p>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+OK!<k><p>
+Then this time,<k><p>
+<se 33>you'll swap
+Black and White<k><p>
+and<k><p>
+battle!<k><p>
+Just like
+before,<k><p>
+I'll make sample
+decks for you.<k><p>
+<se 33><wf 60>
+<f kiriwo_n>
+All right, done!<k><p>
+Once you've
+checked and<k><p>
+adjusted your
+decks, let the<k><p>
+battle start!<k><p><bgm_stop normal>

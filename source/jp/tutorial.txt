@@ -1,0 +1,96 @@
+# tutorial.txt: 7 entries, 393 Japanese chars
+
+=== msg_start
+<f3d 0 satoru_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+顔を左に向けるぞ！<k>
+<f_tl>
+<f3d_tr 0>
+顔を右に向けるぞ！<k>
+<f_tr>
+<f3d_tl 0>
+拡張コマンドの
+実験をします。<k><p>
+好きなパックを選んでくれ！
+<excmd lite_shop 1 2 3>
+おめでとう！<k>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 0>
+<excmd lite_shop_close>
+<win_on>
+<jump msg_next1>
+
+=== msg_next1
+<f3d 0 haruka_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f haruka_n>
+次のメッセージへ
+ジャンプしたわよ。<k>
+次は文字のセンタリングよ。<k>
+<l_c>
+中央に
+寄せられています。<k>
+<l_r>
+右に
+寄せられています。<k>
+<l_l>
+左に
+寄せられました。<k>
+次は顔がない場合の
+文字のセンタリングよ。<k>
+<f_of>
+<l_c>
+中央に
+寄せられています。<k>
+<l_r>
+右に
+寄せられています。<k>
+<l_l>
+左に
+寄せられました。<k>
+ただしこの場合も
+文字数は１行１４文字よ。<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<jump msg_next2>
+
+=== msg_next2
+<f3d 0 kiriwo_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f kiriwo_n>
+今度は
+メッセージの色を変えるぜ！。<k>
+<c 1>
+まずは　オレンジ色だ。<k>
+<c 2>
+次は　緑色だ。<k>
+<s_c 31 0 31>
+最後は　自由に
+紫に　してみたぜ！<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<jump msg_end>
+
+=== msg_end
+<f3d 0 satoru_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+最後は
+シーンを切り替えます。<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<scene tutorial>
+
+=== msg_deck_edit_01
+<f satoru_n>
+これから
+デッキ編集にトライだぜ！<k>
+
+=== msg_deck_edit_02
+<f satoru_n>
+よし！
+デッキ編集をマスターしたぜ！<k>
+
+=== msg_deck_01_help
+～デッキの編集～
+
+ヘナトットを外して、
+マナトットを
+デッキに組み込もう！

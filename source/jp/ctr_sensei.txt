@@ -1,0 +1,512 @@
+# ctr_sensei.txt: 25 entries, 2452 Japanese chars
+
+=== ctr_sensei_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>おー…君か<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 sensei_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 sensei_02><f3d_p 4 2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+先生も
+カードヒーロー始めたんですね！<k><p>
+ついこの間まで
+名前も知らなかったのに<k><p>
+<f sensei_n><f3d_wa>
+そうなんだよ。<k><p>
+子供の遊びと思って<k>
+最初は正直
+少しバカにしていたんだが<k><p>
+一応、顧問になったわけだし…
+ちょっと買ってやってみたんだよ<k><p>
+そしたら、案外面白くってね<k><p>
+<f satoru_n><f3d_wa>でしょ？<k><p>
+<f3d_o 1><f3d_i 2>
+<f sensei_n><f3d_wa>
+ただ<k>
+私がカードヒーローを始めたことが
+教頭先生にバレてしまってなぁ…<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+別にいいじゃないですか<k>
+何か問題あるんですか？<k><p>
+<f3d_o 2><f3d_i 4>
+<f sensei_n><f3d_wa>後で話すよ…<k><p>
+
+=== ctr_sensei_greet_02
+<f3d 0 satoru_01><f3d_tr 0>
+<f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 sensei_01><f3d_p 3 2><f3d_tl 3>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+君か
+宿題はやったのか？<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+先生、部費の件、どうですか？
+増やしてもらえそうですか？<k><p>
+<f3d_o 1><f3d_i 3>
+<f sensei_n><f3d_wa>
+まぁ…
+ちょっと待ってくれ<k>
+今、何と言ってお願いするか
+考えているところだよ…<k><p>
+<f3d_of 2><f3d_on 0>
+<f satoru_n><f3d_wa>お願いします！<k><p>
+
+=== ctr_sensei_greet_03
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 sensei_01><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+こんにちは！<k><p>
+部費の件<k>
+教頭先生に何て言うか
+考えてくださいました？<k><p>
+<f3d_o 1><f3d_i 2>
+<f sensei_n><f3d_wa>
+あー…<wf 30>うーん…<k><p>
+もうなぁ、こうなったら<k>
+校長先生経由で行くしか
+ないかなぁ…と…<k><p>
+<f satoru_n><f3d_wa>上からせめるわけですね？<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+しかしねぇ…<k>
+校長先生は、基本的に
+何も考えてない人だからねぇ<k><p>
+<f satoru_n><f3d_wa>
+あー…うちは実質
+教頭先生が校長先生ですからねぇ<k><p>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f sensei_n><f3d_wa>
+まぁ、もうちょっと
+待ってくれたまえよ<k><p>
+
+=== ctr_sensei_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは先生！<k><p>
+部費の件、校長先生に
+言ってもらえました？<k><p>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>君は嘘をついたな<k><p>
+<f3d 0 satoru_11><f3d_tr 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_02><f3d_tr 2>
+<f3d_i 0>
+<f satoru_n><f3d_wa>へ？<k><p>
+<f sensei_n><f3d_wa>
+冷蔵庫でエルバイザーを冷やしたら
+氷系モンスターが強くなるなど<k><p>
+でたらめじゃないか！<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>う、嘘じゃないですよ…<k><p>
+<f sensei_n><f3d_wa>いい加減なことを言いおって！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+先生、ちゃんと
+チルド室で冷やしました？<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_on 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>！！！<k><p>
+<f satoru_n><f3d_wa>チルド室で冷やしたらいけますよ！<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>そ、そうか…
+やってみるよ<k><p>
+
+=== ctr_sensei_greet_05
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f sensei_n><f3d_wa>
+あー…君<k>
+君にお礼を
+言わなければならない<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+はい？
+なんでしょう…<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>
+裏技のことだよ<k><p>
+冷蔵庫でエルバイザーを冷やしたら<k>
+モンスターが強くなると
+教えてくれただろう？<k><p>
+<f3d_o 0><f3d_i 1>
+ちゃんと野菜室で冷やしてみたら
+本当に防御力が上がって驚いたよ！<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+え！？
+ウソ！！！！！<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+これで教頭先生にも
+勝てる見込みが出てきたな…<k><p>
+ありがとう！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>俺も冷やしてみよう…<k><p>
+
+=== ctr_sensei_greet_06
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+おい君！<k>
+で、結局、強くなるコツは
+いつ教えてくれるんだ！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+え？
+だって部費が増えてないのに…<k><p>
+<f3d_ca>
+<f3d 0 sensei_02><f3d_tl 0><f3d_on 0>
+<f sensei_n><f3d_wa>
+増えてなくたって<k>
+先生はやれるだけのことを
+やっただろう！？<k><p>
+<f satoru_n><f3d_wa>
+えー！？<k><p>
+わかりましたよ
+じゃ、バトルの後に…<k><p>
+
+=== ctr_sensei_greet_07
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f sensei_n><f3d_wa>
+やあ、君か
+宿題はやったのか？<k><p>
+
+=== ctr_sensei_battle_start1
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>始めようか<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+先生だからって
+手加減しませんよ！<k><p>
+
+=== ctr_sensei_battle_start2_win
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+うーむ…やはりまだ戦略が
+よくわからないなぁ…<k><p>
+<f satoru_n><f3d_wa>へへっ<k><p>
+
+=== ctr_sensei_battle_start2_lose
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+どうだ！
+先生もなかなかやるだろう？<k><p>
+<f satoru_n><f3d_wa>むむむ…<k><p>
+
+=== ctr_sensei_battle_start3
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+いいか！？<k><p>
+これは
+先生と生徒の勝負ではないぞ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>男と男の勝負ですよね！？<k><p>
+
+=== ctr_sensei_battle_draw
+<f3d 0 sensei_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+なに！？
+引き分けとは珍しいな！<k><p>
+<f satoru_n><f3d_wa>もう１回やりましょう！<k><p>
+
+=== ctr_sensei_battle_end_win
+<f3d 0 satoru_04><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_01><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>やったぜーーーーー！！！！！<k><p>
+<f sensei_n><f3d_wa>
+先生に対してもう少し
+気をつかえんのか？<k><p>
+
+=== ctr_sensei_battle_end_lose
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+始めたばかりの私に負けるとはな！
+もっと勉強したまえ<k><p>
+<f satoru_n><f3d_wa>
+やばい…
+立ち直れないかも知れない…<k><p>
+
+=== ctr_sensei_trade_start
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+実は
+欲しいカードがあるのだよ…<k><p>
+私の「%s」と<k>
+その「%s」を
+交換してくれないか？<k><p>
+<f satoru_n><f3d_wa>
+お！
+ちょっと待ってください<k><p>
+
+=== ctr_sensei_trade_please
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+頼むよ<k><p>
+今月は小遣いが足りなくて
+買えんのだ…<k><p>
+<f satoru_n><f3d_wa>カードは現金じゃなくて
+ポイントで買えるんじゃ…<k><p>
+
+=== ctr_sensei_trade_ok
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+助かったよ、ありがとう！<k><p>
+<f satoru_n><f3d_wa>
+いえいえ
+どういたしまして<k><p>
+
+=== ctr_sensei_trade_ng
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+本当に、先生に対して
+気をつかえないヤツだなぁ…<k><p>
+<f satoru_n><f3d_wa>それとこれは別ですから<k><p>
+
+=== ctr_sensei_byebye_01
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>
+カードヒーローやってるってこと<k>
+教頭先生に知られると
+何でマズイんですか？<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f3d_i 0>
+<f sensei_n><f3d_wa>
+挑んでくるんだよ、戦いを…
+始めたばかりの私にだよ？<k><p>
+<f satoru_n><f3d_wa>普通に戦ったらいいじゃないですか<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+負けたら給料３割カット
+などと言い出すんだよ…<k><p>
+<f satoru_n><f3d_wa>
+きっつー<k><p>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 sensei_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_01><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+おい君、一生のお願いだ！<k><p>
+私に
+強くなるコツを教えてくれないか？<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+そうですねー
+じゃー部費をー…<k><p>
+<f3d_o 0><f3d_i 3>
+<f sensei_n><f3d_wa>
+わ、わかった…<k><p>
+教頭先生に<k>
+部費を増やしてもらうよう
+頼んでおくよ…<k><p>
+それでいいんだろう？<k><p>
+<f3d_of 2><f3d_on 4>
+<f satoru_n><f3d_wa>
+へへっ
+お願いしますっ！<k><p>
+
+=== ctr_sensei_byebye_02
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+ところで部費を増やして
+何に使うんだね？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+えっと…
+カードを買ったりだとか<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 sensei_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f sensei_n><f3d_wa>
+カードはバトルに勝ったポイントで
+買うんだろう？<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>あ、そっか<k><p>
+<f3d_o 0><f3d_i 2>
+<f sensei_n><f3d_wa>おいおい<k><p>
+<f satoru_n><f3d_wa>
+えーっと…<k>
+あれが欲しいんですよ
+ちっちゃい冷蔵庫…<k><p><f3d_ca>
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+君達まさか部室で
+ジュースを飲む気じゃないだろうな<k><p>
+<f satoru_n><f3d_wa>
+違います、違います！
+今度ちゃんと理由を説明します！<k><p>
+
+=== ctr_sensei_byebye_03
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f sensei_n><f3d_wa>
+で、冷蔵庫を買って
+どうするんだ？<k><p>
+<f satoru_n><f3d_wa>えっと…<k>
+エルバイザーを冷やすんですよ<k><p>
+<f sensei_n><f3d_wa>なんで冷やす必要があるんだ？<k><p>
+<f3d_ca>
+<f3d 0 satoru_13><f3d_tr 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f3d_i 0>
+<f satoru_n><f3d_wa>
+えっと…<wf 30><k><p>
+<f3d_o 0><f3d_i 1>
+冷やすと氷系モンスターの
+防御力がアップするらしいんですよ<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_on 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>何！？
+それは本当か！？<k><p>
+<f satoru_n><f3d_wa>は…はい…<k><p>
+<f3d_o 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+いいことを聞いた！<k><p>
+これで
+給料をカットされずに済みそうだ！<k><p>
+<f satoru_n><f3d_wa>よかったですね～…<k><p>
+
+=== ctr_sensei_byebye_04
+<f3d 0 sensei_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>
+さてと…急いで
+電気屋へ行かないと…<k><p>
+<f satoru_n><f3d_wa>え？
+電気屋？<k><p>
+<f sensei_n><f3d_wa>
+確か、うちの冷蔵庫は
+チルド室がついていなかったからね<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f3d 2 satoru_13><f3d_tr 2>
+<f3d 3 satoru_03><f3d_tr 3>
+<f satoru_n><f3d_wa>
+！！！！！<wf 60><k><f3d_o 0><f3d_i 1>
+あ、あの、なにも買わなくても…<k><p>
+<f sensei_n><f3d_wa>
+強くなるために
+それくらいの出費はしかたないよ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+あの………………<wf 60><f3d_o 2><f3d_i 3>野菜室！<k>
+野菜室でもいけます！<k><p>
+<f3d_ca>
+<f3d 0 sensei_n><f3d_tl 0><f3d_i 0>
+<f3d 1 sensei_02><f3d_tl 1>
+<f sensei_n><f3d_wa>
+何！？
+本当か！？<k><p>
+<f3d_o 0><f3d_i 1>
+野菜室ならついているぞ！<k>
+助かった…ありがとう！<k><p>
+<f satoru_n><f3d_wa>ははは…<k><p>
+
+=== ctr_sensei_byebye_05
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sensei_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>ところで先生
+部費の件は…<k><p>
+<f sensei_n><f3d_wa>あぁ
+ちゃんと言っておいたよ<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>
+ほんとですか！
+なんて言ったんですか？<k><p>
+<f sensei_n><f3d_wa>匿名で投書しておいた<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_14><f3d_tr 1>
+<f satoru_n><f3d_wa>
+匿名！？<k><p>
+ちょ、<wf 45><f3d_o 0><f3d_i 1>ちょっと！
+ちゃんと仕事してくださいよ！<k><p>
+<f3d_ca>
+<f3d 0 sensei_01><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+考えた末のことだ…
+そうするしかなかったのだよ…<k><p>
+<f satoru_n><f3d_wa>こりゃダメだな…<k><p>
+
+=== ctr_sensei_byebye_06
+<f3d 0 sensei_02><f3d_tl 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+さあ、教えてくれ！
+強くなるコツを！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+強くなるためには
+バトルを数多くこなすべきですね<k><p>
+<f3d 0 sensei_02><f3d_tl 0><f3d_on 0>
+<f sensei_n><f3d_wa>！！！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>以上です。<k><p>
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f sensei_n><f3d_wa>反論のしようがないな<k><p>
+<f satoru_n><f3d_wa>でしょ？<k><p>
+
+=== ctr_sensei_byebye_07
+<f3d 0 sensei_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f satoru_n><f3d_wa>さようなら～<k><p>
+<f sensei_n><f3d_wa>寄り道するんじゃないぞ！？<k><p>

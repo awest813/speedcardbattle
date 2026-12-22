@@ -1,0 +1,15 @@
+=== c_bat_hlp_123
+A guard mech built to
+protect an amusement
+facility. It uses its
+prized spring legs to
+counterattack. But the
+counterattack is not
+accurate: it blindly
+strikes whatever is in
+front of it. There is
+room for improvement.
+
+=== c_alias_hlp_123
+Counterattack Target
+Irrelevant

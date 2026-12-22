@@ -1,0 +1,1088 @@
+=== ctr_info_name
+Name
+
+=== ctr_info_sex
+Gender
+
+=== ctr_info_age
+Age
+
+=== ctr_info_rank
+Rank
+
+=== ctr_info_comment
+Comment
+
+=== ctr_info_free_haruka
+Favorite Movie
+
+=== ctr_info_free_ichijo
+Precious Things
+
+=== ctr_info_free_kiriwo
+What He Loves
+
+=== ctr_info_free_ika
+Favorite Fruit
+
+=== ctr_info_free_kiyomi
+Hobby
+
+=== ctr_info_free_komai
+Hobby
+
+=== ctr_info_free_kyoto
+Special Skill
+
+=== ctr_info_free_makoto
+Special Skill
+
+=== ctr_info_free_mariko
+What She Admires
+
+=== ctr_info_free_mustafa
+Favorite Things
+
+=== ctr_info_free_sensei
+Motto
+
+=== ctr_info_free_sugiyama
+Favorite Things
+
+=== ctr_info_free_tawarada
+Motto
+
+=== ctr_info_free_tokita
+Hobby
+
+=== ctr_info_free_tomoya
+Favorite Things
+
+=== ctr_info_free_usami
+Zodiac Sign
+
+=== ctr_info_free_yuki
+Favorite Words
+
+=== ctr_info_free_billy
+Way of Life
+
+=== ctr_info_free_bobokofu
+Favorite Japanese Word
+
+=== ctr_info_free_fukumen
+Least Favorite Subject
+
+=== ctr_info_free_hiirachan
+Special Skill
+
+=== ctr_info_free_mutsugorou
+Family
+
+=== ctr_info_free_panda
+Special Skill
+
+=== ctr_info_free_racer
+Lifestyle
+
+=== ctr_info_free_ranko
+Favorite Words
+
+=== ctr_info_free_reggae
+What He's Searching
+For
+
+=== ctr_info_free_sennin
+Secret to Long Life
+
+=== ctr_info_free_tameko
+Dream for the Future
+
+=== ctr_info_free_tameo
+Favorite Food
+
+=== ctr_info_free_jockey
+Least Favorite Words
+
+=== ctr_info_free_ayumi
+Favorite Words
+
+=== ctr_info_free_mizutori
+Weak Point
+
+=== ctr_info_free_piero
+Favorite Reading
+
+=== ctr_info_free_wariorosu
+Precious Person
+
+=== ctr_info_free_usamimisa
+Zodiac Sign
+
+=== ctr_info_free_mario
+Favorite Color
+
+=== ctr_info_free_kurama
+Freedom
+
+=== ctr_info_free_erika
+Least Favorite Words
+
+=== ctr_info_free_kisaragi
+Worry
+
+=== ctr_info_free_kazuma
+Recently Hooked On
+
+=== ctr_info_free_uzumasa
+Favorite Drama
+
+=== ctr_info_free_narimiya
+Favorite Currency
+
+=== ctr_info_free_takumi
+Least Favorite Things
+
+=== ctr_info_free_robo
+Places He Goes Daily
+
+=== ctr_name_haruka
+Haruka Onoue
+
+=== ctr_name_ichijo
+Akihiro Ichijo
+
+=== ctr_name_kiriwo
+Kiriwo Nasuka
+
+=== ctr_name_ika
+Ikao
+
+=== ctr_name_kiyomi
+Kiyomi Tamura
+
+=== ctr_name_komai
+Katsuaki Komai
+
+=== ctr_name_kyoto
+Sanae Yarisugi
+
+=== ctr_name_makoto
+Makoto Osanai
+
+=== ctr_name_mariko
+Mariko Tobe
+
+=== ctr_name_mustafa
+Timothy
+
+=== ctr_name_sensei
+Taizo Yurugi
+
+=== ctr_name_sugiyama
+Masami Sugiyama
+
+=== ctr_name_tawarada
+Rokuro Tawarada
+
+=== ctr_name_tokita
+Shunsuke Tokita
+
+=== ctr_name_tomoya
+Tomoya Oki
+
+=== ctr_name_usami
+Miyo Usami
+
+=== ctr_name_yuki
+Yuuki Suyama
+
+=== ctr_name_billy
+Billy Yamada
+
+=== ctr_name_bobokofu
+Bobokov Battlesky
+
+=== ctr_name_fukumen
+Kei Kasukabe
+
+=== ctr_name_hiirachan
+Hiira-chan
+
+=== ctr_name_mutsugorou
+Kansuke Yamaguchi
+
+=== ctr_name_panda
+Pan-ta
+
+=== ctr_name_racer
+Shun Hayami
+
+=== ctr_name_ranko
+Ranko Inukai
+
+=== ctr_name_reggae
+Morrie Sawada
+
+=== ctr_name_sennin
+Fukuroku Kotobuki
+
+=== ctr_name_tameko
+Fusako Hoshina
+
+=== ctr_name_tameo
+Yasushi Kawaguchi
+
+=== ctr_name_jockey
+Jockey Nagasawa
+
+=== ctr_name_ayumi
+Ayumi Koreeda
+
+=== ctr_name_mizutori
+Utta Mondori
+
+=== ctr_name_piero
+Piero
+
+=== ctr_name_wariorosu
+Wariorosu
+
+=== ctr_name_usamimisa
+Misa Usami
+
+=== ctr_name_mario
+Carlo Bandelas
+
+=== ctr_name_kurama
+Shonosuke Kurama
+
+=== ctr_name_erika
+Erika Saionji
+
+=== ctr_name_kisaragi
+Hijiri Kisaragi
+
+=== ctr_name_kazuma
+Kazuma Suo
+
+=== ctr_name_uzumasa
+Ukyo Uzumasa
+
+=== ctr_name_narimiya
+Kaneko Narimiya
+
+=== ctr_name_takumi
+Kenichi Takumi
+
+=== ctr_name_robo
+N2007
+
+=== ctr_kana_haruka
+Haruka Onoue
+
+=== ctr_kana_ichijo
+Akihiro Ichijo
+
+=== ctr_kana_kiriwo
+Kiriwo Nasuka
+
+=== ctr_kana_ika
+Ikao
+
+=== ctr_kana_kiyomi
+Kiyomi Tamura
+
+=== ctr_kana_komai
+Katsuaki Komai
+
+=== ctr_kana_kyoto
+Sanae Yarisugi
+
+=== ctr_kana_makoto
+Makoto Osanai
+
+=== ctr_kana_mariko
+Mariko Tobe
+
+=== ctr_kana_mustafa
+Timothy
+
+=== ctr_kana_sensei
+Taizo Yurugi
+
+=== ctr_kana_sugiyama
+Masami Sugiyama
+
+=== ctr_kana_tawarada
+Rokuro Tawarada
+
+=== ctr_kana_tokita
+Shunsuke Tokita
+
+=== ctr_kana_tomoya
+Tomoya Oki
+
+=== ctr_kana_usami
+Miyo Usami
+
+=== ctr_kana_yuki
+Yuuki Suyama
+
+=== ctr_kana_billy
+Billy Yamada
+
+=== ctr_kana_bobokofu
+Bobokov Battlesky
+
+=== ctr_kana_fukumen
+Kei Kasukabe
+
+=== ctr_kana_hiirachan
+Hiira-chan
+
+=== ctr_kana_mutsugorou
+Kansuke Yamaguchi
+
+=== ctr_kana_panda
+Pan-ta
+
+=== ctr_kana_racer
+Shun Hayami
+
+=== ctr_kana_ranko
+Ranko Inukai
+
+=== ctr_kana_reggae
+Morrie Sawada
+
+=== ctr_kana_sennin
+Fukuroku Kotobuki
+
+=== ctr_kana_tameko
+Fusako Hoshina
+
+=== ctr_kana_tameo
+Yasushi Kawaguchi
+
+=== ctr_kana_jockey
+Jockey Nagasawa
+
+=== ctr_kana_ayumi
+Ayumi Koreeda
+
+=== ctr_kana_mizutori
+Utta Mondori
+
+=== ctr_kana_piero
+Piero
+
+=== ctr_kana_wariorosu
+Wariorosu
+
+=== ctr_kana_usamimisa
+Misa Usami
+
+=== ctr_kana_mario
+Carlo Bandelas
+
+=== ctr_kana_kurama
+Shonosuke Kurama
+
+=== ctr_kana_erika
+Erika Saionji
+
+=== ctr_kana_kisaragi
+Hijiri Kisaragi
+
+=== ctr_kana_kazuma
+Kazuma Suo
+
+=== ctr_kana_uzumasa
+Ukyo Uzumasa
+
+=== ctr_kana_narimiya
+Kaneko Narimiya
+
+=== ctr_kana_takumi
+Kenichi Takumi
+
+=== ctr_kana_robo
+N2007
+
+=== ctr_sex_01
+Male
+
+=== ctr_sex_02
+Female
+
+=== ctr_sex_03
+?
+
+=== ctr_age_haruka
+14 years old
+
+=== ctr_age_ichijo
+15 years old
+
+=== ctr_age_kiriwo
+14 years old
+
+=== ctr_age_ika
+Unknown
+
+=== ctr_age_kiyomi
+16 years old
+
+=== ctr_age_komai
+19 years old
+
+=== ctr_age_kyoto
+43 years old
+
+=== ctr_age_makoto
+13 years old
+
+=== ctr_age_mariko
+Unknown
+
+=== ctr_age_mustafa
+32 years old
+
+=== ctr_age_sensei
+45 years old
+
+=== ctr_age_sugiyama
+20 years old
+
+=== ctr_age_tawarada
+16 years old
+
+=== ctr_age_tokita
+14 years old
+
+=== ctr_age_tomoya
+13 years old
+
+=== ctr_age_usami
+20 years old
+
+=== ctr_age_yuki
+10 years old
+
+=== ctr_age_billy
+33 years old
+
+=== ctr_age_bobokofu
+29 years old
+
+=== ctr_age_fukumen
+14 years old
+
+=== ctr_age_hiirachan
+Unknown
+
+=== ctr_age_mutsugorou
+72 years old
+
+=== ctr_age_panda
+24 in human years
+
+=== ctr_age_racer
+23 years old
+
+=== ctr_age_ranko
+Secret
+
+=== ctr_age_reggae
+33 years old
+
+=== ctr_age_sennin
+About 120
+
+=== ctr_age_tameko
+15 years old
+
+=== ctr_age_tameo
+22 years old
+
+=== ctr_age_jockey
+52 years old
+
+=== ctr_age_ayumi
+14 years old
+
+=== ctr_age_mizutori
+21 years old
+
+=== ctr_age_piero
+27 years old
+
+=== ctr_age_wariorosu
+28 years old
+
+=== ctr_age_usamimisa
+20 years old
+
+=== ctr_age_mario
+34 years old
+
+=== ctr_age_kurama
+Unknown
+
+=== ctr_age_erika
+14 years old
+
+=== ctr_age_kisaragi
+14 years old
+
+=== ctr_age_kazuma
+17 years old
+
+=== ctr_age_uzumasa
+36 years old
+
+=== ctr_age_narimiya
+58 years old
+
+=== ctr_age_takumi
+37 years old
+
+=== ctr_age_robo
+Made in 2007
+
+=== ctr_rank
+No. %d
+
+=== ctr_rank_out
+None
+
+=== ctr_comment_haruka
+When Haruka first
+started Card Hero,
+she lost a lot. But
+with
+her
+never-give-up guts,
+she's now a fine
+battler!
+
+=== ctr_comment_ichijo
+Ichijo has one of the
+longest Card Hero
+histories. Perhaps
+because of his
+kindness,
+he often misses a win
+by
+just a step.
+
+=== ctr_comment_kiriwo
+Kiriwo, the driving
+force of the Card Hero
+boom. He seems
+unbeatable at
+everything.
+His aura even gives
+off a
+king's dignity.
+
+=== ctr_comment_ika
+A man among squid, or
+a
+squid among men,
+Ikao. His true face is
+wrapped in mystery,
+but they say he's a
+man
+who drips with charm.
+
+=== ctr_comment_kiyomi
+Kiyomi is a high
+school
+girl.
+Her passionate but
+quick-cooling
+personality
+fits Speed Battle
+best.
+
+=== ctr_comment_komai
+Komai is the third
+strongest at Kurama
+Club.
+He's skilled, but
+lately he's in a
+slump.
+Aim for No. 1!
+
+=== ctr_comment_kyoto
+Vice principal of
+Kadohiro Public Middle
+School.
+Even with her own
+students, she doesn't
+hold
+back. It's her loving
+whip, apparently.
+
+=== ctr_comment_makoto
+Usually timid and
+quiet, Makoto's battle
+style is nothing but
+bold. That duality
+is secretly popular
+with the older ladies.
+
+=== ctr_comment_mariko
+Mariko is a poet, and
+everything she says
+is a poem. Her
+astonishing Mariko
+World
+will wrap you right
+up.
+
+=== ctr_comment_mustafa
+I have a mountain of
+things to ask him,
+but when he stares at
+me,
+I can't say any.
+He's the mysterious
+battler Timothy.
+
+=== ctr_comment_sensei
+Yurugi teaches social
+studies at middle
+school.
+He recently started
+Card Hero, but it
+seems
+he has a lot of
+worries.
+
+=== ctr_comment_sugiyama
+Despite appearances,
+Sugiyama is a veteran.
+Then and now, his bold
+battles give
+everyone chills.
+
+=== ctr_comment_tawarada
+Tawarada trains at a
+local judo dojo.
+His big voice carries
+all the way to
+the next battle stage,
+they say.
+
+=== ctr_comment_tokita
+Tokita is the Card
+Hero
+world's bomb guy.
+Does he self-destruct
+in real life too
+because he uses Bomzo?
+
+=== ctr_comment_tomoya
+Tomoya loves tinkering
+with machines and
+is always tuning up
+his
+deck. If you let
+your guard down, he
+might take it apart!?
+
+=== ctr_comment_usami
+Huh? I can play Card
+Hero
+too, you know?
+If you underestimate
+me
+as just an operator,
+you might get hurt?
+
+=== ctr_comment_yuki
+Yuki is the youngest
+battler. Young but
+humble and reliable.
+He's one battler whose
+future we're really
+looking forward to.
+
+=== ctr_comment_billy
+Billy is a wandering
+singer-songwriter.
+He looks carefree, but
+deep down, hot
+rock blood is said to
+be
+stirring.
+
+=== ctr_comment_bobokofu
+Bobokov came all the
+way
+from Russia.
+No matter how hot it
+gets, he never takes
+off his fur hat. A
+Russian White Master.
+
+=== ctr_comment_fukumen
+A student at Royal
+Pouch
+Academy.
+School rules make
+everyone wear masks,
+but
+how do they tell each
+other apart?
+
+=== ctr_comment_hiirachan
+The mysterious
+Hiira-chan. Despite
+her
+looks, she has a
+playful
+side. That too
+is one of her
+mysteries.
+
+=== ctr_comment_mutsugorou
+Yamaguchi is also head
+of an animal welfare
+group, and battles
+with
+his animal friends.
+With them around, no
+pinch is scary!
+
+=== ctr_comment_panda
+Pan-ta the panda
+battler. He looks
+adorable,
+but is it just me who
+feels something
+unusual in those eyes?
+
+=== ctr_comment_racer
+Hayami, the high-speed
+man. His thinking
+time looks normal, but
+he supposedly checks
+about 500 possible
+next
+moves.
+
+=== ctr_comment_ranko
+Ranko is full of adult
+charm. How about
+a hot battle with her
+thrilling, sultry
+gambling deck?
+
+=== ctr_comment_reggae
+Morrie is a battler
+traveling in search of
+himself. Hopefully,
+through battles here,
+he'll meet his true
+self
+someday.
+
+=== ctr_comment_sennin
+Kotobuki loves nature
+and lives in the
+mountains. He's a
+hermit, apparently.
+Wisdom comes with age,
+but...?
+
+=== ctr_comment_tameko
+Fusako works on a
+ranch.
+Her round eyes
+are pure innocence
+itself. White Master
+suits her perfectly.
+
+=== ctr_comment_tameo
+Kawaguchi is a
+wandering treasure
+hunter.
+At Center Mall, he's
+said to hunt for
+treasure named
+"Victory".
+
+=== ctr_comment_jockey
+Dandy Nagasawa is
+actually a working
+jockey.
+His sense for races
+after thousands of
+them
+makes even battlers
+sit
+up and take notice.
+
+=== ctr_comment_ayumi
+Ayumi is a middle
+schooler. She looks
+bright and gentle, but
+she's actually a
+serious battler who
+runs a Black Master.
+
+=== ctr_comment_mizutori
+Mizutori is always
+badly injured for some
+reason. We're glad he
+still comes to Center
+Mall, but is he really
+okay?
+
+=== ctr_comment_piero
+Piero's deck is full
+of
+weird monsters.
+Battling him feels
+like
+being at
+the circus!
+
+=== ctr_comment_wariorosu
+Wariorosu, the masked
+wrestler who makes
+kids stop crying.
+Today
+he'll turn the ring
+into a battlefield and
+put on a powerful
+fight.
+
+=== ctr_comment_usamimisa
+I'm Misa, Center
+Mall's
+telephone operator.
+My charm point is my
+eyes! Cute, right?
+We look a lot alike!
+
+=== ctr_comment_mario
+Carlo, the passionate
+dancing battler.
+He never cuts corners
+in
+battle or dance.
+Come on, let's dance
+together!!
+
+=== ctr_comment_kurama
+Comment
+
+=== ctr_comment_erika
+Erika is the only
+daughter of the
+prestigious
+Saionji family. She
+recently started Card
+Hero, but is she fully
+prepared?
+
+=== ctr_comment_kisaragi
+Kisaragi is Erika's
+classmate. Smart and
+good-looking, but
+there's something he
+just can't get his
+hands
+on, apparently.
+
+=== ctr_comment_kazuma
+The super-muscular
+Kazuma. He seems to
+have strong feelings
+for <pl>,
+but why?
+
+=== ctr_comment_uzumasa
+Uzumasa is always
+high-energy. He always
+dresses in
+period-drama
+style, but what
+exactly does he do for
+work...?
+
+=== ctr_comment_narimiya
+Narimiya is a rich
+Kansai lady. Even in
+battle, her stone
+collecting is
+unmatched.
+Let your guard down
+and
+she'll take them all.
+
+=== ctr_comment_takumi
+Takumi is a
+pretty-girl-card
+collector.
+He always seems to be
+mumbling something
+to his cards.
+
+=== ctr_comment_robo
+N2007, an eco-friendly
+high-tech robot.
+Its brain rivals a
+supercomputer, but to
+save energy it can
+only
+use 2% of it.
+
+=== ctr_free_haruka
+Horror, rags-to-riches
+stories
+
+=== ctr_free_ichijo
+Friends, Card Hero
+goods
+
+=== ctr_free_kiriwo
+Card Hero
+
+=== ctr_free_ika
+Watermelon
+
+=== ctr_free_kiyomi
+Texting
+
+=== ctr_free_komai
+Baseball
+
+=== ctr_free_kyoto
+Disguises
+
+=== ctr_free_makoto
+Stops crying quickly
+
+=== ctr_free_mariko
+A crab's belly
+
+=== ctr_free_mustafa
+Peach tea, persimmons
+
+=== ctr_free_sensei
+Follow the crowd
+
+=== ctr_free_sugiyama
+Bikes, battling Komai
+
+=== ctr_free_tawarada
+Softness overcomes
+hardness
+
+=== ctr_free_tokita
+Watching DVDs
+
+=== ctr_free_tomoya
+Scattered sushi,
+balalaika, capybaras
+
+=== ctr_free_usami
+Rabbit
+
+=== ctr_free_yuki
+One good deed a day
+
+=== ctr_free_billy
+Rock and soul
+
+=== ctr_free_bobokofu
+Island-country spirit
+
+=== ctr_free_fukumen
+Science
+
+=== ctr_free_hiirachan
+Charms
+
+=== ctr_free_mutsugorou
+Dogs, cats, cows,
+horses, manatees
+
+=== ctr_free_panda
+Speed-eating bamboo,
+tire riding, camera
+poses
+
+=== ctr_free_racer
+Early to bed, early to
+rise
+
+=== ctr_free_ranko
+Toying with people
+
+=== ctr_free_reggae
+His true self
+
+=== ctr_free_sennin
+Living true to your
+desires
+
+=== ctr_free_tameko
+A national idol
+
+=== ctr_free_tameo
+Rice balls
+
+=== ctr_free_jockey
+Hide your head, not
+your
+butt
+
+=== ctr_free_ayumi
+Pure heart!
+
+=== ctr_free_mizutori
+IV drips
+
+=== ctr_free_piero
+Job magazines
+
+=== ctr_free_wariorosu
+Grandma
+
+=== ctr_free_usamimisa
+Rabbit
+
+=== ctr_free_mario
+Passionate red
+
+=== ctr_free_kurama
+Freedom
+
+=== ctr_free_erika
+Defeat
+
+=== ctr_free_kisaragi
+Being too perfect
+
+=== ctr_free_kazuma
+Pen pals
+
+=== ctr_free_uzumasa
+Rom-coms, human dramas
+
+=== ctr_free_narimiya
+Yen, dollars, francs,
+pounds, rupees
+
+=== ctr_free_takumi
+3D
+
+=== ctr_free_robo
+Saunas, 100-yen shops

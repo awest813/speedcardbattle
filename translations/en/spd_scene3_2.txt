@@ -1,0 +1,316 @@
+=== sc3_2_msg_01
+<bgm 109 normal>
+<f3d 1 satoru_01><f3d_li 1><f3d_p 1 1><f3d_tr 1><wf 18><f3d_tl 1><f3d_wf 6>
+<f3d 0 haruka_01><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 2 satoru_03><f3d_p 2 1><f3d_tl 2><f haruka_n>
+<f3d 3 satoru_01><f3d_p 3 1><f3d_tr 3><f3d_wa><se 19>
+<color 1><se 33>Five people<color 0>, he
+said!<k><p>
+With me, <pl>,
+and<k><p>
+Ichijo-senpai,
+that's three, so<k><p>
+<color 1>Two more<color 0>!<k><p>
+We have to find
+<color 1>two more<color 0>!<k><p>
+<f3d_o 1><f3d_i 2><f satoru_n><f3d_wa>
+All right! Let's
+search the whole<k><p>
+school!<k><p>
+<f3d 4 haruka_n><f3d_p 4 -1><f3d_tl 4><bgm_stop 0><se 13>
+<f_nm_hat><shake><center>Hold on just a
+moment, you two!<k><p>
+<f3d_o 0><f3d_i 4><f3d_wa>
+<f haruka_n><l_l><se 32>Yes!?<k><p>
+<f3d_oa><f3d_wa>
+<bgm 118 0>
+<f3d 0 tokita_05><f3d_tr 0><f3d 1 tokita_n><f3d_tr 1><f3d 2 tokita_03><f3d_tr 2><f3d_wa>
+<f_hat tokita_n><f3d_i 1><wf 60><f3d_o 1><f3d_i 0>Heh... Ah, I
+heard<k><p>
+everything, you
+know.<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+I hear you're
+going to start a<k><p>
+new club.<k><p>
+<f3d_of 1><f3d_on 2>
+If that's the
+case, yours<k><p>
+truly<k><p>
+could take on
+the job of club<k><p>
+president,
+though.<k><p>
+<f3d_ca>
+<f3d 2 tokita_03><f3d_p 2 -2><f3d_tr 2>
+<f3d 0 haruka_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 2><f3d_tl 1>
+<f3d 3 tokita_02><f3d_p 3 -2><f3d_tr 3><f3d_i 2><f3d_i 0><f haruka_n><f3d_wa>
+Eh?
+Ah... sorry.<k><p>
+<f3d_of 0><f3d_on 1>
+We're in a
+hurry!<k><p>
+<bgm_stop normal>
+<f3d_tr 1><f3d_ro 1><se 34>
+<f3d_o 2><f3d_i 3><f3d_wa>
+<f_hat tokita_n>A-ah, wait...<wf 30><k><p><win_off><fo_m 90><fw>
+<j sc3_2_msg_02>
+
+=== sc3_2_msg_02
+<wf 120>
+<bg_main bg_02>
+<fin_main 120><fw>
+<wf 60>
+<f3d 0 haruka_02><f3d_i 0><f3d_tl 0>
+<f haruka_n><win_on><f3d_wa>
+Sigh...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -1>
+<f3d 1 haruka_02><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tl 3><f satoru_n><f3d_wa>
+We're not
+finding<f3d_o 2><f3d_i 3> anyone,<k><p>
+huh.<k><p>
+<f haruka_n>Should we try
+the first-year<f3d_o 0><f3d_i 1><k><p>
+classrooms too?<k><p>
+<win_off>
+<fout_main 60><fwait>
+<j sc3_2_msg_03>
+
+=== sc3_2_msg_03
+<bg_main bg_10>
+<fin_main 60><fw>
+<wf 60><f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<win_on><f haruka_n><f3d_wa>
+<se 19>Ah...!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f satoru_n><f3d_wa>
+?<k><p><win_off><fo_m 30><f3d_ca>
+<excmd bgload_sub vw_21 0><fi_m 30>
+<f haruka_n><f3d_wa><wf 30><win_on>
+<pl>,
+hey, look, look!<k><p>
+Over there!<k><p>
+I found someone
+lining up cards<k><p>
+and doing
+something all<k><p>
+alone!<k><p>
+<f3d_o 1><f3d_i 3><f satoru_n><f3d_wa>
+You're right.<k><p>
+<f3d_o 0><f3d_i 2><f haruka_n><f3d_wa>
+I can't tell
+well from here,<k><p>
+but<k><p>
+I'm betting
+that's Card<k><p>
+Hero!<k><p>
+I'll go talk to
+them!<k><p>
+<win_off><fo_m 90><se 34><fw>
+<bg_main bg_11>
+<excmd bgoff_sub vw_21 3>
+<fin_main 15>
+<j sc3_2_msg_04>
+
+=== sc3_2_msg_04
+<f3d 0 haruka_03><f3d_ri 0><f3d_tl 0>
+<f haruka_n><f3d_wa><win_on>
+Hey hey, you
+there~ What are<k><p>
+you doing?<k><p>
+<f3d 0 makoto_03><f3d_i 0><f_hat makoto_n><f3d_tr 0><f3d_wa><se 26>
+<bgm 119 0>...!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f haruka_n><f3d_tl 0><f3d_wa>
+Ah, just as I
+thought, it's<k><p>
+Card Hero!<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f_hat makoto_n><f3d_wa><se 32>
+W-what is it?<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_p 0 -2>
+<f3d 1 haruka_01><f3d_i 1><f3d_tl 1><f3d_p 1 1>
+<f3d 2 satoru_01><f3d_ri 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 makoto_02><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>
+So you play Card
+Hero too.<k><p>
+Are you playing
+alone?<k><p>
+<f_hat makoto_n>Y-yes...<k><p>
+I like the card
+designs, so I<k><p>
+bought a whole
+lot, but<k><p>
+<sof><s 4>I...<f3d_o 0><f3d_i 3> um...<s 6>I
+don't have any<k><p>
+friends<k><p>
+to battle
+with...<k><p><s -1><son>
+<j sc3_2_msg_05>
+
+=== sc3_2_msg_05
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+I see. What's
+your name?<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f makoto_n><f3d_wa>
+Me?<k><p>
+I'm Makoto.
+Oyamada Makoto.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_05><f3d_tl 1><f haruka_n><f3d_wa>
+Great!<k><p>
+If that's how it
+is, Makoto-kun,<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+please join the
+Card Hero Club!<k><p>
+Come on!<k><p>
+<f3d_of 1>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f makoto_n><f3d_wa><se 26>
+Card Hero Club!?
+There's<k><p>
+something like
+that!?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f satoru_n><f3d_wa>
+Not yet,
+though...<k><p>
+But if you
+become a member,<k><p>
+it might be
+possible to make<k><p>
+one!<k><p>
+<f3d_of 1>
+<f3d 0 makoto_05><f3d_i 0><f3d_tr 0>
+<f3d 1 makoto_n><f3d_tr 1>
+<f3d 2 makoto_02><f3d_tr 2><f makoto_n><f3d_wa>
+I-I want to
+join!<k><p>
+I want to
+join<f3d_o 0><f3d_i 1><s 8>...but...<k><p><s -1>
+<f haruka_n>But?<k><p>
+<f3d_o 1><f3d_i 2>
+<f makoto_n><s 6>I don't have
+confidence...<k><p>
+I've never
+battled anyone<k><p>
+before...<k><p><s -1>
+<f3d_of 2>
+<f3d 0 haruka_05><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+Oh!<k><p>
+Then how about
+you battle me<k><p>
+right now!?<k><p>
+And if that
+gives you<k><p>
+confidence,<k><p>
+you join, okay?<k><p>
+<f3d 0 makoto_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f makoto_n>Y-yes...<k><p>
+<bgm_stop normal>
+<f haruka_n>All right! Then
+Battle Start!<k><p>
+
+=== sc3_2_msg_06_01
+<f haruka_n>Sorry,
+Makoto-kun.<k><p>
+Looks like I've
+got this won.<k><p>
+
+=== sc3_2_msg_06_02
+<f haruka_n>W-what?
+That thing...<k><p>
+I've never seen
+it before...!<k><p>
+<f makoto_n>Ah, sorry.
+It's <cd 6>.<k><p>
+<f haruka_n>What's <cd 6>!?<k><p>
+
+=== sc3_2_msg_06
+<f haruka_n><se 26><shake 10>No way! The
+attack went<k><p>
+right<k><p>
+through!?<k><p>
+<f makoto_n><cd 6> can do
+piercing<k><p>
+attacks.<k><p>
+<f haruka_n><se 21><shake 10>Whaaaat!?<k><p>
+
+=== sc3_2_msg_07
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+<s 8>I...<se 31>I lost...<k><p><s -1>
+<bgm 119 normal>
+<f3d 0 makoto_05><f3d_i 0><f3d_tr 0><f3d_wa>
+<f makoto_n><se 12>Thank you very
+much!<k><p>
+I feel like I've
+gained a whole<k><p>
+lot of
+confidence!<k><p>
+<f3d 0 haruka_04><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 1><f3d_tl 2>
+<f3d_li 0><f3d_i 1>
+<f haruka_n><pl>, the
+reason I lost<k><p>
+was to give
+Makoto-kun<k><p>
+confidence, you
+know!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>Yeah... I know.<k><p>
+<f3d_of 2>
+<f3d 0 makoto_05><f3d_i 0><f makoto_n><f3d_wa>
+I love <cd 6>,
+so I have tons!<k><p>
+If you'd like,
+I'll give you<k><p>
+two some!<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tl 1><f3d_wa>
+<f haruka_n>Eh, really!?<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<excmd show_card 0 6 0>
+<center><color 2><se 14>Got <cd 6>!<color 0><k><p>
+<win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<j sc3_2_msg_08>
+
+=== sc3_2_msg_08
+<l_l>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa><win_on>
+Piercing
+attacks, huh!<k><p>
+Thanks for the
+great card!<k><p>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 satoru_03><f3d_p 3 3><f3d_tl 3><f3d_wa>
+<f makoto_n>In return, next
+time, with a<k><p>
+deck that has
+<cd 6> in it,<k><p>
+could you battle
+me one more<k><p>
+time?<k><p>
+<f3d_o 2><f3d_i 3>
+<bgm_stop normal>
+<f satoru_n>All right! Then
+I'll be your<k><p>
+opponent this
+time!<k><p>
+
+=== sc3_2_msg_09_01
+Put El Sol in
+your deck.
+
+=== dedit_unable_exit
+Put El Sol in
+the deck!

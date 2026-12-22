@@ -1,0 +1,170 @@
+# spd_scene1_12_A.txt: 13 entries, 855 Japanese chars
+
+=== sc1_12_A_msg_01
+<f3d 0 satoru_11><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+<s 8><sof>か、勝った…<wf 24><son>
+<s -1>俺、勝ったのか？<k><p>
+<@>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+見事だ、<pl>君。
+完全に僕の負けだよ。<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<pl>、すごーい！！
+まぐれじゃないの！？<k><p>
+<f3d 0 satoru_13><f3d_i 0><f satoru_n><f3d_wa>
+た、確かに
+これはさすがにまぐれかも…<k><p>
+それとも…一条先輩
+手を抜いたりとかしました？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+手を抜く？<k><p>
+ははは<k><p>
+まさか…
+そんな失礼なことはしないよ！<k><p>
+いつだって本気で勝負する！<k><p>
+それが<k>
+<se 19><color 1>カードヒーロースピリッツ<color 0>
+だからね！<k><p>
+<pl>君は
+まぐれで勝ったんじゃない。<k><p><f3d_oa>
+<j_c sc1_12_A_msg_01_02>
+
+=== sc1_12_A_msg_01_02
+<f3d_wa><f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+きっと勘がイイんだ。
+才能があるんだよ。<k><p>
+僕なんかより<k>
+どんどん
+強くなっていく気がするな。<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+ほんとですか？<k>
+ありがとうございます！<k><p>
+
+=== sc1_12_A_msg_02_a
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+じゃあ、僕に勝った記念に
+カードをプレゼントするよ。<k><p>
+<f3d 0 satoru_11><f3d 1 satoru_03><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 19>えっ！？
+さらにプレゼント！？<k>
+もらってばっかりですけど
+いいんでしょうか<k><p><f3d_oa><f3d_wa>
+<f3d_oa><f ichijo_n><f3d_wa>
+はい、これ。
+<excmd show_card 3 0 7> <k><p>
+「<cd 3>」か「<cd 7>」
+どちらか好きな方をあげるよ。<k><p>
+<f haruka_n>イカかタコかー。
+<pl>、どっちにするの？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika1
+<f haruka_n><win_on>
+ほんとに<cd 3>でいいの？<k><p>
+<cd 7>の方が<color 1>攻撃力が高い<color 0>し
+<cd 3>よりかわいいと思うけど…<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika2
+<f haruka_n><win_on>
+ほんとに<cd 3>でいいの？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 0>
+
+=== sc1_12_A_msg_02_c_ika3
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+あぁ！<k><p>
+こっちは<color 1>レベルが３まで上がる<color 0>し
+<cd 3>にするぜ！<k><p>
+<excmd close_card>
+
+=== sc1_12_A_msg_02_c_tako1
+<f haruka_n><win_on>
+ほんとに<cd 7>でいいの？<k>
+<cd 3>は<color 1>レベルが３まで上がる<color 0>
+みたいだよ？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako2
+<f haruka_n><win_on>
+ほんとにほんとにそれでいいの？<k><p>
+<cd 3>だと<color 1>離れたところにも
+攻撃が届く<color 0>みたいだよ？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako3
+<f haruka_n><win_on>
+ほんとにそっちでいいの？<k><p>
+<f3d_oa><f3d_wa><f_of><win_off>
+<excmd cardinfo3 2>
+
+=== sc1_12_A_msg_02_c_tako4
+<excmd close_card>
+<excmd show_select_card>
+<f satoru_n><win_on>
+あぁ！<k><p>
+こっちの方が<color 1>攻撃力が高い<color 0>し
+<color 1>レベルアップでＨＰが上がる<color 0>から<k><p>
+<cd 7>にするぜ！<k><p>
+<excmd close_card>
+
+=== sc1_12_A_msg_02_d
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f ichijo_n>おめでとう！
+<pl>君！<k><p>
+<se 14>
+<f3d 0 satoru_04><f3d 1 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+やったー！！！<k><p>
+<f3d_o 0><f3d_i 1><f3d_tl><f3d_wa>
+<bgm_stop slow>おい、ハルカ<k>
+カードヒーロー部を作る話
+俺、のったぜ！<k><p><f3d_of 1>
+<f3d 0 haruka_16><f3d_on 0><f haruka_n><f3d_wa>
+<se 19>え！
+ほんと！？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+ああ！<k>
+一条先輩を部長にして
+３人で部を結成しようぜ！<k><p>
+<j sc1_12_A_msg_03>
+
+=== sc1_12_A_msg_03
+<f3d 0 ichijo_03><f3d_on 0><f ichijo_n><f3d_wa>
+え、僕が部長！？<k><p>
+<f3d 0 haruka_05><f3d 1 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+いいねー、それ！<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+一条先輩
+部長やってくれますよね！？<k><p><f3d_of 1>
+<f3d 0 ichijo_01><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+照れるなぁ…
+僕が…部長…<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d 1satoru_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1><f satoru_n><f3d_wa>
+お願いします！
+一条先輩！<k><p>
+<f haruka_n>お願いします！<k><p>
+<f3d_of 0><f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+僕でよかったら…
+こんな嬉しいことはないよ。<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d 1satoru_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f satoru_n><f3d_wa>
+<se 12>やったぜ！！！<k><p>
+じゃあ、明日さっそく
+先生にお願いしに行こう！<k><p>
+<f haruka_n>やったねーっ！<k><p><f3d_oa><f3d_wa>
+
+
+=== sc1_12_A_msg_end
+<f3d 0 tencho_n><f3d_i 0><f3d_wa><center>続きはお楽しみに！<k><p>
+<f tencho_n><l_l>そうそう！<k>
+この６００円で
+ブーストパックを買ってごらん。<k>

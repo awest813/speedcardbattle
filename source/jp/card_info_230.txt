@@ -1,0 +1,4 @@
+# card_info_230.txt: 1 entries, 5 Japanese chars
+
+=== c_alias_hlp_230
+若き竜使い

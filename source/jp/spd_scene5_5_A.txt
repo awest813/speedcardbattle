@@ -1,0 +1,80 @@
+# spd_scene5_5_A.txt: 3 entries, 345 Japanese chars
+
+=== sc5_5_A_msg_01
+<bgm 125 slow>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><se 31>
+くっ…負けてしまった…
+イカんせん弱かった…<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 33>
+よし！
+２人勝ち抜いたぞっ！<k><p>
+<f3d 0 haruka_11><f3d_i 0><f3d_tr 0>
+<f haruka_n><pl>！
+いいペースだぞっ！<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+もういやだ…
+ゲっソりだ…<k><p>
+<f_of><center>おとうちゃんしっかり！<k><p><l_l><f3d_wa>
+<j_c sc5_5_A_msg_02>
+
+=== sc5_5_A_msg_02
+<f ika_n><f3d_wa>
+仕方が無い…<k>
+私を倒した記念に
+カードをあげようではないか<k><p>
+<f satoru_n><f3d_wa>
+ほんとですか！？
+やった！<k><p>
+<f ika_n><f3d_wa>
+ほら、これだ
+「<cd 73>」だよ<k><p>
+<excmd show_card 0 73 0>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+あれ？
+イカじゃないんですか？<k><p>
+<f haruka_n><f3d_wa>
+ほんと
+絶対イカだと思ってた<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+イ、イ、イ、イカなぞ
+あげられるか！！！<k><p>
+私の命より大事な
+コレクションだぞ！！！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+あーそっか
+そうですよねー<k><p>
+<f haruka_n><f3d_wa>
+それにこっちの方がいいよね
+あれあんまカワイくないし<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>……………<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 haruka_16><f3d_p 2 -1><f3d_tr 2>
+<w 32><f3d_of 0><f3d_on 2>
+<f haruka_n><f3d_wa>はっ…<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 1>
+<excmd close_card>
+<j sc5_5_A_msg_03>
+
+=== sc5_5_A_msg_03
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><win_on>かわいくなくないもん…
+かわいいもん…<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+おめでとう！<k><p><bgm_stop normal>
+では
+最後のツワモノを呼んでくるよ。<k><p>
+待っていなさい。<k><p>

@@ -1,0 +1,313 @@
+=== ctr_takumi_greet_01
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>Mumble mumble
+mumble...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Um~<k><p>
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>Mumble mumble
+mumble mumble...<k><p>
+<f satoru_n><f3d_wa>Um~ hello<k><p>
+<f3d 0 takumi_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 takumi_n><f3d_tl 3><f3d_p 3 2><f3d_i 3>
+<f takumi_n><f3d_wa>Hah!<f3d_of 3><f3d_on 0>...<k><p>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f takumi_n><f3d_wa>
+Ah, good day to
+thee!<k><p>
+I am honored to
+make thine<k><p>
+acquaintance!<wf 2><f3d_of 0><f3d_on 2>
+Snap!<k><p>
+<f satoru_n><f3d_wa>P-pleased to
+meet you...<k><p>
+
+=== ctr_takumi_greet_02
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 takumi_02><f3d_tl 3><f3d_p 3 2>
+<f takumi_n><f3d_wa>Mumble mumble
+mumble...<k><p>
+<f satoru_n><f3d_wa>Ah, um~<k><p>
+<f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa>
+Hah!
+<pl>-dono,<k><p>
+good day to
+thee,<k><p>
+<wf 10><f3d_of 2><f3d_on 3>snap!<k><p>
+<f satoru_n><f3d_wa>Hello~<k><p>
+
+=== ctr_takumi_greet_03
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 takumi_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2><f3d_i 3>
+<f takumi_n><f3d_wa>
+<wf 30><f3d_of 0><f3d_on 2><pl>-shi!<k><p>
+Good work today,
+as always!<f3d_of 1><f3d_on 2> Snap!<k><p>
+<f satoru_n><f3d_wa>Good work to you
+too...<k><p>
+
+=== ctr_takumi_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f takumi_n><f3d_wa>
+Good day-woof to
+thee! Arf arf!<k><p>
+
+=== ctr_takumi_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello.<k><p><f3d_o 1><f3d_i 2>
+<f takumi_n><f3d_wa>Good day-nay to
+thee!<k><p>
+
+=== ctr_takumi_battle_start1
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>Takumi No. 1,
+<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>sortie!<k><p>
+<f satoru_n><f3d_wa>!!!<k><p>
+
+=== ctr_takumi_battle_start2_win
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>Takumi No. 2,
+<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>sortie!<k><p>
+<f satoru_n><f3d_wa>!!!<k><p>
+
+=== ctr_takumi_battle_start2_lose
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>Takumi No. 2,
+<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>sortie!<k><p>
+<f satoru_n><f3d_wa>!!!<k><p>
+
+=== ctr_takumi_battle_start3
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>Takumi No. 3,
+<wf 30><f3d_of 0><f3d_on 2><f3d_of 1><f3d_on 3><shake 10>sortie!<k><p>
+<f satoru_n><f3d_wa>!!!<k><p>
+
+=== ctr_takumi_battle_draw
+<f3d 0 takumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_01><f3d_tl 2><f3d_p 2 2>
+<f takumi_n><f3d_wa>
+Takumi...<wf 20>um...<f3d_o 0><f3d_i 2><wf 20>
+Which number<k><p>
+should I deploy,<k><p>
+I wonder?<k><p>
+<f satoru_n><f3d_wa>
+Why not just
+deploy the same<k><p>
+one again?<k><p>
+
+=== ctr_takumi_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Yaaay!!!
+I won, I won~!!!<k><p>
+<f takumi_n><f3d_wa>Forgive me...
+Rouge-tan...<k><p>
+
+=== ctr_takumi_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f takumi_n><f3d_wa>
+Rouge-tan...
+Did you see me?<k><p>
+
+=== ctr_takumi_trade_start
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+A proposal, I
+say a proposal!<k><p>
+Mine "%s"<k><p>
+for <pl>-shi's
+"%s"...<k><p>
+What sayest thou
+to a trade!<k><p>
+<f satoru_n><f3d_wa>
+A trade, huh.
+Please wait just<k><p>
+a moment.<k><p>
+
+=== ctr_takumi_trade_please
+<f3d 0 takumi_02><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>I humbly beg of
+thee!<k><p>
+<f satoru_n><f3d_wa>Er...<k><p>
+
+=== ctr_takumi_trade_ok
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+I thank thee
+greatly!<k><p>
+<f satoru_n><f3d_wa>Thanks...<k><p>
+
+=== ctr_takumi_trade_ng
+<f3d 0 takumi_02><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>
+For future
+reference...<k><p>
+might I ask what
+it was about<k><p>
+this<k><p>
+card that
+displeased<k><p>
+thee...?<k><p>
+<f satoru_n><f3d_wa>It's a long
+story, so...<k><p>
+
+=== ctr_takumi_byebye_01
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>
+Master <pl>, <k><p>
+is there a
+monster thou art<k><p>
+particularly
+fond of?<k><p>
+<f satoru_n><f3d_wa>
+Master <pl>...<wf 20><k><p>
+Ah, um... hmm...
+Do you have one,<k><p>
+Takumi?<k><p>
+<f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa><shake 30>By far, it is
+Rouuuuuuge!!!<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Ah... Rouge...
+I see...<k><p>
+<f takumi_n><f3d_wa>Art thou put
+off?<k><p>
+<f satoru_n><f3d_wa>No, no... It's
+fine... haha<k><p>
+
+=== ctr_takumi_byebye_02
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f takumi_n><f3d_wa>Thank you for
+doing thy best.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f takumi_n><f3d_wa>Ah, I meant
+nothing by it~<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f takumi_n><f3d_wa>
+After a battle
+is over, I<k><p>
+always<k><p>
+make sure to
+praise her.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Praise who?<wf 30><k><p>
+...Ah, <wf 10><f3d_o 2><f3d_i 3>I see.
+No, it's<k><p>
+nothing!<k><p>
+<f3d_ca>
+<f3d 0 takumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 takumi_02><f3d_tl 1>
+<f takumi_n><f3d_wa>
+Farewell,
+<pl>! Until we<k><p>
+meet again!<wf 20><f3d_of 0><f3d_on 1> That
+it is!<k><p>
+
+=== ctr_takumi_byebye_03
+<f3d 0 takumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_13><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_03><f3d_tr 5><f3d_p 5 -2>
+<f takumi_n><f3d_wa>
+Master <pl>,
+what is it thou<k><p>
+likest about
+Rouge?<k><p>
+<f satoru_n><f3d_wa>
+Huh? Well... I
+don't really...<k><p><f3d_of 0><f3d_on 2>
+<f takumi_n><f3d_wa>Starting from
+number three, <f3d_o 1><f3d_i 3>if<k><p>
+thou wouldst!<k><p>
+<f satoru_n><f3d_wa><f3d_o 3><f3d_i 4>
+Huh, huh, huh,
+.........<wf 60><f3d_o 4><f3d_i 5>the<k><p>
+pink hair!<k><p>
+
+=== ctr_takumi_byebye_04
+<f3d 1 takumi_n><f3d_tl 1><f3d_i 1>
+<f3d 0 takumi_02><f3d_tl 0>
+<f takumi_n><f3d_wa>
+Yes<f3d_of 1><f3d_on 0>!
+<wf 30>I happen to know<k><p>
+that among
+Master <pl>'s<k><p>
+friends<k><p>
+there is a girl
+who resembles<k><p>
+Rouge!<k><p>
+<f satoru_n><f3d_wa>Huh, who?<k><p>
+<f3d_ca>
+<f3d 0 takumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f takumi_n><f3d_wa>
+To speak
+plainly, it is<k><p>
+Lady Haruka<k><p>
+Onoue!<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Ah...
+Haruka, huh.<k><p>
+<f3d_ca>
+<f3d 0 takumi_02><f3d_tl 0><f3d_on 0>
+<f takumi_n><f3d_wa>
+However!<k><p>
+<shake 10>Rouge is Rouge!<k><p>
+<shake 10>She is nothing
+like that girl!<k><p>
+<shake 10>I would be
+greatly troubled<k><p>
+if thou wert to
+mistake one for<k><p>
+the other,<k><p>
+so I ask thy
+understanding!<k><p>
+<f satoru_n><f3d_wa>Yes...<k><p>
+
+=== ctr_takumi_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 takumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 takumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Goodbye<k><p><f3d_o 1><f3d_i 2>
+<f takumi_n><f3d_wa>Fare-thee-well,
+lavender!<k><p>

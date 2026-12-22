@@ -1,0 +1,147 @@
+# pro_scene10_3_A.txt: 11 entries, 612 Japanese chars
+
+=== sc10_3_A_msg_01
+<bgm 77 normal><f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 13>勝ったぞ！！！<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+あ、あの～
+幻のマスターってやつを…<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>………<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+まいったな…<k>
+しゃべってくれないから<k>
+マスターを
+もらうこともできないや…<k><p>
+<f master_n><f3d_wa><bgm_silent 0 2>おめでとう<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+！？！？<k><p>
+（しゃ、しゃべった…！！！）<k><p>
+<jump sc10_3_A_msg_02>
+
+=== sc10_3_A_msg_02
+<f3d 0 master_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_04><f3d_p 2 -2><f3d_tr 2>
+<f master_n><f3d_wa>
+<bgm_silent 100 120>君は強いね<k><p>
+やはり今回の主人公には
+君がふさわしい<k><p>
+<f satoru_n><f3d_wa>
+主人公…？<k>
+なんのことですか？<k><p>
+<f master_n><f3d_wa>
+<color 1>ワンダーマスター<color 0>カードを
+あげるよ<k><p>
+究極のマスターだ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+<se 12>やったー！
+ありがとうございます！<k><p>
+
+=== sc10_3_A_msg_03
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>
+ワンダーマスターが使える
+マジックのうち<k>
+２つは決まってるけど<k>
+最後の１つは
+自分で決められるんだ<k><p>
+<j_c sc10_3_A_msg_04>
+
+=== sc10_3_A_msg_04_pre
+<win_on>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<j_c sc10_3_A_msg_04>
+
+=== sc10_3_A_msg_04
+<f master_n>
+さあどうする？
+タッチで詳しい情報がわかるよ<k>
+
+=== sc10_3_A_msg_05
+<f3d_oa><f3d_wa><f_of><win_off>
+
+=== sc10_3_A_msg_06_pre
+<win_on>
+<j sc10_3_A_msg_06>
+
+=== sc10_3_A_msg_06
+<bgm 77 normal>
+<f3d 0 master_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f master_n><f3d_wa>
+おめでとう<k><p>
+僕がしゃべったこと
+他のみんなには内緒だよ<k><p>
+キャラってものがあるからね<k><p>
+<f satoru_n><f3d_wa>は、はぁ…<k><p>
+<win_off><fo_m 120><fw><bgm_s 120>
+<excmd bgoff_main bg_28 3>
+<jump sc10_3_A_msg_07>
+
+=== sc10_3_A_msg_07
+<bgm 124 slow><excmd bgload_main bg_15 0>
+<fin_main 15>
+<bgm 124 0>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa><win_on>
+いかがでしたか？<k>
+幻のマスターは
+手に入れられましたか？<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+はい！<k><p>
+<f3d_of 0><f3d_on 1>
+いったい
+あの中の人は誰なんですか？<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 usami_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f usami_n><f3d_wa>
+噂によりますと<k>
+いにしえの時代に<k>
+かなり活躍されたバトラー
+だそうですよ！<k><p>
+<f satoru_n><f3d_wa>
+いにしえって…
+どれくらい昔のことだろう…<k><p>
+<f3d_of 0><f3d_on 2>
+<f usami_n><f3d_wa>
+中の人なんていないですけどね！<k><p><f3d_o 2><f3d_i 0>
+なにはともあれ
+おめでとうございました！<k><p><bgm_stop 240>
+<f3d_o 1><f3d_i 3>
+<f satoru_n>
+いや～長かったですよ…
+ここまで来るの…<k><p>
+<j sc10_3_A_msg_08>
+
+=== sc10_3_A_msg_08
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n>
+<pl>様。<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>
+はい<wf 60><p>
+<f usami_n>
+<pl>様は…<k><p>
+今やっとスタート地点に
+立たれたばかりなのですよ…<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n>
+え…？<wf 60><fo_a 60><fw>
+
+=== card_dw_01
+　　これで、いいですか？
+
+（またこの章をクリアすれば
+　選び直すこともできます。）

@@ -1,0 +1,248 @@
+=== ctr_mario_greet_01
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>
+<shake 2>Hey, <wf 8><shake 2>hey, <wf 8><shake 2>hey,
+<wf 8><shake 2>hey!<wf 8><k><p>
+<shake 2>One, <wf 8><shake 2>two, <wf 8><shake 2>three,
+<wf 8><shake 2>four!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f mario_n><f3d_wa>
+Stop, stop
+<shake 10><f3d_o 0><f3d_i 1>Stooooooop!!!<k><p>
+<f satoru_n><f3d_wa>Yes!?<k><p>
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+<shake 2>What is with
+you!<k><p>
+<shake 2>Just who do you
+think you are!<k><p>
+Did you really
+think you could<k><p>
+get into
+Dance☆Hero like<k><p>
+that?<shake 2> As if!<k><p>
+<f satoru_n><f3d_wa>
+What is
+Dance☆Hero?<k><p>
+<f mario_n><f3d_wa>Let's start the
+lesson right<k><p>
+this<k><p>
+instant!<k><p>
+
+=== ctr_mario_greet_02
+<f3d 0 mario_n><f3d_tl 0><f3d_on 0>
+<f mario_n><f3d_wa>
+The results
+notice for<k><p>
+Dance☆Hero came
+in!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>Seriously!?
+How did I do!?<k><p>
+<f mario_n><f3d_wa>You failed the
+preliminaries,<k><p>
+easy! Idiot!<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Yeah, figures. I
+never even went<k><p>
+to the
+audition...<k><p>
+
+=== ctr_mario_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 mario_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 mario_n><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+And how are we
+today?<wf 40><k><p><f3d_o 1><f3d_i 2>
+Now, today's
+lesson is about<k><p>
+to begin!<k><p>
+
+=== ctr_mario_battle_start1
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+Lesson One~
+Let's start with<k><p>
+the<k><p>
+basic steps!<k><p>
+<f satoru_n><f3d_wa>Please be kind
+to me...<k><p>
+
+=== ctr_mario_battle_start2_win
+<f3d 0 mario_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+Lesson Two~ With
+an expression<k><p>
+full of
+sorrow...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+I can't! My face
+keeps breaking<k><p>
+into a grin!<k><p>
+
+=== ctr_mario_battle_start2_lose
+<f3d 0 mario_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+Lesson Two~
+Express joy with<k><p>
+your whole body!<k><p>
+<f satoru_n><f3d_wa>I can't do that
+right now...<k><p>
+
+=== ctr_mario_battle_start3
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+Lesson Three~<k><p>
+If you can't
+keep up, I'm<k><p>
+leaving<k><p>
+you behind!<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Yes!
+I'll do my best!<k><p>
+
+=== ctr_mario_battle_draw
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+It's a draw,
+you! What is<k><p>
+with you!<k><p>
+<f satoru_n><f3d_wa>Shall we go one
+more round?<k><p>
+
+=== ctr_mario_battle_end_win
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>What is with
+you!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Sorry!<k><p>
+
+=== ctr_mario_battle_end_lose
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mario_02><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+Don't you go
+getting down in<k><p>
+the dumps over a
+little thing<k><p>
+like<k><p>
+this!<k><p><f3d_o 0><f3d_i 2>
+If you're a boy,
+act like a boy!<k><p>
+<f satoru_n><f3d_wa>
+I don't want to
+hear that from<k><p>
+my<k><p>
+teacher...<k><p>
+
+=== ctr_mario_trade_start
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>
+As a reward for
+your hard work,<k><p>
+your teacher's
+"%s" for<k><p>
+your "%s",<k><p>
+I'll trade with
+you.<k><p>
+<f satoru_n><f3d_wa>A trade? Just a
+moment,<k><p>
+please...<k><p>
+
+=== ctr_mario_trade_please
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>Let's traaade~!<k><p>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_mario_trade_ok
+<f3d 0 mario_02><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>You
+understaaaand!<k><p>
+<f satoru_n><f3d_wa>Oh~... yeah~...<k><p>
+
+=== ctr_mario_trade_ng
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>What is with
+you!<k><p>
+<f satoru_n><f3d_wa>I'm sorry...<k><p>
+
+=== ctr_mario_byebye_01
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+Dance☆Hero is<k><p>
+the most
+prestigious<k><p>
+national dance
+competition in<k><p>
+the country!<k><p>
+<f satoru_n><f3d_wa>Whoa...<k><p>
+<f3d_ca>
+<f3d 0 mario_n><f3d_tl 0><f3d_on 0>
+<f mario_n><f3d_wa><shake 10>You there!!!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>Yes!!!<k><p>
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mario_02><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+Dream big...<k><p>
+Picture the
+championship cup<k><p>
+in your hands...<wf 60><f3d_o 0><f3d_i 2>
+Right?<k><p>
+<f satoru_n><f3d_wa>Yes...<k><p>
+
+=== ctr_mario_byebye_02
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_13><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+First, you
+aim\nto win your<k><p>
+regional
+tournament!<k><p>
+You can practice
+anywhere around<k><p>
+here, can't
+you!?<k><p>
+Go dance in the
+rotary in front<k><p>
+of the station!<k><p>
+And bring a
+boombox!?<k><p>
+<f satoru_n><f3d_wa>
+I'm gonna join
+that circle... I<k><p>
+wonder if I'll
+be okay...<k><p>
+
+=== ctr_mario_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 mario_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Thank you
+for the lesson~<k><p>
+<f mario_n><f3d_wa>
+Master that step
+from before by<k><p>
+next time!<k><p>

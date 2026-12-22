@@ -1,0 +1,12 @@
+=== c_bat_hlp_023
+A sea monster feared
+alongside Geira. The
+headbutt launched from
+its special helmet has
+immense power and breaks
+any defense. When it
+grows, its HP increases
+as well.
+
+=== c_alias_hlp_023
+Hard Head, Soft Body

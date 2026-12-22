@@ -1,0 +1,247 @@
+# ctr_bobokofu.txt: 17 entries, 1322 Japanese chars
+
+=== ctr_bobokofu_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f bobokofu_n><f3d_wa>
+ドウモコニチハ<k>
+ロシアカラ来タ
+ボボコフト言イマス<k><p>
+<f satoru_n><f3d_wa>
+どうも～
+日本に来てどれくらいですか？<k><p>
+<f bobokofu_n><f3d_wa>
+６年ト１４カ月ナリマス<k>
+ココ笑ウトコロデスヨ<k><p>
+<f satoru_n><f3d_wa>
+ははっ
+どうですか？日本は<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+アー
+ニホントテモ暖カイデスネ<k><p>
+<f3d_o 0><f3d_i 1>
+サスガハ温暖シツジュン気候
+トイッタトコロデショウカ…<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_bobokofu_greet_02
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f bobokofu_n><f3d_wa>ドウモコニチハ～<k><p>
+<f satoru_n><f3d_wa>
+こんにちは～<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+あの～前回お会いした時から
+思ってたんですけど<k><p>
+日本語お上手ですよね～<k><p>
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+ソンナ、メソウモナイデスヨ<k>
+イマダニ、テニヲハガ
+グダグダデスカラネ<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+いや…むしろ<k>
+日本人より
+お上手なんじゃないかとすら<k>
+思うんですけど…<k><p><f3d_o 0><f3d_i 1>
+ちなみに
+どこで覚えられたんですか？<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+アー…<k>
+イワユル「日本語教室」的ナ
+タグイノ語学スクールデハ<k>
+イチドモ学ンダコトガナイデスネ<k><p>
+言語ノ習得ニオイテ重要ナノハ
+ヤハリ実践<k>
+コレニ尽キルカト思イマス<k><p><f3d_o 0><f3d_i 1>
+アクマデモ自論デスケド<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_bobokofu_greet_03
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f bobokofu_n><f3d_wa>
+コニチハ～
+マタオアイシマシタネ～<k><p>
+
+=== ctr_bobokofu_battle_start1
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>よろしくお願いします！<k><p>
+<f bobokofu_n><f3d_wa>
+ヨロシクデス<k>
+サッソク開始シマショウカ<k><p>
+
+=== ctr_bobokofu_battle_start2_win
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>１回戦、勝ったぞ！<k><p>
+<f bobokofu_n><f3d_wa>
+アー…<k>
+ピロシキヲ食ベテ<k>
+エネルギー補充ト
+イキタイトコロデス<k><p>
+
+=== ctr_bobokofu_battle_start2_lose
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+う…やばい…
+負けちまった…<k><p>
+<f bobokofu_n><f3d_wa>
+ロシアンティーデモ飲ンデ
+イップクナサッテハイカガデスカ<k><p>
+
+=== ctr_bobokofu_battle_start3
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>決勝戦ですね！<k><p>
+<f bobokofu_n><f3d_wa>
+ツンドラ気候ノ元デ育ッタ
+ロシア人ノ真のタクマシサヲ<k>
+思イ知ラセテアゲマショウ<k><p>
+
+=== ctr_bobokofu_battle_draw
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+引き分けか！
+もう１回ですね！<k><p>
+<f bobokofu_n><f3d_wa>
+コレハ珍シイデスネ
+縁起ガイイカモ知レマセン<k><p>
+
+=== ctr_bobokofu_battle_end_win
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+やったぜ！
+２勝したぞ！<k><p>
+<f bobokofu_n><f3d_wa>
+日本ニ便利ナコトワザアリマス<k><p>
+負ケルガ勝チ…
+知ッテイマスカ？<k><p>
+
+=== ctr_bobokofu_battle_end_lose
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f bobokofu_n><f3d_wa>
+アー…素直ニ嬉シイ…<k>
+勝利ノ舞ヲ踊リタイ気分デスネ
+モチロンコサックダンスデスガ<k><p>
+
+=== ctr_bobokofu_trade_start
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+アー…<k>
+バトルノ余韻ニヒタル間モナク
+コンナコトヲ切リ出スナド<k>
+少々気ガヒケルノデスガ…<k><p>
+私ノ「%s」ト
+アナタノ「%s」ヲ<k>
+交換シテイタダクコトハ
+デキナイデショウカ<k><p>
+<f satoru_n><f3d_wa>
+交換ですか？
+少々お待ちください<k><p>
+
+=== ctr_bobokofu_trade_please
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+イカガデショウカ？<k><p>
+ソウ悪ナイ条件ヲ
+提示シテイルトイウ<k>
+自負ハアルノデスガ…<k><p>
+<f satoru_n><f3d_wa>どうしようかなぁ<k><p>
+
+=== ctr_bobokofu_trade_ok
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+オー
+カタジケナイ<k><p>
+<f satoru_n><f3d_wa>どういたしまして！<k><p>
+
+=== ctr_bobokofu_trade_ng
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+アー…<k>
+アー…<k><p><f3d_o 0><f3d_i 1>
+気ガ沈ミマシタ…<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_bobokofu_byebye_01
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+日本で気に入った場所は
+どこですか？<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+アー
+若干ベタデハアリマスガ<k>
+ヤハリ京都ハヨカタデスヨ<k><p>
+和ノココロノナンタルカヲ
+知リ得タ気ガシマス<k><p><f3d_o 0><f3d_i 1>
+シカシ夏ノ暑サ<k>
+並ビニ冬ノ寒サノ厳シサガ
+尋常デナイト言ウコトハ<k>
+ヤハリ否メナイデスネ<k><p>
+<f satoru_n><f3d_wa>そ、そうですかー…<k><p>
+
+=== ctr_bobokofu_byebye_02
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+ちなみに<k>
+カードヒーローは
+なぜ始められたんですか？<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_01><f3d_tl 1>
+<f3d 2 bobokofu_02><f3d_tl 2>
+<f bobokofu_n><f3d_wa>
+アー…
+当初ノ目的ハ、ヤハリ<k>
+日本語を習得スルタメデシタ<k><p>
+各カードノ機能ナドヲ、ソノ都度
+日本語デ理解スルトイウ構造ガ<k>
+文法ヲマスタースル過程ニオイテ
+非常ニ効果的ナノデスヨ<k><p>
+<f satoru_n><f3d_wa>は、はあ…<k><p>
+<f bobokofu_n><f3d_wa><f3d_o 0><f3d_i 1>
+シカシ今トナッテハ<k>
+ソノヨウナ目的ナド無関係ニ
+等シイデスネ<k><p>
+単純ニ、ヨク練ラレタゲーム性ト
+世界観…<k><f3d_o 1><f3d_i 2>ソコニ惹カレマシタ<k><p>
+<f satoru_n><f3d_wa>
+はーっ…
+そうなんですかー…<k><p>
+
+=== ctr_bobokofu_byebye_03
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 bobokofu_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>さようなら～<k><p>
+<f bobokofu_n><f3d_wa>
+失礼シマス～<k><p><f3d_o 0><f3d_i 2>
+オ風邪ナド召サレヌヨウ
+ドウゾ、ゴ自愛クダサ～イ<k><p>

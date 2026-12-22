@@ -1,0 +1,91 @@
+=== sub_rujyu_1_msg_01
+<f3d 0 takumi_n><f3d_i 0><f3d_tl 0>
+<f3d 1 takumi_01><f3d_tl 0>
+<f3d 2 takumi_02><f3d_tl 2.
+<f_nm takumi_n>Sigh...<k><p>
+Rouge...<k><p>
+So cute... I
+want to date<k><p>
+her...<k><p>
+Won't she come
+out of the card<k><p>
+for me...<k><p>
+<f_mon 18>Takumi-san...
+Takumi-san...<k><p>
+<f3d_of 0><f3d_on 1>
+<f_nm takumi_n>!?<k><p>
+<f_mon 18>Over here, over
+here.<k><p>
+<f_nm takumi_n>The card talked!<k><p>
+<f_mon 18>When someone
+talks to me<k><p>
+every<k><p>
+day, of course
+I've got a thing<k><p>
+or two to say.<k><p>
+<j_c sub_rujyu_1_msg_02>
+
+=== sub_rujyu_1_msg_02
+<f_nm takumi_n>D-do you have
+something to say<k><p>
+to me?<k><p>
+<f_mon 18>You say you like
+me, but do you<k><p>
+really mean it?<k><p>
+<f3d_of 1><f3d_on 0>
+<f_nm takumi_n>Of course I do!<k><p>
+<f_mon 18>Then I want to
+ask you,<k><p>
+when the time
+comes, will you<k><p>
+protect me?<k><p>
+<f_nm takumi_n>I'll protect you
+with my life!<k><p>
+<f_mon 18>Is that true?<k><p>
+<f_nm takumi_n>It's absolutely
+true!<k><p>
+<j_c sub_rujyu_1_msg_03>
+
+=== sub_rujyu_1_msg_03
+<f_mon 18>Then prove it.<k><p>
+<f3d_of 0><f3d_on 1>
+<f_nm takumi_n>Prove it...<k><p>
+<f_mon 18>Prove that
+you'll protect<k><p>
+me.<k><p>
+<f_nm takumi_n>How...?<k><p>
+<f_mon 18>I want you to
+protect me in<k><p>
+battle so that
+the enemy<k><p>
+doesn't<k><p>
+defeat me.<k><p>
+<f3d_of 1><f3d_on 0>
+<f_nm takumi_n>S-sure!<k><p>
+<f3d_of 0><f3d_on 2>
+But I don't have
+anyone to battle<k><p>
+against...<k><p>
+<f_mon 18>Yes you do.<k><p>
+You can just
+battle the<k><p>
+machine you
+built yourself,<k><p>
+right?<k><p>
+<f3d_of 2><f3d_on 0>
+<f_nm takumi_n>Oh! You're
+right!<k><p>
+<j_c sub_rujyu_1_msg_04>
+
+=== sub_rujyu_1_msg_04
+<f_mon 18>You'd better
+protect me!?<k><p>
+You know what
+will happen if<k><p>
+you don't, don't
+you?<k><p>
+<f_nm takumi_n>I'll protect
+you... I'll<k><p>
+protect you no
+matter what...!<k><p>
+<j sub_rujyu_1_msg_05>

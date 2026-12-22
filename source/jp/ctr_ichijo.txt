@@ -1,0 +1,254 @@
+# ctr_ichijo.txt: 19 entries, 1233 Japanese chars
+
+=== ctr_ichijo_greet_01
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>やあ！
+<pl>君！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは！<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ichijo_01><f3d_tl 2><f3d_p 2 2>
+<f ichijo_n><f3d_wa>
+どう？
+カードヒーロー楽しんでる？<k><p>
+<f satoru_n><f3d_wa>
+はい！
+がっつり楽しんでます！<k><p>
+<f ichijo_n><f3d_wa>
+ははは
+それはよかった！<k><p>
+
+=== ctr_ichijo_greet_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>
+やあ！
+こんにちは！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは～<k><p>
+前回お兄さんの話が
+ちらっと出ましたけど<k><p>
+いくつ離れてるんですか？<k><p>
+<f ichijo_n><f3d_wa>８つだよ。<k><p>
+<f satoru_n><f3d_wa>
+えっと…それは
+２番目のお兄さんとですか？<k><p>
+<f ichijo_n><f3d_wa>
+いや、長男とも次男とも
+８つ違いなんだ。<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+ん！<wf 30>ということは…？
+お兄さんは双子ですか！<k><p>
+<f ichijo_n><f3d_wa>
+そうなんだよ。
+よく３つ子に間違えられるけどね。<k><p>
+
+=== ctr_ichijo_greet_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>やあ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 ichijo_01><f3d_tl 4><f3d_p 4 2>
+<f ichijo_n><f3d_wa>
+このあいだ<k>
+たまに兄弟が欲しくなる
+って言ってたけど<k><p>
+欲しいのは
+お兄さん？弟？<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+えっ…うーん…
+お姉さん…かなぁ<k><p>
+<f ichijo_n><f3d_wa>
+お姉さんかぁ
+それはどうして？<k><p><f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+なんか、大きくなって
+姉ちゃんが結婚したら<k>
+姉ちゃんのダンナさんと
+飲みに行ったりとか…<k><p><f3d_o 1><f3d_i 3>
+そういうの憧れてるんですよ<k><p><f3d_o 0><f3d_i 4>
+<f ichijo_n><f3d_wa>
+ははは
+ちょっとわかる気がするかも。<k><p>
+
+=== ctr_ichijo_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは！<k><p>
+<f ichijo_n><f3d_wa>やあ、また会ったね！<k><p>
+
+=== ctr_ichijo_battle_start1
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>それじゃ始めようか！<k><p>
+<f satoru_n><f3d_wa>よろしくお願いします！<k><p>
+
+=== ctr_ichijo_battle_start2_win
+<f3d 0 ichijo_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+うん…やっぱり強いね。
+<pl>君は…<k><p>
+<f satoru_n><f3d_wa>
+へへっ
+次も負けませんよ！<k><p>
+
+=== ctr_ichijo_battle_start2_lose
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>うっ…ヤバイ…<k><p>
+<f ichijo_n><f3d_wa>次も負けないよ！<k><p>
+
+=== ctr_ichijo_battle_start3
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>決勝戦だね！<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>全力で行きますよ！<k><p>
+
+=== ctr_ichijo_battle_draw
+<f3d 0 ichijo_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+引き分けかー！
+珍しいなあ！<k><p>
+<f satoru_n><f3d_wa>
+ですねー！
+さっそくやり直しますか！<k><p>
+
+=== ctr_ichijo_battle_end_win
+<f3d 0 ichijo_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>勝たせてもらいました！！！<k><p>
+<f ichijo_n><f3d_wa>
+う～ん…
+見事だ<pl>君。<k><p>
+
+=== ctr_ichijo_battle_end_lose
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>参りました…<k><p>
+<f ichijo_n><f3d_wa>
+ははは
+まぁ勝負は時の運だからね。<k><p>
+
+=== ctr_ichijo_trade_start
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+あ、そうだ。
+よかったらカードを交換しない？<k><p>
+僕の「%s」と<k>
+<pl>君の
+「%s」でどうかなぁ。<k><p>
+<f satoru_n><f3d_wa>お！
+交換ですね！<k><p>
+
+=== ctr_ichijo_trade_please
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+どうする？
+無理はしなくていいよ。<k><p>
+<f satoru_n><f3d_wa>どうしようかな<k><p>
+
+=== ctr_ichijo_trade_ok
+<f3d 0 ichijo_01><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+ありがとう！
+交換するのってなんか嬉しいよね。<k><p>
+<f satoru_n><f3d_wa>はい！<k><p>
+
+=== ctr_ichijo_trade_ng
+<f3d 0 ichijo_01><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+いいよいいよ
+気にしないで。<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_ichijo_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_19><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+あ、そうだ<k><f3d_o 0><f3d_i 2>
+このエルバイザー
+借りっぱなしでしたね<k><p>
+いつか返さなきゃって
+思ってたんですよ<k><p>
+<f ichijo_n><f3d_wa>
+あぁ、いいんだよ。<k><p>
+君とハルカ君にあげたのは<k>
+２つとも僕の兄達が
+昔使ってたものなんだ。<k><p>
+<f satoru_n><f3d_wa>
+あ、そうなんですか？<k>
+でも…<k><p>
+お兄さん達は
+もう使わないんですか？<k><p>
+<f ichijo_n><f3d_wa>
+兄達は今、２人とも
+海外にいるからね。<k><p><f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+へーっ<k><p>
+っていうか
+お兄さんいたんですね！<k><p>
+長男かと思ってました。<k><p>
+<f ichijo_n><f3d_wa>うん、よく言われる。<k><p>
+
+=== ctr_ichijo_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>兄弟喧嘩とかしました？<k><p>
+<f ichijo_n><f3d_wa>
+あ…そういえばないねぇ…<k>
+一度もないよ。<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+でしょうねぇ。<k><p>
+一条先輩が喧嘩とか
+想像できないですもん。<k><p>
+<f ichijo_n><f3d_wa><pl>君は？<k><p><f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>僕はひとりっこですから<k><p>
+<f ichijo_n><f3d_wa>
+あ、そうなんだね！
+ひとりっこはどう？<k><p>
+<f satoru_n><f3d_wa>
+僕は気楽でいいですけどね<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+でもたまに
+兄弟が欲しいこともあるかなぁ…<k><p>
+
+=== ctr_ichijo_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+一条先輩はどうですか？<k><p>
+本当は妹が欲しかったとか
+そういうのあります？<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+うーん…僕はやっぱり<k>
+兄さんがいてくれてよかったな
+って思うよ。<k><p>
+心から兄さん達を
+尊敬してるんだよね。<k><p>
+<f satoru_n><f3d_wa>
+ほぉぉ～っ…さすが！<k><p>
+やっぱり一条先輩は
+言うことも一条先輩ですね！<k><p>
+
+=== ctr_ichijo_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ichijo_n><f3d_wa>また戦おうね！<k><p>
+<f satoru_n><f3d_wa>ありがとうございました！<k><p>

@@ -1,0 +1,557 @@
+=== sc6_4_msg_01
+<bgm 102 0>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>Hey, welcome!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>Hello~<k><p>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f tencho_n><f3d_wa>What brings you
+here today?<k><p>
+<f3d_of 1>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Um,
+shopkeeper-san,<k><p>
+We learned
+Junior Rules!<k><p>
+Please show us
+the new cards we<k><p>
+can use in
+Junior Rules!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><se 26>
+Oho! Why did you
+start Junior<k><p>
+Rules all of a
+sudden?<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Hehehe, We...
+are, right,<k><p>
+<pl>!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Heheh,
+<se 19>we're entering<k><p>
+the National<k><p>
+Tournament!<k><p>
+<jump sc6_4_msg_02>
+
+=== sc6_4_msg_02
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><se 26>
+What!? The
+National<k><p>
+Tournament!?<k><p>
+<f haruka_n><f3d_wa>Hehehehehe<k><p>
+<f tencho_n><f3d_wa>
+That's
+amazing!!!<k><p>
+If a champion
+comes out from<k><p>
+among my shop's
+regulars,<k><p>
+business will
+boom even more!<k><p>
+Hahaha! I'll
+cheer you on!<k><p>
+All riiight,
+then as a<k><p>
+special<k><p>
+favor,<k><p>
+I'll let you
+draw packs that<k><p>
+contain cards<k><p>
+usable in Junior
+Rules!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa><se 12>
+For real!?
+All right!!!<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<win_off>
+<f_of>
+<excmd lite_shop_mru 29 38 23>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<jump sc6_4_msg_03>
+
+=== sc6_4_msg_03
+<win_on><f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><bgm_stop normal><se 12>
+Whoa!!! A card
+I've never seen<k><p>
+before!<k><p>
+Can you tell us
+what kind of<k><p>
+card<k><p>
+it is?<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm 109 0>
+All right! Then
+I'll explain.<k><p>
+First, this <se 33><cd 23>.<k><p>
+The card says "<color 1>1
+D<color 0>", doesn't it?<k><p>
+<f_of>
+<excmd show_card 0 23 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 17>
+<excmd close_card>
+<l_l><f haruka_n><f3d_wa><win_on>
+It really does
+say that.<k><p>
+What does "D"
+mean?<k><p>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n><f3d_wa>
+"D" is, you see,
+the D in <color 1>Damage<color 0>.<k><p>
+"1 D" means<k><p>
+dealing 1
+damage.<k><p>
+<f satoru_n><f3d_wa>
+How is that
+different from<k><p>
+the P in 1 P?<k><p>
+<f tencho_n><f3d_wa>
+A damage attack
+with "D" on it<k><p>
+is<k><p>
+an attack that<k><p>
+<color 1>definitely
+reduces HP<color 0>.<k><p>
+<se 33>Even a shield
+can't block it.<k><p>
+<jump sc6_4_msg_04>
+
+=== sc6_4_msg_04
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+Hm!<k>
+Even a shield...<k><p>
+Even the
+Master's shield?<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+Yes!<k><p>
+In other words,<k><p>
+if you bring
+this guy out<k><p>
+onto the<k><p>
+field,<k><p>
+<se 13>you can suddenly
+attack the<k><p>
+Master.<k><p>
+<f satoru_n><f3d_wa>
+Ooh!
+Scary~!<k><p>
+<f tencho_n><f3d_wa>
+And besides,
+this guy's<k><p>
+attacks can<k><p>
+reach anywhere!<k><p>
+It's a pretty
+terrifying<k><p>
+monster.<k><p>
+However, it uses
+3 stones, so you<k><p>
+can't use it so
+easily!<k><p>
+Just be careful
+about that.<k><p><f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Oh man~! I want
+to try it out~!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm_stop normal>
+All right!<k><p>
+Then, let's do a
+little practice<k><p>
+now!<k><p>
+
+=== sc6_4_msg_05
+<f tencho_n><f3d_wa>
+From this state,
+try defeating<k><p>
+the<k><p>
+Master!<k><p>
+<f satoru_n><f3d_wa>
+Defeat the
+Master! All<k><p>
+riiight!<k><p>
+
+=== sc6_4_msg_06
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+Yes, yes!
+That's the way!<k><p>
+Then next, let's
+try <se 33><cd 29>!<k><p>
+<excmd show_card 0 29 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 17>
+<excmd close_card>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<win_on>
+<cd 29>, just as its
+name says,<k><p>
+<se 33>is a card that
+instantly wakes<k><p>
+up a monster!<k><p>
+<f satoru_n>
+Instantly wake
+up... That means<k><p>
+you don't have
+to wait 1 turn,<k><p>
+right!?<k><p>
+<f tencho_n>
+That's right!
+Convenient,<k><p>
+isn't it?<k><p>
+By the way, this
+is a Magic that<k><p>
+uses 2 stones.<k><p>
+Let's try it
+right away!<k><p>
+<bgm_stop normal>
+
+=== sc6_4_msg_07
+<f tencho_n><f3d_wa>
+From this state,<k><p>
+try leveling up
+<cd 1>!<k><p>
+<f satoru_n><f3d_wa>
+Level up <cd 1>...<k><p>
+If <cd 1> attacks
+right away, it<k><p>
+can't<k><p>
+level up...<k><p>
+
+=== sc6_4_msg_08
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+Splendid!<k><p>
+As a reward for
+getting both<k><p>
+questions right,
+I'll let you<k><p>
+draw<k><p>
+one more pack!<k><p>
+<f satoru_n>
+Whoa!!
+For real!?<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<win_off>
+<f_of>
+<excmd lite_shop_mru 8 20 9>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<jump sc6_4_msg_08a>
+
+=== sc6_4_msg_08a
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><win_on>
+Oh!
+<cd 9> came out!<k><p>
+Good timing.<k><p>
+Let me teach you
+about<k><p>
+the effects of
+Super Cards<k><p>
+in Junior Rules.<k><p>
+<se 33>Here we go!!<k><p><bgm_stop normal>
+
+=== sc6_4_msg_09
+<f tencho_n><f3d_wa>
+On this turn,<k><p>
+try bringing out
+<cd 9>!<k><p>
+<f satoru_n>
+Hmm...?<k><p>
+
+=== sc6_4_msg_09a
+<f tencho_n><f3d_wa><cd 9> appeared!<k><p>
+<f satoru_n><f3d_wa>
+Whoa!<k><p>
+<se 32>H-huh? The
+monsters didn't<k><p>
+get blown
+away...<k><p>
+<f tencho_n><f3d_wa>
+Right.<k><p>
+In Junior Rules,<k><p>
+even when a
+monster appears<k><p>
+from a Super
+Card,<k><p>
+<se 33>enemy monsters
+don't all get<k><p>
+wiped out.<k><p>
+But still,<k><p>
+a Super
+appearing in<k><p>
+Junior Rules<k><p>
+means a lot!<k><p>
+After all,
+it can deal <k><p>
+massive damage
+to the Master!<k><p>
+<f satoru_n><f3d_wa>
+I see...!<k><p>
+Um... by the
+way,<k><p>
+<cd 9>'s attack power
+is...<k><p>
+<se 26><excmd ui_select 0 2>
+<excmd powanm_on 0 6><shake 10><color 1>6 P<color 0>!?<k><p>
+That means...!?<k><p>
+Hey,<k><p>
+is it okay if I
+play it out to<k><p>
+the<k><p>
+very end?<k><p>
+
+=== sc6_4_msg_09b
+<f satoru_n><f3d_wa><se 13>
+Whoa!!! I
+defeated the<k><p>
+Master in one
+go!!!<k><p>
+
+=== sc6_4_msg_10
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm 102 slow>
+Do you broadly
+understand how<k><p>
+to<k><p>
+use the new
+cards?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa><se 19>Yes!
+Perfectly!<k><p>
+<f haruka_n><f3d_wa>
+I learned it
+too!<k><p>
+And, um...<k><p>
+<f tencho_n>What is it?<k><p>
+<f3d_of 1>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Please let me
+draw a pack too!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+Ah...<k><p>
+O-of course I
+had one prepared<k><p>
+for<k><p>
+you too!<k><p>
+Here, this is
+it! There are<k><p>
+properly 2
+packs!<k><p>
+<f haruka_n>
+Yay! Let's open
+them right away~<k><p>
+<j sc6_4_msg_10_02>
+
+=== sc6_4_msg_10_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>What was in it?<k><p>
+<f haruka_n><f3d_wa>I'm not telling.<k><p>
+<f3d_o 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+That's right...<k><p>
+We're planning
+to stock a new<k><p>
+series soon.<k><p>
+Look forward to
+it!<k><p>
+<f haruka_n><f3d_wa>
+Ooh! I'm really
+looking forward<k><p>
+to it!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+All right!<k><p>
+Then, let's go
+home right away<k><p>
+and do some
+special<k><p>
+training, the
+two of us!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm_stop normal>
+<se 26>Ah, I see!?<k><p>
+Then, just
+before that,<k><p>
+let me teach you<k><p>
+about the decks
+you use<k><p>
+in Junior Rules.<k><p><bgm 109 normal>
+First,<k><p>
+the number of
+cards you put in<k><p>
+a<k><p>
+Junior Rules<k><p>
+deck is <se 33><color 1>20
+cards<color 0>.<k><p>
+<jump sc6_4_msg_11>
+
+=== sc6_4_msg_11
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Ah, ah, I have
+to take notes<k><p>
+again...<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+All right?<k><p>
+<f haruka_n>
+20, ma, i...
+Yes!<k><p>
+<f tencho_n><f3d_wa>
+The same card
+you can put in<k><p>
+one<k><p>
+deck is limited
+to <se 33><color 1>3 copies<color 0>.<k><p>
+<f haruka_n><f3d_wa>3, ma, i...<k><p>
+<f tencho_n><f3d_wa>
+And then... this
+is a difficult<k><p>
+question, but<k><p>
+The balance of
+card types<k><p>
+you put in your
+deck is very<k><p>
+important.<k><p>
+<f satoru_n><f3d_wa><se 19>
+The balance of
+types...?<k><p>
+<f tencho_n><f3d_wa>
+Mm...<k><p>
+This is
+something<k><p>
+you just have to
+figure out for<k><p>
+yourself as you
+gain battle<k><p>
+experience...<k><p>
+For now, let me
+give you a rough<k><p>
+guide.<k><p>
+My
+recommendation<k><p>
+is<k><p>
+<se 33><color 1>9<color 0> front-row, <color 1>5<color 0>
+back-row,<k><p>
+<color 1>5<color 0> Magic, and <color 1>1<color 0>
+Super.<k><p>
+<f haruka_n><f3d_wa>
+9..., 5...,
+5..., 1...,<k><p>
+right<k><p>
+Okay, I wrote it
+down!<k><p><bgm_silent 60 normal>
+<fout_main 10>
+<fwait>
+<win_off>
+<f3d_of 0>
+<excmd bgload_main vw_11 3>
+<fin_main 10>
+<excmd touch>
+
+=== sc6_4_msg_12
+<fout_main 10>
+<fwait>
+<excmd bgload_main bg_04 3>
+<fin_main 10>
+<fwait>
+<win_on>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+Even if I
+suddenly tell<k><p>
+you<k><p>
+to make a Junior
+deck,<k><p>
+you'd probably
+be at a loss at<k><p>
+first, so<k><p>
+For now, I'll
+make a sample<k><p>
+deck for you!<k><se 33><wf 60><p>
+<f tencho_n>
+All right, it's
+done!<k><p>
+If you want to
+adjust the<k><p>
+cards,<k><p>
+feel free to
+tweak it.<k><p>
+But be careful
+not to break the<k><p>
+balance.<k><p>
+
+=== sc6_4_msg_13
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+Well then,<k><p>
+do your best and
+hone your skills<k><p>
+until the
+National<k><p>
+Tournament!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><se 12>
+Yes! Thank you
+very much!<k><p>
+<f satoru_n>
+All right! Let's
+go, Haruka!<k><p>
+<f haruka_n><f3d_wa>Yeah!<k><p><bgm_stop normal>
+
+=== sc6_4_msg_14
+<fout_main 10>
+<fwait>
+<excmd bgload_main bg_04 3>
+<fin_main 10>
+<fwait>
+<win_on>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+Well then,<k><p>
+do your best and
+hone your skills<k><p>
+until the
+National<k><p>
+Tournament!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><se 12>
+Yes! Thank you
+very much!<k><p>
+<f satoru_n>
+All right! Let's
+go, Haruka!<k><p>
+<f haruka_n><f3d_wa>Yeah!<k><p><f3d_oa><f3d_wa><bgm_stop normal>
+
+=== sc6_4_msg_err
+<w 30><f tencho_n>Too bad!
+Try again.<k><p>

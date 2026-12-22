@@ -1,0 +1,379 @@
+=== ctr_tawarada_greet_01
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 60><f3d_wa>THAAANKS A
+TON!!!<k><p>
+<f3d 0 satoru_05><f3d_on><f3d_tr 0>
+<f satoru_n><f3d_wa>Eeek!!!<k><p>
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 10><f3d_wa>Nice to meet
+you, sir!!!<k><p>
+<shake 10>My name is
+Rokuro Tawarada,<k><p>
+sir!!!<k><p>
+<shake 10>I go to my local
+judo dojo,<k><p>
+sir!!!<k><p>
+<shake 10>In judo I'm a
+brown belt,<k><p>
+<shake 10>but at Card Hero
+I'm still a<k><p>
+beginner, sir!!!<k><p>
+<shake 10>I look forward
+to our match,<k><p>
+sir!!!<k><p>
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_05><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>Nice to meet you
+too... Your<k><p>
+voice<k><p>
+sure is loud...<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>THAAANKS A
+TON!!!<k><p>
+
+=== ctr_tawarada_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 tawarada_n><f3d_tl 0><f3d_i 0>
+<f tawarada_n><f3d_wa>
+Oh, hello there~
+Hello~<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 tawarada_02><f3d_tl 0><f3d_on 0>
+<f tawarada_n><f3d_wa>
+Ah!<k><p><f3d_ca>
+<f3d 0 tawarada_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tawarada_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+Oh, <f3d_o 0><f3d_i 1><shake 30>THAAANKS A
+TOOON<k><p>
+
+=== ctr_tawarada_greet_03
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_n><f3d_p 2 2><f3d_tl 2>
+<f tawarada_n><f3d_wa>Yo!!! We meet
+again, sir!<k><p>
+<f satoru_n><f3d_wa>
+Um, I've been
+meaning to ask<k><p>
+you for a while,<k><p>
+That belt, isn't
+it yellow rather<k><p>
+than brown?<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>Oh, this is a
+fashion thing,<k><p>
+sir!<k><p>
+
+=== ctr_tawarada_greet_04
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>Thanks a ton!!!
+Today I came<k><p>
+wearing a pink
+belt, sir!<k><p><win_off><wf 40>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_02><f3d_i 2><f3d_p 2 2><f3d_tl 2>
+<f3d 3 tawarada_n><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><win_on><f3d_wa>No matter how
+you look at it,<k><p>
+it's<k><p>
+yellow, though.<k><p>
+<f3d_o 2><f3d_i 3>
+<f tawarada_n><f3d_wa>This is because
+it got sunburned<k><p>
+and the color
+faded, sir.<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>So you really
+did wear pink<k><p>
+all the<k><p>
+time.<k><p>
+
+=== ctr_tawarada_greet_05
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 tawarada_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>Thanks a ton!!!
+I came wearing<k><p>
+the<k><p>
+golden belt I
+promised, sir!<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>That's why I'm
+saying it's<k><p>
+yellow, isn't
+it?<k><p>
+<f3d_o 0><f3d_i 1>
+<f tawarada_n><f3d_wa>The gold powder
+has come off,<k><p>
+sir!<k><p>
+
+=== ctr_tawarada_greet_06
+<f3d 0 tawarada_01><f3d_on 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_on 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_05><f3d_p 2 -2><f3d_tr 2>
+<f tawarada_n><shake 60><f3d_wa>
+THAA<f3d_of 1><f3d_on 2>AAAAAAAANKS
+AAAAAAAAAAAAAAA<k><p>
+SIR!!!!!<k><p>
+<f satoru_n><f3d_wa>No matter how
+many times I<k><p>
+hear<k><p>
+it, it startles
+me.<k><p>
+
+=== ctr_tawarada_battle_start1
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<wf 40><f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>Let's<f3d_of 1><f3d_on 3> begin!!!<k><p>
+
+=== ctr_tawarada_battle_start2_win
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>That was a
+waza-ari, huh...<k><p>
+<f satoru_n><f3d_wa>I guess that
+makes it a yuko.<k><p>
+
+=== ctr_tawarada_battle_start2_lose
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>I'll pin you
+down just like<k><p>
+this,<k><p>
+sir!!!<k><p>
+<f satoru_n><f3d_wa>Please forgive
+me if I tap out.<k><p>
+
+=== ctr_tawarada_battle_start3
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>
+The final match,
+sir...<k><p>
+<f3d_o 0><f3d_i 2>
+It reminds me of
+the district<k><p>
+tournament,
+sir...<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>I'll treat you
+to a Hell Wheel!<k><p>
+
+=== ctr_tawarada_battle_draw
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n>What's this,
+what's this!<k><p>
+<f satoru_n>Looks like a
+draw, so let's<k><p>
+go<k><p>
+one more round<k><w>
+
+=== ctr_tawarada_battle_end_win
+<f3d 0 satoru_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>Gotcha!!!<k><p>
+<f tawarada_n><f3d_wa>You scored an
+ippon on me,<k><p>
+sir!!!<k><p>
+
+=== ctr_tawarada_battle_end_lose
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa><shake 10>THANKS A
+TON!!!!!<k><p>
+<f satoru_n><f3d_wa>I give up...<k><p>
+
+=== ctr_tawarada_trade_start
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>
+By the way, I
+have a special<k><p>
+favor<k><p>
+to ask, sir!<k><p>
+My "%s"
+and that<k><p>
+"%s"<k><p>
+Could you trade
+with me, sir!?<k><p>
+<f satoru_n><f3d_wa>Oh! Hold on a
+moment!<k><p>
+
+=== ctr_tawarada_trade_please
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>Please, I'm
+begging ya! I'm<k><p>
+bowing down like
+this, sir!<k><p>
+<f satoru_n><f3d_wa>Well, if you put
+it that way.<k><p>
+
+=== ctr_tawarada_trade_ok
+<f3d 0 tawarada_01><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa><shake 30>THAAAANK YOOOOU
+SO MUCH,<k><p>
+SIR!!!!!<k><p>
+<f satoru_n><f3d_wa>Y-your voice is
+really loud,<k><p>
+sir.<k><p>
+
+=== ctr_tawarada_trade_ng
+<f3d 0 tawarada_01><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>Mom, I got
+turned down!<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_tawarada_byebye_01
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>
+You were pretty
+strong, sir! You<k><p>
+could aim for a
+black belt, sir!<k><p>
+<f satoru_n><f3d_wa>
+I'll do my best
+aiming for a red<k><p>
+belt!<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><shake 10><f3d_wa>Ju<f3d_of 1><f3d_on 3>do is the
+spirit of Japan,<k><p>
+sir!
+<shake 10>Softness<k><p>
+overcomes<k><p>
+hardness, sir!?<k><p>
+<f3d_of 3><f3d_of 2>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Y-yes... What
+does that mean?<k><p>
+<f3d 0 tawarada_n><f3d_i 0><f3d_tl 0>
+<f3d 1 tawarada_02><f3d_tl 1>
+<f tawarada_n><f3d_wa>..............<k><wf 60><p>
+<f3d_of 0><f3d_on 1>
+Let us meet
+again, sir!!!!!<k><p>
+
+=== ctr_tawarada_byebye_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Um, by the way,
+there's one<k><p>
+thing<k><p>
+I'd like to ask,<k><p>
+<f tawarada_n><f3d_wa>What is it, sir!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Why are judo
+uniforms so<k><p>
+short<k><p>
+in the legs, I
+wonder~<k><p>
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>They only go
+down to about<k><p>
+your<k><p>
+knees~<k><p>
+<f3d 0 tawarada_n><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 10><f3d_wa>IT'S A FASHION
+THING, SIR!!!<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>!!!<k><p>
+<f tawarada_n><f3d_wa>That's the kind
+of fashion it<k><p>
+is,<k><p>
+sir!!!<k><p>
+<f satoru_n><f3d_wa>I-is that so...!<k><p>
+
+=== ctr_tawarada_byebye_03
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>So there are
+yellow belts<k><p>
+too.<k><p>
+<f tawarada_n><f3d_wa>There are pink
+ones too, sir!<k><p>
+
+=== ctr_tawarada_byebye_04
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>Do belts come in
+any color?<k><p>
+<f tawarada_n><f3d_wa>There's no color
+you can't get,<k><p>
+sir!<k><p>
+<f satoru_n><f3d_wa>Are there gold
+or silver ones<k><p>
+too?<k><p>
+<f3d_of 1>
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>Well, that is...<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>So there aren't
+after all.<k><p>
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>No... There are,
+sir! There are,<k><p>
+sir!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>No, no...
+There's no way~<k><p>
+<f3d 0 tawarada_01><f3d_on 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>They really do
+exist, sir! In<k><p>
+fact, I'll wear
+one next time,<k><p>
+sir!<k><p>
+
+=== ctr_tawarada_byebye_05
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Ah, your yellow
+belt has fallen<k><p>
+off.<k><p>
+<f3d 0 tawarada_n><f3d_on 0><f3d_tl 0>
+<f3d 1 tawarada_02><f3d_tl 1>
+<f tawarada_n><f3d_wa>Huh!?
+Really, sir!?<k><p>
+Wait...<f3d_of 0><f3d_on 1>Hey!!!
+This isn't<k><p>
+yellow, it's
+gold, sir!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>So you didn't
+fall for it.<k><p>
+<f3d 0 tawarada_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_06><f3d_p 2 -2><f3d_tr 2>
+<f tawarada_n><f3d_wa>Your belt hasn't
+fallen off at<k><p>
+all, sir! You're
+a mean one, sir!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Ahahahahaha<k><p>
+
+=== ctr_tawarada_byebye_06
+<f3d 0 tawarada_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>
+THAAAAAAAAAAANKS
+AAAAAAAAAA A<k><p>
+LOT!!!!!<k><p>
+<f satoru_n><f3d_wa>Hahaha... let's
+do this again.<k><p>

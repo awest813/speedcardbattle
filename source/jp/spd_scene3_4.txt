@@ -1,0 +1,112 @@
+# spd_scene3_4.txt: 3 entries, 501 Japanese chars
+
+=== sc3_4_msg_01
+<f3d 0 haruka_n><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_li 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 haruka_n><f3d_p 2 -1><f3d_tl 2>
+<f haruka_n><f3d_wa>
+さてと、もう１人を
+探さなくっちゃ<k><p>
+<bgm_stop normal>
+<f_hat tokita_n>あー、あー、キミ達<k>
+ボクを探してたんじゃ
+なかったのかい？<k><p>
+<f haruka_n><se 32>！？
+<f3d_o 0><f3d_i 2><wf 60><k><p><w_of>
+<f3d_of 2>
+<f3d_of 1>
+<f_of>
+<bgm 118 0>
+<f3d 0 tokita_n><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1><f3d_wa>
+<wf 60>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<wf 60>
+<f3d_o 1><f3d_i 0><f3d_wa>
+<f3d_wa><w_on>
+<f satoru_n>あ、さっきの…<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+私達は忙しいって
+さっき言ったでしょ<k><p>
+<f3d_o 0><f3d_i 1>行きましょ、<pl>！<bgm_stop normal><f3d_o 2><f3d_i 3><wf 30><k><p>
+<f3d_of 1><f3d_of 3>
+<f3d 0 tokita_01><f3d_i 0><f3d_tr 0>
+<f_hat tokita_n><f3d_wa>ちょ…、待ちたまえ！<k>
+ちょっとは人の話を
+聞いたらどうだ！<k><p>
+<j sc3_4_msg_02>
+
+=== sc3_4_msg_02
+<f3d 0 haruka_02><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+さっきからなんなの？
+あんた誰！？<k><p>
+<f3d_of 1>
+<f3d 0 tokita_n><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1>
+<f3d_wa><bgm 118 0>
+<f_hat tokita_n>ふっ
+ボクを知らないのか…<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+ボクの名は…<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa><bgm_stop 0><se 26>
+あ、それエルバイザー？<k>
+お前も
+カードヒーローやってるのか<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0><f_hat tokita_n>
+<f3d 1 tokita_05><f3d_tr 0><f3d_wa>
+「お前」とは失敬な！<k>
+<f3d_o 0><f3d_i 1><f3d_wa><bgm 118 0>
+ふっ
+ボクの名は…<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_tl 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_wa>
+<f haruka_n>カードヒーローやってるなら
+やってるって早く言いなさいよ！<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa><se 33>
+やっとこれで５人そろった…<k><p>
+<j sc3_4_msg_03>
+
+=== sc3_4_msg_03
+<f3d 0 tokita_01><f3d_on 0><f3d_tr 0><f3d_wa><se 13>
+<f_hat tokita_n><shake 30>だーーーっ！！！
+だから、ちょっと待ちたまえ！<k><p>
+<shake 30>俺の話を聞けーーー！！！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>話ってなんだ？<k><p>
+<f3d 0 tokita_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 tokita_01><f3d_p 3 -2>
+<f_hat tokita_n><f3d_wa>
+カードヒーロー部の部員を
+探しているんだろう？<k><p>
+それならボクが部員に
+なってやらないこともない<k><p>
+<f3d_of 0><f3d_on 3>
+<shake><se 26><bgm_stop veryslow>ただし！<k>
+条件がある！<k><p>
+それは…<k><p>
+<f3d_of 1><f3d_of 2><f3d_of 3>
+<f3d 0 tokita_05><f3d_tr 0><f3d_on 0><f3d_wa>
+<se 19><bgm 117 0>ボクを部長にすることだ！<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tl 0><f3d_wa>
+<f haruka_n><se 32>はぁっ！？
+あんたが部長！？<k><p>
+<f3d 0 tokita_05><f3d_i 0><f3d_tr 0><f3d_wa>
+<f_hat tokita_n>
+だって当然だろ？<k><p>
+ボクを誰だと思ってるんだ？<k><p>
+ボクの名は…<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tl 1><f haruka_n><f3d_wa><bgm_stop 0><se 22>
+<pl>
+やっちゃっていいよ！<k><p>
+<f_hat tokita_n><shake><se 16>頼むから名前をきいてくれ！！！<k><p>
+<bgm_stop normal>

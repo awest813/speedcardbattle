@@ -1,0 +1,645 @@
+=== ctr_tokita_greet_01
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>Yo!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey!<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>There's
+something I<k><p>
+gotta<k><p>
+tell you.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Come on, let's
+battle!<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_04><f3d_tl 1>
+<f tokita_n><f3d_wa>
+Hey!<k><p><f3d_o 0><f3d_i 1>
+Tch... fine,
+whatever.<k><p>
+We'll talk
+later.<k><p>
+
+=== ctr_tokita_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hey! So, ready
+to battle?<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f3d 1 tokita_04><f3d_tl 1>
+<f tokita_n><f3d_wa>
+Wait!<k><p>
+Alright, listen
+up!<k><p>
+I'll only say
+this once!<k><p>
+<f3d_of 0><f3d_on 1>
+We're deciding
+the vice<k><p>
+president right
+now!<k><p>
+<f satoru_n>Huh?<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+When I joined
+the Card Hero<k><p>
+Club,<k><p>
+I gave up the
+president seat<k><p>
+to<k><p>
+Ichijo, in
+tears...<k><p>
+But two mornings
+ago... it<k><p>
+suddenly hit me!<k><p>
+The vice
+president spot<k><p>
+is<k><p>
+still empty...<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Yeah. So why not
+just do it?<k><p>
+<j ctr_tokita_greet_02_02>
+
+=== ctr_tokita_greet_02_02
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f3d 1 tokita_n><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+I might look
+like a<k><p>
+lightweight,<k><p>
+but when it
+matters, I'm a<k><p>
+man of
+principle!<k><p>
+<f3d_o 0><f3d_i 1>
+Winner of this
+match becomes<k><p>
+vice
+president...<k><p>
+<f3d_o 1><f3d_i 2>
+Let's do it that
+way...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+You win, you're
+the vice<k><p>
+president.<k><p>
+I win, I'm the
+vice president.<k><p>
+You sure that's
+okay?<k><p>
+<f tokita_n><f3d_wa>That's the deal!<k><p>
+
+=== ctr_tokita_greet_03
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+Yo!<k><p>
+How's the
+campaign going<k><p>
+for vice
+president?<k><p>
+<f satoru_n><f3d_wa>
+I totally forgot
+about that<k><p>
+election...<k><p>
+I mean,
+seriously,<k><p>
+why do you care
+so much about<k><p>
+ranks<k><p>
+and titles?<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>I'm the oldest
+son.<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>I'm an oldest
+son too.<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f tokita_n><f3d_wa>
+You're an only
+child!<k><p>
+I'm the oldest
+of three kids!<k><p>
+<f satoru_n><f3d_wa>
+What's that got
+to do with<k><p>
+titles?<k><p>
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+You don't get it
+at all...<k><p>
+I'll lecture you
+later!<k><p>
+
+=== ctr_tokita_greet_04
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+Yo!<k><p>
+I made the
+ballots!<k><p>
+The election is
+finally here!<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+I haven't heard
+when it is,<k><p>
+or who's
+running,<k><p>
+or anything at
+all...<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>It's me and you
+running.<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>What about
+Haruka and<k><p>
+Makoto?<k><p>
+<f3d 0 tokita_02><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_03><f3d_tl 1>
+<f tokita_n><f3d_wa>
+Ah... forgot
+about them.<k><p>
+<f3d_o 0><f3d_i 1>
+Those two,<k><p>
+titles aren't
+their thing, so<k><p>
+it's fine,
+right?<k><p>
+<f satoru_n><f3d_wa>Huh...!?<k><p>
+
+=== ctr_tokita_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey!<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+Yo!
+Wanna battle?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Huh? No election
+talk today?<k><p>
+<f3d_o 1><f3d_i 2>
+<f tokita_n><f3d_wa>
+Yeah. That's all
+settled now.<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+Huh?
+Oh, really?<k><p>
+<f3d_ca>
+<f3d 0 tokita_03><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+I asked Ichijo
+if we could hold<k><p>
+the<k><p>
+election,<k><p>
+and he said we
+don't need a<k><p>
+vice<k><p>
+president...<k><p>
+<f3d_o 0><f3d_i 1>
+Instead, who
+becomes<k><p>
+president when
+he quits...<k><p>
+He says that's
+already been<k><p>
+decided.<k><p>
+<f satoru_n><f3d_wa>Wait, who!?<k><p>
+<f3d_o 1><f3d_i 2>
+<f tokita_n><f3d_wa>
+Heh... I'll tell
+you after our<k><p>
+battle.<k><p>
+
+=== ctr_tokita_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hey!<k><p>
+<f3d 0 rina_n><f3d_tl 0><f3d_i 0>
+<f rina_n><f3d_wa>
+Ah! It's my big
+brother's<k><p>
+underling!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Huh!?<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_ri 0>
+<f tokita_n><f3d_wa>
+Hey, Rina!
+That's just<k><p>
+plain rude!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 rina_n><f3d_tl 2><f3d_p 2 3><f3d_i 2>
+<f3d 3 rina_01><f3d_tl 3><f3d_p 3 3>
+<f satoru_n><f3d_wa>Your sister?<k><p>
+<f tokita_n><f3d_wa>
+Yep.
+Cute, right?<k><p>
+Our parents are
+out today, so<k><p>
+I'm<k><p>
+babysitting.<k><p>
+<f satoru_n><f3d_wa>Huh...<k><p>
+<f tokita_n><f3d_wa>
+Rina, go wait
+over there a<k><p>
+sec.<k><p>
+<f3d_o 2><f3d_i 3>
+<f rina_n><f3d_wa>Okaaay!<k><p><f3d_t 3><f3d_ro 3>
+<f satoru_n><f3d_wa>...<k><p>
+
+=== ctr_tokita_greet_07
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Yo! How's your
+sister!?<k><p>
+<f tokita_n><f3d_wa>Hey! Everyone's
+doing great!<k><p>
+
+=== ctr_tokita_battle_start1
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>Let's do this!<k><p>
+<f satoru_n><f3d_wa>Let's go~<k><p>
+
+=== ctr_tokita_battle_start2_win
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>That's one win
+for me.<k><p>
+<f tokita_n><f3d_wa>Hmph.<k><p>
+
+=== ctr_tokita_battle_start2_lose
+<f3d 0 tokita_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+Oh, huh, I
+won...<k><p><f3d_o 0><f3d_i 2>
+It came so
+naturally, I<k><p>
+didn't even
+notice.<k><p>
+<f satoru_n><f3d_wa>...<k><p>
+
+=== ctr_tokita_battle_start3
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_05><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+One win, one
+loss, huh...<k><p><f3d_o 0><f3d_i 2>
+Don't make me
+get serious...<k><p>
+<f satoru_n><f3d_wa>Let's just get
+on with it.<k><p>
+
+=== ctr_tokita_battle_draw
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>Tch, what, a
+draw...<k><p>
+<f satoru_n><f3d_wa>Let's redo it...<k><p>
+
+=== ctr_tokita_battle_end_win
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Heheh. Sorry,
+looks like I<k><p>
+won.<k><p>
+<f tokita_n><f3d_wa>...<k><p>
+
+=== ctr_tokita_battle_end_lose
+<f3d 0 tokita_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+Have you even
+been practicing<k><p>
+lately?<k><p>
+<f satoru_n><f3d_wa>...<k><p>
+
+=== ctr_tokita_trade_start
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+Oh yeah. I've
+got a spare<k><p>
+card.<k><p>
+Wanna trade for
+something?<k><p>
+I'll trade
+"%s"<k><p>
+for that
+"%s" of<k><p>
+yours.<k><p>
+<f satoru_n><f3d_wa>
+Huh?
+Hold on a sec.<k><p>
+
+=== ctr_tokita_trade_please
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+So, what'll it
+be? If you don't<k><p>
+want to, that's
+fine too.<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_tokita_trade_ok
+<f3d 0 tokita_05><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+Heh. You should
+be grateful.<k><p>
+<f satoru_n><f3d_wa>You too.<k><p>
+
+=== ctr_tokita_trade_ng
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>Tch...<k><p>
+<f satoru_n><f3d_wa>
+Hey, hey. You
+won't give me<k><p>
+Spartacus
+anymore?<k><p>
+
+=== ctr_tokita_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n><f3d_wa>See ya~<f3d_o 0><f3d_i 1><k><p>
+<f tokita_n><f3d_wa><shake 30>Waaaait!!!<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_04><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+What?
+I'm in a hurry.<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+Just listen to
+me!<k><p>
+<f3d_of 2><f3d_on 1>
+Right now, we're
+picking the vice<k><p>
+president!<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+Oh. You can have
+it. Bye!<wf 30><f3d_t 3><f3d_lo 3><k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa><shake 10>Hey!<k><p>
+
+=== ctr_tokita_byebye_02
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+I've been
+thinking,<k><p>
+and making the
+winner vice<k><p>
+president is
+wrong.<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+What? You're the
+one who came up<k><p>
+with that!<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+What a leader
+really needs is<k><p>
+everyone's
+respect.<k><p>
+So let's vote on
+the vice<k><p>
+president this
+time.<k><p>
+<f satoru_n><f3d_wa>
+Huh? You're okay
+with that?<k><p>
+
+=== ctr_tokita_byebye_03
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 tokita_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 tokita_01><f3d_tl 4><f3d_p 4 2>
+<f tokita_n><f3d_wa>
+The oldest of a
+big family,<k><p>
+he carries a
+heavier load.<k><p>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f3d_of 0><f3d_on 2>
+<f tokita_n><f3d_wa>
+A big brother,
+you see,<k><p>
+has to be a role
+model for his<k><p>
+little
+siblings...<k><p>
+Someone they
+look up to.<k><p>
+<f satoru_n><f3d_wa>
+Wow... really...
+Sounds tough...<k><p>
+<f3d_of 2><f3d_on 3>
+<f tokita_n><f3d_wa>
+That's why I
+need a title,<k><p>
+you<k><p>
+know?<k><p>
+You get it,
+right?<k><p>
+<f satoru_n><f3d_wa>Yeah.<k><p>
+<f3d_of 3><f3d_on 4>
+<f tokita_n><f3d_wa>
+Alright.<k><p>
+I'm heading home
+to make the<k><p>
+ballots.<k><p>
+Later!<wf 30><f3d_t 4><f3d_ro 4><k><p>
+
+=== ctr_tokita_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Hey, um,<k><p>
+why do the
+ballots have a<k><p>
+spot to write
+your name?<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+Huh?<k><p>
+It's to prevent
+cheating.<k><p>
+To confirm who
+voted.<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+Confirm...<k><p>
+I mean, votes
+are normally<k><p>
+anonymous,
+right?<k><p>
+<f3d_ca>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f tokita_n><f3d_wa>
+I wanna know who
+didn't vote for<k><p>
+me!<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+<shake 20>That's exactly
+why they're<k><p>
+anonymous!<k><p>
+And YOU'RE
+counting the<k><p>
+votes too!?<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+Obviously.<k><p>
+Wanna help me
+count?<k><p>
+<f satoru_n><f3d_wa>(This is a total
+mess...)<k><p>
+
+=== ctr_tokita_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+So, who is it?
+The next<k><p>
+president.<k><p>
+<f tokita_n><f3d_wa>
+Heh.<k><p>
+For all your
+complaining,<k><p>
+you're curious
+too, huh?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Just tell me
+already.<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_03><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+President Ichijo
+said this...<k><p>
+<f3d_o 0><f3d_i 1>
+The next
+president,<k><p>
+he wants to
+leave it to<k><p>
+someone<k><p>
+unlike
+himself...<k><p>
+<f3d_o 1><f3d_i 0>
+Ichijo's the
+youngest kid in<k><p>
+his family,
+right?<k><p>
+So the opposite
+would be the<k><p>
+oldest son.<k><p>
+<f3d_o 0><f3d_i 2>
+And the oldest
+son, that<k><p>
+basically means
+me.<k><p>
+<f satoru_n><f3d_wa>That's some
+logic...<k><p>
+<f3d_ca>
+<f3d 0 tokita_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+So basically,<k><p>
+even without an
+election,<k><p>
+it's decided
+that I'll be the<k><p>
+next<k><p>
+president!<k><p>
+<f satoru_n><f3d_wa>
+Oh, okay.
+Congrats~<k><p>
+
+=== ctr_tokita_byebye_06
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+I'm taking Rina
+to the park now.<k><p>
+<f3d_o 0><f3d_i 2>
+Being a big
+brother is<k><p>
+seriously hard
+work...<k><p>
+<f3d_ca>
+<f3d 0 rina_n><f3d_tl 0><f3d_ri 0>
+<f rina_n><f3d_wa>Big brooo~<k><p>
+<f3d 0 tokita_02><f3d_tr 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+Ah! Rina, when
+did you...<k><p>
+I told you to
+wait over<k><p>
+there!?<k><p>
+<f3d 0 rina_n><f3d_tl 0><f3d_i 0>
+<f3d 1 rina_02><f3d_tl 1>
+<f rina_n><f3d_wa>
+Big bro, you're
+the club<k><p>
+president,
+right?<k><p>
+<f3d_o 0><f3d_i 1>
+Is this guy your
+underling?<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tr 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+Yeah, that's
+right.<k><p>
+Such a good
+girl, Rina.<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 rina_n><f3d_tl 1><f3d_p 1 3><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+See ya! Let's
+meet again!<k><p>
+
+=== ctr_tokita_byebye_07
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>Later! Take
+care!<k><p>
+<f satoru_n><f3d_wa>See you!<k><p>

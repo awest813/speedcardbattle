@@ -1,0 +1,172 @@
+# jr_scene7_1.txt: 6 entries, 850 Japanese chars
+
+=== sc7_1_msg_01
+<bgm 100 0>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tr 2>
+<f3d 3 haruka_n><f3d_p 3 -1><f3d_tr 3>
+<f haruka_n><f3d_wa>いや～戦ったね～<k><p>
+<f satoru_n><f3d_wa>
+２人でトータル
+何戦くらいしたかなぁ<k><p>
+<f haruka_n><f3d_wa>
+今頃キリヲ君も
+腕を磨いてるかもね<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+待ってろよキリヲ…
+俺がギャフンと言わせてやるからな<k><p>
+<bgm_stop 0><f tokita_n><f3d_wa><se 13><shake 10>それはどうかな！？<k><p>
+<f3d_of 0><f3d_on 3>
+<f haruka_n><f3d_wa><se 32>！？<k><p>
+<f3d_of 3><f3d_of 2>
+<bgm 117 0><f3d 0 makoto_04><f3d_ri 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+あ、トキタ！
+マコト君！<k><p>
+<f makoto_n><f3d_wa>こんにちは<k><p>
+<jump sc7_1_msg_02>
+
+=== sc7_1_msg_02
+<f3d 0 haruka_12><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+なによ！<k><p>
+それはどうかなって
+どういう意味！？<k><p>
+<f3d 0 makoto_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f tokita_n><f3d_wa>
+全国大会は団体戦！<k><p>
+キリヲのグループと俺達が
+戦うことになったとしても<k>
+誰とキリヲが戦うかは
+わからないってことさ！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+わからない
+ってことないだろ？<k><p>
+キリヲは当然最後に出てくる！<k><p>
+俺も最後に出てけば
+戦えるじゃないか！<k><p>
+<f3d 0 tokita_02><f3d_i 0><f3d_tl 0>
+<f tokita_n><f3d_wa>
+おいおい…<k>
+お前、自分が最後に出るって
+なに勝手に決めてんだよ！<k><p>
+<jump sc7_1_msg_03>
+
+=== sc7_1_msg_03
+<f3d 0 haruka_12><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+<se 32>はあっ！？<k><p>
+あんたこそなによ
+エラそうに！！！<k><p>
+<pl>のおかげで
+部が発足したの忘れたの！？<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_05><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 tokita_n><f3d_p 2 1><f3d_tl 2>
+<f3d 3 tokita_01><f3d_p 3 1><f3d_tl 3>
+<f tokita_n><f3d_wa>
+<se 19>ふっ
+それはもう昔の話さ！<k>
+<f3d_o 1><f3d_i 2>
+あれから<k>
+俺やマコトだって
+そうとう練習したんだぜ！<k><p>
+<f3d_of 2><f3d_on 3>
+強いヤツがトリをつとめる！
+これ、当然だろ？<k><p>
+<jump sc7_1_msg_04>
+
+=== sc7_1_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa><bgm_stop normal>
+う…確かに
+トキタの言うとおりだな…<k><p>
+<se 26><f haruka_n><f3d_wa><pl>…<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>
+よし…いいぜ！<k><p>
+じゃ<k>
+誰がキリヲと戦うか
+<se 26>今からバトルで決めようじゃん！<k><p>
+<f haruka_n><f3d_wa>マジ！？<k><p>
+<jump sc7_1_msg_05>
+
+=== sc7_1_msg_05
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0>
+<f ichijo_n><f3d_wa><bgm 101 0>
+やあ、みんなそろってるね。
+何もめてるの？<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa><se 26>あ！
+一条先輩！<k><p>
+<f3d_of 1>
+<f3d 0 makoto_04><f3d_i 0><f3d_tr 0>
+<f makoto_n><f3d_wa>
+全国大会で
+誰がキリヲ君と戦うか<k>
+バトルで決めようってことに
+なったんです。<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+ああ、そういえば、まだ
+戦う順番を決めてなかったね。<k><p>
+どうやって決める？<k><p>
+<f3d 0 tokita_01><f3d_i 0><f3d_tl 0>
+<f3d 1 tokita_04><f3d_tr 1>
+<f tokita_n><f3d_wa>
+<se 33>トーナメントだよ！
+トーナメント！<k><p>
+部内トーナメントで決めんだよ！<k><p>
+ちょ…トーナメント用の
+くじびき作ってくるからな！<k><p>
+ちょっと待ってろ！<k><p><f3d_of 0><f3d_on 1><bgm_silent 60 normal><f3d_ro 1><f3d_wa>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>………<k><p>
+<jump sc7_1_msg_06>
+
+=== sc7_1_msg_06
+<f tokita_n><f3d 0 tokita_n><f3d_p 0 1><f3d_i 0><f3d_tl 0><f3d_wa>
+よし！
+みんな、これをひいてくれ！<k><p>
+<f haruka_n><f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1><f3d_i 1><f3d_wa><se 33>えいっ！<k><p>
+<f makoto_n><f3d 1 makoto_n><f3d_p 1 -1><f3d_i 1><f3d_wa><se 33>ほい！<k><p>
+<f ichijo_n><f3d 1 ichijo_n><f3d_p 1 -1><f3d_i 1><f3d_wa><se 33>よっ！<k><p>
+<f satoru_n><f3d 1 satoru_n><f3d_p 1 -1><f3d_i 1><f3d_wa>残りは２つか…<k><p>
+<se 33>こっちだ！<k><p>
+<f tokita_n><f3d_wa>
+<se 19>よーし！
+決定だ！<k><p>
+<f3d_o 0>
+<f3d_o 1>
+<face3d_wait 0><win_off>
+<fo_m 15><fw>
+<excmd bgload_sub vw_12 3>
+<fi_m 15><fw>
+<excmd touch><win_on>
+<pl>　ｖｓ　マコト<k>
+トキタ　ｖｓ　ハルカ<k>
+シード　一条<k><p>
+<f satoru_n>（シードが優遇され過ぎな
+　気がするけど…）<k><p>
+<excmd bgoff_sub vw_12 3>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+それじゃ<k>
+<pl>君　ｖｓ　マコト君
+トキタ君　ｖｓ　ハルカ君<k><p>
+それぞれバトルを始めて！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 makoto_05><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa><se 13>行くぜ！<k><p>
+<f makoto_n><f3d_wa>負けませんよっ！<k><p><bgm_stop normal>

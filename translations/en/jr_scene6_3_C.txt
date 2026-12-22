@@ -1,0 +1,39 @@
+=== sc6_3_C_msg_01
+<bgm 100 slow><f3d 0 satoru_05><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+A draw...!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Yay!
+I didn't lose!<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+A draw is
+amazing! You two<k><p>
+really put up a
+good fight!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>Thank you very
+much!<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+That's right!<k><p>
+You two, why
+don't you go to<k><p>
+Maruhige Shop
+right now!?<k><p>
+<se 33>A lot of new
+cards for Junior<k><p>
+Rules<k><p>
+should be out!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Ehh!
+For real!?<k><p>
+<f satoru_n><f3d_wa>
+All right! Let's
+go right away!<k><p>
+<f haruka_n><f3d_wa>Yeah!<k><p><bgm_stop normal>

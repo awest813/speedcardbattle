@@ -1,0 +1,461 @@
+# tournament_1.txt: 24 entries, 3378 Japanese chars
+
+=== tournament_1_msg_first
+<bgm 125 0>
+<f3d 0 satoru_01><f3d_tr 0><f3d_li 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+やあ、いらっしゃい！<k><p>
+<f satoru_n><f3d_wa>あの…<k>
+ここで、なんか<k>
+イベントやってるって噂を
+聞いてきたんですけど…<k><p>
+<f kurama_n><f3d_wa>ああ<f3d_o 0><f3d_i 1>
+イベントに参加したいんだね！<k><p>
+大歓迎だよ！<k><p><f3d_of 1><f3d_on 0>
+我がクラマクラブでは<k>
+定期的に様々なバトルイベントを
+開催しているんだ。<k><p>
+<j tournament_1_msg_first_02>
+
+=== tournament_1_msg_first_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+へー！そうなんですね！
+どんなのがあるんですか？<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+イベントは大きく分けて２タイプ！<k><p>
+１つは<k>
+現役バトラー達に勝ち抜き
+優勝を目指す<k>
+トーナメントタイプのイベント！<k><p>
+もう１つは<k>
+様々なデッキを使ってくる
+マスターＸに<k>
+ひたすら挑戦するタイプの
+イベントだ。<k><p>
+これらが
+合わせて<se 33><color 1>１４タイトル<color 0>あるよ。<k><p>
+全て制覇することができるかな？<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>へーっ！<k>
+なんか新たな目標が
+できたって感じだなー！<k><p>
+ちなみに
+優勝したら何かもらえるんですか？<k><p>
+<j tournament_1_msg_first_03>
+
+=== tournament_1_msg_first_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kurama_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f kurama_n><f3d_wa>
+もちろん！<k><p>
+優勝者には、ご褒美として<k>
+その大会のレベルに応じた
+賞金をプレゼントするし<k>
+それ以外にも
+<se 13>素敵なサプライズを…<wf 40><k><p><f3d_of 0><f3d_on 2>
+おっと！
+これ以上はやめておこう。<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>
+！！！<k><p>
+なんだろう…<k>
+気になるな…
+<se 19>優勝するしかないぞ…！<k><p>
+<f kurama_n><f3d_wa>頑張っておくれよ。<k><p>
+
+=== tournament_1_msg_second
+<bgm 90 0>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+やあ
+遠いところをよく来てくれたね。<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは～<k><p>
+
+=== tournament_1_msg_01
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｐｄトーナメント<color 0>」だよ。<k><p>
+<color 1>スピードバトル<color 0>で
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>５００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_02
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｊｒ．トーナメント<color 0>」だよ。<k><p>
+<color 1>ジュニアルール<color 0>で
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１０００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｒ．ホワイトトーナメント<color 0>」！<k><p>
+<color 1>シニアルール<color 0>で
+<color 1>ホワイトマスター<color 0>を使って<k>
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１２００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_04
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｐｒｏブラックトーナメント<color 0>」！<k><p>
+<color 1>プロルール<color 0>で
+<color 1>ブラックマスター<color 0>を使って<k>
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>２０００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_05
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｐｄ学生トーナメント<color 0>」だよ。<k><p>
+<color 1>スピードバトル<color 0>で戦う学生
+<color 1>５人<color 0>に勝ち抜けば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１０００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+学生の頂点を目指します！<k><p>
+
+=== tournament_1_msg_06
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今日は、<se 33>いにしえのバトラーに
+挑戦してもらうよ。<k><p>
+センターモールの地下室で
+ひっそりと眠っていた<k><p>
+昔のバトラー達のデッキ…<k><p>
+今日は
+<color 1>マスターＸ<color 0>がその封印を解き<k><p>
+<color 1>ジュニアルール<color 0>で
+君の挑戦を受けて立つよ！<k><p>
+デッキは<color 1>５つ<color 0>！<k><p>
+全勝したら
+<se 33><color 1>１２００ｐ<color 0>を進呈するからね！<k><p>
+頑張って勝ち抜いておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+はい！お願いします！
+楽しみです！<k><p>
+
+=== tournament_1_msg_07
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｒ．ブラックトーナメント<color 0>」！<k><p>
+<color 1>シニアルール<color 0>で
+<color 1>ブラックマスター<color 0>を使うバトラーを<k>
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１２００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_08
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｐｒｏホワイトトーナメント<color 0>」！<k><p>
+<color 1>プロルール<color 0>で
+<color 1>ホワイトマスター<color 0>を使うバトラーを<k>
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>２０００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+優勝目指します！<k><p>
+
+=== tournament_1_msg_09
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは<k>
+<se 33>「<color 1>Ｊｒ．ギャンブルトーナメント<color 0>」
+だよ！<k><p>
+<color 1>ジュニアルール<color 0>で
+戦ってもらうのだが<k>
+ちょっとルールが変則的でね…<k>
+マスターのＨＰが<color 1>３<color 0>なんだ！<k><p>
+勝負の決め手はズバリ運！<k>
+まさにギャンブルだね。<k><p>
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退となるよ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１５００ｐ<color 0>を進呈するからね。<k><p>
+頂点を目指して頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+はいっ！
+ギャンブル王を目指します！<k><p>
+
+=== tournament_1_msg_10
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｒ．上級トーナメント<color 0>」だよ。<k><p>
+<color 1>シニアルール<color 0>で
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+マスターの種類は
+何であってもかまわないよ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退だ。<k><p>
+優勝者には賞金として
+<se 33><color 1>２０００ｐ<color 0>を進呈するからね。<k><p>
+<j tournament_1_msg_10_02>
+
+=== tournament_1_msg_10_02
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+<se 19><color 1>２０００ｐ<color o>！！！<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+今回は上級というだけあって<k>
+シニアにしては
+賞金が高額だからね…<k><p>
+きっとみんな目の色を変えて
+試合にのぞむと思うよ。<k><p>
+いつもとは勢いが
+違うんじゃないかな！？<k><p>
+<f satoru_n><f3d_wa>
+俺もメラメラしてきました！<k><p>
+<f kurama_n><f3d_wa>
+それでは王者目指して
+頑張っておくれ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+はい！
+君臨します！<k><p>
+
+=== tournament_1_msg_11
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｐｒｏ上級トーナメント<color 0>」だよ。<k><p>
+<color 1>プロルール<color 0>で
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+マスターの種類は
+何であってもかまわないよ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退だ。<k><p>
+優勝者には賞金として
+<se 33><color 1>３０００ｐ<color 0>を進呈するからね。<k><p>
+<j tournament_1_msg_11_02>
+
+=== tournament_1_msg_11_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+<se 19><color 1>３０００ｐ<color o>！？<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+今回は上級というだけあって
+賞金の額がケタ違いだからね…<k><p>
+きっとみんな目の形を変えて
+試合にのぞむと思うよ。<k><p>
+いつもとは勢いが
+違うんじゃないかな！？<k><p>
+<f satoru_n><f3d_wa>
+俺の目も三角になってきました！<k><p>
+<f kurama_n><f3d_wa>
+優勝したら、まさに神だね！
+頑張っておくれ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+はい！
+降臨します！<k><p>
+
+=== tournament_1_msg_12
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今回、行われるのは
+<se 33>「<color 1>Ｓｐｄ上級トーナメント<color 0>」だよ。<k><p>
+<color 1>スピードルール<color 0>で
+<color 1>５人<color 0>倒せば優勝だ。<k><p>
+試合は全て<color 1>１本勝負<color 0>！
+負けたら、その場で敗退だ。<k><p>
+優勝者には賞金として
+<se 33><color 1>１５００ｐ<color 0>を進呈するからね。<k><p>
+スピードバトルの
+上級トーナメントで優勝するのは<k>
+実はプロの上級で優勝するよりも
+難しいのではないかと<k><p>
+一部マニアの間では
+噂されているよ。<k><p>
+影の実力者目指して
+頑張っておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0><f satoru_n>
+はい！
+極めたいです！<k><p>
+
+=== tournament_1_msg_13
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今日は、<se 33>いにしえのバトラーに
+挑戦してもらうよ。<k><p>
+センターモールの地下室で
+ひっそりと眠っていた<k><p>
+昔のバトラー達のデッキ…<k><p>
+今日は
+<color 1>マスターＸ<color 0>がその封印を解き<k><p>
+<color 1>シニアルール<color 0>で
+君の挑戦を受けて立つよ！<k><p>
+デッキは<color 1>５つ<color 0>！<k><p>
+全勝したら
+<se 33><color 1>１５００ｐ<color 0>を進呈するからね！<k><p>
+頑張って勝ち抜いておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+はい！お願いします！
+楽しみです！<k><p>
+
+=== tournament_1_msg_14
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+ではさっそく始めようか。<k><p>
+今日は、<se 33>いにしえのバトラーに
+挑戦してもらうよ。<k><p>
+センターモールの地下室で
+ひっそりと眠っていた<k><p>
+昔のバトラー達のデッキ…<k><p>
+今日は
+<color 1>マスターＸ<color 0>がその封印を解き<k><p>
+<color 1>プロルール<color 0>で
+君の挑戦を受けて立つよ！<k><p>
+デッキは<color 1>５つ<color 0>！<k><p>
+全勝したら
+<se 33><color 1>２５００ｐ<color 0>を進呈するからね！<k><p>
+頑張って勝ち抜いておくれ！<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+はい！お願いします！
+楽しみです！<k><p>
+
+=== tournament_1_msg_cleared_a
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n>
+おっ！<k><p>
+<pl>君は、この大会で
+過去に優勝したことがあるね。<k><p>
+また王座を狙うというわけか！<k><f3d_o 0><f3d_i 1>
+ははは！すごいなぁ！
+頑張っておくれ！<k><p>
+
+=== tournament_1_msg_cleared_b
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n>
+おっ！<k><p>
+<pl>君は
+以前この企画で<k>
+マスターＸに
+全勝したことがあるね。<k><p>
+また挑戦するというわけか！<k><p><f3d_o 0><f3d_i 1>
+ははは！すごいなぁ！
+頑張っておくれ！<k><p>
+
+=== tournament_1_msg_next_a
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+それでは
+最初の対戦相手を呼んでくるよ。<k><f3d_o 0><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_1_msg_next_b
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+それでは
+マスターＸを呼ぼう。<k><p>
+<f3d_ca>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_n><f3d_tr 1>
+<f kurama_n><f3d_wa>
+マスターＸ<f3d_o 0><f3d_i 1>
+こちらへ…。<k><wf 30><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0>
+<f master_n><wf 30><f3d_ri 0><f3d_wa>
+………………………<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 master_04><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 kurama_n><f3d_tr 2><f3d_p 2 -1>
+<f kurama_n><f3d_wa>
+残されたデッキに添えられていた<k>
+いにしえのバトラー達の
+コメントとともに<k>
+ノスタルジーな気分で
+試合を楽しんでおくれ。<k><p>
+<f3d_o 0><f3d_i 2>
+ではマスターＸ、頼んだよ。<k><p>

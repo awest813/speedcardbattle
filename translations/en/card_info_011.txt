@@ -1,0 +1,9 @@
+=== c_bat_hlp_011
+Stands on the field as
+the player's avatar and
+can use these actions:
+Attack, Binding, Double
+Shield, Temptation.
+
+=== c_alias_hlp_011
+Great Master

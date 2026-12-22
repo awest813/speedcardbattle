@@ -1,0 +1,13 @@
+=== c_bat_hlp_187
+No matter how ironclad
+the wall, an attack
+always does damage...
+but this magic card
+transcends even that
+rule. However, it can
+only be used on a
+monster that has not
+acted yet.
+
+=== c_alias_hlp_187
+Absolute Defense

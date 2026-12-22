@@ -1,0 +1,278 @@
+# spd_scene1_6.txt: 29 entries, 1777 Japanese chars
+
+=== sc1_6_msg_01
+<f tencho_n>さあ！<k><p>
+まずは３枚のカードが
+自動的にひかれるよ！<k><p>
+<f haruka_n>はい！<k><p>
+
+=== sc1_6_msg_02
+<f satoru_n>
+ん！<k><p>
+ビヨンドだけ
+カードの色が違うな…<k><p>
+<f tencho_n>
+お！<k><p>
+いいところに気づくね
+<pl>君！<k><p>
+カードはね<k>
+わかりやすいように<k>
+<se 33><color 1>種類で
+色分けされている<color 0>んだ。<k><p>
+<f satoru_n>
+種類？<k><p>
+<f tencho_n>
+そう！<k><p>
+<s_c 31 15 0>前衛はオレンジ！<k>
+<set_color2 0 15 31>後衛は水色！<k><p><color 0>
+一目で区別がつくだろう？<k><p>
+<f satoru_n>
+なるほどー！<k>
+色で置くべき場所がわかるのか！<k><p>
+<f tencho_n>
+それじゃ
+２枚を選んで置いてみようか！<k><p>
+<f satoru_n>
+はい！<k><p>
+
+=== sc1_6_msg_02_help
+#C0～ワンポイントアドバイス～
+
+#C1後衛モンスターは
+後ろに置こう！！
+
+=== sc1_6_msg_02_err
+<f tencho_n>
+そこに置いても
+活躍が期待できないぞ！<k><p>
+
+=== sc1_6_msg_03
+<color 0><l_l><f tencho_n>おっと<k>
+先攻後攻を決めてなかったね！<k><p>
+それじゃあ、ジャンケンで…<k><p>
+<f haruka_n><shake 0><se 19>ちょーっと待った！
+<pl>！<k><p>
+悪いけど今度は私から先に
+やらせてもらいます！<k><p>
+<f satoru_n>さっき俺に先攻ゆずって
+負けたからか？<k><p>
+<f haruka_n>そうじゃないけど…<k><p>
+
+=== sc1_6_msg_04
+<f tencho_n><pl>君、<cd 17>の
+攻撃範囲を見てごらん。<k><p>
+
+=== sc1_6_msg_04_help
+#C0～攻撃範囲の見方～
+
+#C1ＬかＲボタンを押しながら
+#C2攻撃範囲アイコンをタッチ
+
+=== sc1_6_msg_04_err
+<f tencho_n>違うぞ！<cd 17>の
+攻撃範囲を見てごらん。<k><p>
+
+=== sc1_6_msg_04_02
+<excmd arrow_on 3 7 2>
+<l_l><color 0><f tencho_n>
+<color 1><cd 17>は１つ飛び<color 0>の攻撃ができる
+モンスターなんだよ。<k><p>
+つまり、後ろにいても<k>
+敵の前衛モンスターに
+攻撃が届くんだ。<k><p>
+<excmd arrow_off>
+<f satoru_n>…ということは<k>
+<cd 132>と力を合わせれば
+もしかして一気に敵を…<k><p>
+<f tencho_n>
+倒せそうかな！？<k>
+どっちから攻撃するかも考えよう！<k><p>
+
+=== sc1_6_msg_05
+<f tencho_n>
+そう！<k><p>
+弱っているモンスターに
+レベルアップさせて体力を回復！<k><p>
+これは基本中の基本だ！<k><p>
+
+=== sc1_6_msg_05_err
+<f tencho_n>…っと、おしいぞ。<k><p>
+敵のモンスターを倒した時<k>
+レベルアップできるのは<k>
+最後にとどめをさした
+モンスターなんだよ。<k><p>
+<color 1>レベルアップした
+モンスターのＨＰが<k>
+最大まで回復する<color 0>
+ということは<k>
+知っているかい？<k><p>
+そのことを頭に入れて<k>
+どういう順番で攻撃するか
+よく考えた方がいいぞ。<k><p>
+
+=== sc1_6_msg_06
+<shake 0><f haruka_n>きゃーっ！！！！！
+さっそく倒されたぁぁぁぁぁ！！！<k><p>
+
+=== sc1_6_msg_06_02
+<f tencho_n>
+お見事だよ
+<pl>君！<k><p>
+<f satoru_n>
+ありがとうございます！<k><p>
+へへっ！ハルカ
+ヤバイんじゃねーの？<k><p>
+<shake 0><f haruka_n>きーーーっ！！！<k><p>
+<f satoru_n>よし、俺はターンエンドだ！<k><p>
+
+=== sc1_6_msg_07
+<excmd ui_select 0 0>
+<f satoru_n>
+！！！<k>
+<excmd hpanm_on 7 3>
+<excmd powanm_on 0 3>  
+これはもらったかな…！？<k><p><excmd powanm_off><excmd hpanm_off>
+
+=== sc1_6_msg_07_err
+<f tencho_n>レベルアップした<cd 132>の
+攻撃力は３。<k><p>
+だから、<cd 132>を
+一気に倒せるね！<k><p>
+ゆけ！<pl>君！<k>
+
+=== sc1_6_msg_07_err_2
+<f tencho_n>ターンエンドしよう！<k><p>
+
+=== sc1_6_msg_08
+<f haruka_n><shake 0>えー、<shake 10>またー！？
+<shake 10>どうなってんのーっ！？<k><p>
+<jump sc1_6_msg_09>
+
+=== sc1_6_msg_09
+<f tencho_n>その調子だよ、<pl>君！<k><p>
+ところで<k>
+<excmd spot_on 44 98 100>
+<excmd cam_lookat 0>
+<cd 132>が
+とどめをさしたのに<k>
+今度はレベルアップしなかった
+ことに気づいたかな？<k><p>
+<f satoru_n>？？？<k><p>
+あ、ほんとだ
+なんでですか？<k><p>
+<f tencho_n>実はレベルアップには
+上限があるんだよ。<k><p>
+<cd 132>は
+レベル２がＭＡＸなんだ。<k><p>
+どこまでレベルアップできるかは
+モンスターによって違うから<k>
+新しいカードを手に入れた時は
+カードをよく確認するんだよ。<k><p>
+<excmd spot_off>
+<excmd cam_default>
+<jump sc1_6_msg_09_b>
+
+=== sc1_6_msg_09_b
+<f satoru_n>
+カードの説明をよく見るには
+どうしたらいいんですか？<k><p>
+<f tencho_n>
+カードをよく見たい場合は<k>
+<se 33><color 1>ＬかＲボタン<color 0>を<color 1>押しながら<color 0>
+<color 1>カードをタッチ<color 0>だ。<k><p>
+もしくは<k>
+<se 33><color 1>カードを選択した状態<color 0>で
+<color 1>ＬかＲボタン<color 0>を押しても<k><p>
+見ることができるぞ。<k><p>
+<color 1>説明のページをめくる<color 0>のも
+<color 1>ＬかＲボタン<color 0>だ。<k><p>
+カードによっては
+説明が何ページもあったりするから<k>
+見落とすことのないように
+気をつけておくれ！<k><p>
+いろんなところで使える操作だから
+覚えておくといいよ！<k><p>
+<f satoru_n>わかりました！<k><p>
+<color 1>ＬＲでカードの詳細を
+見ることができる<color 0>…と<k><p>
+<f tencho_n>
+それじゃ、<pl>君
+ターンエンドだよ。<k><p>
+
+=== sc1_6_msg_10
+<excmd cam_default> 
+<f satoru_n>うぉっ！<k><p>
+<f haruka_n>どう！？
+反撃っ！！！<k><p>
+
+=== sc1_6_msg_11
+<excmd cam_lookat 0>
+<f tencho_n>さて<k>
+<cd 17>が前に
+出てしまったね。<k><p>
+<f satoru_n>モンスターは
+かなりヤル気なんですよね？<k><p>
+<f tencho_n>そう。<k>
+でも、<cd 17>は
+後衛モンスターだよね。<k><p>
+<excmd arrow_on 0 3 0>
+だからここは冷静に
+<cd 17>を後ろに下げ…<k>
+ＨＰの高い<cd 1>を
+前に置くべきだろう。<k><p>
+<excmd arrow_off>
+<excmd cam_default>
+
+=== sc1_6_msg_11_help
+#C0～移動させる方法～
+
+#C1１　モンスターをタッチ！
+#C2２　移動先へスライドし…
+#C3３　タッチペンを離して…
+#C4４　「ＯＫ」で完了です！
+
+=== sc1_6_msg_11_err
+<f tencho_n>ここは冷静に
+<cd 17>を後ろに下げ…<k>
+ＨＰの高い<cd 1>を
+前に置くべきだろう。<k><p>
+
+=== sc1_6_msg_11_02
+<l_l><color 0><f satoru_n>なるほど
+こういう戦法もあるんですね<k><p>
+<jump sc1_6_msg_12>
+
+=== sc1_6_msg_12
+<f tencho_n>ここで注意！<k><p>
+前の<cd 1>は
+登場した後すぐ攻撃できるけど<k>
+後ろの<cd 17>はもう
+攻撃できないよ。<k><p>
+<f satoru_n>ん…？<k><p>
+あ、<cd 17>は「移動」を
+行ってしまったからですか？<k><p>
+<f tencho_n>その通り！
+君はカンがするどいねぇ。<k><p>
+通常、<color 1>モンスターは
+<se 33>１ターンに１行動しかできない<color 0>よ。<k><p>
+よく覚えておいてね。<k><p>
+さあ、続けておくれ！<k><p>
+
+=== sc1_6_msg_12_err
+<f tencho_n><cd 1>で
+攻撃をするんだ。<k>
+
+=== sc1_6_msg_12_02
+<f satoru_n>これは…<k>
+これは…きた…かな？<k><p>
+<f haruka_n>なに…？
+ちょっと…やめてよね…<k><p>
+
+=== sc1_6_msg_13
+<bgm_stop vf><se 17>
+<f haruka_n><shake 60>
+うぎゃあああああ！！！
+もういやあああああ！！！<k><p>
+
+=== sc1_6_msg_13_err
+<f tencho_n>なにをしているんだい！？<k><p>

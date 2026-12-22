@@ -1,0 +1,13 @@
+=== c_bat_hlp_150
+A Master infused with
+her energy becomes
+temporarily hyped and
+gains attack power. Male
+Masters whisper that
+once you receive this
+technique, you can't
+live without her
+anymore.
+
+=== c_alias_hlp_150
+Enhanced Android

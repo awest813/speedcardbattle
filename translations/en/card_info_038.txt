@@ -1,0 +1,12 @@
+=== c_bat_hlp_038
+A high-performance gyro
+mobile carrying three
+Heat Blades. It keeps
+the two-actions-per-turn
+trait while gaining more
+attack power, so it
+should handle even hard
+missions with ease.
+
+=== c_alias_hlp_038
+Surprise Strike

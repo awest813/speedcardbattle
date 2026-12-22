@@ -1,0 +1,236 @@
+# pro_scene10_1_R.txt: 10 entries, 1396 Japanese chars
+
+=== sc10_1_R_msg_01
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>１勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！
+ありがとうございました！<k><p>
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_02
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>２勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！
+ありがとうございました！<k><p>
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_03
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>３勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！
+ありがとうございました！<k><p>
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_04
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>４勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！
+ありがとうございました！<k><p>
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_05
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>５勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！
+ありがとうございました！<k><p>
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_06
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>６勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！ありがとうございました！
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_07
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>７勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！ありがとうございました！
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_08
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>８勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！ありがとうございました！
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_09
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>９勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！ありがとうございました！
+頑張ります！<k><p><bgm_stop normal>
+
+=== sc10_1_R_msg_10
+<bgm 124 slow>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_03><f3d_tr 4><f3d_p 4 -2>
+<f usami_n><f3d_wa>いらっしゃいませ！<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p>
+あれ…えっと…今って…<wf 30><f3d_o 1><f3d_i 2>
+何が目的でしたっけ…<k><p><f3d_o 0><f3d_i 3>
+<f usami_n>
+<pl>様は現在<k>
+<se 33><color 1>マスターＸ<color 0>への
+挑戦権獲得を目指しておられます！<k><p>
+プロルールであと<color 1>１０勝<color 0>されますと
+その権利を得られますので<k>
+頑張ってください！<k><p><f3d_o 2><f3d_i 4>
+<f satoru_n>
+はい！ありがとうございました！
+頑張ります！<k><p><bgm_stop normal>

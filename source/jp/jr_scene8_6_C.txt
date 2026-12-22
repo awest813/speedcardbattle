@@ -1,0 +1,18 @@
+# jr_scene8_6_C.txt: 1 entries, 70 Japanese chars
+
+=== sc8_6_C_msg_01
+<bgm 96 slow>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_01><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+引き分けか！<k>
+<f3d_o 0><f3d_i 1>
+こんな中途半端な結果で
+彼女をもらうわけにはいかん！<k><p>
+再戦だ！！！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+まあ<k>
+引き分けは再戦ていう
+ルールだからな<k><p><bgm_stop normal>

@@ -1,0 +1,318 @@
+=== ctr_panda_greet_01
+<f3d 0 satoru_01><f3d_tr 0>
+<f3d_i 0>
+<f satoru_n><f3d_wa>
+Ah,
+it's a panda.<k><p>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>Fugo-fugo.<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Is it a costume?
+Or the real<k><p>
+thing?<k><p>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>Fugo.<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 panda_n><f3d_p 1 2><f3d_tl 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+The real
+thing... That's<k><p>
+amazing.<k><p>
+But either way
+is fine. I don't<k><p>
+especially like
+pandas.<k><p>
+<f3d_ca>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Wh-what...?<k><p>
+It's talking to
+me with its<k><p>
+eyes...<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>Re..<wf 8>mem..<wf 8>ber..<wf 8>
+this...<wf 8>?...<wf 8>?<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_on 0>
+<f panda_n><f3d_wa><shake 10>Fugooo!<k><p>
+<f satoru_n><f3d_wa>Don't curse me!?<k><p>
+
+=== ctr_panda_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Yo! Panda!
+How've you<k><p>
+been!?<k><p>
+<f panda_n><f3d_wa>Bau-bau.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Y'know, pandas,<k><p>
+at first glance
+they're cute,<k><p>
+but<k><p>
+when you look
+closely, their<k><p>
+eyes are kinda
+scary.<k><p>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>Bauu~.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2>
+<f3d 4 panda_02><f3d_tl 4><f3d_p 4 2>
+<f3d_i 0><f3d_i 4>
+<wf 20><f3d_o 4><f3d_i 1>
+<f3d 2 panda_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_06><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Hahaha!
+Scary!<k><p>
+<f panda_n><wf 60><f3d_o 1><f3d_i 2>
+<f3d_wa>Bauu~.<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Hahahahaha!<k><p>
+
+=== ctr_panda_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tl 2><f3d_p 2 2>
+<f panda_n><f3d_wa>Bauu~.<k><p>
+<f satoru_n><f3d_wa>
+Hey hey, I've
+got a riddle for<k><p>
+you.<k><p>
+It's bread, but
+it's bread<k><p>
+that's<k><p>
+super popular--
+what is it!<k><p>
+<f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>Bafufufufu...<k><p>
+<f satoru_n><f3d_wa>The answer was
+panna cotta~<k><p>
+<f panda_n><f3d_wa>.........<k><p>
+
+=== ctr_panda_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Yo, Panda! Have
+you been well?<k><p>
+<f3d_of 1><f3d_on 2>
+<f panda_n><f3d_wa>Bafu...<k><p>
+
+=== ctr_panda_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>Fu-fugo-fugo-
+gofu-gofu.<k><p>
+<f satoru_n><f3d_wa>
+Is he saying
+"Bamboo sure is<k><p>
+tasty~"?<k><p>
+
+=== ctr_panda_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tr 2><f3d_p 2 2>
+<f panda_n><f3d_wa>Gofu! Gofu!<f3d_of 1><f3d_on 2>Gofu!<k><p>
+<f satoru_n><f3d_wa>
+Is he saying
+"Feed me more<k><p>
+bamboo"?<k><p>
+
+=== ctr_panda_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>Gofufufu.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_panda_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>Fugo-fugo-fuu.<k><p>
+<f satoru_n><f3d_wa>
+Is he saying "I
+wanna ride a<k><p>
+tire"?<k><p>
+
+=== ctr_panda_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>A draw, fitting
+for a panda.<k><p>
+<f panda_n><f3d_wa>Bau?<k><p>
+
+=== ctr_panda_battle_end_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>Bau...<k><p>
+<f satoru_n><f3d_wa>
+Is he saying "I
+lost... I'll eat<k><p>
+bamboo and
+sleep"?<k><p>
+
+=== ctr_panda_battle_end_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f panda_n><f3d_wa>Bofufufufu.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_panda_trade_start
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>
+Bafu-bafu-
+babababafu,<k><p>
+bafu-bafu-bo-bo.<k><p>
+<f satoru_n><f3d_wa>
+Huh, a trade?<k><p>
+He says, 'Trade
+my "%s"<k><p>
+for<k><p>
+your
+"%s"'?<k><p>
+What should I
+do~<k><p>
+
+=== ctr_panda_trade_please
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f3d 1 panda_03><f3d_tl 1>
+<f panda_n><f3d_wa>Fugo<wf 8><f3d_of 0><f3d_on 1>!<wf 8><f3d_of 1><f3d_on 0><k><p>
+<f satoru_n><f3d_wa>What should I
+do~<k><p>
+
+=== ctr_panda_trade_ok
+<f3d 0 panda_01><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>Bo-bo-bo-bo-bo~<k><p>
+<f satoru_n><f3d_wa>Be grateful~<k><p>
+
+=== ctr_panda_trade_ng
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>.........<k><p>
+<f satoru_n><f3d_wa>Your eyes are
+scary.<k><p>
+
+=== ctr_panda_byebye_01
+<f3d 0 panda_n><f3d_tl 0><f3d_p 0 2>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2>
+<f3d_i 0><f3d_i 1>
+<f panda_n><f3d_wa>Bafu-bafu.<k><p>
+<f satoru_n><f3d_wa>
+"Please be my
+friend," huh~<k><p>
+What should I
+do~<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa><shake 10>Don't go making
+up whatever you<k><p>
+like...!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>It talked!!!<k><p>
+<f3d 0 panda_01><f3d_tl 0><f3d_i 0>
+<f3d 1 panda_01><f3d_tr 1>
+<f panda_n><f3d_wa>Ah, <wf 16><f3d_of 0><f3d_on 1>ba, <wf 16><f3d_of 1><f3d_on 0>bau~
+<wf 16><f3d_of 0><f3d_on 1>bau~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2>
+<f3d 1 panda_01><f3d_tl 1><f3d_p 1 2>
+<f3d 2 panda_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 panda_n><f3d_tl 3><f3d_p 3 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+There's no
+way... I must be<k><p>
+imagining
+things...<k><p><f3d_of 1><f3d_on 3><wf 8>
+<f panda_n><f3d_wa>Ba<wf 12><f3d_of 3><f3d_on 2>u! <wf 12><f3d_of 2><f3d_on 3>ba<wf 12><f3d_of 3><f3d_on 2>u! <wf 12><f3d_of 2><f3d_on 3><k><p>
+
+=== ctr_panda_byebye_02
+<f3d 0 panda_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f panda_n><f3d_wa>Bafu-bafu.<k><p>
+<f3d_of 2><f3d_on 1>
+<f satoru_n><f3d_wa>
+Huh?
+What, what?<k><p>
+"We're doing a
+show at the<k><p>
+amusement park,
+so come watch"?<k><p><f3d_of 1><f3d_on 2>
+Whoa! You do
+some kind of<k><p>
+trick?<k><p>
+<f panda_n><f3d_wa>Fugo-fugo.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+Huh... You just
+stand there!?<wf 30><k><p>
+<f3d_o 3><f3d_i 4>
+And you get
+fawned over just<k><p>
+for that. Must
+be nice~<k><p>
+<f3d_ca>
+<f3d 0 panda_02><f3d_tl 0><f3d_i 0>
+<f panda_n><f3d_wa>
+<shake 10>Hey!
+You--<k><p>
+This thing is
+pretty hot, you<k><p>
+know!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tr 2><f3d_p 2 2>
+<f3d 3 panda_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>Huh!? Did you
+just talk!?<k><p>
+<f3d_of 1><f3d_on 2>
+<f panda_n><f3d_wa>Ba...<wf 20><f3d_of 2><f3d_on 3>bau~<wf 20><f3d_of 3><f3d_on 2>bau~<k><p>
+
+=== ctr_panda_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Panda, if you
+were bread, what<k><p>
+would you like?<k><p>
+I'd say raisin
+bread~<k><p><f3d_o 0><f3d_i 2>
+Ah, but melon
+bread is hard to<k><p>
+pass up too~<k><p>
+<f panda_n><f3d_wa>Croissant.<k><p>
+<f3d_ca>
+<f3d 0 panda_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh!?<k><p>
+<f panda_n><f3d_wa>Croissant.<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>You just talked,
+didn't you?<k><p><f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>Ba!
+Bafu-bafu!!!<k><p>
+
+=== ctr_panda_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 panda_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 panda_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+See ya! Panda!
+Don't lose to<k><p>
+the<k><p>
+heat!<k><p>
+<f3d_o 1><f3d_i 2>
+<f panda_n><f3d_wa>Fugoo~.<k><p>

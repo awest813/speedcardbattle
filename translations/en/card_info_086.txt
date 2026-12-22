@@ -1,0 +1,14 @@
+=== c_bat_hlp_086
+Look at the flower bed
+in the garden. Has
+something increased
+beyond what you planted?
+A Barbas may be hiding
+among them. Even if
+Barbas looks exhausted,
+it soon revives as Puff.
+Don't let your guard
+down.
+
+=== c_alias_hlp_086
+Waiting to Bloom

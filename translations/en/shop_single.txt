@@ -1,0 +1,73 @@
+=== shop_msg_single_first
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+Here's today's
+lineup! See
+anything you
+want?
+
+=== shop_msg_single
+<f tencho_n>
+A bit pricey,
+but only the
+rarest cards!
+
+=== shop_msg_regi_card
+<f tencho_n>
+When you've
+picked all the
+cards, touch the
+cart.
+
+=== shop_msg_ask_card
+<f tencho_n>
+Buy these cards?
+Touch any card
+you don't want!
+
+=== shop_msg_rev_card
+<f tencho_n>
+Return cards you
+don't want to
+the Maruhige
+mark.
+
+=== shop_msg_card
+<f tencho_n>
+It's "%s".
+%s
+
+=== shop_msg_card_info_01
+Looks like you
+don't have any.
+
+=== shop_msg_card_info_02
+You have <color 1>%d<color 0> of
+them!
+
+=== shop_msg_card_info_03
+You can't carry
+any more of that
+card...
+
+=== shop_msg_other_card
+<f tencho_n>
+Any other cards
+you want?
+
+=== shop_msg_not_buy
+<f tencho_n>
+That's more than
+I can sell at
+once... sorry...
+
+=== shop_msg_no_single
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+Single cards are
+sold out. Check
+back later.
+
+=== shop_single_dw_00
+There are cards
+in the cart. Go
+back without
+buying?

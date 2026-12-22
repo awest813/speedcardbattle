@@ -1,0 +1,461 @@
+# spd_scene1_3.txt: 29 entries, 2660 Japanese chars
+
+=== sc1_3_msg_01
+<f satoru_n><shake 30>
+うぉぉぉぉっ！！！
+なんだなんだ！？<k><p>
+景色が変わったぞ！？<k><p>
+<f haruka_n><shake 10>
+すごい！なにコレ！
+どうなってるの！？<k><p>
+<f ichijo_n>
+ははは！
+ビックリした？<k><p>
+君達が今、見ているのが
+<color 1><se 33>バトルフィールド<color 0>だよ！<k><p>
+<f ichijo_n>
+<color 1>「前」「後」<color 0>って
+書いてあるでしょ？<k><p>
+<excmd spot_set 42 96>
+<excmd spot_set 42 128>
+<excmd spot_set 74 66>
+<excmd spot_set 74 32>
+<excmd spot_on 0 -1 100>
+ここに
+カードを置いていくんだよ。<k><p>
+<f haruka_n>
+手前が自分…
+奥が対戦相手…かな？<k><p>
+<f satoru_n>
+俺が<color 1>赤<color 0>…
+ハルカが青ってわけか<k><p>
+<f ichijo_n>うん、そうだよ。<k><p>
+<excmd spot_off>
+<jump sc1_3_msg_02>
+
+=== sc1_3_msg_02
+<f ichijo_n>
+君達の持ってるカードは今<k>
+プレイターミナルの中にあるんだ。<k><p>
+まずは、そこから自動的に
+<color 1><se 33>３枚<color 0>がひかれるよ。<k><p>
+<f haruka_n>３枚ひかれまーす！<k><p>
+<f satoru_n>３枚とも<cd 132>だけどな<k><p>
+
+=== sc1_3_msg_02_02
+<f ichijo_n>
+３枚来たね。<k><p>
+そしたら、カードを
+フィールドに置いて。<k><p>
+<f haruka_n>はーい<k><p>
+<f satoru_n>
+あれ？<k><p>
+カードは３枚あるのに<k>
+置ける場所が
+２ヶ所しかないですよ？<k><p>
+１枚あまりますけど
+いいんですか？<k><p>
+<f ichijo_n>
+うん。<k><p>
+手元にカードが１枚残る…
+それでいいんだよ！<k><p>
+さあ！
+さっそく置いてみてごらん！<k><p>
+<f satoru_n>はい！<k><p>
+
+=== sc1_3_msg_02_help
+#C0【カードの配置方法】
+
+#C1１　置きたいカードをタッチ！
+#C2２　置きたい場所へスライド！
+#C3３　タッチペンを離して完了！
+
+=== sc1_3_msg_02_03
+<l_l><f satoru_n>できたぞ！<k><p>
+<f ichijo_n>
+オーケー！
+そしたらカードオープン！<k><p>
+
+=== sc1_3_msg_03
+<f haruka_n>
+きゃーっ！！！
+モンスター登場ー！！！<k><p>
+<f satoru_n>
+うぉーっ！！！
+すげぇーっ！！！<k><p>
+<excmd cam_default>
+<f ichijo_n>
+よし！
+じゃ、先攻後攻を決めよう！<k><p>
+どっちから始める？<k><p>
+<f haruka_n>
+私、カードヒーローに関しては
+<pl>よりちょっと先輩だし<k><p>
+<pl>
+先にやっていいよ！<k><p>
+<f satoru_n>
+なんだよ…余裕か！？<k>
+負けても知らないぜ！？<k><p>
+
+=== sc1_3_msg_04
+<f ichijo_n>
+それじゃ
+<pl>君の先攻だね。<k><p>
+<f satoru_n>
+はい！<k><p>
+で、あの…<k>
+すみません…<k><p>
+どうしたら勝ちなんでしょうか<k><p>
+<f ichijo_n>
+あ、ごめんごめん！<k>
+一番大事なことを
+まだ言ってなかったね！<k><p>
+<color 1><se 13><s 0>相手のモンスターを攻撃して
+先に倒した方の勝ち！<color 0><k><p><s -1>
+以上だよ！<k><p>
+先に<color 1>何体<color 0>倒したら勝てるのかは
+この後すぐ説明するから<k><p>
+まずは攻撃してみよう！<k><p>
+<excmd ui_select 0 0>
+<excmd arrow_on 0 7 1>
+<excmd cam_lookat 0>
+<excmd powanm_on 0 2>
+<cd 132>は<k>
+自分の目の前の敵に
+<color 1><se 33>２Ｐ<color 0>で攻撃できるよ。<k><p>
+やってみてごらん！<k><p>
+<excmd powanm_off>
+<excmd arrow_off>
+
+=== sc1_3_msg_04_help
+#C0【攻撃方法】
+
+#C1１　自分のモンスターをタッチ！
+#C2２　攻撃したい相手へスライド！
+#C3３　タッチペンを離しましょう！
+#C4４　「ＯＫ」の枠内を…タッチ！
+
+=== sc1_3_msg_04_err
+<f ichijo_n>
+違う違う。<k><p>
+<cd 132>で<k>
+自分の目の前の敵に
+攻撃するんだよ。<k><p>
+
+=== sc1_3_msg_04_02
+<color 0>
+<l_l><f haruka_n>あっ！<k><p>
+<f satoru_n>
+よしっ！
+攻撃できたぞ！<k><p>
+<f ichijo_n>
+<excmd spot_on 74 67 100>
+<excmd hpanm_on 7 1>
+相手の<cd 132>の<color 1>ＨＰ<color 0>が
+<color 1>３<color 0>から<color 1>１<color 0>になったよね！<k><p>
+こうやってＨＰを減らしていって
+モンスターを倒すんだよ！<k><p>
+<f satoru_n>
+で、<color 1>０<color 0>にすれば
+倒せるんですね！？<k><p>
+了解です！<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<jump sc1_3_msg_05>
+
+=== sc1_3_msg_05
+<f ichijo_n>
+前の<cd 132>は
+これで<color 1>行動済み<color 0>。<k><p>
+後ろの<cd 132>は
+攻撃が届かないので待機だね。<k><p>
+つまり<k>
+<pl>君はもう、これ以上
+することがなくなったんだ。<k><p>
+こういう時は
+<color 1>ターンエンド<color 0>を宣言しよう。<k><p>
+<f satoru_n>
+ふむ…確かに俺にはもう
+できることがないみたいだな。<k><p>
+よし！
+じゃあターンエンドだ！<k><p>
+
+=== sc1_3_msg_05_help
+#C0【ターンエンドの方法】
+
+#C1「ターンエンド」をタッチ！
+
+=== sc1_3_msg_05_err
+<f ichijo_n>
+<pl>君は
+<color 1>ターンエンド<color 0>だよ。<k><p>
+
+=== sc1_3_msg_05_02
+<color 0>
+<l_l><f haruka_n>
+よしっ！私の番！
+<pl>の見てたからわかる！<k><p>
+ハルカ、行っきまーす！
+前のスパちゃんで攻撃っ！<k><p>
+
+=== sc1_3_msg_06
+<f satoru_n>
+俺の番か…<wf 30><k>
+んっ！？これは…<k><p>
+<f ichijo_n>
+<pl>君
+チャンスだね！<k><p>
+<excmd cam_lookat 7>
+<excmd spot_on 75 70 100>
+<excmd hpanm_on 7 1>
+ハルカ君の<cd 132>は
+ＨＰがもう１しかない。<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+ということは…<k><p>
+
+=== sc1_3_msg_06_err
+<f ichijo_n>
+<pl>君<k>
+チャンスだよ！<k>
+ハルカ君の<cd 132>は、
+ＨＰがもう１しかないんだ。<k>
+ということは
+今回の攻撃で…<k><p>
+
+=== sc1_3_msg_06_02
+<f haruka_n><shake 0>
+ああーっ！<k>
+なんてことをーっ！！！<k><p>
+<f satoru_n>
+へへへっ！！！
+１体倒したぞ！！！<k><p>
+
+=== sc1_3_msg_07
+<f haruka_n>
+あれ？<k>
+<excmd spot_on 87 63 100>
+<excmd stoneanm_on 1 2>
+倒れた<cd 132>が
+石になった…<k><p>
+<excmd stoneanm_off>
+<excmd spot_off>
+<f ichijo_n>
+そうだよ！<k><p>
+モンスターが倒れると
+<color 1><se 33>ストーン<color 0>になるんだ。<k><p>
+<f ichijo_n>
+このストーンの枠<k>
+<color 1>ストーンゲージが
+いっぱいまでたまると負け…<color 0><k><p>
+つまり<color 1>ゲームオーバー<color 0>だね。<k><p>
+<f haruka_n>
+あーなるほど！<k>
+と、いうことは？<k><p>
+<f ichijo_n>
+ハルカ君は<bgm_mute 0>
+あと１体倒されたら終わりだよ。<k><p>
+<jump sc1_3_msg_08>
+
+=== sc1_3_msg_08
+<f haruka_n><shake 60><se 17>
+えええええっっっ！？！？！？
+聞いてなああああああああい！！！<k><p>
+<f satoru_n>
+びっくりしたー
+いきなりデカい声出すなよなー<k><p>
+<f haruka_n>
+ちょ…ちょっと待ってくださいっ！
+私、まだ１体しか倒されてません！<k>
+なのになんで、もうストーンが
+２コもあるんでしょうか！<k><p>
+<f ichijo_n>
+ふふふ<k>
+<bgm_continue normal>
+<excmd spot_set 97 64>
+<excmd spot_set 20 97>
+<excmd spot_on 0 -1 100>
+<f ichijo_n>
+実はストーンは最初から
+<se 33>１コずつ持っていたんだよ。<k><p>
+<excmd spot_off>
+<f haruka_n>
+え…
+そうだったんですか？<k><p>
+<f ichijo_n>
+うん。<k><p>
+<color 1>必ず１コずつ
+ストーンを持った状態で始める<color 0><k><p>
+っていうルールなんだよね。<k><p>
+<f haruka_n>
+なるほどなるほど…
+ということは…？<k><p>
+<bgm_mute 30>
+<f ichijo_n>
+ハルカ君は
+あと１体倒されたら終わりだよ。<k><p>
+<f haruka_n><shake 10>
+えええええっっっ！？！？！？<bgm_continue 30>
+聞いてなああああああああい！！！<k><p>
+<f satoru_n>
+あははははっ！！！<k><p>
+
+=== sc1_3_msg_09
+<f satoru_n>
+ん！？
+なんだ…？今のは…<k><p>
+<excmd spot_on 42 96 100>
+<excmd lvanm_on 0 2>
+<f ichijo_n>
+<pl>君の<cd 132>が<color 1><se 33>
+レベルアップ<color 0>したんだよ！<k><p>
+<excmd lvanm_off>
+<excmd spot_off>
+モンスターはね<k><p>
+<color 1>敵を倒すと
+<se 33>レベルアップする<color 0>んだ！<k><p>
+<excmd spot_on 20 101 100>
+<color 1>ストーンを１コ使って<color 0>…ね。<k><p>
+<f satoru_n>
+あ、ほんとだ！
+ストーンの色が変わってる！<k><p>
+<excmd spot_off>
+<f haruka_n>
+レベルアップすると
+どうなるんですか？<k><p>
+<jump sc1_3_msg_10>
+
+=== sc1_3_msg_10
+<f ichijo_n>
+レベルアップすると
+<excmd ui_select 0 0>
+<excmd spot_on 231 65 100>
+<excmd powanm_on 0 3>
+<color 1><se 19>攻撃力が上がる<color 0>んだ。<k><p>
+<excmd powanm_off>
+<excmd spot_off>
+そしてさらに…<k><p>
+<f haruka_n>さらに…？<k><p>
+<excmd spot_on 56 106 100>
+<excmd hpanm_on 0 3>
+<f ichijo_n><color 1><se 13>ＨＰが最大まで回復する<color 0>んだ。<k><p>
+<f haruka_n><shake 10>なんですって！？<k><p>
+<f ichijo_n>
+レベルアップすると
+<color 1>ＨＰが最大まで回復する<color 0>。<k>
+このことはとても重要だから
+よ～～～く覚えておいてね。<k><p>
+あ、それから<color 1><k>
+レベルアップにはストーンが必要<color 0>
+ということもね！<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<f satoru_n>
+わかりました！<k>
+とりあえず俺はターンエンドだな<k><p>
+
+=== sc1_3_msg_10_err
+<f satoru_n>
+俺に残された道は
+ターンエンドだけだ<k><p>
+
+=== sc1_3_msg_11
+<f haruka_n>
+あれ？<k><p>
+<f satoru_n>
+ん？どした？<k><p>
+<f haruka_n>
+<excmd spot_on 26 94 100>
+<excmd stoneanm_on 0 1>
+<pl>、さっき<k>
+レベルアップで
+ストーン１コ使ったよね？<k><p>
+色が元に戻ってるけど…<k><p>
+<f ichijo_n>
+よく気がついたね！<k><p>
+<color 1>使ったストーンは<k>
+次のターンの始めに
+自動的に回復する<color 0>んだよ。<k><p>
+<f satoru_n>
+じゃ、次のターンで
+また使えるんですね？<k><p>
+<f ichijo_n>その通り！<k><p>
+<excmd stoneanm_off>
+<excmd spot_off>
+
+
+=== sc1_3_msg_12
+<f ichijo_n>
+さあ、ハルカ君のターンだ。<k><p>
+
+=== sc1_3_msg_12_02
+<excmd cam_lookat 7>
+<f haruka_n>
+あれ？<k><p>
+私の<cd 132>が勝手に前へ…<k>
+どうして？<k><p>
+<f ichijo_n>
+<color 1>前にいたモンスターが倒されると<k>
+後ろにいたモンスターは<k>
+次のターンが始まると同時に
+<se 33>自動的に前へ出てくる<color 0>んだ。<k><p>
+<f satoru_n>かなりヤル気ですね！<k><p>
+<excmd cam_default>
+<jump sc1_3_msg_13>
+
+=== sc1_3_msg_13
+<f ichijo_n>
+続けてもいいかな？<k><p>
+空いているところに
+カードを置こう、ハルカ君。<k><p>
+<f haruka_n>
+あのー…
+質問があります。<k><p>
+<f ichijo_n>なになに？<k><p>
+<f haruka_n>
+カードって、絶対に
+置かないといけないんですか？<k><p>
+<f ichijo_n>
+いい質問だね！<k><p>
+実はね<color 1><k>
+<se 33>フィールドに空きスペースが
+あってはいけない<color 0>んだ。<k><p>
+置けるモンスターは<k>
+全部置いてから
+ターンエンドするんだよ！<k><p>
+<f haruka_n>置きたくなくても？<k><p>
+<f ichijo_n>うん、そうだね。<k><p>
+<f satoru_n>へぇ～っ！<k><p>
+<f haruka_n>
+じゃあ
+後ろにスパちゃんを置きます。<k>
+
+=== sc1_3_msg_13_02
+<f haruka_n>
+そして前のスパで攻撃っ！<k><p>
+
+=== sc1_3_msg_14
+<f ichijo_n>
+さあ！
+<pl>君のターンだよ！<k><p>
+<f satoru_n>
+はいっ！<k><p>
+あっ！！！
+<excmd spot_on 74 64 100>
+<excmd hpanm_on 7 3><k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<excmd ui_select 0 0>
+<excmd spot_on 231 65 100>
+<excmd powanm_on 0 3>
+これは…もしや…<k>
+<excmd powanm_off>
+<excmd spot_off><p>
+
+=== sc1_3_msg_14_err
+<f ichijo_n>
+わ、わざとやってないよね？<k>
+<cd 132>のＨＰは３。<k>
+そして、レベルアップした
+<cd 132>の攻撃力も３だ。<k><p>
+<f satoru_n>…ということは…？<k><p>

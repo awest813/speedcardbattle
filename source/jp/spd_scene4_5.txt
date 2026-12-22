@@ -1,0 +1,70 @@
+# spd_scene4_5.txt: 5 entries, 661 Japanese chars
+
+=== sc4_5_msg_vs_yuki
+<f yuki_n>これがぼくの切り札
+<color 1><cd 68><color 0>です！<k><p>
+<f satoru_n>うぉっ！
+強そうなのがでてきたな！<k><p>
+<f yuki_n>こいつの特技<color 1>パワーホーン<color 0>は
+<color 1>３Ｐ<color 0>の攻撃力があります。<k><p>
+ただ攻撃した後、相手が
+<color 1>パワーアップ<color 0>しちゃうので<k>
+使うタイミングが
+ちょっと難しいんですよ。<k><p>
+<f satoru_n>なるほど<k><p>
+反撃されないタイミングで
+使うのがコツかもな<k>
+
+=== sc4_5_msg_vs_kiyomi
+<f kiyomi_n>ばいばーい<k><p>
+<f satoru_n>あれ？倒してもいないのに
+モンスターがいなくなったぞ？！<k><p>
+<f kiyomi_n>これ、<color 1><cd 56><color 0>ってマジック
+もうつらくなったから脱出ー<k><p>
+<f satoru_n>キヨミっちさんのストーンゲージ
+増えちゃってますけど…<k><p>
+これ、便利な魔法なんですか？<k><p>
+<f kiyomi_n>うん<k><p>
+だって<pl>っち
+私のモンスター倒して<k>
+レベルアップできなかったでしょ？<k><p>
+<f satoru_n>…なるほど
+そういう戦略もあるのかー<k>
+
+=== sc4_5_msg_vs_mariko
+<f satoru_n>あれ？<k>
+<color 1>バルバス<color 0>倒したはずなのに
+復活してるぞ？！<k><p>
+<f mariko_n><color 1>バルバス<color 0>さんは
+きびしい冬をのりこえ<k>
+<color 1>パフ<color 0>さんに生まれ変わりました。
+あたたかい春はもうすぐです…<k><p>
+<f satoru_n>倒しても復活するなんて
+手ごわいモンスターだな…<k>
+
+=== sc4_5_msg_vs_tawarada
+<f tawarada_n><color 1>自分の後衛<color 0>から<color 1>相手の後衛<color 0>へ
+<color 1>３Ｐ<color 0>の攻撃をする。<k><p>
+こいつが<color 1>キラービ<color 0>ッス！<k><p>
+<f satoru_n><color 1>３Ｐ<color 0>で？！<k><p>
+並みの後衛モンスターなら
+一撃で倒されちゃうな。<k><p>
+<f tawarada_n>でも、前衛に引きずり出されると
+なにもできないのが欠点ッス。<k><p>
+そういう不器用なところも
+自分好みではあるッスけど。<k>
+
+=== sc4_5_msg_vs_tomoya
+<f tomoya_n><color 1>なにがなんでも攻撃力を
+２Ｐにする<color 0>マジックカード<k><p>
+<color 1>パワー２<color 0>だ！<k><p>
+<f satoru_n>パワー１でも、パワー３でもなく
+パワー２？<k><p>
+なんかビミョーだな<k><p>
+<f tomoya_n>そのビミョーさが
+このカードのイイとこなんだよねー<k><p>
+攻撃にも防御にも使える
+便利なカードなんだぜ！<k>
+ちょっとテクニカルで
+メカニカルだろ？<k><p>
+<f satoru_n>メカニカルではないと思う…<k>

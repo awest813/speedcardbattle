@@ -1,0 +1,102 @@
+=== sc8_6_A_msg_01
+<bgm 96 normal>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+See?
+I won, didn't I?<k><p>
+<f haruka_n><f3d_wa>Hmph.<k><p>
+<f3d_of 1>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>Grrrrr...<k><p><bgm_stop slow>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+So that's how it
+is, sorry about<k><p>
+that.<k><p>
+Goodbye.<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_03><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+I...<k><p>
+I'm<f3d_of 0><f3d_on 1><bgm 94 0> not gonna
+give up!<k><p>
+<jump sc8_6_A_msg_02>
+
+=== sc8_6_A_msg_02
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>Let's go.<f3d_t 0><w 8><f3d_t 1><k><p>
+<f3d_of 1>
+<f3d 0 kazuma_03><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>At least be my
+pen pal!!!<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 32>Pen pals!?<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+You know, write
+a letter, put a<k><p>
+stamp on it and
+mail it.<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Yeah, I know
+what that is,<k><p>
+but...<k><p>
+<f3d 0 kazuma_n><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+Please! I'll
+send one every<k><p>
+single<k><p>
+day!<k><p>
+<f haruka_n><f3d_wa>That'd be even
+more trouble.<k><p>
+<f kazuma_n><f3d_wa>Then I'll send
+one every other<k><p>
+week!<k><p>
+<jump sc8_6_A_msg_03>
+
+=== sc8_6_A_msg_03
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -1><f3d_tr 2>
+<f haruka_n><f3d_wa><bgm_stop slow>
+Hmm, what should
+I do I wonder...<k><p>
+<f3d_o 0><f3d_i 1>
+What do you
+think I should<k><p>
+do,<k><p>
+<pl>?<k><p>
+<f satoru_n><f3d_wa>Don't ask me.<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><bgm 109 0>
+Well then, fine.
+<se 33>Let's be pen<k><p>
+pals.<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f3d 1 kazuma_02><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+For real!?<k>
+<f3d_of 0><f3d_on 1>
+<se 12>Yessss!!!!!<k><p>
+<jump sc8_6_A_msg_04>
+
+=== sc8_6_A_msg_04
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>So, <f3d_t 0>it's fine,
+right? <pl>?<k><p>
+<f satoru_n><f3d_wa>I told you,
+don't ask me.<k><p>
+<f haruka_n><f3d_wa>...You're not
+jealous?<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+We somehow made
+it through the<k><p>
+semifinals
+too...<k><p><fo_m 120><bgm_stop 120>
+<jump sc8_6_A_msg_05>

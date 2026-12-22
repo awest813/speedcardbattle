@@ -1,0 +1,248 @@
+=== ctr_msg_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Which rules
+would
+you like to
+battle
+with?
+
+=== ctr_msg_enemy
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Please choose
+the
+battler you want
+to fight.
+
+=== ctr_msg_enemy_reload
+<f usami_n>
+Please choose
+the
+battler you want
+to fight.
+
+=== ctr_msg_simu
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Battle your own
+deck
+or decks
+received
+from someone.
+
+=== ctr_msg_simu_reload
+<f usami_n>
+Battle your own
+deck
+or decks
+received
+from someone.
+
+=== ctr_msg_result_save
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Saving the
+battle
+results.
+Please wait a
+bit.
+
+=== ctr_msg_trade_check
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+What should I
+do...
+
+=== ctr_msg_sc9_try
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Win <color 1>%d more<color 0> in
+Senior Rules to
+rank
+up to Pro Class!
+
+=== ctr_msg_sc9_clear
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+All right!
+That's 5 wins!<k><p>
+<f3d 0 usami_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_Wa>
+You've reached 5
+wins!<k><p>
+Congratulations!<k><p>
+Now then, I'll
+handle<k><p>
+the rank-up
+paperwork right<k><p>
+here, so<k><p>
+please come back
+in a little<k><p>
+while!<k><p>
+
+=== ctr_msg_sc10_try
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Win <color 1>%d more<color 0> in
+Pro Rules to
+challenge
+Master X!
+
+=== ctr_msg_sc10_clear
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+All right!
+That's 5 wins!<k><p>
+<f3d 0 usami_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_Wa>
+That's 5 wins!
+Splendid work!<k><p>
+Now then, I'll
+handle<k><p>
+the special room
+entry paperwork<k><p>
+right here, so<k><p>
+please come back
+in a little<k><p>
+while!<k><p>
+
+=== ctr_msg_greet_wait
+<f3d_oa><f_of><center><color 2>The match will
+now
+begin.<color 0><wf 30><p>
+
+=== ctr_msg_attack_order
+<f_of><color 2><center>We'll switch the
+turn order.<k><p>
+<center>Next, you will
+be<k><p>
+<color 1>%s<color 2>.<l_l><color 0><k>
+
+=== ctr_attack_order_saki
+First
+
+=== ctr_attack_order_ato
+Second
+
+=== ctr_msg_draw_wait
+<f3d_oa><f_of><center><color 2>This will be a
+rematch.<color 0><wf 30><p>
+
+=== ctr_msg_final_wait
+<f3d_oa><f_of><center><color 2>The final match
+will now begin.<color 0><wf 30><p>
+
+=== ctr_msg_byebye_wait
+<f_of><color 2><center>The match is
+over.<wf 40><p>
+<center>Good work!<l_l><color 0><wf 50><p><p>
+
+=== ctr_msg_trade_wait
+<f_of><color 2><center>Did you enjoy
+it?<wf 40><p>
+<center>Please take care
+on your way
+home.<l_l><color 0><wf 50><p><p>
+
+=== ctr_rule_spd
+Speed Battle
+
+=== ctr_rule_jr
+Junior Rules
+
+=== ctr_rule_sr
+Senior Rules
+
+=== ctr_rule_pro
+Pro Rules
+
+=== ctr_rule_exp
+Simulator
+
+=== ctr_deck_user
+Battle your own
+deck
+
+=== ctr_deck_recv
+Battle a
+received
+deck
+
+=== ctr_trade_enemy_card
+Opponent's card
+
+=== ctr_trade_player_card
+Your card
+
+=== ctr_trade_card_num
+%d card(s)→%d card(s)
+
+=== ctr_trade_doit
+Trade
+
+=== ctr_trade_donot
+Don't trade
+
+=== ctr_dw_msg_trade_ask
+Are you sure you
+want to trade?
+
+=== ctr_dw_msg_trade_ok
+You got
+%s.
+
+=== ctr_dw_msg_recv_no
+No received
+decks.
+
+=== ctr_dw_msg_sc9_clear
+Chapter 10 has
+been added.
+
+=== ctr_dw_msg_sc10_clear
+The Chapter 10
+story
+has advanced.
+
+=== ctr_info_master
+Master
+
+=== ctr_info_master_01
+Speed
+
+=== ctr_info_master_02
+White
+
+=== ctr_info_master_03
+Black
+
+=== ctr_info_master_04
+Wonder
+
+=== ctr_info_master_05
+X
+
+=== ctr_info_score
+Your Results
+
+=== ctr_info_score_win
+Wins
+
+=== ctr_info_score_lose
+Losses
+
+=== ctr_msg_ranking
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+These are the
+%s
+rankings.
+
+=== ctr_msg_ranking_reload
+<f usami_n>
+These are the
+%s
+rankings.

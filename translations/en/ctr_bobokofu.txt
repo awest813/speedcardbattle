@@ -1,0 +1,356 @@
+=== ctr_bobokofu_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f bobokofu_n><f3d_wa>
+How do you do.<k><p>
+I come from
+Russia. I am<k><p>
+called Bobokov.<k><p>
+<f satoru_n><f3d_wa>
+Well, hello~ How
+long have you<k><p>
+been in Japan?<k><p>
+<f bobokofu_n><f3d_wa>
+Six years and
+fourteen months.<k><p>
+This is where
+you laugh, yes?<k><p>
+<f satoru_n><f3d_wa>
+Haha. So, how do
+you like Japan?<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+Ah... Japan is
+very warm, is it<k><p>
+not?<k><p>
+<f3d_o 0><f3d_i 1>
+As expected of a
+warm and humid<k><p>
+climate, I
+suppose that is<k><p>
+how it goes...<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_bobokofu_greet_02
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f bobokofu_n><f3d_wa>How do you do~<k><p>
+<f satoru_n><f3d_wa>
+Hello~<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+Actually, ever
+since I met you<k><p>
+last time, I
+have been<k><p>
+thinking<k><p>
+this,<k><p>
+Your Japanese is
+very good, isn't<k><p>
+it~<k><p>
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+No, no, you
+flatter me.<k><p>
+Even now, my
+particles are<k><p>
+all<k><p>
+over the place,
+you see.<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+No... rather,<k><p>
+I even think you
+might be better<k><p>
+at it than
+Japanese<k><p>
+people...<k><p><f3d_o 0><f3d_i 1>
+By the way,
+where did you<k><p>
+learn it?<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+Ah...<k><p>
+At what you
+would call a<k><p>
+"Japanese<k><p>
+language class"
+or that sort of<k><p>
+language school,<k><p>
+I have never
+once studied,<k><p>
+you see.<k><p>
+What is
+important for<k><p>
+language<k><p>
+acquisition is,
+after all,<k><p>
+practice.<k><p>
+I believe
+everything comes<k><p>
+down to that.<k><p><f3d_o 0><f3d_i 1>
+That is only my
+own opinion, of<k><p>
+course.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_bobokofu_greet_03
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f bobokofu_n><f3d_wa>
+Hello~ We meet
+again, do we<k><p>
+not~<k><p>
+
+=== ctr_bobokofu_battle_start1
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Please treat me
+well!<k><p>
+<f bobokofu_n><f3d_wa>
+Please treat me
+well also.<k><p>
+Shall we begin
+at once?<k><p>
+
+=== ctr_bobokofu_battle_start2_win
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Round one, I
+win!<k><p>
+<f bobokofu_n><f3d_wa>
+Ah...<k><p>
+I would like to
+eat a pirozhki<k><p>
+and replenish my
+energy right<k><p>
+about now.<k><p>
+
+=== ctr_bobokofu_battle_start2_lose
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Ugh... this is
+bad... I lost...<k><p>
+<f bobokofu_n><f3d_wa>
+How about
+drinking some<k><p>
+Russian tea and
+taking a little<k><p>
+breather?<k><p>
+
+=== ctr_bobokofu_battle_start3
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>So this is the
+final match!<k><p>
+<f bobokofu_n><f3d_wa>
+I shall let you
+know the true<k><p>
+strength<k><p>
+of a Russian
+raised in the<k><p>
+tundra climate.<k><p>
+
+=== ctr_bobokofu_battle_draw
+<f3d 0 bobokofu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+A draw! So it's
+one more round!<k><p>
+<f bobokofu_n><f3d_wa>
+This is rare, is
+it not? Perhaps<k><p>
+it is a good
+omen.<k><p>
+
+=== ctr_bobokofu_battle_end_win
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+All right! I won
+two rounds!<k><p>
+<f bobokofu_n><f3d_wa>
+There is a
+convenient<k><p>
+Japanese saying.<k><p>
+Losing is
+winning... Do<k><p>
+you<k><p>
+know it?<k><p>
+
+=== ctr_bobokofu_battle_end_lose
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f bobokofu_n><f3d_wa>
+Ah... I am
+honestly<k><p>
+happy...<k><p>
+I feel like
+dancing a<k><p>
+victory<k><p>
+dance. A Cossack
+dance, of<k><p>
+course.<k><p>
+
+=== ctr_bobokofu_trade_start
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+Ah...<k><p>
+Before the
+echoes of battle<k><p>
+have<k><p>
+even faded,
+bringing up such<k><p>
+a thing<k><p>
+makes me feel a
+little hesitant,<k><p>
+but...<k><p>
+My "%s"
+and your<k><p>
+"%s"<k><p>
+Would you not be
+willing to trade<k><p>
+them with me?<k><p>
+<f satoru_n><f3d_wa>
+A trade? Please
+wait a moment.<k><p>
+
+=== ctr_bobokofu_trade_please
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+How about it?<k><p>
+I am confident
+that I am<k><p>
+offering a
+rather good<k><p>
+deal, but...<k><p>
+<f satoru_n><f3d_wa>Hmm, what should
+I do~<k><p>
+
+=== ctr_bobokofu_trade_ok
+<f3d 0 bobokofu_02><f3d_tl 0><f3d_i 0>
+<f bobokofu_n><f3d_wa>
+Oh! I am most
+grateful.<k><p>
+<f satoru_n><f3d_wa>You're welcome!<k><p>
+
+=== ctr_bobokofu_trade_ng
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+Ah...<k>
+Ah...<k><p><f3d_o 0><f3d_i 1>
+My spirits have
+sunk...<k><p>
+<f satoru_n><f3d_wa>I'm sorry...<k><p>
+
+=== ctr_bobokofu_byebye_01
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+What place in
+Japan do you<k><p>
+like?<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_02><f3d_tl 1>
+<f bobokofu_n><f3d_wa>
+Ah. It is a
+little<k><p>
+conventional,<k><p>
+but<k><p>
+Kyoto was good,
+after all.<k><p>
+I feel I was
+able to<k><p>
+understand<k><p>
+something of the
+spirit of<k><p>
+Japanese
+harmony.<k><p><f3d_o 0><f3d_i 1>
+However, that
+the summer heat<k><p>
+and the severity
+of the winter<k><p>
+cold are not
+ordinary<k><p>
+is, after all,
+undeniable, is<k><p>
+it<k><p>
+not?<k><p>
+<f satoru_n><f3d_wa>I-is that so...<k><p>
+
+=== ctr_bobokofu_byebye_02
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+By the way,<k><p>
+why did you
+start Card Hero?<k><p>
+<f3d_ca>
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_i 0>
+<f3d 1 bobokofu_01><f3d_tl 1>
+<f3d 2 bobokofu_02><f3d_tl 2>
+<f bobokofu_n><f3d_wa>
+Ah... My
+original purpose<k><p>
+was,<k><p>
+after all,<k><p>
+to learn
+Japanese.<k><p>
+Understanding
+the function of<k><p>
+each card, and
+so on, in<k><p>
+Japanese<k><p>
+each time,<k><p>
+that structure
+is extremely<k><p>
+effective in the
+process of<k><p>
+mastering
+grammar, you<k><p>
+see.<k><p>
+<f satoru_n><f3d_wa>I-I see...<k><p>
+<f bobokofu_n><f3d_wa><f3d_o 0><f3d_i 1>
+But now,<k><p>
+I have nothing
+to do with that<k><p>
+sort<k><p>
+of purpose
+anymore.<k><p>
+Simply, the
+well-crafted<k><p>
+gameplay
+and the<k><p>
+world...<k><p><f3d_o 1><f3d_i 2>I
+was drawn to<k><p>
+that.<k><p>
+<f satoru_n><f3d_wa>
+Hmm...
+Is that so...<k><p>
+
+=== ctr_bobokofu_byebye_03
+<f3d 0 bobokofu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 bobokofu_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Goodbye~<k><p>
+<f bobokofu_n><f3d_wa>
+Excuse me~<k><p><f3d_o 0><f3d_i 2>
+Please take care
+not to catch a<k><p>
+cold. Do take
+good care of<k><p>
+yourself~<k><p>

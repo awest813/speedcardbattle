@@ -1,0 +1,431 @@
+# ctr_ranko.txt: 24 entries, 1991 Japanese chars
+
+=== ctr_ranko_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>あら～？<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 ranko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_n><f3d_p 4 -2><f3d_tl 4>
+<f3d 5 ranko_02><f3d_p 5 2><f3d_tl 5>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>よろしくお願いします。<k><p>
+<f ranko_n><f3d_wa>
+キリヲくんはどうしたのよ
+キリヲくんは～<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>キリヲとお知り合いですか？<k><p>
+<f3d_o 1><f3d_i 3>
+<f ranko_n><f3d_wa>
+お姉さん
+キリヲくんとバトルしたぁい<k><p>
+<f satoru_n><f3d_wa>
+そうですか
+キリヲがお望みでしたか<k>
+<f3d_o 2><f3d_i 4>
+じゃあ呼んできます<k><p>
+<f3d_o 3><f3d_i 5>
+<f ranko_n><f3d_wa>
+ふっ…ウソよ
+ちょっと意地悪してみただけ<k><p>
+
+=== ctr_ranko_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんちは<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 ranko_02><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>ねぇ
+<pl>くんはどう思うの？<k><p>
+<f satoru_n><f3d_wa>なにがですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+キリヲくん
+彼女いると思う？<k><p>
+<f satoru_n><f3d_wa>
+いるんじゃないですか？
+さ、バトル始めましょう<k><p>
+<f3d_o 2><f3d_i 1>
+<f ranko_n><f3d_wa>冷めてるわねぇ…<k><p>
+
+=== ctr_ranko_greet_03
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>ハァ～イ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 ranko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 ranko_02><f3d_p 3 2><f3d_tl 3>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+<pl>くん
+彼女いるじゃないの～<k><p>
+あの子、彼女なんでしょ？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+は？
+誰のことですか？<k><p>
+<f3d_o 0><f3d_i 3>
+<f ranko_n><f3d_wa>
+髪の毛まっピンクで～
+高い位置でしばってる女の子よ～<k><p>
+<j ctr_ranko_greet_03_02>
+
+=== ctr_ranko_greet_03_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_10><f3d_tr 2>
+<f3d 3 satoru_02><f3d_tr 3>
+<f3d 4 satoru_n><f3d_tr 4>
+<f satoru_n><f3d_wa>え？え？
+わからないです…<k><p>
+<f ranko_n><f3d_wa>
+いるじゃな～い<k>
+目がおっきくて
+ちょっと気が強くって～<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+気が強い………<wf 60>あ！<wf 30>
+<f3d_o 1><f3d_i 2>
+ハルカのことですか？<wf 40><k><f3d_o 2><f3d_i 3>
+アイツは彼女じゃありませんよ<k><f3d_of 3><f3d_on 4>
+誰がそんなこと言ってたんですか？<k><p>
+<f3d_ca>
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1>
+<f ranko_n><f3d_wa>みんなウワサしてたわよ～<k><p>
+<f satoru_n><f3d_wa>ただのウワサですよ<k><p>
+<f3d_o 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+あら…そうなの？
+おかしいわねぇ…<k><p>
+
+=== ctr_ranko_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんちは<k><p>
+<f ranko_n><f3d_wa>
+ちょっと
+<pl>く～ん<k><p>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_01><f3d_tl 1>
+いい加減気づいてあげなさいよ
+ハルカちゃんの気持ち…<k><p>
+<f satoru_n><f3d_wa>なんのことですか？<k><p>
+<f3d_o 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+ハルカちゃん
+あなたのこと好きなのよ、きっと…<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>んなわけないでしょ～<k><p>
+<f ranko_n><f3d_wa>どうしてよ～<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+だってあいつは
+おさななじみですよ？<k><p>
+<f ranko_n><f3d_wa>
+おさななじみだから
+言い出せないんじゃないの～<k><p>
+ほんとニブイんだから～<k><p>
+
+=== ctr_ranko_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 ranko_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f ranko_n><f3d_wa>
+ねぇねぇ、<pl>くん
+一条君て子と知り合い？<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+なんでですか？
+今度は一条先輩狙ってるんですか？<k><p>
+<f ranko_n><f3d_wa>
+若いのに、すごく落ち着いてるし
+誰に対しても優しいじゃない？<k><p><f3d_o 1><f3d_i 3>
+お姉さん、彼の良さに
+改めて気づいちゃったの<k><p>
+<f satoru_n><f3d_wa>
+そうですか<k><f3d_of 2><f3d_on 0>
+じゃあ今度、年上が好きかどうか
+きいといてあげますよ<k><p><f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+「年上」はよけいよ
+ぼうや…<k><p>
+
+=== ctr_ranko_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+ハァ～イ
+いい恋愛してるかしら？<k><p>
+
+=== ctr_ranko_battle_start1
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>いくわよ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ごくり…<k><p>
+
+=== ctr_ranko_battle_start2_win
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>
+なかなかやるじゃない…
+この私をホンロウするなんて…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ホンロウ？<k><p>
+
+=== ctr_ranko_battle_start2_lose
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2><f3d_2 -2>
+<f ranko_n><f3d_wa>
+悪いわねボク…
+悔しいからって泣いちゃダメよ<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>くそっ、子供扱いか！<k><p>
+
+=== ctr_ranko_battle_start3
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ranko_n><f3d_wa>決勝戦ね…勝負は時の運…<k><p>
+<f satoru_n><f3d_wa>運も実力のうちです！<k><p>
+
+=== ctr_ranko_battle_draw
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>引き分けか…<k><p>
+<f ranko_n><f3d_wa>珍しいわね…
+いいわ！再戦よ！<k><p>
+
+=== ctr_ranko_battle_end_win
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>いえーい
+勝ったぜー<k><p>
+<f ranko_n><f3d_wa>
+ふふっ
+素直でかわいいじゃない<k><p>
+
+=== ctr_ranko_battle_end_lose
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ranko_n><f3d_wa>
+ふふふっ
+ほんの遊びのつもりだったんだけど<k><p>
+<f satoru_n><f3d_wa>くっ…<k><p>
+
+=== ctr_ranko_trade_start
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+お姉さんを
+楽しませてくれたごほうびに<k><p>
+カードをトレードしてあげるわ<k><p>
+私の「%s」と
+ボクの「%s」でどう？<k><p>
+<f satoru_n><f3d_wa>
+トレードですね？
+ちょっと時間をください<k><p>
+
+=== ctr_ranko_trade_please
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+今ならキスマークを
+つけてあげてもいいわよ<k><p>
+<f satoru_n><f3d_wa>どうしようかな…<k><p>
+
+=== ctr_ranko_trade_ok
+<f3d 0 ranko_01><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>大事にしてよね<k><p>
+<f satoru_n><f3d_wa>
+あれ？
+キスマークが無い<k><p>
+
+=== ctr_ranko_trade_ng
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>ふーん<k><p>
+<f satoru_n><f3d_wa>ごめんなさいね<k><p>
+
+=== ctr_ranko_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>それじゃ、さようなら～<f3d_o 0><f3d_i 1><k><p>
+<f ranko_n><f3d_wa>
+ねぇねぇ、<pl>くんて～
+キリヲくんと仲良しなんでしょ？<k><p>
+<f satoru_n><f3d_wa>え？<wf 8><f3d_o 1><f3d_i 0><k><p>
+<f3d 0 ranko_02><f3d_tl 0><f3d_i 0>
+<f ranko_n><f3d_wa>
+今度きいてきて欲しいことが
+あるんだけど～<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ranko_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 ranko_01><f3d_p 2 2><f3d_tl 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+彼女いるかとか<k>
+そういうこと以外だったら
+いいですよ<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+えぇ！？
+せっかくそれきこうと思ったのに<k>
+<pl>くんの意地悪っ<k><p>
+
+=== ctr_ranko_byebye_02
+<f3d 0 ranko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 ranko_02><f3d_p 2 2><f3d_tl 2>
+<f3d 3 ranko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_02><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f ranko_n><f3d_wa>
+<pl>くんて
+なかなかクールでいいわね<k><p>
+<f3d_o 0><f3d_i 2>
+<pl>くんには
+彼女はいるの？<k><p>
+<f3d_o 1><f3d_i 4>
+<f satoru_n><f3d_wa>
+いるって言うのも
+いないって言うのも<k><p>
+なんかイヤです<k><p>
+<f3d_o 2><f3d_i 3>
+<f ranko_n><f3d_wa>教えてよ～
+いいじゃな～い<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>じゃあ次、会った時に<k><p>
+<f ranko_n><f3d_wa>約束よ～？<k><p>
+
+=== ctr_ranko_byebye_03
+<f3d 0 ranko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f ranko_n><f3d_wa>
+ねぇねぇ<k>
+ハルカちゃんのこと
+どう思ってるのよ～<k><p>
+<f satoru_n><f3d_wa>
+どうって別に
+何とも思ってないですけど<k><p>
+<f3d_o 0><f3d_i 2>
+<f ranko_n><f3d_wa>
+じゃあ<k>
+お姉さんハルカちゃんに
+ライバル宣言しちゃおうかしら<k><p>
+<f satoru_n><f3d_wa>
+は？
+何て言うんですか？<k><p>
+<f3d_ca>
+<f3d 0 ranko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ranko_02><f3d_tl 1>
+<f ranko_n><f3d_wa>
+「あなた
+　何とも思われてないみたいよ<k>
+　お姉さんの方が脈アリかもね」<wf 40><k><p><f3d_o 0><f3d_i 1>
+って<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+どうぞどうぞ
+言ってください。<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>ほんと冷めてるんだから…<k><p>
+
+=== ctr_ranko_byebye_04
+<f3d 0 ranko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 ranko_02><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_01><f3d_tr 5><f3d_p 5 -2>
+<f ranko_n><f3d_wa>
+自分のことを
+好きでいてくれる子には<k>
+ちゃんと優しくしてあげるのよ？
+わかった？<k><p>
+<f satoru_n><f3d_wa>
+ハルカが俺のこと好きって
+何を根拠に言ってるんですか？<k><p><f3d_o 0><f3d_i 3>
+<f ranko_n><f3d_wa>そんなの
+見てればわかるわよ～<k><p>
+<f3d_of 1><f3d_on 2>
+<f3d 1 ranko_01><f3d_tl 1><f3d_p 1 2>
+<f satoru_n><f3d_wa>
+深読みし過ぎですよ<k><p><f3d_o 2><f3d_i 4>
+アイツは俺のこと<k>
+「友達」どころか<k>
+「手のかかる弟」くらいにしか
+思ってないんですって…<k><p>
+<f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+え～？
+そうかしら～<k><p>
+<f3d_o 4><f3d_i 5>
+<f satoru_n><f3d_wa>そうですよ！<k><p>
+<f3d_o 1><f3d_i 0>
+<f ranko_n><f3d_wa>
+なんだ…
+つまんないわねぇ…<k><p>
+
+=== ctr_ranko_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ranko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ranko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 ranko_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>
+ところでお姉さんは
+彼氏さんいないんですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f ranko_n><f3d_wa>
+あら～？
+ちょっとどうしたのよ～<k>
+そんなの興味無いって顔
+してたくせに<k><p>
+<f satoru_n><f3d_wa>
+いや別に
+普通にどうなのかなーと思って<k><p>
+<f3d_o 2><f3d_i 1>
+<f ranko_n><f3d_wa>どっちだと思う？<k><p>
+<f3d_o 0><f3d_i 4>
+<f satoru_n><f3d_wa>いないでしょうね<k><p>
+<f3d_o 1><f3d_i 3>
+<f ranko_n><f3d_wa>え～？ひどいじゃな～い！
+なんでよ～<k><p>
+<f satoru_n><f3d_wa>
+んー…<f3d_o 4><f3d_i 0><k>
+つきあう男がみんな自分に夢中で
+何でも言うことをきいてくれるので<k>
+なんだかそれに物足りなくなって
+結局いつも長続きしないみたいな…<k><p>
+<f3d_o 3><f3d_i 1>
+<f ranko_n><f3d_wa>
+なんでわかるのよ
+リアルなこと言わないでちょうだい<k><p>
+
+=== ctr_ranko_byebye_06
+<f3d 0 ranko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f ranko_n><f3d_wa>
+バァ～イ
+投げキッスよ☆<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ははは…<k><p>

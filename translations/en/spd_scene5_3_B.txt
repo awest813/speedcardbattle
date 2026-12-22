@@ -1,0 +1,58 @@
+=== sc5_3_B_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 31>
+Ugh...<k><p>
+<f3d 0 komai_01><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_n><f3d_tl 1>
+<f komai_n><f3d_wa>
+I got the win,
+sorry about<k><p>
+that.<k><p>
+<f3d_of 0><f3d_on 1>
+Was I a bit
+immature?<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+<pl>, are you
+okay? You're<k><p>
+losing right off
+the bat.<k><p>
+<f satoru_n>
+I've got plenty
+of room...<k><p>
+<f haruka_n><f3d_wa>
+Aren't you
+putting your<k><p>
+front<k><p>
+and back
+monsters in<k><p>
+reverse!?<k><p>
+<f satoru_n>
+<shake 10>Shut up!<k><p>
+Audience, keep
+quiet!<k><p>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+One more...<k><p>
+One more time,
+please!<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+It's hard to
+crush youngsters<k><p>
+like you,<k><p>
+but if
+challenged, I'll<k><p>
+accept!<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+Then, battle
+once more! Are<k><p>
+you<k><p>
+ready with your
+decks?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Please!<k><p><bgm_stop normal>

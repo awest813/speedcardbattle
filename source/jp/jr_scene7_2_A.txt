@@ -1,0 +1,36 @@
+# jr_scene7_2_A.txt: 1 entries, 135 Japanese chars
+
+=== sc7_2_A_msg_01
+<f3d 0 makoto_01><f3d_i 0><f3d_tl 0>
+<f makoto_n><f3d_wa><bgm 119 normal>
+<se 31>負けちゃったよぉ～
+ぐすっ…<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n><f3d_wa>
+へへへっ
+ワリィ、ワリィ！<k><p>
+<f3d_o 0><f3d_i 1>
+ハルカ、どうだった？<k><p>
+<f3d_of 1>
+<f3d 0 haruka_04><f3d_i 0><f3d_tr 0><bgm_stop 0>
+<f haruka_n><f3d_wa>………<k><p>
+<f satoru_n><f3d_wa>（その顔は………）<k><p>
+<f3d 0 tokita_n><f3d_ri 0><f3d_tl 0>
+<f3d 1 tokita_05><f3d_tl 1><bgm 118 0>
+<f tokita_n><f3d_wa><se 13>
+俺が勝ち抜いたぜ<k>
+<f3d_o 0><f3d_i 1>
+ま、トーゼン？<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+それじゃ、次は
+<pl>君　ｖｓ　トキタ君だ。<k>
+準備はいいかい？<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tokita_05><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+<se 19>いいぜ！
+ぜってー倒す！！！<k><p>
+<f tokita_n><f3d_wa>ふっ<k><p><bgm_stop normal>

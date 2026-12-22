@@ -1,0 +1,109 @@
+=== msg_start
+<f3d 0 satoru_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+I'll turn my
+face left!<k><p>
+<f_tl>
+<f3d_tr 0>
+Now I'll turn
+right!<k><p>
+<f_tr>
+<f3d_tl 0>
+Time to test
+the extended<k><p>
+commands.<k><p>
+Pick any pack
+you like!<k><p>
+<excmd lite_shop 1 2 3>
+Congrats!<k>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 0>
+<excmd lite_shop_close>
+<win_on>
+<jump msg_next1>
+
+=== msg_next1
+<f3d 0 haruka_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f haruka_n>
+We jumped to
+the next<k><p>
+message.<k><p>
+Next is text
+centering.<k><p>
+<l_c>
+It's centered
+now.<k><p>
+<l_r>
+It's aligned
+to the right.<k><p>
+<l_l>
+It's aligned
+to the left.<k><p>
+Next is
+centering text<k><p>
+when there's<k><p>
+no face.<k><p>
+<f_of>
+<l_c>
+It's centered
+now.<k><p>
+<l_r>
+It's aligned
+to the right.<k><p>
+<l_l>
+It's aligned
+to the left.<k><p>
+Even in this
+case, though,<k><p>
+each line is 14
+characters.<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<jump msg_next2>
+
+=== msg_next2
+<f3d 0 kiriwo_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f kiriwo_n>
+This time I'll
+change the<k><p>
+message color!<k><p>
+<c 1>
+First, orange.<k><p>
+<c 2>
+Next, green.<k><p>
+<s_c 31 0 31>
+And finally, I
+made it purple,<k><p>
+just how I
+like!<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<jump msg_end>
+
+=== msg_end
+<f3d 0 satoru_n><f3d_p 0 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+Last, I'll
+switch scenes.<k>
+<f3d_o 0><f3d_wa>
+<f_of>
+<scene tutorial>
+
+=== msg_deck_edit_01
+<f satoru_n>
+Now let's try
+editing a deck!<k>
+
+=== msg_deck_edit_02
+<f satoru_n>
+Yes! I've
+mastered deck<k><p>
+editing!<k>
+
+=== msg_deck_01_help
+~Deck Editing~
+
+Remove Henatot
+and
+add Manatot
+to your deck!

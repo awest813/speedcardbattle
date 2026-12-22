@@ -1,0 +1,50 @@
+=== result_list_01
+Base Bonus
+
+=== result_list_02
+Turn Bonus
+
+=== result_list_03
+HP Bonus
+
+=== result_list_04
+Super Card Bonus
+
+=== result_list_05
+Card Bonus
+
+=== result_list_06
+Solo Battle Bonus
+
+=== result_list_07
+Technical Bonus
+
+=== result_list_08
+Dummy 1
+
+=== result_list_09
+Dummy 2
+
+=== result_list_10
+Dummy 3
+
+=== result_list_11
+Dummy 4
+
+=== result_list_12
+Dummy 5
+
+=== result_list_13
+Dummy 6
+
+=== result_list_14
+Dummy 7
+
+=== result_sum_01
+Total
+
+=== result_msg_01
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Good work
+out there!

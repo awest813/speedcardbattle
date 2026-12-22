@@ -1,0 +1,134 @@
+# jr_scene8_2.txt: 5 entries, 643 Japanese chars
+
+=== sc8_2_msg_01
+<bgm 91 0>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 tokita_01><f3d_p 2 1><f3d_tl 2>
+<f makoto_n><f3d_wa>
+あ、<pl>さん
+ハルカさん！<k><p>
+おはようございます！<k><p>
+<f satoru_n><f3d_wa>おはよっす！<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+おせーよ！！！
+もう受け付け始まってるぜ！？<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+わりぃわりぃ！<k><p>
+気合い入ってんじゃねーかトキタ！
+コンディションはバッチリか？<k><p>
+<f tokita_n><f3d_wa>
+バ…バッチリだぜ！<k><p>
+夕べは余裕で
+４時には寝たからよー<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>おせーよ<k><p>
+<jump sc8_2_msg_02>
+
+=== sc8_2_msg_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>あれ？
+一条先輩は？<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tl 0>
+<f3d 1 makoto_05><f3d_tl 1>
+<f makoto_n><f3d_wa>
+一条先輩なら、今<k>
+エントリーの
+手続きをしに行ってますよ。<k><p>
+<f3d_of 0><f3d_on 1>
+あ、戻って来た！<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+やあ２人とも！
+到着したんだね。<k><p>
+対戦カードが決まったよ！<k><p><win_off>
+<fo_m 30><fw>
+<jump sc8_2_msg_03>
+
+=== sc8_2_msg_03
+<excmd bgload_sub vw_13 3>
+<fi_m 40><fw><wf 60>
+<f makoto_n><f3d_wa><win_on>
+僕達はＡブロックか…
+キリヲさん達の学校は…Ｆ！<k><p>
+<f tokita_n><f3d_wa>
+決勝まで
+ぶつからずにすみそうだな！<k><p>
+ラッキーじゃねーか！<k><p><win_off><fo_m 120><fw>
+<excmd bgoff_sub vw_13 3><fi_m 30><fw>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0><bgm_stop veryslow>
+<f satoru_n><win_on><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+なんか…
+急に緊張してきたね…<k><p>
+<f_of><center2><se 29>
+カードヒーロー全国大会に
+ご参加の皆さん。<k><p><p>
+間もなく開会式が始まりますので
+体育館にお集まりください。<k><p><p>
+<center>繰り返します。<k><p><p>
+<center2>カードヒーロー全国大会に
+ご参加の皆さん…<k><p><p><l_l>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+あ、もう始まるね。
+会場へ向かおうか。<k><p>
+<win_off>
+<fout_main 60><fw>
+<excmd bgoff_main bg_19 0>
+<jump sc8_2_msg_04>
+
+=== sc8_2_msg_04
+<excmd bgload_main bg_20 3>
+<fin_main 180>
+<se 15><wf 180><wf 120>
+<f_of><center2><win_on>
+そ<se_s 15 60>れでは、バトラー代表
+那須加キリヲ君による<k><p><p><center>
+<s 0><se 19>選手宣誓です！<wf 60><p><l_l>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_01><f3d_tr 1>
+<f3d 2 haruka_16><f3d_tr 2>
+<f haruka_n><f3d_wa><se 26><s -1>
+キリヲ君が選手宣誓やるんだ！<k><p>
+<f3d_o 0><f3d_i 1>
+ねぇ、<pl>
+キリヲ君が…<k><p>
+<f3d_o 1><f3d_i 2>
+はっ…！！！<k><p><se_stop 15 200>
+<f3d_of 2>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f3d_wa>
+（<pl>、にらみすぎ…）<k><p>
+<win_off>
+<fo_a 120><fw><f3d_ca><bgm 126 0>
+<excmd bgload_sub vw_14 0><bgoff_sub>
+<wf 20><win_on><fi_a 0>
+<f_of>
+<center><s 0>
+宣誓！<wf 60><p><p><s -1>
+我々は…<wf 40><p><p><center2>
+カードヒーロースピリッツに
+のっとり…<wf 80><p><p><l_l>
+<f satoru_n><f3d_wa>
+カードヒーロースピリッツ！？<k><p>
+勝負で手を抜くようなヤツが
+よく堂々とそんなことを…<k><p>
+ぜってー倒してやる…<k><p><win_off><wf 60><fo_a 120><fw>
+<jump sc8_2_msg_05>
+
+=== sc8_2_msg_05
+<excmd bgoff_sub vw_14 3><bg_sub cardhero><fi_a 30>
+<f_of><win_on>
+<se 38><center>
+それでは第１試合を始めます！<k><p><center2>
+選手の皆さんは、それぞれの
+ステージへ移動してください。<k><p><p><l_l><se_stop 38 slow><bgm_stop normal>

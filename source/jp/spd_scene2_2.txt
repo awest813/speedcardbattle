@@ -1,0 +1,68 @@
+# spd_scene2_2.txt: 2 entries, 301 Japanese chars
+
+=== sc2_2_msg_01
+<bgm 88 slow>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 haruka_02><f3d_p 2 -1><f3d_tl 2>
+<f3d 3 haruka_04><f3d_p 3 -1><f3d_tl 3>
+<f haruka_n><f3d_wa>………<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f haruka_n><f3d_wa>
+カードヒーロー部の夢
+断たれちゃったね…<k><p>
+<f satoru_n><f3d_wa>
+ハルカがあんなこと
+言うからだぞ！<k><p>
+<f3d_of 0><f3d_on 2>
+<f haruka_n><f3d_wa>
+う…<k><p>
+私もさすがに
+あれはよくなかったと思う…<k><p>
+あ～あ、せっかく
+ノリノリだったのにな～<k><p>
+<f satoru_n><f3d_wa>
+俺だってかなり
+ノリノリだったんだぜ！<k><p>
+どうしてくれんだよー<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n><f3d_wa>しょんぼり<wf 30><k><p>
+<j sc2_2_msg_02>
+
+=== sc2_2_msg_02
+<bgm_stop slow>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><se 26>あ…！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>ちょっと！
+あ、あそこ、公園の中に…！<k><p>
+<f satoru_n><f3d_wa><se 32>なんだなんだ？<k><p>
+<f3d_of 1>
+<f3d 0 haruka_16><f3d_on 0><f3d_tl 0>
+<f3d 1 haruka_06><f3d_tl 1>
+<f haruka_n><f3d_wa><se 19>
+キリヲ君がいる！！！
+きのうテレビに出てた子！<k><p>
+<f satoru_n><f3d_wa>
+ほんとか？
+見間違いだろ？<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_n><f3d_wa>
+絶対そうだよ！
+間違いないよ！<k><p>
+もしかして
+撮影やってるんじゃない？<k><p>
+<f satoru_n><f3d_wa><se 26>！！！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_ti 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_05><f3d_p 2 1><f3d_tl 2>
+<f haruka_n><f3d_wa>
+私行ってくる！
+テレビに出るチャーンス！<k><p><se 34>
+<f3d_lo 0><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa><se 31>
+全然反省してないな<k><p>
+<sc scene2_3>

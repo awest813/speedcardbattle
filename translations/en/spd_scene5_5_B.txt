@@ -1,0 +1,44 @@
+=== sc5_5_B_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><se 31>I-I lost...<k><p>
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+How about it?
+I'm no pushover<k><p>
+either, right?<k><p>
+<f3d 0 haruka_02><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+Are you okay?<k><p>
+At this rate,
+won't the date<k><p>
+change before we
+even get to the<k><p>
+last tough
+opponent?<k><p>
+<f satoru_n>
+No way that's
+gonna happen.<k><p>
+I'm totally
+fine...<k><p>
+<f haruka_n><f3d_wa>
+Magic Cards...<k><p>
+Aren't you using
+them at weird<k><p>
+timings?<k><p>
+<f satoru_n>
+<shake 10>Shut up!<k><p>
+Then you try
+doing it!?<k><p>
+<f haruka_n>
+He gets angry so
+easily...<k><p>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+One more time,
+please!<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n>No matter how
+many times we<k><p>
+fight, it's the
+same thing!<k><p><bgm_stop normal>

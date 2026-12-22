@@ -1,0 +1,12 @@
+=== c_bat_hlp_098
+A vacuum that suddenly
+forms in the air. That
+is Kamaitachi. This card
+lets you create it by
+your own will. Depending
+on how you use it, you
+can overcome even a
+desperate pinch.
+
+=== c_alias_hlp_098
+Slashing Gale

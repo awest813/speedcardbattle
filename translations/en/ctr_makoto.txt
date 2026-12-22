@@ -1,0 +1,557 @@
+=== ctr_makoto_greet_01
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+Ah! <pl>-san!
+Hello!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_05><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Heyy!<k><p>
+<f makoto_n><f3d_wa>
+This is our
+first time<k><p>
+meeting<k><p>
+here! It feels
+kind of fresh!<k><p>
+<f satoru_n><f3d_wa>
+Yeah!<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+Still,
+Makoto-kun,<k><p>
+you've gotten so
+much brighter<k><p>
+lately.<k><p>
+When we first
+met,<k><p>
+you were always
+looking down and<k><p>
+crying right
+away...<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+I still cry
+right away,<k><p>
+though...<k><p>
+But it's true
+that I've gotten<k><p>
+brighter!<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+Since joining
+the Card Hero<k><p>
+club,<k><p>
+I've made so
+many more<k><p>
+friends!<k><p>
+<f satoru_n><f3d_wa>
+I see!
+That's great!<k><p>
+
+=== ctr_makoto_greet_02
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>Hello.<k><p>
+<f satoru_n><f3d_wa>
+Hey!<k><p>
+Hey, hey, when
+you say info,<k><p>
+what kind of
+things do you<k><p>
+know?<k><p>
+<f3d_ca>
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+Um, let's see...<k><p>
+That Kiriwo-san
+is secretly<k><p>
+modeling for a
+teen magazine...<k><p>
+That
+Ichijo-senpai is<k><p>
+great at
+cooking,<k><p>
+and when it
+comes to<k><p>
+simmered<k><p>
+mackerel in
+miso, nobody can<k><p>
+touch<k><p>
+him.<k><p>
+and stuff like
+that...<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Whoa! You even
+know obscure<k><p>
+stuff like
+that...<k><p>
+You really might
+be an info whiz.<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+By the time the
+battle's over,<k><p>
+I'll try to
+remember some<k><p>
+more juicy
+tidbits!<k><p>
+
+=== ctr_makoto_greet_03
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>Hello.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey.<k><p>
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_02><f3d_tl 1>
+<f makoto_n><f3d_wa>
+<pl>-san...<k><p>
+About last
+time...<k><p><f3d_o 0><f3d_i 1>
+Are you angry
+with me?<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hm?
+About what?<k><p>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+No...<k><p>
+If you don't
+remember, then<k><p>
+that's a
+relief...<k><p>
+Please forget
+about it...<k><p>
+
+=== ctr_makoto_greet_04
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>Hello!<k><p>
+<f satoru_n><f3d_wa>Hey!<k><p>
+<f3d_ca>
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_04><f3d_tl 1>
+<f makoto_n><f3d_wa>
+<pl>-san,<k><p>
+I looked into
+that matter we<k><p>
+discussed...<k><p>
+<f3d_o 0><f3d_i 1>
+It seems the
+vice principal<k><p>
+and the<k><p>
+principal<k><p>
+don't have any
+particular<k><p>
+connection
+outside of<k><p>
+work...<k><p>
+The vice
+principal's<k><p>
+father<k><p>
+might have been
+the principal's<k><p>
+father's former
+boss, or<k><p>
+something...<k><p>
+I tried checking
+all sorts of<k><p>
+angles, but...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Huh...
+I see...<k><p>
+Then I guess
+that's simply<k><p>
+because<k><p>
+the vice
+principal gives<k><p>
+off an
+intimidating<k><p>
+aura,<k><p><f3d_o 0><f3d_i 1>
+and people just
+can't bring<k><p>
+themselves to go
+against him.<k><p>
+<f makoto_n><f3d_wa>I guess that's
+about it.<k><p>
+
+=== ctr_makoto_greet_05
+<f3d 0 makoto_05><f3d_tl 0><f3d_on 0>
+<f makoto_n><f3d_wa>
+<pl>-san!<k><p>
+I got some
+detailed<k><p>
+information
+about that<k><p>
+correspondence!<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>!!!<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 makoto_04><f3d_tl 2><f3d_p 2 2>
+<f makoto_n><f3d_wa>
+I hesitated to
+ask Haruka-san<k><p>
+directly,<k><p>
+so I went and
+interviewed<k><p>
+Kazuma-san one
+more time,<k><p>
+point-blank,<k><p>
+and amazingly,
+he told me what<k><p>
+the<k><p>
+letter said!<k><p>
+<f satoru_n><f3d_wa>Ooh.<k><p>
+<f3d_o 0><f3d_i 2>
+<f makoto_n><f3d_wa>
+I'll tell you
+all about it<k><p>
+once the<k><p>
+battle's over!<k><p>
+
+=== ctr_makoto_greet_06
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+Ah, <pl>-san!
+Hello!<k><p>
+<f satoru_n><f3d_wa>
+Hey! You look
+lively today<k><p>
+too!<k><p>
+
+=== ctr_makoto_battle_start1
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Let's get
+started!<k><p>
+<f makoto_n><f3d_wa>I won't lose!<k><p>
+
+=== ctr_makoto_battle_start2_win
+<f3d 0 makoto_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Yaaay! That's
+one win for me~!<k><p>
+<f makoto_n><f3d_wa>I feel like
+crying, but I'll<k><p>
+hold it in...<k><p>
+
+=== ctr_makoto_battle_start2_lose
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Whoa... this is
+bad...<k><p>
+<f makoto_n><f3d_wa>
+I've been
+practicing a<k><p>
+whole lot too,
+you know!<k><p>
+
+=== ctr_makoto_battle_start3
+<f3d 0 makoto_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>The finals, huh!<k><p>
+<f makoto_n><f3d_wa>I'm so
+nervous...<k><p>
+
+=== ctr_makoto_battle_draw
+<f3d 0 makoto_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+A draw! Let's go
+one more round!<k><p>
+<f makoto_n><f3d_wa>So this can
+happen too...<k><p>
+
+=== ctr_makoto_battle_end_win
+<f3d 0 makoto_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_05><f3d_tr 2><f3d_p 2 -2>
+<f makoto_n><f3d_wa>
+<shake 30>Uwa<f3d_o 1><f3d_i 2>aaah!!!
+I lost!!!<k><p>
+<f satoru_n><f3d_wa>Don't cry.<k><p>
+
+=== ctr_makoto_battle_end_lose
+<f3d 0 makoto_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>Are you crying?<k><p>
+<f satoru_n><f3d_wa>I'm not crying
+or anything...<k><p>
+
+=== ctr_makoto_trade_start
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+Um, <pl>-san.<k><p>
+If you don't
+mind,<k><p>
+my "%s"
+and that<k><p>
+"%s"<k><p>
+of yours...<k><p>
+Would you trade
+them?<k><p>
+<f satoru_n><f3d_wa>
+Yeah!
+Wait a moment.<k><p>
+
+=== ctr_makoto_trade_please
+<f3d 0 makoto_04><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>Please!<k><p>
+<f satoru_n><f3d_wa>Hmm, what should
+I do...<k><p>
+
+=== ctr_makoto_trade_ok
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+Thank you very
+much! I'll<k><p>
+treasure it!<k><p>
+<f satoru_n><f3d_wa>Thank you too.<k><p>
+
+=== ctr_makoto_trade_ng
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>I-I see...<k><p>
+<f satoru_n><f3d_wa>Ah, don't
+cry...!?<k><p>
+
+=== ctr_makoto_byebye_01
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f makoto_n><f3d_wa>
+Still,<k><p>
+I used to have
+zero friends,<k><p>
+and now people
+even call me an<k><p>
+"info whiz"...<k><p>
+The power of
+Card Hero sure<k><p>
+is<k><p>
+amazing.<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Hold on...
+Info whiz?<k><p>
+<f makoto_n><f3d_wa>
+Yes. That's what
+they call me,<k><p>
+anyway...<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Huh...<k><p>
+<f3d_ca>
+<f3d 0 makoto_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f makoto_n><f3d_wa>
+What is it? That
+subtle look on<k><p>
+your face...<k><p>
+Is there
+something you<k><p>
+want to know?<k><p>
+<f satoru_n><f3d_wa>
+Hmm... No...<wf 30><f3d_o 1><f3d_i 2>
+Well... maybe...<k><p>
+<f makoto_n><f3d_wa>
+Feel free to ask
+me anything,<k><p>
+okay?<k><p>
+Well then,
+excuse me!<k><p>
+
+=== ctr_makoto_byebye_02
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+Oh, right!<k><p>
+I forgot to tell
+you a really<k><p>
+juicy piece of
+info!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Hm, what!?<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_on 0>
+<f makoto_n><f3d_wa>
+Haruka-san and
+Kazuma-san have<k><p>
+actually started
+writing to each<k><p>
+other!<wf 60><k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>..............<k><p>
+<f3d 0 makoto_03><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1>
+<f3d 2 makoto_02><f3d_tl 2>
+<f makoto_n><f3d_wa>
+Ah...<k><p><f3d_o 0><f3d_i 1>
+Um, um... I'm
+sorry...<k><p>
+Was this info...<k><p><f3d_o 1><f3d_i 2>
+a bad thing to
+bring up...?<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+It's not a bad
+thing at all.<k><p>
+Tell me more.<k><p>
+<f makoto_n><f3d_wa>
+Uh... um...<k><f3d_o 1><f3d_i 2>
+E-excuse me!!!<wf 30><f3d_t 1><f3d_o 2><f3d_i 1><f3d_ro 1><k><p>
+
+=== ctr_makoto_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hey,<k><p>
+It's not really
+something I'd<k><p>
+ask<k><p>
+you to look
+into, but...<k><p>
+There's
+something kind<k><p>
+of<k><p>
+on my mind...<k><p>
+<f makoto_n><f3d_wa>
+Sure.
+What is it?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 makoto_05><f3d_tl 4><f3d_p 4 2>
+<f satoru_n><f3d_wa>
+Our vice
+principal and<k><p>
+the<k><p>
+principal...<k><p>
+What kind of
+relationship do<k><p>
+they have?<k><p>
+<f3d_o 1><f3d_i 2>
+<f makoto_n><f3d_wa>
+Ah...<k><p>
+The principal
+always seems to<k><p>
+be<k><p>
+at the vice
+principal's beck<k><p>
+and call,<k><p>
+and maybe
+there's a deep<k><p>
+reason<k><p>
+behind that...<k><p>
+Is that what you
+mean?<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Yeah, something
+like that.<k><p>
+<f3d_of 2><f3d_on 4>
+<f makoto_n><f3d_wa>
+Got it!<k><p>
+I'll go look
+into it!<k><p>
+
+=== ctr_makoto_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 makoto_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 makoto_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Hey...<k><p>
+I'm going back a
+bit in our<k><p>
+conversation...<k><p>
+That thing about
+him and Haruka<k><p>
+starting to
+write to each<k><p>
+other...<k><p>
+Where did you
+get that info?<k><p>
+<f makoto_n><f3d_wa>
+That guy...<k><p><f3d_o 1><f3d_i 2>
+Oh, you mean
+Kazuma-san?<k><p>
+He told me so
+himself...<k><p>
+<f satoru_n><f3d_wa>So you didn't
+hear it from<k><p>
+Haruka?<k><p>
+<f makoto_n><f3d_wa>No.<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hmm.<k><p>
+<f makoto_n><f3d_wa>
+Should I look
+into it a little<k><p>
+more properly?<k><p>
+<f satoru_n><f3d_wa>
+No...<k><p>
+Ah... You think
+so?<k><p>
+<f3d 0 makoto_05><f3d_tl 0><f3d_i 0>
+<f makoto_n><f3d_wa>
+I'll operate in
+complete<k><p>
+secrecy! Leave
+it to me!<k><p>
+
+=== ctr_makoto_byebye_05
+<f3d 0 makoto_n><f3d_tl 0><f3d_i 0>
+<f3d 1 makoto_03><f3d_tl 1>
+<f3d 2 makoto_02><f3d_tl 2>
+<f makoto_n><f3d_wa>
+Um, well...<k><p>
+In the letter
+Haruka-san sent,<k><p>
+it said...<k><p><f3d_of 0><f3d_on 1>
+"Kazuma-san, do
+you prefer<k><p>
+foreign films or
+Japanese films?<k><p>
+If you'd like,
+let's go see a<k><p>
+movie together
+sometime."<k><p><f3d_o 1><f3d_i 0>
+That's what she
+wrote,<k><p>
+apparently...<k><p><f3d_o 0><f3d_i 2>
+She's clearly
+inviting him...<k><p>
+<f satoru_n><f3d_wa>That's a lie.<k><p>
+<f3d_of 2><f3d_on 1>
+<f makoto_n><f3d_wa>
+Huh...!?
+Really!?<k><p>
+How can you
+tell?<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+That guy doesn't
+even know the<k><p>
+word 'Japanese
+films.'<k><p>
+<f makoto_n><f3d_wa>Ah... I see.<k><p>
+
+=== ctr_makoto_byebye_06
+<f3d 0 makoto_05><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Tell me all
+sorts of info<k><p>
+again,<k><p>
+okay!<k><p>
+<f makoto_n><f3d_wa>
+Yes!
+Leave it to me!<k><p>

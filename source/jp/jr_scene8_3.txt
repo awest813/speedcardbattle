@@ -1,0 +1,126 @@
+# jr_scene8_3.txt: 18 entries, 373 Japanese chars
+
+=== sc8_3_msg_01
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n>まずは第１試合か…<k><p>
+<f haruka_n>どんな人達が来るのかなぁ<k><p>
+<f3d_of 1>
+<bgm 70 0>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0>
+<f fukumen_n>ふぉっふぉっふぉっ<k><p>
+<f3d 0 haruka_n><f3d_on 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n>！？！？！？<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_p 0 -2><f3d_tl 0>
+<f3d 1 fukumen_n><f3d_i 1><f3d_p 1 3><f3d_tl 1>
+<f3d 2 fukumen_n><f3d_i 2><f3d_p 2 -1><f3d_tl 2>
+<f3d 3 fukumen_n><f3d_i 3><f3d_p 3 1><f3d_tl 3>
+<f3d 4 fukumen_n><f3d_i 4><f3d_p 4 0><f3d_tl 4>
+<f fukumen_n>我々は<k>
+私立ロイヤルパウチ学園代表
+「稚緯夢ＣＨ」<k><p>
+オマエ達を一瞬で
+ひねり潰すものナリ。<k><p>
+<f3d_ca>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n>なんなの？
+この不気味な集団は！<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_p 0 -2><f3d_tl 0>
+<f3d 1 fukumen_n><f3d_i 1><f3d_p 1 3><f3d_tl 1>
+<f3d 2 fukumen_n><f3d_i 2><f3d_p 2 -1><f3d_tl 2>
+<f3d 3 fukumen_n><f3d_i 3><f3d_p 3 1><f3d_tl 3>
+<f3d 4 fukumen_n><f3d_i 4><f3d_p 4 0><f3d_tl 4>
+<f fukumen_n>ふぉっふぉっふぉっ<k><p>
+<f3d_ca>
+<f3d 0 makoto_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 tokita_01><f3d_p 2 1><f3d_tr 2>
+<f makoto_n>怖いっ…！！！<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n>や、やっちまおうぜ！<k><p>
+<f3d_of 2>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tr 0>
+<f ichijo_n>よし！<k><p>
+じゃあ
+このあいだ決めた順番で戦おう！<k><p>
+<f3d 0 fukumen_n><f3d_i 0><f3d_tl 0><bgm_stop normal>
+<f fukumen_n>かかってくるがよい！<k><p>
+<win_off><fo_a 60><fw><jump sc8_3_msg_02>
+
+=== sc8_3_msg_02
+<excmd bgload_main bg_29 0><bgoff_sub><bgm 78 0>
+<excmd msgobj_on sc8_3_result>
+<fin_all 60><fw>
+<se 42><ex mo_ad_r 108 110 1><ex mo_ad 128 110 2><ex mo_ad_l 148 110 3><wf 60>
+<se 43><ex mo_ad_r 108 90 4><ex mo_ad 128 90 5><ex mo_ad_l 148 90 6><wf 60>
+<se 44><ex mo_ad_r 108 70 7><ex mo_ad 128 70 8><ex mo_ad_l 148 70 9><wf 60>
+<se 45><ex mo_ad_r 108 50 10><ex mo_ad 128 50 11><ex mo_ad_l 148 50 12><wf 60>
+<jump sc8_3_msg_02_2>
+
+=== sc8_3_msg_02_2
+<f haruka_n><f3d_wa><win_on>
+うわーん！
+私負けちゃった！ごめん！<k><p>
+<f makoto_n><f3d_wa>
+なんとか勝ちました…！
+<pl>さん、お願いします！<k><p>
+<f tokita_n><f3d_wa>
+あんな薄気味悪いヤツら
+とっととやっちまってくれ！<k><p>
+<f ichijo_n><f3d_wa>
+２勝２敗までこぎつけた！<k><p>
+あとは
+<pl>君に任せたよ！<k><p>
+<win_off><wf 60>
+<se 46><ex mo_ad_r 108 30 13><ex mo_ad 128 30 14><ex mo_ad_l 148 30 15><wf 60>
+<f satoru_n><f3d_wa><win_on>
+おしっ！
+俺に任せろ！！！<k><p><bgm_stop normal>
+<fout_all 120><fw>
+<excmd msgobj_off>
+
+=== sc8_3_result1
+ハルカ　×
+
+=== sc8_3_result2
+ー
+
+=== sc8_3_result3
+<orn 1 2>○<orn 0 1>　ヒトリメ
+
+=== sc8_3_result4
+マコト　<orn 1 2>○
+
+=== sc8_3_result5
+ー
+
+=== sc8_3_result6
+×　フタリメ
+
+=== sc8_3_result7
+トキタ　×
+
+=== sc8_3_result8
+ー
+
+=== sc8_3_result9
+<orn 1 2>○<orn 0 1>　サンニンメ
+
+=== sc8_3_result10
+一条　<orn 1 2>○
+
+=== sc8_3_result11
+ー
+
+=== sc8_3_result12
+×　ヨニンメ
+
+=== sc8_3_result13
+<orn 1 3><pl>　？
+
+=== sc8_3_result14
+<orn 1 3>ー
+
+=== sc8_3_result15
+<orn 1 3>？　カスカベ

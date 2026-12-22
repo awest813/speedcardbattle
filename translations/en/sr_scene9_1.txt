@@ -1,0 +1,377 @@
+=== sc9_1_msg_01
+<bgm 127 0>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+Welcome! Did you
+get lost?<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+K-Kiriwo-kun!
+Kiriwo-kun,<k><p>
+you...<k><p>
+<f satoru_n><f3d_wa>Your house is...
+on another<k><p>
+level...<k><p>
+<f kiriwo_n><f3d_wa>It's nothing
+special.<k><p>
+<f3d_of 1>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Um~ What does
+your father do<k><p>
+for work?<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+Hmm, well, he
+runs a company.<k><p>
+<f3d 0 haruka_06><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_05><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>Runs a company!?
+<se 26>He's a<k><p>
+president!?<k><p>
+<f satoru_n><f3d_wa><se 13>The son of a
+company<k><p>
+president!!<k><p>
+<jump sc9_1_msg_02>
+
+=== sc9_1_msg_02
+<f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f haruka_n><f3d_wa>
+I see~!<k><p>
+That's why you
+live in such an<k><p>
+amazing house~!<k><p>
+<f3d_o 0><f3d_i 1>
+So nice~!!!
+Having a dad<k><p>
+who's a company
+president!!!<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+I wonder about
+that. I don't<k><p>
+really think
+it's all that<k><p>
+great.<k><p>
+<f3d_o 0><f3d_i 1><bgm_stop slow>
+After all, I've
+barely ever seen<k><p>
+my old man's
+face...<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_tr 1>
+<f haruka_n><f3d_wa>
+I see...<k><p>
+<f3d_of 0>
+<f3d_on 1>
+<se 26><bgm 109 normal>
+Ah...
+Kiriwo-kun!<k><p>
+The "Black
+Master" and<k><p>
+"White Master"<k>
+you gave us<k><p>
+what exactly are
+they?<k><p>
+<jump sc9_1_msg_03>
+
+=== sc9_1_msg_03
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+Ah, yeah, those
+are<k><p>
+called "<se 33><color 1>Magical
+Master<color 0>".<k><p>
+They're Master
+Cards with<k><p>
+special
+abilities<k><p>
+different from
+the Masters<k><p>
+you've had so
+far!<k><p>
+Once you can use
+Magical Masters,<k><p>
+you can rank up
+from Junior<k><p>
+Rules<k>
+to <color 1>Senior Rules<color 0>!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 26>There was even
+more above<k><p>
+that!?<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+What kind of
+abilities are<k><p>
+these special
+abilities?<k><p>
+<jump sc9_1_msg_04>
+
+=== sc9_1_msg_04
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+First,
+both Masters<k><p>
+have a technique
+called "<se 33><color 1>Attack<color 0>",<k><p>
+which uses "<color 1>3
+Stones<color 0>" to<k><p>
+attack<k><p>
+for "<color 1>2 P<color 0>".<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+We'll be able to
+attack too!?<k><p>
+<f kiriwo_n><f3d_wa>
+That's right!<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+And also,<k><p>
+you can use
+"<color 1>Skills<color 0>"!<k><p>
+<f satoru_n>
+What kind of
+Skills are<k><p>
+there?<k><p>
+<j_c sc9_1_msg_05>
+
+=== sc9_1_msg_05
+<f kiriwo_n><f3d_wa>
+Yeah.<k><p>
+Black Master has
+Skills that<k><p>
+<color 1>attack the
+opponent<color 0>...<k><p>
+White Master has<k><p>
+Skills that
+<color 1>protect allies<color 0>!<k><p>
+<jump sc9_1_msg_06>
+
+=== sc9_1_msg_06
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Black is the
+offensive type,<k><p>
+White is the
+defensive<k><p>
+type...<k><p>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+Specifically...<k><p>
+Black Master has<k><p>
+"Berserk Power"<k><p>
+"Kamaitachi"<k><p>
+"Earth's Wrath"<k><p>
+White Master has<k><p>
+"Wake Up"<k><p>
+"Iron Shield"<k><p>
+"Healing"<k><p>
+Each one has
+these 3<k><p>
+abilities.<k><p>
+Well, just
+hearing an<k><p>
+explanation
+probably won't<k><p>
+really click
+with you,<k><p>
+so let's just
+try a battle<k><p>
+first!<k><p>
+<f haruka_n>
+Yeah! I want to,
+I want to!<k><p>
+<f kiriwo_n>
+Then how about
+Haruka-chan as<k><p>
+<color 1>Black<color 0>,<k><p>
+and <pl>-kun
+as <color 1>White<color 0>?<k><p>
+<f haruka_n>
+OK!<k><p>
+<f satoru_n>
+OK!<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+By the way, why
+are you having<k><p>
+me<k><p>
+use Black first?<k><p>
+Is it that kind
+of image?<k><p>
+<f kiriwo_n>
+I-it's not like
+that...<k><p>
+<j sc9_1_msg_06_02>
+
+=== sc9_1_msg_06_02
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_07><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+Oh, that's
+right!<k><p>
+One more thing!<k><p>
+In Senior Rules,<k><p>
+monsters can now
+run away from<k><p>
+the<k><p>
+field!<k><p>
+<f haruka_n>
+Huh!? What do
+you mean!?<k><p>
+<f kiriwo_n>
+For example,
+when their<k><p>
+remaining<k><p>
+HP is low...!<k><p>
+If they stay
+here like this,<k><p>
+they'll become
+fodder for the<k><p>
+enemy's level
+up...<k><p>
+At times like
+that, you<k><p>
+know...<k><p>
+If you were a
+monster, you'd<k><p>
+surely be filled
+with the urge to<k><p>
+run, right?<k><p>
+<f haruka_n>
+Ahh... I get it.<k><p>
+That feeling...
+I get it.<k><p>
+<j_c sc9_1_msg_06_03>
+
+=== sc9_1_msg_06_03
+<f3d_o 0><f3d_i 1>
+<f kiriwo_n>
+When a monster
+runs away,<k><p>
+the Master takes
+a penalty, but<k><p>
+Even so, there
+are times when<k><p>
+you really want
+them to run<k><p>
+away,<k><p>
+you know?<k><p>
+A monster that
+ran away is<k><p>
+the same as a
+defeated<k><p>
+monster,<k><p><f3d_o 1><f3d_i 2>
+and won't come
+back to the<k><p>
+field...<k><p><f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n>
+Ohh...<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n>
+When you touch a
+monster,<k><p>
+a command called
+"<color 1>Flee<color 0>" should<k><p>
+now<k><p>
+appear,<k><p>
+so when you see
+it, remember<k><p>
+what<k><p>
+I just told you.<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+Yeah!
+Got it!<k><p>
+<j sc9_1_msg_07>
+
+=== sc9_1_msg_07
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+Then, shall we
+make a deck?<k><p>
+Senior Rules<k><p>
+require a deck
+made<k><p>
+specifically for
+Senior Rules,<k><p>
+after all!<k><p>
+Besides,<k><p>
+for White you
+should build a<k><p>
+deck suited to
+White,<k><p>
+and for Black,<k><p>
+a deck suited to
+Black.<k><p>
+For now this
+time,<k><p>
+I'll make sample
+decks for you.<k>
+<se 33><wf 60><p>
+<f kiriwo_n>
+All right, done!<k><p>
+If you want to
+adjust your<k><p>
+cards,<k><p>
+feel free to
+change whatever<k><p>
+you like!<k><p>
+But if you do,
+there's<k><p>
+something I want
+you to be<k><p>
+careful<k><p>
+about.<k><p>
+For example,
+putting Magic<k><p>
+Cards with the
+same ability as<k><p>
+your Master's
+ability into<k><p>
+your<k><p>
+deck<k><p>
+would be a
+waste, right?<k><p>
+<j sc9_1_msg_08>
+
+=== sc9_1_msg_08
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Hm?<k>
+Ah, I see...<k><p>
+White Master can
+already use Wake<k><p>
+Up, after all...<k><p>
+<f3d_o 0><f3d_i 1>
+And yet if I put
+Wake Up into my<k><p>
+Magic Cards,<k><p>
+that really
+would be way too<k><p>
+wasteful...<k><p>
+I should put a
+different card<k><p>
+in<k><p>
+instead...<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+Exactly! Looks
+like you<k><p>
+understand!<k><p>
+Then,<k><p>
+once you've
+checked and<k><p>
+adjusted, please
+start the<k><p>
+battle!<k><p><bgm_stop normal>

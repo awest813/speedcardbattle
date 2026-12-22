@@ -1,0 +1,197 @@
+# ctr_global.txt: 47 entries, 716 Japanese chars
+
+=== ctr_msg_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのルールでバトルしますか？
+
+=== ctr_msg_enemy
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+対戦したいバトラーを
+選んでください。
+
+=== ctr_msg_enemy_reload
+<f usami_n>
+対戦したいバトラーを
+選んでください。
+
+=== ctr_msg_simu
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+自分のデッキや、誰かからもらった
+デッキなどと戦うことができます。
+
+=== ctr_msg_simu_reload
+<f usami_n>
+自分のデッキや、誰かからもらった
+デッキなどと戦うことができます。
+
+=== ctr_msg_result_save
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+対戦結果を記録しています。
+少々お待ちください。
+
+=== ctr_msg_trade_check
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0><f3d_wa>
+<f satoru_n>
+どうしようかな…
+
+=== ctr_msg_sc9_try
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+シニアルールで、あと<color 1>%d勝<color 0>すると
+プロクラスへランクアップです！
+
+=== ctr_msg_sc9_clear
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+よしっ！
+５勝したぞ！<k><p>
+<f3d 0 usami_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_Wa>
+ついに５勝されましたね！
+おめでとうございます！<k><p>
+それでは、こちらで<k>
+ランクアップの
+手続きをしておきますので<k><p>
+しばらくしたら、お越しください！<k><p>
+
+=== ctr_msg_sc10_try
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+プロルールで、あと<color 1>%d勝<color 0>すると
+マスターＸに挑戦できます！
+
+=== ctr_msg_sc10_clear
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+やった！
+５勝したぞ！<k><p>
+<f3d 0 usami_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_Wa>
+５勝されたのですね！
+お見事でございます！<k><p>
+それでは、こちらで<k>
+特別ルーム入室の
+手続きをしておきますので<k><p>
+しばらくしたら、お越しください！<k><p>
+
+=== ctr_msg_greet_wait
+<f3d_oa><f_of><center><color 2>試合が始まります。<color 0><wf 30><p>
+
+=== ctr_msg_attack_order
+<f_of><color 2><center>先攻後攻を入れかえます。<k><p>
+<center>次、あなたは<color 1>%s<color 2>です。<l_l><color 0><k>
+
+=== ctr_attack_order_saki
+先攻
+
+=== ctr_attack_order_ato
+後攻
+
+=== ctr_msg_draw_wait
+<f3d_oa><f_of><center><color 2>再戦となります。<color 0><wf 30><p>
+
+=== ctr_msg_final_wait
+<f3d_oa><f_of><center><color 2>決勝戦を開始します。<color 0><wf 30><p>
+
+=== ctr_msg_byebye_wait
+<f_of><color 2><center>試合終了です。<wf 40><p>
+<center>お疲れ様でした！<l_l><color 0><wf 50><p><p>
+
+=== ctr_msg_trade_wait
+<f_of><color 2><center>お楽しみいただけましたか？<wf 40><p>
+<center>お気をつけてお帰りください。<l_l><color 0><wf 50><p><p>
+
+=== ctr_rule_spd
+スピードバトル
+
+=== ctr_rule_jr
+ジュニアルール
+
+=== ctr_rule_sr
+シニアルール
+
+=== ctr_rule_pro
+プロルール
+
+=== ctr_rule_exp
+シミュレーター
+
+=== ctr_deck_user
+じぶんのデッキとバトル
+
+=== ctr_deck_recv
+モラッタデッキとバトル
+
+=== ctr_trade_enemy_card
+相手のカード
+
+=== ctr_trade_player_card
+あなたのカード
+
+=== ctr_trade_card_num
+%d枚→%d枚
+
+=== ctr_trade_doit
+トレードする
+
+=== ctr_trade_donot
+トレードしない
+
+=== ctr_dw_msg_trade_ask
+本当にトレードしますか？
+
+=== ctr_dw_msg_trade_ok
+%sを手に入れました。
+
+=== ctr_dw_msg_recv_no
+モラッタデッキがありません。
+
+=== ctr_dw_msg_sc9_clear
+第１０章が追加されました。
+
+=== ctr_dw_msg_sc10_clear
+第１０章のお話が進みました。
+
+=== ctr_info_master
+マスター
+
+=== ctr_info_master_01
+スピード
+
+=== ctr_info_master_02
+ホワイト
+
+=== ctr_info_master_03
+ブラック
+
+=== ctr_info_master_04
+ワンダー
+
+=== ctr_info_master_05
+エックス
+
+=== ctr_info_score
+あなたのせいせき
+
+=== ctr_info_score_win
+かち
+
+=== ctr_info_score_lose
+まけ
+
+=== ctr_msg_ranking
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+%sの
+ランキングです。
+
+=== ctr_msg_ranking_reload
+<f usami_n>
+%sの
+ランキングです。

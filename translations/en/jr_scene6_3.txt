@@ -1,0 +1,201 @@
+=== sc6_3_msg_01
+<f ichijo_n><f3d_wa>
+Huh?<k><p>
+That monster has
+<color 1>3<color 0> or more power,<k><p>
+but<k><p>
+aren't you going
+to attack the<k><p>
+Master?<k><p>
+
+=== sc6_3_msg_02
+<f ichijo_n><f3d_wa>
+Yes!<k><p>
+<color 1>Attacking the
+Master with a<k><p>
+leveled-up
+monster<color 0> is the<k><p>
+basic battle
+style!<k><p>
+Keep it up!<k><p>
+
+=== sc6_3_msg_03_H
+<f haruka_n><shake 20>Kyaa!!! I've
+been beaten!!!<k><p>
+<f satoru_n>Hehehe!<k><p>
+
+=== sc6_3_msg_03_S
+<f satoru_n>
+<shake 10>Whoa!
+You got me!?<k><p>
+<f haruka_n>
+Hehehe<k><p>
+
+=== sc6_3_msg_03_I_stone
+<f haruka_n>Hey<k><p>
+Just now, the
+moment I got<k><p>
+hit,<k><p>
+didn't the
+stones increase?<k><p>
+<f satoru_n>
+Ah, it looked
+like the HP<k><p>
+turned directly
+into stones<k><p>
+<f ichijo_n>
+Yes!<k><p>
+The Master's HP
+is, you see, the<k><p>
+stones
+themselves.<k><p>
+When damaged,
+that amount<k><p>
+returns to your
+hands!<k><p>
+<f satoru_n>
+I see...<k><p>
+Having HP
+whittled down is<k><p>
+a pinch!<k><p>
+But if you think
+about it,<k><p>
+the stones you
+can use increase<k><p>
+by that amount,<k><p>
+so that means a
+comeback is also<k><p>
+possible...<k><p>
+<f ichijo_n>
+Right, right!
+Exactly! As<k><p>
+expected, you
+understand well.<k><p>
+I'll send you <color 1>a
+detailed email<color 0><k><p>
+about this
+later,<k><p>
+so please give
+it a read!<k><p>
+<f satoru_n>
+Yes!
+Got it!<k><p>
+
+=== sc6_3_msg_03_I_shield
+<f satoru_n><f3d_wa>
+Um... by the
+way,<k><p>
+even if I attack
+with 3 P,<k><p>
+why is only 1 HP
+reduced...?<k><p>
+<f ichijo_n><f3d_wa>
+Attacks of <color 1>2 P<color 0>
+are<k><p>
+set up to be
+absorbed<k><p>
+by the Master
+Shield.<k><p>
+<f satoru_n><f3d_wa>
+Ah, I see! You
+always subtract<k><p>
+<color 1>2<color 0><k><p>
+when
+calculating!<k><p>
+<f ichijo_n><f3d_wa>
+Seems you're
+getting it!<k><p>
+After<k><p>
+this, do your
+best on your<k><p>
+own!<k><p>
+Ah, that's
+right!<k><p>
+Once you get
+used to Speed<k><p>
+Battle,<k><p>
+you tend to
+accidentally<k><p>
+forget to attack
+the Master,<k><p>
+so be careful
+about that!<k><p>
+<f satoru_n><f3d_wa>
+Yes!
+Understood!<k><p>
+
+=== sc6_3_msg_04
+<f haruka_n>Huh?<k><p>
+<f satoru_n>Hm? What's up?<k><p>
+<f haruka_n>
+Ah, I see!<wf 40><k><p>
+...No, I was
+planning to<k><p>
+attack right
+away with the<k><p>
+monster<k><p>
+I just placed.<k><p>
+But when it
+didn't appear, I<k><p>
+panicked a
+little...<k><p>
+<f satoru_n>
+Hey, hey...<k><p>
+Didn't
+Ichijo-senpai<k><p>
+just say<k><p>
+that it takes
+time to breathe<k><p>
+life into
+them...<k><p>
+He gave us a
+really good<k><p>
+explanation,
+right?<k><p>
+<f haruka_n>
+Ah... yeah...<k><p>
+I remember that
+story, but...<k><p>
+<j sc6_3_msg_04_b>
+
+=== sc6_3_msg_04_b
+<f ichijo_n>
+Hahaha<k><p>
+Once you get
+used to Speed<k><p>
+Rules,<k><p>
+you tend to
+accidentally<k><p>
+forget that kind
+of thing!<k><p>
+<f haruka_n>
+I'll have to be
+careful from now<k><p>
+on...<k><p>
+So... by the
+way,<k><p>
+hey... <pl><k><p>
+Do you know what
+I just placed<k><p>
+here?<k><p>
+<f satoru_n>
+Eh? Hmm... what
+could it be...<k><p>
+<f haruka_n>Heh heh heh<k><p>
+<f ichijo_n>
+Monsters don't
+appear right<k><p>
+away.<k><p>
+That means
+<pl>-kun,<k><p>
+you have to
+deduce what<k><p>
+Haruka-kun
+placed there<k><p>
+while thinking
+about your next<k><p>
+move!<k><p>
+<f satoru_n>
+I see... This is
+getting kind of<k><p>
+thrilling...<k><p>

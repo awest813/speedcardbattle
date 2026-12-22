@@ -1,0 +1,29 @@
+=== sc7_3_A_msg_01
+<f3d 0 tokita_04><f3d_i 0><f3d_tl 0><bgm 118 veryslow>
+<f tokita_n><f3d_wa>Ugh...<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+Yessss!!!
+I won!!!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+All right! All
+right! <pl>!<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tl 0><bgm_stop slow>
+<f makoto_n><f3d_wa>
+It's finally the
+finals!<k><p>
+<win_off><fo_a 60><fw><f3d_ca>
+<excmd bgload_sub vw_22 0><bgoff_sub>
+<fi_a 60><fw>
+<f ichijo_n><f3d_wa><win_on>
+<pl>-kun,
+you're a tough<k><p>
+opponent... I
+definitely won't<k><p>
+go easy on you!<k><p>
+<f satoru_n><f3d_wa>I was hoping
+you'd say<k><p>
+that...!<wf 40><k><p><win_off><wf 30>
+<fo_a 120><fw>
+<excmd bgoff_sub vw_22 0>

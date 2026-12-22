@@ -1,0 +1,836 @@
+=== cardinfo_title_00
+Info
+
+=== cardinfo_title_01
+Card Function
+
+=== cardinfo_title_02
+Attack Range
+
+=== cardinfo_title_03
+Magic & Effects
+
+=== cardinfo_title_04
+Analysis
+
+=== cardinfo_title_05
+Skill 1
+
+=== cardinfo_title_06
+Skill 2
+
+=== cardinfo_title_07
+Skill 3
+
+=== cardinfo_cyc
+Effect lasts 1
+turn.
+
+=== cardinfo_trg
+Effect lasts 1
+turn.
+Effect works
+once.
+
+=== cardinfo_area0
+1-Skip
+
+=== cardinfo_area1
+2-Skip
+
+=== cardinfo_area2
+1- & 2-Skip
+
+=== cardinfo_area3
+Knight Jump
+
+=== cardinfo_area4
+2-Skip & Knight
+
+=== cardinfo_area5
+Anywhere
+
+=== cardinfo_area6
+Any Monster
+
+=== cardinfo_area7
+Straight
+
+=== cardinfo_area8
+Fading Straight
+
+=== cardinfo_area9
+Pierce
+
+=== cardinfo_area10
+Raon Sword
+
+=== cardinfo_area11
+Leon Sword
+
+=== cardinfo_area12
+Straight Line
+
+=== cardinfo_area13
+Front Attack
+
+=== cardinfo_area14
+Back Attack
+
+=== cardinfo_cap0
+★No Speed use
+
+=== cardinfo_cap1
+★Ultra rare (hard
+to get)
+
+=== cardinfo_cap2
+★Limited (not for
+sale)
+
+=== cardinfo_cap3
+★Alt art (rare)
+
+=== cardinfo_cap4
+★Out of print
+(rare)
+
+=== cardinfo_cap5
+★Leaked! (rare
+find)
+
+=== cardinfo_AKB
+[Special Magic]
+A taunted monster
+that can attack
+its
+taunter can't do
+anything else.
+
+=== cardinfo_YUW
+[Special Magic]
+Removes 1 ally
+and
+1 foe monster.
+The
+tempted one may
+not vanish.
+
+=== cardinfo_OHA
+[Special Magic]
+Erases magic
+effects
+on one side's
+whole
+field, but
+shields
+and power effects
+stay.
+
+=== cardinfo_HAK
+[Special Magic]
+Returns a
+defeated
+monster to the
+top
+of the deck. In
+Speed battles,
+the
+stone gauge
+recovers.
+
+=== cardinfo_stone
+Stones used
+
+=== cardinfo_ana1
+LV doesn't rise.
+
+=== cardinfo_ana2
+Rises to LV2.
+
+=== cardinfo_ana3
+Rises to LV3.
+
+=== cardinfo_ana4
+LV rises.
+
+=== cardinfo_ana5
+High HP.
+
+=== cardinfo_ana6
+Low HP.
+
+=== cardinfo_ana7
+HP rises.
+
+=== cardinfo_ana8
+HP drops.
+
+=== cardinfo_ana9
+High attack.
+
+=== cardinfo_ana10
+Low attack.
+
+=== cardinfo_ana11
+Strong skill
+attack.
+
+=== cardinfo_ana12
+Damage attack.
+
+=== cardinfo_ana13
+Ranged attack.
+
+=== cardinfo_ana14
+Pierce attack.
+
+=== cardinfo_ana34
+Personality
+"Self-Destruct"
+
+Also takes damage
+when it makes a
+normal attack.
+
+=== cardinfo_ana35
+Personality
+"Leave"
+
+Leaves the field
+after using a
+skill.
+
+=== cardinfo_ana36
+Personality "2
+Actions"
+
+Can act twice
+in one turn.
+
+=== cardinfo_ana37
+Personality
+"Devotion"
+
+When damaged,
+heals
+the monster in
+front
+of it by 1 HP.
+
+=== cardinfo_ana38
+Personality
+"Damage Curse"
+
+Curses the foe
+that
+defeats it. When
+the
+cursed one acts,
+its HP drops to
+1.
+
+=== cardinfo_ana39
+Personality "Full
+Moon"
+
+If its HP is
+full,
+it leaves the
+field
+after using a
+skill.
+
+=== cardinfo_ana40
+Personality
+"Rebirth"
+
+After falling, it
+revives as
+"Puff".
+
+=== cardinfo_ana41
+Personality
+"Sunrise"
+
+When it appears,
+all monsters on
+the
+field appear too.
+
+=== cardinfo_ana42
+Personality
+"Nullify"
+
+Erases all
+effects
+on the foe it
+attacks.
+
+=== cardinfo_ana43
+Personality "Play
+Dead"
+
+On a turn it
+takes
+damage, it takes
+no
+attacks or
+effects.
+
+=== cardinfo_ana44
+Personality
+"Whiff"
+
+Its skill
+sometimes
+misses.
+
+=== cardinfo_ana45
+Personality "Lash
+Out"
+
+When damaged, it
+attacks the
+monster
+in front of it.
+
+=== cardinfo_ana46
+Personality
+"Retreat"
+
+When damaged, it
+moves backward.
+
+=== cardinfo_ana47
+Personality
+"Counter LV2"
+
+At LV2, it
+strikes
+back at whoever
+attacks it.
+
+=== cardinfo_ana48
+Personality
+"Counter LV3"
+
+At LV3, it
+strikes
+back at whoever
+attacks it.
+
+=== cardinfo_ana49
+Personality
+"Stone
+Curse"
+
+Curses the foe it
+defeats. The
+cursed
+foe needs 2
+stones
+to act.
+
+=== cardinfo_ana50
+Personality
+"Mimic"
+
+Can become any
+Super Card.
+
+=== cardinfo_ana51
+Personality
+"Greed"
+
+At LV3, it leaves
+the field after
+using a skill.
+
+=== cardinfo_ana52
+Personality
+"Assist"
+
+Can pass its
+right
+to Level Up to
+another monster.
+
+=== cardinfo_ana53
+Personality
+"Backstep"
+
+After using a
+skill,
+moves back if the
+space behind is
+open.
+
+=== cardinfo_ana54
+Personality "3
+Actions"
+
+Can act 3 times
+in one turn.
+
+=== cardinfo_ana55
+Personality "Heal
+Up"
+
+When healing
+magic
+is cast on it,
+its power rises
+by
+1.
+
+=== cardinfo_ana56
+Personality
+"Revive"
+
+Revives once, but
+with its power
+lowered.
+
+=== cardinfo_ana57
+Personality
+"Self-Sacrifice"
+
+When it takes
+damage, adds
+2 stones.
+
+=== cardinfo_ana58
+Personality
+"Seal"
+
+The monster in
+front
+of it can't use
+skills.
+
+=== cardinfo_ana59
+Skill from LV2.
+
+=== cardinfo_ana60
+Skill changes.
+
+=== cardinfo_ana61
+Skill is magic.
+
+=== cardinfo_ana62
+Attack won't
+rise.
+
+=== cardinfo_ana63
+Skill range
+changes.
+
+=== cardinfo_ana64
+Skill after
+"Rebirth".
+
+=== cardinfo_ana65
+Random attack
+range.
+
+=== cardinfo_ana66
+Wide-area attack.
+
+=== cardinfo_ana67
+Personality
+"Hollow"
+
+Enters the field
+with Stone Curse
+already on it.
+
+=== cardinfo_ana68
+Personality
+"Moody"
+
+At turn start,
+randomly powers
+up
+or down.
+
+=== cardinfo_ana69
+Random damage.
+
+=== cardinfo_ana70
+Personality
+"Damage Curse"
+
+Curses the foe it
+attacks. When the
+cursed one acts,
+its HP drops to
+1.
+
+=== cardinfo_ana71
+Personality
+"Absorb"
+
+Drains HP equal
+to
+the damage it
+deals.
+
+=== cardinfo_ana72
+True power as a
+pair.
+
+=== cardinfo_ana73
+Personality
+"Spread"
+
+After a skill
+attack
+on 1 spot of the
+foe's field, hits
+all
+8 spots around it
+at -1 power.
+
+=== cardinfo_ana74
+Personality
+"Leave"
+
+Leaves the field
+after using a
+skill.
+
+=== c_psnl_nm_00
+2 Actions
+
+=== c_psnl_nm_01
+3 Actions
+
+=== c_psnl_nm_02
+Assist
+
+=== c_psnl_nm_03
+Once Only
+
+=== c_psnl_nm_04
+Play Dead
+
+=== c_psnl_nm_05
+Whiff
+
+=== c_psnl_nm_06
+Mimic
+
+=== c_psnl_nm_07
+Moody
+
+=== c_psnl_nm_08
+Devotion
+
+=== c_psnl_nm_09
+Greed
+
+=== c_psnl_nm_10
+Self-Destruct
+
+=== c_psnl_nm_11
+Self-Sacrifice
+
+=== c_psnl_nm_12
+Stone Curse
+
+=== c_psnl_nm_13
+Damage Curse
+
+=== c_psnl_nm_14
+Counter LV2
+
+=== c_psnl_nm_15
+Heal Up
+
+=== c_psnl_nm_16
+Seal
+
+=== c_psnl_nm_17
+Pair
+
+=== c_psnl_nm_18
+Rebirth
+
+=== c_psnl_nm_19
+Cuckoo
+
+=== c_psnl_nm_20
+Hollow
+
+=== c_psnl_nm_21
+Full Moon
+
+=== c_psnl_nm_22
+Sunrise
+
+=== c_psnl_nm_23
+Blessing Rain
+
+=== c_psnl_nm_24
+Lash Out
+
+=== c_psnl_nm_25
+Revive
+
+=== c_psnl_nm_26
+Leave
+
+=== c_psnl_nm_27
+Absorb
+
+=== c_psnl_nm_28
+Counter LV3
+
+=== c_psnl_nm_29
+Retreat
+
+=== c_psnl_nm_30
+Backstep
+
+=== c_psnl_nm_31
+Nullify
+
+=== c_act_hlp_25
+Raises power by
+1.
+
+=== c_act_hlp_37
+Cuts power taken
+by 1.
+
+=== c_act_hlp_38
+Cuts power taken
+by 1.
+
+=== c_act_hlp_39
+Halves power
+taken.
+
+=== c_act_hlp_40
+Cuts power taken
+by 1 and strikes
+back at 1 power.
+
+=== c_act_hlp_41
+Raises power by
+1.
+
+=== c_act_hlp_42
+Power becomes 2.
+
+=== c_act_hlp_43
+Lowers power by
+1.
+
+=== c_act_hlp_44
+Raises power by
+1,
+but takes 1
+damage
+when attacking.
+
+=== c_act_hlp_50
+Sometimes dodges
+attacks cleanly.
+
+=== c_act_hlp_52
+Takes another
+monster's form
+and abilities.
+
+=== c_act_hlp_53
+Takes Manatot's
+form and
+abilities.
+Effect is
+permanent.
+
+=== c_act_hlp_54
+Spartas unleashes
+its true power.
+Effect is
+permanent.
+
+=== c_act_hlp_56
+Can't act, but
+being attacked
+ends the effect.
+
+=== c_act_hlp_58
+Taunting the foe.
+
+=== c_act_hlp_59
+Can't use skills.
+
+=== c_act_hlp_60
+Skills cost
+double
+the stones.
+
+=== c_act_hlp_61
+Vanishes if it
+hasn't moved by
+next turn.
+
+=== c_act_hlp_62
+Can't move or
+escape.
+
+=== c_act_hlp_63
+Can attack any
+monster, wherever
+it is.
+
+=== c_act_hlp_64
+The 2 linked
+monsters take
+damage together.
+
+=== c_act_hlp_65
+Blocks all
+attacks.
+
+=== c_act_hlp_70
+Level can't
+change.
+
+=== c_act_hlp_72
+When it acts,
+its HP drops to
+1.
+
+=== c_act_hlp_73
+When it acts,
+2 stones are
+lost.
+
+=== c_act_hlp_74
+When it acts,
+its HP drops to
+1.
+
+=== c_act_hlp_75
+When it acts,
+2 stones are
+lost.
+
+=== c_act_hlp_78
+Spartas unleashes
+its true power.
+Effect is
+permanent.
+
+=== c_act_hlp_79
+Halves power
+taken.
+Works only once.
+
+=== c_act_hlp_89
+The Master's
+skill
+has been swapped.
+
+=== c_act_hlp_95
+A monster takes
+attacks aimed at
+the Master
+instead.
+
+=== c_act_hlp_100
+Raises power by
+2.
+
+=== c_act_hlp_101
+When it leaves
+the
+field, the Master
+takes 1 damage.
+
+=== c_ac2_hlp_58
+Attacking the foe
+taunting it comes
+first.
+
+=== c_rng_hlp_00
+Can attack 1
+space
+farther away.
+
+=== c_rng_hlp_01
+Can attack 2
+spaces
+farther away.
+
+=== c_rng_hlp_02
+Can attack 1 or 2
+spaces farther
+away.
+
+=== c_rng_hlp_03
+Can hit the spots
+beside 2 spaces
+ahead.
+
+=== c_rng_hlp_04
+Can hit the spots
+beside 2 spaces
+ahead, or 2
+spaces
+farther away.
+
+=== c_rng_hlp_05
+Reaches anywhere.
+
+=== c_rng_hlp_06
+Reaches anywhere
+if the target is
+a monster.
+
+=== c_rng_hlp_07
+Can attack 1
+space
+farther if
+nothing
+blocks the way.
+
+=== c_rng_hlp_08
+Can attack 1
+space
+farther if
+nothing
+blocks the way,
+but power drops.
+
+=== c_rng_hlp_09
+Attacks straight
+through. Power
+drops
+for farther
+targets.
+
+=== c_rng_hlp_10
+Can only attack
+to the left.
+
+=== c_rng_hlp_11
+Can only attack
+to the right.
+
+=== c_rng_hlp_12
+Pierces in a
+straight
+vertical line.
+
+=== c_rng_hlp_13
+Can attack the
+front row.
+
+=== c_rng_hlp_14
+Can attack the
+back row.

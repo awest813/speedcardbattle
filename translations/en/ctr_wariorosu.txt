@@ -1,0 +1,438 @@
+=== ctr_wariorosu_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f3d 1 wariorosu_n><f3d_tl 1>
+<f3d 2 wariorosu_02><f3d_tl 2>
+<f wariorosu_n><f3d_wa>
+Eek...!<k><p><f3d_o 0><f3d_i 1>
+H-hello...<k><p><f3d_o 1><f3d_i 2>
+Your voice was
+so loud, you<k><p>
+startled me~<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Um... You're a
+pro wrestler,<k><p>
+right?<k><p>
+<f wariorosu_n><f3d_wa>That's right~<k><p>
+<f satoru_n><f3d_wa>Huh...<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa>
+Ah!<k><p>
+You just thought
+something,<k><p>
+didn't you?<k><p>
+Something rude,
+right?<k><p>
+<f satoru_n><f3d_wa>Ah, no, well...<k><p>
+
+=== ctr_wariorosu_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa><shake 30>
+Hiiiieeee!!!<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+Ah, <wf 20>s-<wf 20><f3d_o 1><f3d_i 2>sorry...
+I'm really<k><p>
+timid...<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+But... even
+someone like me<k><p>
+in today's match<k><p>
+right after the
+opening bell, in<k><p>
+just two
+minutes, took a<k><p>
+three-count from
+my opponent...<k><p>
+
+=== ctr_wariorosu_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f wariorosu_n><f3d_wa>
+Hello.<k><p><f3d_of 1><f3d_on 2>
+Or rather,
+<pl>!<k><p>
+Why didn't you
+come watch my<k><p>
+match!?<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+<f wariorosu_n><f3d_wa>Please come, I'm
+begging you~<k><p>
+
+=== ctr_wariorosu_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f wariorosu_n><f3d_wa>
+Sigh...<wf 40><k><p><f3d_o 1><f3d_i 2>
+I lost my memory
+during the match<k><p>
+again...<k><p>
+This time, when
+I came to, I was<k><p>
+wearing the bell
+on my head...<k><p>
+
+=== ctr_wariorosu_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 wariorosu_n><f3d_tl 3><f3d_p 3 2>
+<f wariorosu_n><f3d_wa>
+<shake 10><pl>, you're
+amazing!<k><p>
+You really
+didn't lose your<k><p>
+memory
+<shake 5>during the<k><p>
+match!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Huh!?
+No way!!!<k><p>
+<f3d_o 0><f3d_i 3>
+<f wariorosu_n><f3d_wa>
+But thanks to
+being conscious,<k><p>
+I lost
+horribly...<k><p>
+
+=== ctr_wariorosu_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_wa>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f wariorosu_n><f3d_wa>
+Hello~<k><p>
+I lost again
+today, too...<f3d_o 1><f3d_i 2><k><p>
+
+=== ctr_wariorosu_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Let's begin!<k><p>
+<f3d_of 1><f3d_on 2>
+<f wariorosu_n><f3d_wa><shake 10>Eek!
+Y-yes!<k><p>
+
+=== ctr_wariorosu_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f wariorosu_n><f3d_wa>
+Is it because my
+spirit is weak<k><p>
+that I lose...?<k><p>
+<f satoru_n><f3d_wa>
+That has nothing
+to do with it~<k><p>
+Let's start the
+second match!<k><p>
+
+=== ctr_wariorosu_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Ngh...<k><p>
+<f wariorosu_n><f3d_wa>
+I'm sorry...
+someone like me<k><p>
+went and won...<k><p>
+
+=== ctr_wariorosu_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>One win, one
+loss! This is<k><p>
+the<k><p>
+deciding match!<k><p>
+<f wariorosu_n><f3d_wa>I don't feel
+like I can win<k><p>
+at<k><p>
+all...<k><p>
+
+=== ctr_wariorosu_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+It's a draw!
+Let's go one<k><p>
+more<k><p>
+round!<k><p>
+<f wariorosu_n><f3d_wa>
+If someone said
+"one more round"<k><p>
+in pro
+wrestling, it'd<k><p>
+be tragic...<k><p>
+
+=== ctr_wariorosu_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+<f3d_of 1><f3d_on 2>I wooon!!!!!<k><p>
+<f wariorosu_n><f3d_wa><shake 30>
+Hiiiiieeeeee!!!<k><p>
+
+=== ctr_wariorosu_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>.........<k><p>
+<f wariorosu_n><f3d_wa>
+I'm really
+sorry... It must<k><p>
+be some kind of
+mistake...<k><p>
+
+=== ctr_wariorosu_trade_start
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+Um... This is a
+bold request,<k><p>
+but<k><p>
+if you wouldn't
+mind,<k><p>
+could you trade
+my "%s"<k><p>
+for your
+"%s",<k><p>
+<pl>...<k><p>
+<f satoru_n><f3d_wa>
+Oh! Please wait
+a moment!<k><p>
+
+=== ctr_wariorosu_trade_please
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>I won't force
+you...<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_wariorosu_trade_ok
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+Thank you! I'll
+treasure it!<k><p>
+<f satoru_n><f3d_wa>
+Thank YOU!<k><p>
+
+=== ctr_wariorosu_trade_ng
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+I thought so...
+Because someone<k><p>
+like me got
+greedy...<k><p>
+<f satoru_n><f3d_wa>N-no, that's
+not...<k><p>
+
+=== ctr_wariorosu_byebye_01
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f wariorosu_n><f3d_wa>
+I'm a pro
+wrestler, and<k><p>
+yet<k><p>
+I'm terribly
+timid...<k><p>
+Because of that,
+my seniors are<k><p>
+always getting
+mad at me...<k><p><f3d_o 0><f3d_i 1>
+Today, too, I'm
+killing time<k><p>
+with<k><p>
+Card Hero like
+this<k><p>
+until my
+senior's mood<k><p>
+improves...<k><p>
+<f satoru_n><f3d_wa>Are you like
+that during<k><p>
+matches<k><p>
+too?<k><p>
+<f wariorosu_n><f3d_wa>
+About that...<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1>
+I don't remember
+anything during<k><p>
+a<k><p>
+match...<k><p>
+When I came to,<k><p>
+about three
+opposing<k><p>
+wrestlers<k><p>
+were being
+carried off on<k><p>
+stretchers...<k><p>
+Did I do
+that...?<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_wariorosu_byebye_02
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 wariorosu_02><f3d_tl 3><f3d_p 3 2>
+<f wariorosu_n><f3d_wa>Um... <pl>.<k><p>
+<f satoru_n><f3d_wa>Yes?<k><p>
+<f wariorosu_n><f3d_wa>
+Would you come
+watch my next<k><p>
+match...?<k><p>
+I want you to
+tell me what I<k><p>
+was like<k><p>
+during the
+match...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I see, sure.<k><p>
+<f3d_o 0><f3d_i 3>
+<f wariorosu_n><f3d_wa>Please watch
+from the very<k><p>
+front<k><p>
+row, okay?<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Uh...<k><p>
+
+=== ctr_wariorosu_byebye_03
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f wariorosu_n><f3d_wa>
+Honestly~<k><p>
+Because you
+didn't come<k><p>
+watch, <pl>,<k><p>
+I never did get
+to hear what I<k><p>
+was<k><p>
+like<f3d_o 0><f3d_i 2> back then,
+did I~<k><p><f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>What do you
+mean, back then?<k><p>
+<f wariorosu_n><f3d_wa>
+Apparently, this
+time,<k><p>
+I did something
+to the ring<k><p>
+announcer...<k><p>
+<f satoru_n><f3d_wa>!<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+When I came to,
+I was wearing a<k><p>
+bow<k><p>
+tie...<k><p>
+What on earth
+happened...?<k><p>
+
+=== ctr_wariorosu_byebye_04
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f wariorosu_n><f3d_wa>
+Why do I lose my
+memory during<k><p>
+matches...?<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Shall I put you
+under hypnosis?<k><p>
+<f wariorosu_n><f3d_wa><wf 20><f3d_o 0><f3d_i 1>Huh?<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+You probably
+won't lose your<k><p>
+memory anymore.<k><p>
+<f wariorosu_n><f3d_wa>
+Really!?
+P-please do!!<k><p>
+<f3d_wa>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Okay, here
+goes...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0><sof><s 4>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>.........<k><p><son><s -1>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Take this!<wf 30><k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa>For real?<k><p>
+<f satoru_n><f3d_wa>Please tell me
+how it went,<k><p>
+okay?<k><p>
+
+=== ctr_wariorosu_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Hypnosis...
+Shall I put you<k><p>
+under again?<k><p>
+<f wariorosu_n><f3d_wa>
+I thought about
+that too, but...<k><p><f3d_o 1><f3d_i 2>
+I'll pass after
+all...<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+No matter how
+much I win while<k><p>
+unconscious...<k><p>
+that's not
+real strength...<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Wariorosu...<wf 30>
+You've gotten<k><p>
+stronger...<k><p>
+
+=== ctr_wariorosu_byebye_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 wariorosu_n><f3d_tl 2><f3d_p 2 2><f3d_i 2>
+<f3d 3 wariorosu_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+Do your best in
+your matches!<k><p><f3d_o 0><f3d_i 1>
+The day will
+surely come when<k><p>
+you win as
+yourself!<k><p>
+<f wariorosu_n><f3d_wa>
+Thank you...<k><p><f3d_o 2><f3d_i 3>
+That inspires
+me...<k><p>

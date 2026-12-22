@@ -1,0 +1,74 @@
+=== ctr_kurama_greet_01
+<f3d 0 kurama_n><f3d_i 0><f3d_wa>
+<f kurama_n>
+I won't lose to
+you!<k><p>
+Prepare
+yourself!<k>
+
+=== ctr_kurama_battle_start1
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+I won't go easy
+on you!<k>
+
+=== ctr_kurama_battle_start2_win
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+I won't lose
+next time!<k>
+
+=== ctr_kurama_battle_start2_lose
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+This match is
+mine as well!<k>
+
+=== ctr_kurama_battle_start3
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+The one who wins
+in the end is<k><p>
+me!<k>
+
+=== ctr_kurama_battle_draw
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+It was a draw.
+One more battle!<k>
+
+=== ctr_kurama_battle_end_win
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+Kuuuu~!
+So frustrating!!<k>
+
+=== ctr_kurama_battle_end_lose
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+Ohohoho! That
+was a piece of<k><p>
+cake!!<k>
+
+=== ctr_kurama_trade_start
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+How about
+trading my<k><p>
+"%s" for<k><p>
+your "%s"?<k>
+
+=== ctr_kurama_trade_please
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+Will you trade
+with me?<k>
+
+=== ctr_kurama_trade_ok
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+Thank you! I'll
+take good care<k><p>
+of<k><p>
+it!<k>
+
+=== ctr_kurama_trade_ng
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+I see.
+That's a shame.<k>
+
+=== ctr_kurama_byebye_01
+<f3d 0 kurama_n><f3d_i 0><f3d_wa>
+<f kurama_n>
+Let's battle
+again sometime!<k>

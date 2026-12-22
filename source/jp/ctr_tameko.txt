@@ -1,0 +1,257 @@
+# ctr_tameko.txt: 21 entries, 1135 Japanese chars
+
+=== ctr_tameko_greet_01
+<f3d 0 tameko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tameko_01><f3d_tl 1>
+<f tameko_n><f3d_wa>
+ん？<wf 50><f3d_o 0><f3d_i 1>なんだ～
+キサラギ君じゃないんだども…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>は？<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+無理矢理テンションあげてくべ<k><p>
+<f3d_ca>
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 tameko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d_i 0><f3d_i 3>
+<wf 40><f3d_o 0><f3d_i 1>
+オラ、ふさこっていうだぁ！<k>
+牧場で働いてる１５歳の乙女だずら<k><p>
+<f3d_o 1><f3d_i 2>
+カードヒーロー始めたら
+芸能人になれるんじゃねぇべか…<k>
+<f3d_o 2><f3d_i 1>
+ってなわけで
+やってみることにしただぁ！<k><p>
+<f satoru_n><f3d_wa>
+まるで誰かさんみたいだな<k><p>
+
+=== ctr_tameko_greet_02
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f tameko_n><f3d_wa>またおめぇかぁ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+いっつもその抱えてるヤリが
+微妙に怖いんだけど…<k><p>
+<f tameko_n><f3d_wa>始めっぞ<k><p>
+
+=== ctr_tameko_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>………<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ど、どしたの？<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 tameko_n><f3d_tl 3><f3d_p 3 2>
+<f3d 4 tameko_03><f3d_tl 4><f3d_p 4 2>
+<f tameko_n><f3d_wa>
+キサラギ君には
+好きな人がいるらしいんだども…<k><p>
+<wf 30><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>そうなんだ…<k><p>
+<f tameko_n><f3d_wa>
+しょぼん…<wf 45><k><p><f3d_o 0><f3d_i 3>
+んだども、オラこんなことで
+めげないんだども…<wf 30><k><f3d_of 3><f3d_on 4>
+<shake 10><f3d_o 2><f3d_i 1>新しい恋を見つけるど～！！！<k><p>
+
+=== ctr_tameko_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tameko_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_02><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>こんちは<k><p>
+<f tameko_n><f3d_wa><wf 30><f3d_o 1><f3d_i 2>しょぼん…<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>…ど、どした？<k><p>
+<f tameko_n><f3d_wa>
+キサラギ君の好きな女が<k>
+オラが新しく狙ってる人のことを
+好きらしいんだども…<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>なんかややこしいなぁ…<k><p>
+
+=== ctr_tameko_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんちは～<k><p>
+<f tameko_n><f3d_wa>
+おらのサイン欲しいべか？
+もらうなら今のうちだで！<k><p>
+
+=== ctr_tameko_battle_start1
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>全力で行くべ！<k><p>
+<f satoru_n><f3d_wa>おぉ！<k><p>
+
+=== ctr_tameko_battle_start2_win
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f tameko_n><f3d_wa>
+オラの力は
+こんなもんじゃないんだども…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>よし！
+その力を見せてみろ！<k><p>
+
+=== ctr_tameko_battle_start2_lose
+<f3d 0 tameko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>このまま２勝させてもらうんだども！<k><p>
+<f satoru_n><f3d_wa>そうはさせないぜ！<k><p>
+
+=== ctr_tameko_battle_start3
+<f3d 0 tameko_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>
+<shake 10>むき～っ！
+最後は絶対勝っちゃるけんね！<k><p>
+<f satoru_n><f3d_wa>言語が変わってきてるよ<k><p>
+
+=== ctr_tameko_battle_draw
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>引き分けか<k><p>
+<f tameko_n><f3d_wa>
+オラともう１回バトルできるずらか
+おめぇ幸せもんだな<k><p>
+
+=== ctr_tameko_battle_end_win
+<f3d 0 tameko_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa><shake 20>きぃ～っ！！！
+次は勝つんだども！<k><p>
+<f satoru_n><f3d_wa>すごい顔…<k><p>
+
+=== ctr_tameko_battle_end_lose
+<f3d 0 tameko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>スカウトが来たらどうすべ～<k><p>
+<f satoru_n><f3d_wa>
+有名になっても
+俺のこと忘れないでね<k><p>
+
+=== ctr_tameko_trade_start
+<f3d 0 tameko_n><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+お願いがあるんだどもー<k><p>
+オラの「%s」と
+おめぇの「%s」<k><p>
+トレードしてくんねぇべかー<k><p>
+<f satoru_n><f3d_wa>トレードかー<k><p>
+
+=== ctr_tameko_trade_please
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>頼む！
+この通りだずら…<k><p>
+<f satoru_n><f3d_wa>そこまで言うなら…<k><p>
+
+=== ctr_tameko_trade_ok
+<f3d 0 tameko_02><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+やったど～
+おめぇ、いいヤツだあ！<k><p>
+<f satoru_n><f3d_wa>大事にしてね<k><p>
+
+=== ctr_tameko_trade_ng
+<f3d 0 tameko_03><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+<shake 10>むきーーーっ！！！
+フェイントずらか！<k><p>
+<f satoru_n><f3d_wa>ごめんごめん<k><p>
+
+=== ctr_tameko_byebye_01
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 tameko_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f tameko_n><f3d_wa>
+楽しかっただ～<wf 30><f3d_o 0><f3d_i 1>
+おめぇキサラギ君の次にイイ男だあ<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+サ、サンキュー…<wf 30><f3d_o 3><f3d_i 4>
+じゃ、また～<k><p>
+
+=== ctr_tameko_byebye_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>またやろうな！<k><p>
+<f tameko_n><f3d_wa>
+これはヤリじゃなくて
+フォークっていうだ<k><p>
+
+=== ctr_tameko_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tameko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 tameko_03><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+あんなに好きだったのに
+もう新しい恋に走るの？<k><p>
+<f3d_o 1><f3d_i 2>
+<f tameko_n><f3d_wa>実はもう１人
+狙ってる人がいるだ…<k><p>
+<f satoru_n><f3d_wa>誰？<k><p>
+<f3d_of 2><f3d_on 3>
+<f tameko_n><f3d_wa>
+<shake 10>そんなの
+簡単に教えられないんだども！<k><p>
+<f satoru_n><f3d_wa>
+………<k><p>
+
+=== ctr_tameko_byebye_04
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>
+オラもう恋愛には
+疲れたんだども…<k><p>
+<f satoru_n><f3d_wa>
+あのさー…<k>
+君はみんなのアイドルに
+なりたいんじゃなかったの？<k><p>
+<f3d_ca>
+<f3d 0 tameko_01><f3d_tl 0><f3d_on 0>
+<f tameko_n><f3d_wa>
+そうだけんども…<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+みんなのアイドルが
+恋愛なんかしてちゃダメじゃん<k><p>
+<f3d 0 tameko_n><f3d_tl 0><f3d_on 0>
+<f3d 1 tameko_03><f3d_tl 1>
+<f3d 2 tameko_02><f3d_tl 2>
+<f tameko_n><f3d_wa>
+！！！<wf 45><k><p>
+そ、そうだべよな！！！
+その通りだども！！！<k><p><f3d_of 0><f3d_on 1>
+<shake 10>オラは恋愛なんかしてちゃ
+いけねぇんだずら！！！<k><p><f3d_o 1><f3d_i 2>
+おめぇ…ありがとな！！！<k><p>
+
+=== ctr_tameko_byebye_05
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tameko_03><f3d_tl 2><f3d_p 2 2>
+<f tameko_n><f3d_wa>
+悪いけんども今日は
+おめぇと話してる暇はねぇだ！<k><p>
+<f3d_of 0><f3d_on 2>
+今から
+オーディションに行ってくるだ！<k><p>
+<f satoru_n><f3d_wa>
+行ってらっしゃい！
+受かるといいね～<k><p>

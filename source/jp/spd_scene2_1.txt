@@ -1,0 +1,103 @@
+# spd_scene2_1.txt: 4 entries, 498 Japanese chars
+
+=== sc2_1_msg_01
+<se 23><f haruka_n>
+失礼しま～す。<k><p>
+<f3d 0 haruka_01><f3d_ri 0><f3d_p 0 -1><f3d_tl 0><f3d_wa>
+<f3d 1 satoru_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1><f satoru_n><f3d_wa>
+失礼します。<k><p>
+<f haruka_n><bgm 112 0>あの～、先生。<k><p>
+<j sc2_1_msg_02>
+
+=== sc2_1_msg_02
+
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0>
+<f sensei_n><f3d_wa><se 32>
+ん？なんだ？
+２人そろって…<k><p>
+<f3d 0 haruka_01><f3d_tl 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+今日は
+先生にお願いがあって来たんです。<k><p>
+<f3d 0 sensei_n><f3d_tr 0><f3d_i 0>
+<f sensei_n><f3d_wa>
+なんだ？<k>
+テストのヤマなら教えないぞ。<k><p>
+<f3d 0 haruka_02><f3d_tl 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_tl 2><f3d_p 2 1>
+<f haruka_n><f3d_wa>
+違います。
+全然違います。<k><p>
+えっと…<k><p><se 32>
+<f sensei_n>………？<k><p>
+<f haruka_n>（<pl>…
+　<pl>言って、お願い）<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n>
+（俺か？
+　よ、よし…言うぞ）<k><p>
+<j sc2_1_msg_03>
+
+=== sc2_1_msg_03
+<f3d 0 satoru_02><f3d_on 0><f3d_tl><f satoru_n><f3d_wa>
+先生！<k>
+僕達、新しい部活動を
+始めようと思うんです。<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr><f sensei_n><f3d_wa>
+部活動？
+なんの部活だ。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa><se 19>
+カードヒーローです。<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+かーどひーろー？
+なんだね、それは。<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
+カードゲームです。
+今、すごく流行ってるんです。<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+先生は知らないぞ。<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+お願いします、先生！<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+う～ん…しかしねぇ
+部を始めるっていうのは<k>
+そんなに簡単なことじゃ
+ないんだよ？<k><p>
+そもそも
+なんで部を作る必要があるんだ？<k><p>
+<j sc2_1_msg_04>
+
+=== sc2_1_msg_04
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_05><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_16><f3d_p 3 -1><f3d_tl 3>
+<f3d_i 0><f3d_i 1><f haruka_n><f3d_wa>
+<bgm_stop 0><se 22>
+テレビに出たいんです。<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n>
+（お、おい…っ！）<k><p>
+<f3d_o 0><f3d_i 3>
+<f haruka_n><se 26>
+（はっ…！）<k><p>
+<f3d_of 2><f3d_of 3>
+<f3d 0 sensei_02><f3d_i 0><f3d_tr 0>
+<f3d 1 sensei_n><f3d_tr 1><f sensei_n><f3d_wa>
+テレビに出たい？<k><p>
+そんなチャラチャラした目的で<k>
+部活動を始める
+つもりだったのか！<k><p><f3d_o 0><f3d_i 1>
+それなら先生は認めんぞ！<k><p><f3d_ca>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+あ、え、えっと…
+それだけじゃなくって…<k><p>
+その…部活動を通して
+精神をきたえたり…とか…<k><p>
+<f3d 0 sensei_n><f3d_i 0><f3d_tr 0><f sensei_n><f3d_wa>
+ダメだダメだ。
+帰りなさい。<k><p>
+<f3d 0 haruka_04><f3d_i 0><f3d_p 0 -1><f3d_tl 0><f3d 1 satoru_12><f3d_i 1><f3d_p 1 1><f3d_tl 1><f satoru_n><f3d_wa>
+………<se 31><k><p>
+<sc scene2_2>

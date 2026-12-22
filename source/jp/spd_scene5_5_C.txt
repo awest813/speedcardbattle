@@ -1,0 +1,16 @@
+# spd_scene5_5_C.txt: 1 entries, 58 Japanese chars
+
+=== sc5_5_C_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n>あいこか<k><p>
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+イカだけにあいことはな<k><p>
+<f satoru_n><bgm_silent 0 0>
+（イカ関係無いと思う…）<k><p><bgm_silent 100 normal>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+もう１回、お願いします！<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n>受けて立とう！<k><p><bgm_stop normal>

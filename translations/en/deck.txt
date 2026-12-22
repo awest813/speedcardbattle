@@ -1,0 +1,182 @@
+=== rule_help_speed
+A deck of 10
+monster
+cards
+and 4 magic
+cards.
+A fast, exciting
+monster battle.
+
+=== rule_help_jr
+20 cards and 5
+Master HP.
+A deeper rule
+set!
+Your own avatar
+stands on the
+field.
+
+=== rule_help_sr
+20 cards and 5
+Master HP.
+The full-scale
+rule set!
+Masters can
+attack
+and
+use skills too.
+
+=== rule_help_pro
+30 cards and 10
+Master HP.
+The ultimate rule
+set!
+You can even use
+the
+forbidden Make
+Card...
+
+=== dedit_select_rule
+Choose a rule.
+
+=== dedit_select_deck
+Choose the deck
+to
+edit.
+
+=== dedit_clr
+Really clear it?
+
+=== dedit_clr_end
+Cleared deck %d.
+
+=== dedit_not_clr
+That deck cannot
+be
+cleared.
+
+=== dedit_copy_full
+Your deck slots
+are
+full.
+
+=== dedit_copy_end
+Copied to deck
+%d.
+
+=== dedit_menu_00
+Deck Edit Menu
+
+=== dedit_menu_01
+Change Master
+
+=== dedit_menu_02
+Rearrange Cards
+
+=== dedit_menu_03
+Empty the Deck
+
+=== dedit_menu_04
+Auto-Build All
+
+=== dedit_menu_05
+Auto-Finish
+
+=== dedit_menu_06
+Undo Changes
+
+=== dedit_menu_08
+Back
+
+=== dedit_decksort_00
+How should they
+be
+sorted?
+
+=== dedit_decksort_01
+Front>Back>M>S
+
+=== dedit_decksort_02
+HP High>Low
+
+=== dedit_decksort_03
+Rare High>Low
+
+=== dedit_decksort_04
+By ID
+
+=== dedit_decksort_05
+A to Z
+
+=== dedit_decksort_08
+Cards rearranged.
+
+=== dedit_empty_00
+Empty the deck?
+
+=== dedit_empty_01
+Deck emptied.
+
+=== dedit_recall_00
+Undo the changes
+to
+this deck?
+
+=== dedit_recall_01
+Deck restored.
+
+=== dedit_omakase_00
+Auto-build type?
+
+=== dedit_omakase_01
+Include ★8
+
+=== dedit_omakase_02
+Mostly skip ★8
+
+=== dedit_omakase_08
+Deck complete.
+
+=== dedit_omakase_09
+Shall I build a
+deck?
+
+=== dedit_omakase_10
+Shall I finish
+the
+deck?
+
+=== dedit_master_00
+Which Master?
+
+=== dedit_master_01
+Master changed.
+
+=== dedit_save_00
+Save the deck?
+
+=== dedit_save_01
+Deck saved.
+
+=== dedit_save_02
+Quit editing
+without
+saving the deck?
+
+=== dedit_select_use_deck
+Choose the deck
+to
+use in battle.
+
+=== dedit_select_opp_deck
+Choose the deck
+your opponent
+will
+use.
+
+=== dedit_ask_edit
+Edit this deck?
+
+=== dedit_exit_comp
+Please complete
+the deck.

@@ -1,0 +1,28 @@
+=== sc7_2_B_msg_01
+<f3d 0 makoto_03><f3d_i 0><f3d_tl 0>
+<f makoto_n><f3d_wa>
+<pl>-san!
+<pl>-san!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+Hah...!<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_tl 0><bgm 119 veryslow>
+<f makoto_n><f3d_wa>
+What's the
+matter? Sleeping<k><p>
+while standing
+up...<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+So it was a
+dream... That<k><p>
+was<k><p>
+close!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 makoto_05><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f makoto_n><f3d_wa>
+Let's start the
+battle!<k><p>
+<f satoru_n><f3d_wa>
+OK!
+I won't lose!<k><p><bgm_stop normal>

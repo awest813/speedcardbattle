@@ -1,0 +1,314 @@
+# ctr_mariko.txt: 21 entries, 1481 Japanese chars
+
+=== ctr_mariko_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 mariko_01><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>春…それは旅立ちの季節。<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>は？<k><p>
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 mariko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+たんぽぽさんは
+世界中にわたげを飛ばします。<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ポエムかー…<k><p>
+<f mariko_n><f3d_wa>
+夢をのせた
+たんぽぽさんのわたげは<k>
+わたしたちの心の中に
+はいってきます<wf 20>…<wf 20>…<wf 20>…<wf 45><f3d_o 0><f3d_i 3>耳から<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+やだ
+なんかやだ<k><p>
+
+=== ctr_mariko_greet_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは…<k><p>
+<f3d 0 mariko_01><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>夏…それは燃える恋の季節。<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>きた…！<k><p>
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 mariko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+７年もの長い間
+地面の中で眠っていたセミさんは<k>
+恋をしようと必死で鳴くのでした。<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>ふむ…<k><p>
+<f mariko_n><f3d_wa>
+森の真ん中の大きな木の幹には<k>
+セミさんの背中がスキマなく<f3d_o 1><f3d_i 3>
+びっしりと…<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+びっしりとか想像したくないんで
+やめてください！<k><p>
+
+=== ctr_mariko_greet_03
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>秋…それは実りの季節。<k><p>
+<f satoru_n><f3d_wa>
+あのー…<k>
+そのポエム毎回聞かされるの
+正直ツライんですけど<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+ミツルくんは、いつもの森で
+キノコさんをみつけて大喜び。<k><p>
+さっそく手をのばして
+カサに触れてみました。<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f mariko_n><f3d_wa>
+キノコのカサの表面には<k>
+まるで生き物のように
+うっすらと産毛が生えており…<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>うゎー…<k><p>
+
+=== ctr_mariko_greet_04
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>冬…それはぬくもりの季節。<k><p>
+<f satoru_n><f3d_wa>
+あのー
+はっきり言ってしまいますけど<k>
+あなたのポエムは
+気持ちが悪いんですよ<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+ミツルくんの飼っている
+ねこのミーコは寒がりさん。<k>
+こたつの中で丸まっています。<k><p>
+ミツルくんのおかあさんが
+言いました。<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+「ねぇミツル、猫の肉球の中には
+　何が入ってるか知ってる？」<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>いやな予感…<k><p>
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+「猫の肉球の中にはね<k><f3d_o 0><f3d_i 2>
+　生温かい水が入っているのよ」<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>うぇぇ…<k><p>
+
+=== ctr_mariko_greet_05
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>春…それは再会の季節。<k><p>
+<f satoru_n><f3d_wa>よろしくお願いしま～す<k><p>
+
+=== ctr_mariko_battle_start1
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mariko_n><f3d_wa>始まりはいつもリス…<k><p>
+<f satoru_n><f3d_wa>リス…<k><p>
+
+=== ctr_mariko_battle_start2_win
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f mariko_n><f3d_wa>蟹さんは負けず嫌いです。<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>そうなんですか…<k><p>
+
+=== ctr_mariko_battle_start2_lose
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mariko_n><f3d_wa>耐熱紙のように強くなりたい…<k><p>
+<f satoru_n><f3d_wa>微妙…<k><p>
+
+=== ctr_mariko_battle_start3
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f mariko_n><f3d_wa>小石さんは言いました。<k><p>
+<f3d_o 0><f3d_i 1>
+「じゃあ、じゃんけんで決めよう」<wf 60>
+<f3d_o 1><f3d_i 0>って<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>バトルで決めましょうね<k><p>
+
+=== ctr_mariko_battle_draw
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_n><f3d_p 2 2><f3d_tl 2>
+<f mariko_n>………………<k><p>
+<f satoru_n>どうしたんですか？<k><p>
+<f mariko_n>………………<k><p>
+<f satoru_n>引き分けだから
+もう１回ですよ<k><p>
+<f mariko_n>
+………………<wf 90>
+え！？<f3d_of 0><f3d_on 2>
+あ、すみません！<k><p>
+<f3d_of 2><f3d_on 0>
+今、一瞬
+素でした…<k><p>
+
+=== ctr_mariko_battle_end_win
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f mariko_n><f3d_wa>
+「負けたっていいんだよ。
+　君は悪くない」<k><p>
+蟹さんはその言葉に
+涙を流しました。<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ちょっといい話ですね<k><p>
+
+=== ctr_mariko_battle_end_lose
+<f3d 0 mariko_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mariko_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tr 3>
+<f mariko_n><f3d_wa>リスさんのしっぽ…<wf 60>
+のばしたら<f3d_o 0><f3d_i 1>けっこう長い<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>想像しちゃったじゃないですか！<k><p>
+
+=== ctr_mariko_trade_start
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>私の「%s」
+あなたの「%s」<k>
+いれかえてみたら
+不思議な音がする…<k><p>
+<f satoru_n><f3d_wa>あ、トレードですか？<k>
+ちょっと待っててください<k><p>
+
+=== ctr_mariko_trade_please
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>音を聴かせて…<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_mariko_trade_ok
+<f3d 0 mariko_n><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>どんな音がする？<k><p>
+<f satoru_n><f3d_wa>ゴリゴリとか
+そんなですかねぇ<k><p>
+
+=== ctr_mariko_trade_ng
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>涙さんはおバカさん…
+出てきちゃダメって言ったのに…<k><p>
+<f satoru_n><f3d_wa>泣いてるんですか！？<k><p>
+
+=== ctr_mariko_byebye_01
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_14><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+耳から入ってきた
+たんぽぽさんのわたげは<k><f3d_o 1><f3d_i 2>
+気管支から肺に入って<wf 30><f3d_o 2><f3d_i 3>
+根をはりめぐらせます。<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>
+わーっ
+もう聞きたく<f3d_lo 4>ないよーっ<k><p>
+
+=== ctr_mariko_byebye_02
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+夏が終わっていきます…。<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+森の小道に、恋に燃え尽きた
+セミさんのなきがらが<k>
+ぽつんと落ちています。<k><p>
+ミツルくんはそれに気づかず<k>
+うっかり足で
+ふみつぶしてしまいました。<k><p>
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1><sof><s 4>
+………………………<s -1><wf 40><f3d_of 1><f3d_on 2>カシュッ<wf 10><f3d_o 0><f3d_i 3><k><p><son>
+<f3d_o 3><f3d_i 4><f satoru_n><f3d_wa>音がリアル…<k><p>
+
+=== ctr_mariko_byebye_03
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+キノコをもぎとったミツルくんは
+びっくりしてしまいました！<k>
+だって
+キノコさんをひっくり返してみたら<k>
+カサの裏に<f3d_o 1><f3d_i 2>
+おびただしい数のひだが…<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+げげげっ！！！！！<k><p>
+
+=== ctr_mariko_byebye_04
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+「ミツル、今日はお鍋にしようか」<k>
+「わーい」<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+その時、こたつから
+ミーコが出てきました。<k><p>
+まだカラッポの鍋の中を<k>
+ミーコは興味深そうに
+のぞきこみました。<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+まりこのポエム…<k>
+おしまい。<k><p>
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1><f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+えーっ！？<k>
+おわり！？<k><p>
+
+=== ctr_mariko_byebye_05
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>ありがとうございました～<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>冬…それは別れの季節。<k><p>

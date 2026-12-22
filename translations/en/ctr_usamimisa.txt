@@ -1,0 +1,448 @@
+=== ctr_usamimisa_greet_01
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Oh, oh, huh?<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>Heh heh.<k><p>
+<f satoru_n><f3d_wa>You were at the
+reception desk<k><p>
+just now,
+weren't you?<k><p>
+<f3d 1 usamimisa_02><f3d_tl 1>
+<f usamimisa_n><f3d_wa>
+That was my
+older sister.<k><p><f3d_o 0><f3d_i 1>
+I'm her little
+sister, Misa~.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>You're
+identical!!!<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>Even our parents
+can't tell us<k><p>
+apart.<k><p>
+
+=== ctr_usamimisa_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+Welcome! Welcome
+to Center Mall!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hm?<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f usamimisa_n><f3d_wa>
+How was<f3d_o 0><f3d_i 2> it? Did
+I sound like<k><p>
+her?<k><p>
+It's my
+impression of my<k><p>
+big sister!<k><p>
+<f satoru_n><f3d_wa>Y-yes...<f3d_o 1><f3d_i 3> You
+sounded like<k><p>
+her...<k><p>
+
+=== ctr_usamimisa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+Yes!
+This is Usami,<k><p>
+in charge of
+Center Mall!<k><p>
+How may I help
+you today?<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>
+I always answer
+the phone like<k><p>
+this, you see.<k><p>
+Heh heh.<k><p>
+I'm the phone
+receptionist.<k><p>
+
+=== ctr_usamimisa_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Hello~<k><p>
+Did you come up
+with a good<k><p>
+prank<k><p>
+since then?<k><p>
+<f usamimisa_n><f3d_wa>
+Huh?
+A prank?<k><p>
+<f satoru_n><f3d_wa>
+Huh?
+I mean...<k><p>
+Using the fact
+that you're<k><p>
+twins<k><p>
+to surprise
+everyone...<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>Eh, eh, what are
+you talking<k><p>
+about?<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>Huh...?<k><p>
+
+=== ctr_usamimisa_greet_05
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+Still, you
+really are<k><p>
+identical!<k><p>
+I can see why
+even your<k><p>
+parents<k><p>
+can't tell you
+apart.<k><p>
+<f usamimisa_n><f3d_wa>
+Yes.
+But actually...<k><p>
+There is just
+one way to tell<k><p>
+us<k><p>
+apart.<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+What!? There's a
+difference?<k><p>
+<f usamimisa_n><f3d_wa>I'll tell you
+later.<k><p>
+
+=== ctr_usamimisa_greet_06
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f usamimisa_n><f3d_wa>
+Hello~<k><p>
+Did you figure
+it out? The<k><p>
+difference
+between my<k><p>
+sister<k><p>
+and me...<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hmm~... I still
+don't know...<k><p>
+
+=== ctr_usamimisa_battle_start1
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+Well then, we
+shall begin the<k><p>
+first round!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Let's do this!<k><p>
+
+=== ctr_usamimisa_battle_start2_win
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+First round:<k><p>
+<pl>-sama
+is the winner!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Thank you very
+much!<k><p>
+
+=== ctr_usamimisa_battle_start2_lose
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+First round:
+I am the winner!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_usamimisa_battle_start3
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+Since we each
+have one win and<k><p>
+one loss, I
+would like to<k><p>
+hold the<k><p>
+final match!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I won't lose!<k><p>
+
+=== ctr_usamimisa_battle_draw
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>
+Since it was a
+draw, we shall<k><p>
+have a rematch.<k><p>
+<f satoru_n><f3d_wa>You're always so
+calm...<k><p>
+
+=== ctr_usamimisa_battle_end_win
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Yay!<k><p>
+<f usamimisa_n><f3d_wa>
+Congratulations!<k><p>
+<pl>-sama
+is the winner!<k><p>
+
+=== ctr_usamimisa_battle_end_lose
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Gah...<k><p>
+<f usamimisa_n><f3d_wa>
+I am terribly
+sorry. I am the<k><p>
+winner.<k><p>
+
+=== ctr_usamimisa_trade_start
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+<pl>-sama.<k><p>
+If it is now, my
+"%s"<k><p>
+and
+<pl>-sama's<k><p>
+"%s"<k><p>
+I shall exchange
+them for free.<k><p>
+<f satoru_n><f3d_wa>Oh!?<k><p>
+
+=== ctr_usamimisa_trade_please
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>What will you
+do?<k><p>
+<f satoru_n><f3d_wa>Hmm, what should
+I do...<k><p>
+
+=== ctr_usamimisa_trade_ok
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+The trade is
+complete. Please<k><p>
+take good care
+of it!<k><p>
+<f satoru_n><f3d_wa>Heh heh.<k><p>
+
+=== ctr_usamimisa_trade_ng
+<f3d 0 usamimisa_01><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+The trade is not
+to be. What a<k><p>
+shame...<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_usamimisa_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+If you're that
+identical, you<k><p>
+could probably
+pull off all<k><p>
+sorts of pranks~<k><p>
+<f usamimisa_n><f3d_wa>Huh?<k><p>
+<f satoru_n><f3d_wa>
+Taking advantage
+of how identical<k><p>
+you are,<k><p>
+doesn't it seem
+like you could<k><p>
+surprise people
+in all sorts of<k><p>
+ways?<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>
+Ah! I see! I
+never thought of<k><p>
+that!<k><p>
+
+=== ctr_usamimisa_byebye_02
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>
+Um, about the
+prank you were<k><p>
+talking about
+before.<k><p>
+How about
+something like<k><p>
+this?<k><p>
+My sister makes
+ordinary small<k><p>
+talk with a
+customer, right?<k><p>
+<f satoru_n><f3d_wa>Yes.<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+Then, the next
+time she talks<k><p>
+to<k><p>
+that customer,<k><p>
+I switch places
+with her in<k><p>
+advance.<k><p>
+And then, the
+things they<k><p>
+supposedly
+talked about<k><p>
+last<k><p>
+time are
+completely not<k><p>
+understood,
+so...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Uh-huh... I
+see...<k><p>
+.........<wf 50> And?<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+Huh, that's all,
+though. Is it<k><p>
+not<k><p>
+very surprising?<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 2>
+I-I see...<k><p>
+Maybe we should
+think of a<k><p>
+different prank.<k><p>
+
+=== ctr_usamimisa_byebye_03
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+About the
+prank...<k><p>
+actually, I've
+come up with the<k><p>
+ultimate one!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Huh!
+What kind!?<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_on 0>
+<f usamimisa_n><f3d_wa>The two of us
+stand side by<k><p>
+side at the
+reception desk!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>!!!!!<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>Amazing, right?<k><p>
+<f satoru_n><f3d_wa>
+That's a bit...<k><p><f3d_o 1><f3d_i 2>
+Isn't that
+giving away the<k><p>
+punchline a
+little too<k><p>
+suddenly...<k><p>
+I think it's a
+waste...<k><p>
+<f usamimisa_n><f3d_wa>I see...<k><p>
+
+=== ctr_usamimisa_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Could you be the
+older sister?<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>No, it's me.<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+Oh, so that was
+just an act<k><p>
+earlier...<k><p>
+<f3d_o 2><f3d_i 1>
+<f usamimisa_n><f3d_wa>Did I surprise
+you a little?<k><p>
+
+=== ctr_usamimisa_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>So, what was the
+way to tell the<k><p>
+two of you
+apart?<k><p>
+<f usamimisa_n><f3d_wa>
+All right? Then
+please look very<k><p>
+closely at my
+face.<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<sof><s 8>
+<f satoru_n><f3d_wa>...............<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>...............<k><p>
+<son><s -1>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+Did you figure
+it out?<k><p>
+<f satoru_n><f3d_wa>I have no idea.<k><p>
+<f usamimisa_n><f3d_wa>
+Look carefully
+at my face and<k><p>
+memorize it,<k><p>
+then go to the
+reception desk<k><p>
+and look at my
+sister's face.<k><p>
+I'm sure you'll
+notice the<k><p>
+difference.<k><p><f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Where could it
+be~?<k><p>
+
+=== ctr_usamimisa_byebye_06
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>Goodbye~<k><p>
+<f satoru_n><f3d_wa>
+How is she
+different from<k><p>
+her older
+sister...<k><p>

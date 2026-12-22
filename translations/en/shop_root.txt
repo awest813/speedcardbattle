@@ -1,0 +1,45 @@
+=== shop_msg_welcome
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><s 0>
+Hey there,
+welcome. Welcome
+to Maruhige
+Shop!
+
+=== shop_help_05
+Booster Pack
+
+=== shop_help_06
+Single Cards
+
+=== shop_help_07
+Sell Cards
+
+=== shop_help_09
+Blend-kun
+
+=== shop_help_info_pack
+A bargain pack
+of 3 cards!
+Contents differ
+by series.
+
+=== shop_help_info_single
+Buy rare cards
+targeted just
+for you! Stock
+changes often,
+so check back.
+
+=== shop_help_info_sell
+Got any cards
+you don't need?
+We pay good
+prices for good
+cards.
+
+=== shop_help_info_blend
+Use mysterious
+recipes to make
+cards. You need
+a recipe to make
+one.

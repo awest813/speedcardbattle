@@ -1,0 +1,395 @@
+=== ctr_komai_greet_01
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Hello~!<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+Hey, we meet
+again! Do you<k><p>
+remember me?<k><p>
+<f3d_ca>
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_13><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 komai_n><f3d_i 4><f3d_p 4 2><f3d_tl 4>
+<f3d 5 komai_02><f3d_p 5 2><f3d_tl 5>
+<f satoru_n><f3d_wa>
+Of course I
+remember you!<k><p>
+Um...<f3d_o 0><f3d_i 1>Koma...<wf 60>
+<f3d_o 1><f3d_i 2>You're<k><p>
+Komai-san,<k><p>
+right?<k><p>
+<f3d_o 4><f3d_i 5>
+<f komai_n><f3d_wa>
+Ah, you
+remembered me.<k><p>
+Hahaha.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+The "Koma" part
+left a strong<k><p>
+impression, so
+it's easy to<k><p>
+remember.<k><p>
+
+=== ctr_komai_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 komai_02><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f komai_n><f3d_wa>
+Hey, we meet
+again. Do you<k><p>
+remember me?<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+Koma...<wf 60><f3d_o 2><f3d_i 0>
+Komai-san!<k><p>
+<f3d_o 1><f3d_i 3>
+<f komai_n><f3d_wa>Hahaha, you
+remembered me!<k><p>
+
+=== ctr_komai_greet_03
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 komai_01><f3d_p 4 2><f3d_tl 4>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f komai_n><f3d_wa>Hey, do you
+remember me?<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 0><f3d_i 2>
+I said I
+remember...<k><p>
+um...<wf 60>
+<f3d_o 2><f3d_i 3>
+Koma...<wf 30>Koma's...<k><p>
+<f3d_o 1><f3d_i 4>
+<f komai_n><f3d_wa>Is "Koma" really
+the only<k><p>
+impression I
+left?<k><p>
+
+=== ctr_komai_greet_04
+<f3d 0 satoru_01><f3d_on 0><f3d_tr 0>
+<f satoru_n>Komai-saaan!!!<k><p>
+<f3d 0 komai_n><f3d_on 0><f3d_tl 0>
+<f komai_n><f3d_wa>!?<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Phew.<k><p>
+This time, I
+wanted to say it<k><p>
+first.<k><p>
+<f komai_n><f3d_wa>
+Haha...<k><p>
+
+=== ctr_komai_greet_05
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_10><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 komai_n><f3d_i 2><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f komai_n><f3d_wa>Hey! It's Komai,
+the Koma guy.<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Hahaha...<k><p>
+
+=== ctr_komai_battle_start1
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>Shall we begin?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Please treat me
+well!<k><p>
+
+=== ctr_komai_battle_start2_win
+<f3d 0 komai_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>Maybe I really
+am in a slump...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>That was just
+luck!<k><p>
+
+=== ctr_komai_battle_start2_lose
+<f3d 0 komai_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>I actually won
+for once...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I won't lose
+next time!<k><p>
+
+=== ctr_komai_battle_start3
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 komai_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f komai_n><f3d_wa>
+The final match,
+huh...<k><p>
+My coach always
+used to say...<k><p><f3d_o 0><f3d_i 1>
+"You always
+choke in the big<k><p>
+moments."<k><p>
+<f satoru_n><f3d_wa>B-but<f3d_o 2><f3d_i 3> let's do
+our best!<k><p>
+
+=== ctr_komai_battle_draw
+<f3d 0 komai_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f komai_n><f3d_wa>A draw, huh...<k><p>
+<f satoru_n><f3d_wa>Let's go one
+more round!<k><p>
+
+=== ctr_komai_battle_end_win
+<f3d 0 satoru_10><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 komai_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>I-I won!<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>Congrats...<k><p>
+
+=== ctr_komai_battle_end_lose
+<f3d 0 komai_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 komai_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>No way... that I
+could win...<wf 48><k><p>
+<f3d_o 0><f3d_i 1>
+I'm honestly
+happy about it.<k><p>
+<f satoru_n><f3d_wa>
+Somehow, I'm
+happy too, like<k><p>
+it's my own
+win...<k><p>
+
+=== ctr_komai_trade_start
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>Oh, right!<k>
+If you'd like,<k><p>
+how about
+trading my<k><p>
+"%s" for<k><p>
+your "%s"?<k><p>
+<f satoru_n><f3d_wa>Oh! Please wait
+a moment!<k><p>
+
+=== ctr_komai_trade_please
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>What do you say?<k><p>
+<f satoru_n><f3d_wa>Um...<k><p>
+
+=== ctr_komai_trade_ok
+<f3d 0 komai_02><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>Thank you!<k><p>
+<f satoru_n><f3d_wa>You're welcome.<k><p>
+
+=== ctr_komai_trade_ng
+<f3d 0 komai_01><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+No... don't
+worry about it.<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_komai_byebye_01
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Komai-san, do
+you play<k><p>
+baseball?<k><p>
+<f komai_n><f3d_wa>How did you
+know?<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh, well...<k><p>
+<f3d 0 komai_02><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_n><f3d_tl 1>
+<f komai_n><f3d_wa>
+That's right.<k><p>
+I've been
+playing since<k><p>
+elementary<k><p>
+school, for a
+really long<k><p>
+time.<k><p>
+<f satoru_n><f3d_wa>Where do you
+play?<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>Center field.<k><p>
+<f satoru_n><f3d_wa>
+Huh.<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+Next time, would
+it be okay<k><p>
+if I came to
+watch one of<k><p>
+your<k><p>
+games?<k><p>
+<f komai_n><f3d_wa>
+I'd love to say
+"please come<k><p>
+watch," but<k><p>
+<f satoru_n><f3d_wa>But?<k><p>
+<f3d_oa>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+..............<wf 60><k><p>
+<f3d_o 0><f3d_i 1>I didn't make
+the starting<k><p>
+lineup<k><p>
+for the
+university<k><p>
+league this
+season...<k><p>
+<f satoru_n><f3d_wa>Let's change the
+subject!<k><p>
+
+=== ctr_komai_byebye_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 komai_01><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><f3d_wa>
+Komai-san, how
+long have you<k><p>
+been playing
+Card Hero?<k><p>
+<f komai_n><f3d_wa>
+Quite a long
+time.<k><p>
+I think it's
+been over seven<k><p>
+years<k><p>
+now...<k><p>
+But really, it's
+only been four.<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Huh, why is
+that?<k><p>
+<f3d_o 1><f3d_i 3>
+<f komai_n><f3d_wa>
+There was a time
+when I got stuck<k><p>
+in a slump and
+had to take a<k><p>
+break<k><p>
+for a while.<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f3d 2 satoru_03><f3d_tr 2>
+<f satoru_n><f3d_wa>.........<k><p>
+<f komai_n><f3d_wa>
+I was thinking
+maybe I'd just<k><p>
+quit like this,
+but<k><p>
+<f3d_o 0><f3d_i 1>
+I fell into a
+slump in<k><p>
+baseball<k><p>
+too...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Let's change the
+subject!<k><p>
+
+=== ctr_komai_byebye_03
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f3d 2 komai_02><f3d_tl 2>
+<f satoru_n><f3d_wa>Do you think you
+can get over<k><p>
+your<k><p>
+slump?<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>
+Get over it,
+huh...<k><p>
+Honestly, I'm
+always in a<k><p>
+slump...<k><p>
+<f3d_o 1><f3d_i 2>
+Whatever I do,
+I'm always<k><p>
+half-baked...<k><p>
+<f satoru_n><f3d_wa>
+No way! That's
+not true at all!<k><p>
+<f3d_o 2><f3d_i 0>
+<f komai_n><f3d_wa>You think so?<k><p>
+<f satoru_n><f3d_wa>
+In the first
+place, life<k><p>
+never goes
+smoothly all the<k><p>
+time!<k><p>
+<f3d_o 0><f3d_i 1>
+<f komai_n><f3d_wa>I wonder...<k><p>
+<f satoru_n><f3d_wa>
+It does! Just do
+your best!<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>Thank you...<k><p>
+<f3d_of 2>
+<f3d 0 satoru_03><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>I'm rooting for
+you, Komada-san!<k><p>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_03><f3d_on 0><f3d_tr 0>
+<f satpri_n><f3d_wa>
+I'll do my very
+best so that<k><p>
+Komada-san can
+become a<k><p>
+starter!<k><p>
+<f komai_n><f3d_wa>
+Hahaha, how are
+you going to<k><p>
+make<k><p>
+me a starter?<k><p>
+<f satoru_n>Leave it to me!<k><p>
+
+=== ctr_komai_byebye_04
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 komai_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>
+After that, I<k><p>
+went to a shrine
+and prayed<k><p>
+that you could
+become a<k><p>
+starter!<k><p>
+<f komai_n><f3d_wa>
+Huh... really?
+Which shrine was<k><p>
+it?<k><p>
+<f satoru_n><f3d_wa>Namamai Shrine!<k><p>
+<f3d_o 1><f3d_i 2>
+<f komai_n><f3d_wa>That's the god
+of severing<k><p>
+ties...<k><p>
+
+=== ctr_komai_byebye_05
+<f3d 0 komai_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f komai_n><f3d_wa>See ya!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Good luck with
+baseball!<k><p>

@@ -1,0 +1,341 @@
+# ctr_wariorosu.txt: 23 entries, 1607 Japanese chars
+
+=== ctr_wariorosu_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f3d 1 wariorosu_n><f3d_tl 1>
+<f3d 2 wariorosu_02><f3d_tl 2>
+<f wariorosu_n><f3d_wa>
+ひっ…！<k><p><f3d_o 0><f3d_i 1>
+あ、こ、こんにちは…<k><p><f3d_o 1><f3d_i 2>
+あんまりおっきい声だから
+びっくりしちゃいましたよ～<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+あのー…
+プロレスラーの方ですよね？<k><p>
+<f wariorosu_n><f3d_wa>そうです～<k><p>
+<f satoru_n><f3d_wa>へー…<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa>
+あ！<k><p>
+今、なんか思いましたね？<k>
+失礼なこと思いましたね？<k><p>
+<f satoru_n><f3d_wa>あ、いや、その…<k><p>
+
+=== ctr_wariorosu_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa><shake 30>
+ひいいいいいっっっ！！！<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+あ、<wf 20>す、<wf 20><f3d_o 1><f3d_i 2>すみません…
+僕、ほんとに臆病で…<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+でも…こんな僕でも<k>
+今日の試合<k>
+開始直後、たったの２分で
+相手から３カウント奪いました…<k><p>
+
+=== ctr_wariorosu_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f wariorosu_n><f3d_wa>
+こんにちは<k><f3d_of 1><f3d_on 2>
+っていうか<pl>さん！<k><p>
+なんで試合観に来て
+くださらなかったんですか！？<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>すみません…<k><p>
+<f wariorosu_n><f3d_wa>お願いしますよ～<k><p>
+
+=== ctr_wariorosu_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f wariorosu_n><f3d_wa>
+はあ…<wf 40><k><f3d_o 1><f3d_i 2>
+また試合中の記憶が
+ないんです…<k><p>
+今度は気がついたら
+ゴングをかぶってました…<k><p>
+
+=== ctr_wariorosu_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 wariorosu_n><f3d_tl 3><f3d_p 3 2>
+<f wariorosu_n><f3d_wa>
+<shake 10><pl>さん、すごいっす！<k><p>
+ほんとに試合中
+記憶<shake 5>なくさなかったっすよ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>え！？
+ウソ！！！<k><p>
+<f3d_o 0><f3d_i 3>
+<f wariorosu_n><f3d_wa>
+でも意識があったおかげで
+ボロボロに負けちゃいました…<k><p>
+
+=== ctr_wariorosu_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_wa>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f wariorosu_n><f3d_wa>
+こんにちは～<k>
+また今日も<f3d_o 1><f3d_i 2>負けちゃいました…<k><p>
+
+=== ctr_wariorosu_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>始めましょう！<k><p>
+<f3d_of 1><f3d_on 2>
+<f wariorosu_n><f3d_wa><shake 10>ひぃっ！
+は…はいっ！<k><p>
+
+
+=== ctr_wariorosu_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f wariorosu_n><f3d_wa>
+気持ちが弱いから
+負けてしまうんでしょうか…<k><p>
+<f satoru_n><f3d_wa>
+関係無いですよー
+２回戦始めましょう！<k><p>
+
+=== ctr_wariorosu_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>ぬぬっ…<k><p>
+<f wariorosu_n><f3d_wa>
+すみません…
+僕なんかが勝っちゃって…<k><p>
+
+=== ctr_wariorosu_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>１勝１敗！
+決勝戦ですね！<k><p>
+<f wariorosu_n><f3d_wa>全く勝てる気がしないっす…<k><p>
+
+=== ctr_wariorosu_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+引き分けですね！
+もう１回やりましょう！<k><p>
+<f wariorosu_n><f3d_wa>
+プロレスで
+もう１回とか言われたら悲惨です…<k><p>
+
+=== ctr_wariorosu_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_01><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+<f3d_of 1><f3d_on 2>勝ったーーーーー！！！！！<k><p>
+<f wariorosu_n><f3d_wa><shake 30>
+ひぃぃぃいっっっっっ！！！<k><p>
+
+=== ctr_wariorosu_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>………………<k><p>
+<f wariorosu_n><f3d_wa>
+ほんとすみません…
+きっと何かの間違いです…<k><p>
+
+=== ctr_wariorosu_trade_start
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+あの…
+あつかましいお願いなんですけど<k><p>
+よかったら
+僕の「%s」と<k>
+<pl>さんの
+「%s」を<k><p>
+交換してもらえないでしょうか…<k><p>
+<f satoru_n><f3d_wa>
+お！
+ちょっと待ってください！<k><p>
+
+=== ctr_wariorosu_trade_please
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>無理にとは言いませんので…<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_wariorosu_trade_ok
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+ありがとうございます！
+大切にします！<k><p>
+<f satoru_n><f3d_wa>
+こちらこそ
+ありがとうございます！<k><p>
+
+=== ctr_wariorosu_trade_ng
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+ですよね…
+僕なんかが欲を出したから…<k><p>
+<f satoru_n><f3d_wa>そ、そんな…<k><p>
+
+=== ctr_wariorosu_byebye_01
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f wariorosu_n><f3d_wa>
+僕、プロレスラーのくせに
+すごく気が弱いんです…<k><p>
+そのせいでいつも
+先輩に怒られてばっかり…<k><p><f3d_o 0><f3d_i 1>
+今日も先輩の機嫌が直るまで<k>
+こうしてカードヒーローで
+時間をつぶしてるんです…<k><p>
+<f satoru_n><f3d_wa>試合中もそんななんですか？<k><p>
+<f wariorosu_n><f3d_wa>
+それが…<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f3d 1 wariorosu_02><f3d_tl 1>
+試合中のことは覚えてないんです…<k><p>
+気がついたら<k>
+相手レスラーが３人ほど<k>
+担架で
+運ばれていくところだったり…<k><p>
+僕がやったんでしょうか…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_wariorosu_byebye_02
+<f3d 0 wariorosu_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 wariorosu_02><f3d_tl 3><f3d_p 3 2>
+<f wariorosu_n><f3d_wa>あのー…<pl>さん<k><p>
+<f satoru_n><f3d_wa>はい<k><p>
+<f wariorosu_n><f3d_wa>
+今度、僕の試合を
+観に来ていただけないでしょうか…<k><p>
+僕が試合中どんなだったか
+教えて欲しいんです…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>なるほど、いいですよ<k><p>
+<f3d_o 0><f3d_i 3>
+<f wariorosu_n><f3d_wa>一番前の席で観ててくださいね<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>え…<k><p>
+
+=== ctr_wariorosu_byebye_03
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f wariorosu_n><f3d_wa>
+も～<k><p>
+<pl>さんが
+観にきてくださらないから<k>
+あの時僕がどんなだったか<f3d_o 0><f3d_i 2>
+結局きけないじゃないですか～<k><p><f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>あの時というのは？<k><p>
+<f wariorosu_n><f3d_wa>
+どうやら僕、今度は<k>
+リングアナウンサーに
+何かしたらしいんですよ…<k><p>
+<f satoru_n><f3d_wa>！<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>
+気がついたら
+僕が蝶ネクタイをしていて…<k><p>
+いったい何があったんだろう…<k><p>
+
+=== ctr_wariorosu_byebye_04
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f wariorosu_n><f3d_wa>
+どうして試合中に記憶が
+なくなってしまうんでしょうか…<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1>
+<f satoru_n><f3d_wa>
+催眠術かけてあげましょうか<k><p>
+<f wariorosu_n><f3d_wa><wf 20><f3d_o 0><f3d_i 1>え？<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+たぶん記憶
+失わなくなりますよ<k><p>
+<f wariorosu_n><f3d_wa>
+ほんとですか！？
+お…お願いします！！<k><p>
+<f3d_wa>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>じゃ、いきますよ…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0><sof><s 4>
+<f satoru_n><f3d_wa>………………<k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_i 0>
+<f wariorosu_n><f3d_wa>………………<k><p><son><s -1>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>えいっ！<wf 30><k><p>
+<f3d 0 wariorosu_01><f3d_tl 0><f3d_on 0>
+<f wariorosu_n><f3d_wa>マジっすかー？<k><p>
+<f satoru_n><f3d_wa>どうだったかきかせてくださいね<k><p>
+
+=== ctr_wariorosu_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 wariorosu_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 wariorosu_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+催眠術…
+かけ直してあげましょうか？<k><p>
+<f wariorosu_n><f3d_wa>
+僕もそう思ったんですけど…<k><p><f3d_o 1><f3d_i 2>
+やっぱりいいっす…<k><p>
+<f3d_ca>
+<f3d 0 wariorosu_02><f3d_tl 0><f3d_i 0>
+意識が無い状態で
+いくら勝ったって…<k>
+そんなの
+本当の強さじゃないっすもん…<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ワリオロスさん…<wf 30>
+強くなりましたね…<k><p>
+
+=== ctr_wariorosu_byebye_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 wariorosu_n><f3d_tl 2><f3d_p 2 2><f3d_i 2>
+<f3d 3 wariorosu_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+試合、頑張ってくださいね！<k><f3d_o 0><f3d_i 1>
+きっと素で勝てる日が来ますよ！<k><p>
+<f wariorosu_n><f3d_wa>
+ありがとうございます…<k><f3d_o 2><f3d_i 3>
+はげみになるっす…<k><p>

@@ -1,0 +1,370 @@
+# ctr_kyoto.txt: 21 entries, 1928 Japanese chars
+
+=== ctr_kyoto_greet_01
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>ごきげんよう<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+こんにちは！<k><p>
+教頭先生も
+ここの会員だったんですね<k><p>
+お仕事はいいんですか？<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f kyoutou_n><f3d_wa>
+あなたが今こうして<k>
+ここに来られる時間帯である
+ということは<k>
+私の仕事が無い時間帯
+ということでしょう？<k><p>
+<f satoru_n><f3d_wa>なるほど…
+すごく納得できました。<k><p>
+<f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+あぁ…それにしても<k>
+あの男には
+本当に腹がたちます！<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>あの男？<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+いえ、いいのです。
+こちらの話です。<k><p>
+
+=== ctr_kyoto_greet_02
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>ごきげんよう<k><p>
+<f satoru_n><f3d_wa>
+こんにちは<k><p><f3d_of 1><f3d_on 2>
+教頭先生～<k>
+校長先生と何があったのか
+きかせてくださいよ～<k><p>
+気になって眠れませんよ～<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa>
+日本語がおかしいのです！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>日本語が…？<k><p>
+<f kyoutou_n><f3d_wa>再三注意しているにもかかわらず！<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+どんなことを
+おっしゃってたんですか？<k><p><f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>…後でお話しします。<k><p>
+
+=== ctr_kyoto_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+あぁ…もう…本当に
+つくづく腹がたちます。<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+また校長先生の日本語が
+おかしかったんですか？<k><p>
+<f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>
+「君、今日はなんか
+　フインキが違うね」<wf 30><k><p><f3d_of 2><f3d_on 0>
+ですって！<k><p>
+<f satoru_n><f3d_wa>
+ああ…
+ふんいきをフインキ…<k><p>
+<f3d_o 1><f3d_i 3>
+まあ
+そう聞こえがちなんで…<k><p>
+たまたま間違えて
+覚えてしまったんでしょうねぇ<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+それ以前に<k>
+「雰囲気が違う」など
+<shake 20>この私に向かって失敬な！<k><p>
+
+=== ctr_kyoto_greet_04
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>ごきげんよう<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+どうも…<k><p>
+えっと…なんでしたっけ…<k>
+今回、教えてもらえるのは…<k><p><f3d_o 0><f3d_i 1>
+窓が割れる原理でしたっけ…<k><p>
+<f kyoutou_n><f3d_wa>
+割れた窓の理論です。<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+１台の車を
+路上に放置します。<k><p>
+この時<k>
+通常の状態で置いておいても
+何も変化は起きません。<k><p>
+しかし
+たった１箇所窓を割っただけで…<k><p>
+<f satoru_n><f3d_wa>！<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_02><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+突然、通行人が<k>
+中の物を盗んだり、車を破壊したり
+などという行為を始めるのです。<k><p><f3d_o 0><f3d_i 2>
+何故だか考えてごらんなさい。<k><p>
+<f satoru_n><f3d_wa>ふむ…<k><p>
+
+=== ctr_kyoto_greet_05
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f kyoutou_n><f3d_wa>
+ごきげんよう…<wf 40><k><p>
+って、<shake 10><f3d_of 0><f3d_on 2>ちょっと！<f3d_of 1><f3d_on 3><k>
+<shake 10>あなたからあいさつなさい！<k><p>
+<f satoru_n><f3d_wa>
+は、<shake 5>はい、すみません！
+<shake 5>おはようございますっっっ！！！<k><p>
+
+=== ctr_kyoto_battle_start1
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>始めますよ！<k><p>
+<f satoru_n><f3d_wa>
+よろしくお願いします！<k><f3d_o 1><f3d_i 2>
+カミナリ落とさないでくださいね。<k><p>
+
+=== ctr_kyoto_battle_start2_win
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>…さっさと次へ行きますよ！<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>（怖くてうかつに勝てないな…）<k><p>
+
+=== ctr_kyoto_battle_start2_lose
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kyoutou_n><f3d_wa>少し頭を冷やしなさい<k><p>
+<f satoru_n><f3d_wa>そ、そうですね…<k><p>
+
+=== ctr_kyoto_battle_start3
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+ここまで来られたことは
+評価してあげましょう。<k><p><f3d_o 0><f3d_i 2>
+しかし、そう簡単に
+私を倒すことはできませんよ。<k><p>
+<f satoru_n><f3d_wa>（倒したことあるんだけどなぁ…）<k><p>
+
+=== ctr_kyoto_battle_draw
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>引き分けなんて珍しいですね～<k><p><f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa><shake 10>再戦です！<f3d_of 1><f3d_on 3><shake 10>
+さっさと準備なさい！<k><p>
+
+=== ctr_kyoto_battle_end_win
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<sof><s 4>
+<f satoru_n><f3d_wa>
+ははは…<k><p>
+<f kyoutou_n><f3d_wa>………………<k><p><son><s -1>
+
+=== ctr_kyoto_battle_end_lose
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kyoutou_n><f3d_wa>
+落ち込んではいけませんよ。
+あなたはじゅうぶん頑張りました。<k><p>
+<f satoru_n><f3d_wa>悔しい…<k><p>
+
+=== ctr_kyoto_trade_start
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+頑張ったごほうびに<k>
+私の「%s」と
+あなたの「%s」を<k><p>
+トレードしてあげてもよいですよ。<k><p>
+<f satoru_n><f3d_wa>
+トレードですか…
+ちょっと待ってくださいね！<k><p>
+
+=== ctr_kyoto_trade_please
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+この私が<k>
+トレードしてさしあげようと
+言っているのですよ？<k><p>
+考えるまでもないでしょう。<k><p>
+<f satoru_n><f3d_wa>えっと…<k><p>
+
+=== ctr_kyoto_trade_ok
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+よろしい。
+大切にするのですよ。<k><p>
+<f satoru_n><f3d_wa>ありがとうございます。<k><p>
+
+=== ctr_kyoto_trade_ng
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0><sof><s 4>
+<f kyoutou_n><f3d_wa>………………<k><p><son><s -1>
+<f satoru_n><f3d_wa>（怖いよ～…）<k><p>
+
+=== ctr_kyoto_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+あの～…<k><p>
+さっき言ってた「あの男」って
+誰のことですか？<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f kyoutou_n><f3d_wa>門広…<k><p>
+<f satoru_n><f3d_wa>カドヒロ…<k><p><f3d_o 0><f3d_i 1>
+<f kyoutou_n><f3d_wa>校長ですよ。<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>校長先生と
+何かあったんですか？<k><p>
+<f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+あの男、また私の…<wf 40><k><p><f3d_o 2><f3d_i 0>
+いえ、いいのです。<k>
+こちらの話です。<k><p><f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>う～ん…気になる<k><p>
+
+=== ctr_kyoto_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+校長先生の日本語が
+どんな風におかしかったんですか？<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f kyoutou_n><f3d_wa>
+保護者向けの書類にですよ！？<k><p><f3d_of 0><f3d_on 1><sof>
+「尚、雨天の場合、秋季大運動会は<k>
+　やむ<wf 30>お<wf 30>えず<wf 30>延期となります。」<k><p><f3d_of 1><f3d_on 0>
+と書いてあったのです！<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>やむをえず…じゃなくて<k>
+やむ<wf 30>お<wf 30>えず<wf 30>…ですか？<k><p><son>
+<f kyoutou_n><f3d_wa>
+仮にも公立中学の<k>
+「校長」という立場の
+人間なのですよ！？<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>うーん…<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+それだけじゃありません！
+この間なんて…<wf 60>いえ…<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+長くなってしまうので
+やめておきましょう。<k><p>
+<f satoru_n><f3d_wa>聞きたかったなぁ…<k><p>
+
+=== ctr_kyoto_byebye_03
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>
+本当に、あの人の日本語だけは
+なんとかしないといけません！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+まあ、でも<k>
+意味が通じるなら
+いいじゃないですか…<k><p>
+厳密なことは別に…<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa><shake 20>いけません！！！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 5>は、はいっ！！！<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_02><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+そういう小さなあやまちが<k>
+積もり積もって大きなあやまちを
+生み出すのです！！！<k><p>
+割れた窓の理論を
+知らないのですか！？<k><p>
+<f satoru_n><f3d_wa>なんですかそれ…<k><p>
+<f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>
+よろしい。
+では今度教えてさしあげましょう。<k><p>
+
+=== ctr_kyoto_byebye_04
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>
+ある外国の都市では<k>
+地下鉄駅構内の壁の落書きを
+キレイに落としただけで<k>
+犯罪が劇的に減少した
+という事例もあるのです。<k><p>
+<f satoru_n><f3d_wa>
+なるほどー<k><p>
+確かにポスターで呼びかけるより
+効果がありそうな感じするなぁ…<k><p><f3d_o 1><f3d_i 2>
+で、つまりそこから
+何が言いたいんでしたっけ…<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa><shake 20>
+正しい日本語を使いなさい！
+ということです！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+は、<shake 10>はい！<k>
+気をつけますっ！<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f3d 2 kyoutou_02><f3d_tl 2>
+<f kyoutou_n><f3d_wa>
+ふぅ～っ…<wf 60><f3d_o 0><f3d_i 1>
+ではまた。<k><p><f3d_o 1><f3d_i 2>
+ごきげんよう<k><p>
+
+=== ctr_kyoto_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>さようなら～<k><p>
+<f3d_of 1><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+目上の人にあいさつする時は
+頭を下げなさい！<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>す、すみません！<k><p>

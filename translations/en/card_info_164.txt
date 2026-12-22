@@ -1,0 +1,11 @@
+=== c_bat_hlp_164
+Using this card when the
+enemy has few stones
+left is as good as
+sealing their skill. Its
+cost of just 1 stone is
+also attractive. Never
+use it pointlessly.
+
+=== c_alias_hlp_164
+No Need to Seal

@@ -1,0 +1,52 @@
+# tournament_3_B.txt: 5 entries, 166 Japanese chars
+
+=== tournament_3_B_msg_01
+<f3d 0 satoru_12><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+………………初戦敗退<k><p>
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+残念だったね…。
+またおいで。<k><p>
+
+=== tournament_3_B_msg_02
+<f3d 0 satoru_12><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+………………全然ダメでした<k><p>
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+残念だったね…。
+またおいで。<k><p>
+
+=== tournament_3_B_msg_03
+<f3d 0 satoru_12><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+次回頑張ります………………<k><p>
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+残念だったね…。
+またおいで。<k><p>
+
+=== tournament_3_B_msg_04
+<f3d 0 satoru_12><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+惜しかった………
+いや………惜しかった<k><p>
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+残念だったね…。
+またおいで。<k><p>
+
+=== tournament_3_B_msg_05
+<f3d 0 satoru_12><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><shake 10>
+………………<k><p>
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kurama_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f kurama_n><f3d_wa>
+残念だったね…。
+またおいで。<k><p>

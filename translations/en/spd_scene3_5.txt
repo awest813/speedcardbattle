@@ -1,0 +1,22 @@
+=== sc3_5_msg_01
+<f_hat tokita_n>If I win, then
+naturally I'll<k><p>
+be<k><p>
+taking the
+president's<k><p>
+seat!<k><p>
+<excmd cam_default>
+<f haruka_n><pl>, you
+absolutely can't<k><p>
+lose, okay!<k><p>
+<f satoru_n>O-okay!<k><p>
+
+=== sc3_5_msg_02
+<f haruka_n><se 26>No way! It
+exploded!<k><p>
+<f_hat tokita_n>My pride and joy
+is <cd 8>'s<k><p>
+explosion
+attack!<k><p>
+<f satoru_n>But it blew
+itself up!<k><p>

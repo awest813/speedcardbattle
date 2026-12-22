@@ -1,0 +1,63 @@
+# ctr_kurama.txt: 13 entries, 226 Japanese chars
+
+=== ctr_kurama_greet_01
+<f3d 0 kurama_n><f3d_i 0><f3d_wa>
+<f kurama_n>
+あなたには負けないわ！<k><p>
+覚悟なさい！<k>
+
+=== ctr_kurama_battle_start1
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+手加減しないわよ！<k>
+
+=== ctr_kurama_battle_start2_win
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+次は負けないわ！<k>
+
+=== ctr_kurama_battle_start2_lose
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+この勝負もいただきね！<k>
+
+=== ctr_kurama_battle_start3
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+最後に勝つのは私よ！<k>
+
+=== ctr_kurama_battle_draw
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+引き分けだったね。
+もう１回バトルだよ！<k>
+
+=== ctr_kurama_battle_end_win
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+く～～～！
+くやしいわ！！<k>
+
+=== ctr_kurama_battle_end_lose
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+お～ほっほっ
+おちゃのこさいさいだわ！！<k>
+
+=== ctr_kurama_trade_start
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+私の「%s」と
+あなたの「%s」を
+交換しない？<k>
+
+=== ctr_kurama_trade_please
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+交換してくれる？<k>
+
+=== ctr_kurama_trade_ok
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+ありがとう！
+大切にするわ！<k>
+
+=== ctr_kurama_trade_ng
+<f kurama_n> <f3d 0 kurama_n> <f3d_i 0> <f3d_wa>
+そうなの。
+残念だわ。<k>
+
+=== ctr_kurama_byebye_01
+<f3d 0 kurama_n><f3d_i 0><f3d_wa>
+<f kurama_n>
+またバトルしましょうね！<k>

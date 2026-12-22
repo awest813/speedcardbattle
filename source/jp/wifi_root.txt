@@ -1,0 +1,357 @@
+# wifi_root.txt: 73 entries, 2277 Japanese chars
+
+=== wifi_msg_top
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+メニューを選択してください。
+
+=== wifi_msg_menu
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Wi-Fiモードへようこそ！
+メニューを選択してください。
+
+=== wifi_msg_menu_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Ｗｉ－Ｆｉモードへようこそ！
+ダウンロードが可能です。
+
+=== wifi_msg_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+トモダチコードの
+確認や登録ができます。
+
+=== wifi_msg_connect
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Wi-Fiコネクションに
+接続します。
+
+=== wifi_msg_connect_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+接続しています
+
+=== wifi_msg_connect_stop_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+接続を中止しています
+
+=== wifi_msg_connect_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ダウンロードできるファイルを
+探しています
+
+=== wifi_dw_connect
+接続しますか？
+
+=== wifi_dw_cut
+通信を終了しますか？
+
+=== wifi_button_battle
+Wi-Fiツウシン
+
+=== wifi_button_friend_code
+トモダチコード
+
+=== wifi_button_setting
+Wi-Fiセッテイ
+
+=== wifi_button_free_battle
+フリーバトル
+
+=== wifi_button_friend
+トモダチ
+
+=== wifi_button_download
+ダウンロード
+
+=== wifi_button_friend_check
+カクニン
+
+=== wifi_button_friend_add
+トウロク
+
+=== wifi_button_friend_list
+リスト
+
+=== wifi_msg_download
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ダウンロードの内容です。
+
+=== wifi_msg_download_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ダウンロードしています
+
+=== wifi_msg_download_cancel_wait
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ダウンロードを
+取り消しています
+
+=== wifi_msg_download_cancel
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Ｗｉ-Ｆｉメニューに戻ります。
+
+=== wifi_msg_download_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ダウンロードが終わりました。
+
+=== wifi_dw_download_card
+カードを受信できます。
+ダウンロードしますか？
+
+=== wifi_dw_download_deck
+デッキを受信できます。
+ダウンロードしますか？
+
+=== wifi_dw_download_recipe
+%sのレシピを
+ダウンロードしますか？
+
+=== wifi_dw_download_mail
+新着メールがあります。
+ダウンロードしますか？
+
+=== wifi_dw_download_cancel
+ダウンロードをやめました。
+
+=== wifi_dw_download_failure
+ダウンロードに失敗しました。
+
+=== wifi_dw_download_deck_ok
+%sを手に入れました！
+「オプション」の
+「モラッタデッキ」で確認できます。
+
+=== wifi_dw_download_recipe_ok
+%sのレシピを入手しました！
+「カードショップ」の
+「ブレンドくん」で確認できます。
+
+=== wifi_dw_download_mail_ok
+新着メールを受信しました！
+「オプション」の「メール」で
+確認することができます。
+
+=== wifi_dw_download_card_over
+もう持ちきれなかったカードは
+マルヒゲ屋が買い取りました。
+
+=== wifi_dw_download_deck_over
+モラッタデッキがいっぱいです。
+いらないデータを消してから、
+再度、ダウンロードしてください。
+
+=== wifi_msg_check_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+<color 1>あなたのトモダチコード<color 0>です。
+
+=== wifi_dw_no_userdata
+トモダチコードがありません。
+Wi-Fiコネクションに接続すると
+トモダチコードが作成されます。
+
+=== wifi_msg_add_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+お友達から教えてもらった
+<color 1>トモダチコード<color 0>を入れてください。
+
+=== wifi_dw_add_fail
+トモダチコードが違います。
+
+=== wifi_dw_add_success
+リストの%dに登録しました。
+
+=== wifi_dw_add_multiple
+すでに登録されています。
+
+=== wifi_dw_add_mine
+自分のトモダチコードは
+登録できません。
+
+=== wifi_msg_list_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ここではトモダチを確認したり
+リストからクリアしたりできます。
+
+=== wifi_dw_clear_ask
+本当にクリアしてよろしいですか？
+
+=== wifi_dw_clear
+クリアしました。
+
+=== wifi_flow_delete_info
+DS本体のWi-Fiユーザー情報が
+消えた可能性があります。
+Wi-Fiコネクション設定で
+接続先の設定をご確認ください。
+
+=== wifi_flow_connect_check
+Wi-Fiコネクションに接続しますか？
+
+=== wifi_flow_save_info_check
+Wi-Fiコネクションでは、DSカードと
+DS本体をセットで扱います。
+DSカードにDS本体のWi-Fiユーザー
+情報を保存して、Wi-Fiコネクションに
+接続しますか？
+
+=== wifi_flow_save_info_ok
+このDS本体のWi-Fiユーザー情報を
+DSカードに保存しました。
+今後のWi-Fiコネクションへの接続は、
+このDS本体をお使いください。
+
+=== wifi_flow_difference_info
+DS本体とDSカードの
+Wi-Fiユーザー情報がちがうため
+Wi-Fiコネクションに接続できません。
+
+=== wifi_flow_update_check
+DSカードに保存されている
+Wi-Fiユーザー情報を更新しますか？
+Wi-Fiユーザー情報を更新すると
+Wi-Fiコネクションでこれまで
+お使いになっていたデータは
+失われてしまいます。
+
+=== wifi_dw_update_check
+更新すると、Wi-Fiコネクションで
+お使いになられていたデータや
+トモダチリストは失われてしまいます。
+また、友達とこれから取得する
+あなたの新しいトモダチコードを
+もう一度交換する必要があります。
+
+=== wifi_flow_update_check2
+本当に更新してもよろしいですか？
+
+=== wifi_flow_connect_wait
+Wi-Fiコネクションに接続しています。
+しばらくお待ちください。
+
+=== wifi_flow_disable_name
+お使いの名前では
+Wi-Fiコネクションを利用できません。
+名前を変更して
+接続しなおしてください。
+
+=== wifi_flow_disconnect_check
+Wi-Fiコネクションから切断しても
+よろしいですか？
+
+=== wifi_flow_disconnect_wait
+Wi-Fiコネクションから
+切断しています。
+
+=== wifi_flow_disconnect_ok
+Wi-Fiコネクションから
+切断しました。
+
+=== wifi_msg_error_cut
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+エラーが発生しました。
+「ＯＫ」をタッチしてください。
+
+=== wifi_msg_error_fatal
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+エラーが発生しました。
+電源を切ってください。
+
+=== wifi_msg_error_name
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ログインできませんでした。
+「ＯＫ」をタッチしてください。
+
+=== wifi_error_00
+Wi-Fiコネクションに
+接続できません。
+詳しくはガイドブックを
+ご覧ください。
+エラーコード：%d
+
+=== wifi_error_01
+Wi-Fiコネクションが混み合っているか
+サービスが停止しているために
+接続できません。
+しばらく待ってやり直してください。
+エラーコード：%d
+
+=== wifi_error_02
+お客様のWi-FiコネクションIDは長い間
+使用されなかったため削除されました。
+詳しくはガイドブックをご覧ください。
+エラーコード：%d
+
+=== wifi_error_03
+このソフトの
+Wi-Fiコネクションサービスは
+終了しました。
+ご利用ありがとうございました。
+エラーコード：%d
+
+=== wifi_error_04
+アクセスポイントが混み合っているため
+接続できません。
+しばらく待ってやり直してください。
+エラーコード：%d
+
+=== wifi_error_05
+アクセスポイントが見つかりません。
+アクセスポイントに近づいて
+もう一度おためしください。
+エラーコード：%d
+
+=== wifi_error_06
+接続できるアクセスポイントが
+見つかりません。
+Wi-Fiコネクション設定で
+接続先の設定をご確認ください。
+エラーコード：%d
+
+=== wifi_error_07
+ニンテンドーWi-Fiコネクタに
+接続できません。
+Wi-Fiコネクション設定で
+ニンテンドーWi-Fiコネクタの
+接続をご確認ください。
+エラーコード：%d
+
+=== wifi_error_08
+Wi-Fiコネクションに
+接続できません。
+Wi-Fiコネクション設定で
+接続先の設定をご確認ください。
+エラーコード：%d
+
+=== wifi_error_09
+相手からの応答がありません。
+既に相手がWi-Fiコネクションに
+接続していないか、
+相手のトモダチリストから
+登録がなくなった可能性があります。
+エラーコード：%d
+
+=== wifi_error_10
+通信エラーによって
+Wi-Fiコネクションから
+切断されました。
+エラーコード：%d
+
+=== wifi_error_11
+通信エラーが発生しました。
+エラーコード：%d

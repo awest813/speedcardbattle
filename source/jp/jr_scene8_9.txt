@@ -1,0 +1,157 @@
+# jr_scene8_9.txt: 5 entries, 783 Japanese chars
+
+=== sc8_9_msg_01
+<bgm 100 120>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+いや～っ
+まさかほんとに優勝しちゃうとはね<k><p>
+<f satoru_n><f3d_wa>教頭先生びっくりすんだろうな！<k><p>
+<f haruka_n><f3d_wa>
+マルヒゲ屋のおじさんもびっくり
+するだろうね！<k><p>
+<bgm_stop 0><f kiriwo_n><f3d_wa><pl>君<k><p>
+<jump sc8_9_msg_02>
+
+=== sc8_9_msg_02
+<bgm 127 0>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_03><f3d_tl 1>
+<f satoru_n><f3d_wa>あ、キリヲ…<k><p>
+<f kiriwo_n><f3d_wa>優勝おめでとう<k><p>
+<f satoru_n><f3d_wa>サ、サンキュー<k><p>
+<f kiriwo_n><f3d_wa>君達に渡したいものがあるんだ<k><p>
+<f haruka_n><f3d_wa>なになにー？<k><p>
+<f3d_o 0><f3d_i 1>
+<f kiriwo_n><f3d_wa>これ…
+いつか渡せなかったカードだよ<k><p>
+<j_c sc8_9_msg_03>
+
+=== sc8_9_msg_03
+<excmd show_card_p 0 76 0> 
+<f3d_ca>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<shake 10>あーっ！！！<k><p>
+これは<k>
+<pl>が草むらに
+投げ捨てた超レアカード！！！<k><p>
+探してきてくれたの！？<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+まあね<k><p>
+それ、けっこう
+お気に入りのカードだったんだぜ<k><p>
+滅多に手に入らない
+デザイン違いのカードなんだ<k><p>
+大事にしてくれよな<k><p>
+<f3d_ca>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa>
+<shake 10>きゃーーーーーっ！！！
+ありがとーーーっっっ！！！<k><p>
+<f3d_o 0><f3d_i 1>
+<pl>は
+いらないんだったよね！<k><p>
+これは私がもらっておくから！<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+おい、ちょっと待て！<wf 40><k>
+<f3d_tl 2><f3d_o 3><f3d_i 2>
+俺もやっぱり…<wf 40>欲しい…<k><p>
+<excmd close_card>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_05><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+ふふっ…<wf 50>
+<f3d_o 0><f3d_i 1>
+あははははっ<k><p>
+<f3d_of 1>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>な、なんだよ～<k><p>
+<jump sc8_9_msg_03_02>
+
+=== sc8_9_msg_03_02
+<f3d 0 kiriwo_05><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_03><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+いやいや、<wf 20>ごめ<f3d_o 0><f3d_i 1>ん<k><p>
+たしか２人分って約束だったよね？<k><p>
+だから
+ちゃんともう１枚持ってきたんだ<k><p>
+<f haruka_n>
+え！
+ほんと！？<k><p>
+<excmd show_select_card_p>
+<f kiriwo_n>
+そっちもデザイン違いだよ<k><p>
+超レアカードを
+２枚も人にあげるなんて<k>
+普通ありえないぜ？<k><p>
+でも君達は特別だからな…<k><p>
+<f satoru_n>
+ほんとにいいのか？
+ありがとな…<k><p>
+<excmd close_card>
+<f3d 0 satoru_n><f3d_tl 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 haruka_01><f3d_tr 1><f3d_p 1 -1><f3d_i 1>
+<f3d 2 satoru_11><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+ハルカはどっちがいいんだ？<k><p>
+お前がキリヲに頼んでくれて
+もらえたカードだし…<k><p>
+先に選んでいいぜ！<k><p>
+<f haruka_n>
+ううん<k>
+私はいいの<k><p>
+２枚とも<pl>にあげる！<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n>
+え！なんで！？
+あんなに欲しがってたのに！？<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f haruka_n>
+優勝できたの
+<pl>のおかげだもん…<k><p>
+それは私からの
+「ありがとう」の気持ち！<f3d_o 0><f3d_i 1><k><p>
+<f satoru_n>！！！<k><p>
+<jump sc8_9_msg_04>
+
+=== sc8_9_msg_04
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+あ、そうだ！<k><p>
+もう１枚ずつ
+渡したいカードがあるんだった<k><p>
+<excmd show_card_lb 0 3 4 0>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+何？これ
+ブラックマスターって…<k><p>
+<f satoru_n><f3d_wa>
+俺のはホワイトマスターって
+書いてある…<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+それは
+俺からの挑戦状みたいなものだ<k><p>
+それを持って
+今度会いに来てくれ<k><p>
+<excmd close_card>
+じゃあね…
+また会おう！<k><p><f3d_o 0><f3d_wa><bgm_stop slow>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>？？？<k><p>
+<f satoru_n><f3d_wa>？？？<k><p><fo_a 180><fw>

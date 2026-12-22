@@ -1,0 +1,56 @@
+# spd_scene5_4.txt: 2 entries, 304 Japanese chars
+
+=== sc5_4_msg_01
+<bgm 125 slow>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 12>
+１人目、軽く撃破だね！<k>
+<pl>、強いじゃん！
+イカしてる～<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><se 13><bgm_silent 0 0>「イカ」がなんだって！？<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+へっ！？<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>コギャルだかマゴギャルだか
+知らないが<k><p>
+気安く呼ばないでもらいたい…<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+す、すみません…<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><bgm_silent 100 normal>
+あの、あなたは…いったい<k><p>
+<f3d 0 kurama_n><f3d_ri 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+紹介しよう。<k>
+彼はイカを愛する男
+<se 33>通称イカ男さんだ。<k><p>
+<f3d_oa>
+<j sc5_4_msg_02>
+
+=== sc5_4_msg_02
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+なんで
+そんなカッコしてるんですか？<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+イカのことを知るためには<k>
+まず自身がイカになることが
+重要だと考えた次第で…<k><p><bgm_silent 65 fast>
+<f_of><center>おとうちゃ～ん<k><p><l_l>
+<f ika_n>どうした息子！<k><p><center>
+<f_of>前がよく見えないよ～<k><p><l_l>
+<f ika_n>い、いい加減、慣れなさい！<k>
+<s 4>いいかげ…<wf 60>い…イカげん慣れなさ…<wf 45><s -1>
+って…もういいや…<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><bgm_silent 100 normal>………<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n>さ、バトルだ！
+<se 13>イカデッキの強さを思い知れ！<k><p><bgm_stop normal>

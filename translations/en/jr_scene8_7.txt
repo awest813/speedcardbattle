@@ -1,0 +1,182 @@
+=== sc8_7_msg_01
+<bgm_s 0><se 15>
+<f3d 0 makoto_01><f3d_i 0><f3d_tr 0>
+<f makoto_n><f3d_wa>
+F-f-f-finally,
+it's the<k><p>
+finals...<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0>
+<f tokita_n><f3d_wa>This is crazy...
+We finally made<k><p>
+it this far!<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+<pl>!? It's
+the finals! What<k><p>
+do<k><p>
+we do!?<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0><se_s 15 80>
+<f satoru_n><f3d_wa>.........<k><p>
+<f haruka_n><f3d_wa>.........<k><p>
+<f3d 0 ichijo_02><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+All right...
+everyone!<k><p>
+Once you've
+steeled<k><p>
+yourselves, we
+go in the usual<k><p>
+order!<k><p><win_off><fo_a 180><fw>
+<jump sc8_7_msg_02>
+
+=== sc8_7_msg_02
+<excmd bgload_main bg_29 0><bgoff_sub>
+<excmd msgobj_on sc8_7_result>
+<bgm 78 0><fin_all 60><fw>
+<se 42><ex mo_ad_r 108 110 1><ex mo_ad 128 110 2><ex mo_ad_l 148 110 3><wf 60>
+<se 43><ex mo_ad_r 108 90 4><ex mo_ad 128 90 5><ex mo_ad_l 148 90 6><wf 60>
+<se 44><ex mo_ad_r 108 70 7><ex mo_ad 128 70 8><ex mo_ad_l 148 70 9><wf 60>
+<se 45><ex mo_ad_r 108 50 10><ex mo_ad 128 50 11><ex mo_ad_l 148 50 12><wf 60>
+<jump sc8_7_msg_03>
+
+=== sc8_7_msg_03
+<f haruka_n><f3d_wa><win_on><pl>...It's
+finally time...<k><p>
+<f ichijo_n><f3d_wa>I believe in
+your strength,<k><p>
+<pl>-kun...<k><p>
+<f makoto_n><f3d_wa>This will decide
+everything...<k><p>
+<f tokita_n><f3d_wa>Go and finish
+it!!!<k><p>
+<win_off><wf 80>
+<se 46><ex mo_ad_r 108 30 13><ex mo_ad 128 30 14><ex mo_ad_l 148 30 15><wf 60>
+<f satoru_n><f3d_wa><win_on>.........<k><p><win_off>
+<fo_a 60><fw><excmd msgobj_off><excmd bgoff_main 29 0><bgoff_sub>
+<fi_a 0>
+<jump sc8_7_msg_04>
+
+=== sc8_7_msg_04
+<bgm_stop 240><wf 240><wf 120>
+<f_of><f3d_wa><center2><win_on>
+<pl>-kun, it's
+been a while.<wf 60><k><p><p><l_l><win_off><fo_a 0>
+<excmd bgload_main bg_21 0><bgoff_sub><fin_all 60><fw><wf 60>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0><wf 150><f3d_oa><f3d_wa><wf 15>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0><wf 60>
+<f satoru_n><win_on><f3d_wa>
+I came all the
+way up here for<k><p>
+the<k><p>
+sake of fighting
+you.<k><p>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f3d 2 kiriwo_n><f3d_tl 2>
+<f kiriwo_n><f3d_wa>I've been
+waiting for this<k><p>
+moment<k><p>
+too.<k><p>
+<f satoru_n><f3d_wa>!?<wf 60><k><p>
+<f kiriwo_n><f3d_wa>
+Just as you
+said,<bgm 73 0><bgm_st 40 0><k><p>
+back then,<f3d_o 0><f3d_i 2> I
+really was<k><p>
+holding back.<k><p>
+But I wasn't
+looking down on<k><p>
+you.<f3d_o 2><f3d_i 1><k><p>
+I just didn't
+want you all<k><p>
+to quit
+Card Hero...<k><p>
+That was all it
+was.<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>.........<k><p><f3d_oa><f3d_wa>
+<jump sc8_7_msg_05>
+
+=== sc8_7_msg_05
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_07><f3d_tl 1>
+<f3d 2 kiriwo_02><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+But that was
+wrong.<k><p>
+"Always giving
+every match your<k><p>
+all."<k><p>
+That's the best
+way for everyone<k><p>
+to enjoy Card
+Hero,<k><p>
+<bgm_stop 120>I finally
+understood.<k><p>
+<f3d_o 0><f3d_i 1>
+.........<se 38>
+.........<wf 240><p>
+<f3d_o 1><f3d_i 0>
+<pl>-kun...
+here I go...<wf 60><f3d_o 0><f3d_i 2><k><p>
+This time, no
+holding back.<k><p>
+<f3d_ca>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+...I was hoping
+you'd say that!<se_s 38 0><k><p>
+Bring it on!!!<k><p><f3d_oa><f3d_wa>
+<jump sc8_7_msg_06>
+
+=== sc8_7_msg_06
+<f_of><center><s 0><color 1>The finals are
+first to 2 wins<color 0><k><p>
+<center>The final match,
+<se 19>begin!!!<wf 120><p><se_stop 38 slow>
+
+=== sc8_7_result1
+Haruka  ×
+
+=== sc8_7_result2
+-
+
+=== sc8_7_result3
+<orn 1 2>○<orn 0 1>  First
+
+=== sc8_7_result4
+Makoto  ×
+
+=== sc8_7_result5
+-
+
+=== sc8_7_result6
+<orn 1 2>○<orn 0 1>  Second
+
+=== sc8_7_result7
+Tokita  <orn 1 2>○
+
+=== sc8_7_result8
+-
+
+=== sc8_7_result9
+×  Third
+
+=== sc8_7_result10
+Ichijo  <orn 1 2>○
+
+=== sc8_7_result11
+-
+
+=== sc8_7_result12
+×  Fourth
+
+=== sc8_7_result13
+<orn 1 3><pl>  ?
+
+=== sc8_7_result14
+<orn 1 3>-
+
+=== sc8_7_result15
+<orn 1 3>?  Kiriwo

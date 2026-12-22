@@ -1,0 +1,34 @@
+# jr_scene6_3_C.txt: 1 entries, 166 Japanese chars
+
+=== sc6_3_C_msg_01
+<bgm 100 slow><f3d 0 satoru_05><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+引き分けか…！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+やったー！
+負けなかったー！<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+引き分けとはすごいね！
+２人ともいい勝負をするねー！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>ありがとうございます！<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+そうだ！<k><p>
+２人とも、今から
+マルヒゲ屋に行ってきたら！？<k><p>
+<se 33>ジュニアルール用の新しいカードが
+たくさん出てるはずだよ！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+えーっ！
+ほんとにー！？<k><p>
+<f satoru_n><f3d_wa>
+よし！
+さっそく行こうぜ！<k><p>
+<f haruka_n><f3d_wa>うん！<k><p><bgm_stop normal>

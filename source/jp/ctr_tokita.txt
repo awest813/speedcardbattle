@@ -1,0 +1,495 @@
+# ctr_tokita.txt: 26 entries, 2205 Japanese chars
+
+=== ctr_tokita_greet_01
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>よぅ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>おっす<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>お前に言いたいことがある<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>さ、バトル始めようぜ<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_04><f3d_tl 1>
+<f tokita_n><f3d_wa>
+おいっ！<k><p><f3d_o 0><f3d_i 1>
+ちっ…まあいいや<k>
+後で話すか<k><p>
+
+=== ctr_tokita_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+おっす！
+じゃ、バトル始めっか<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f3d 1 tokita_04><f3d_tl 1>
+<f tokita_n><f3d_wa>
+待て！<k>
+いいか、よく聞け！<k>
+１回しか言わないぞ！<k><p>
+<f3d_of 0><f3d_on 1>
+今から副部長を決める！<k><p>
+<f satoru_n>は？<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+俺は
+カードヒーロー部に入部する時<k>
+泣く泣く部長の座を
+一条先輩にゆずった…<k><p>
+しかし２日前の朝…
+ふと気づいたんだ！<k><p>
+副部長のポストが
+空いているということに…<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+うん
+だから、お前やったらいいじゃん<k><p>
+<j ctr_tokita_greet_02_02>
+
+=== ctr_tokita_greet_02_02
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f3d 1 tokita_n><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+俺は一見
+軽そうに見えるかも知れないが<k>
+こういうことには
+筋を通すタイプの男なんだ！<k><p>
+<f3d_o 0><f3d_i 1>
+この勝負で勝った方が副部長…<k>
+<f3d_o 1><f3d_i 2>
+そういうことにしようぜ…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+お前が勝ったらお前が副部長<k>
+俺が勝ったら俺が副部長<k><p>
+で、いいの？<k><p>
+<f tokita_n><f3d_wa>そういうことだ！<k><p>
+
+=== ctr_tokita_greet_03
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+よう！<k><p>
+副部長選にそなえての活動は
+順調か？<k><p>
+<f satoru_n><f3d_wa>
+副部長選とか完全に忘れてたよ…<k><p>
+つーかさ<k>
+なんでそんな
+役職とか肩書きにこだわんの？<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>俺は長男なんだ<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>俺も長男だけど<k><p>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f tokita_n><f3d_wa>
+お前は１人っ子だろ！<k>
+俺は３人兄弟の長男なんだ！<k><p>
+<f satoru_n><f3d_wa>
+それが肩書きと
+どう関係あんだよ<k><p>
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+全然わかってねーな、お前…<k>
+後で説教してやるよ！<k><p>
+
+=== ctr_tokita_greet_04
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+よぅ！<k><p>
+作ってきたぜ、投票用紙！<k>
+いよいよだな、選挙！<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+いつやるのかも<k>
+誰が出るのかも<k>
+全然聞いてないし<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>出るのは俺とお前だよ<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ハルカとマコト君は？<k><p>
+<f3d 0 tokita_02><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_03><f3d_tl 1>
+<f tokita_n><f3d_wa>
+あー…忘れてた<k><p>
+<f3d_o 0><f3d_i 1>
+やつらは<k>
+役職ってキャラじゃないし
+別にいいだろ？<k><p>
+<f satoru_n><f3d_wa>えー…！？<k><p>
+
+=== ctr_tokita_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>おっす<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+おう！<k>
+バトルすっか<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+あれ？<k>
+今日は選挙の話、しないの？<k><p>
+<f3d_o 1><f3d_i 2>
+<f tokita_n><f3d_wa>
+ああ
+あの話はもう終わったんだ<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+へ？<k>
+あ、そうなの？<k><p>
+<f3d_ca>
+<f3d 0 tokita_03><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+一条先輩に
+選挙をやらせて欲しいと申し出たら<k>
+副部長は
+決めなくていいと言われてね…<k><p>
+<f3d_o 0><f3d_i 1>
+その代わり、自分が引退した後
+誰に次期部長を任せるか…<k>
+それをもう
+決めてあるというんだ<k><p>
+<f satoru_n><f3d_wa>え、誰！？<k><p>
+<f3d_o 1><f3d_i 2>
+<f tokita_n><f3d_wa>
+ふっ…<k>
+バトルが終わったら話すぜ<k><p>
+
+=== ctr_tokita_greet_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+おっす！<k><p>
+<f3d 0 rina_n><f3d_tl 0><f3d_i 0>
+<f rina_n><f3d_wa>
+あ！<k>
+お兄ちゃんの部下だ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>へ！？<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_ri 0>
+<f tokita_n><f3d_wa>
+こら、リナ！<k>
+いくらなんでも失礼だぞ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 rina_n><f3d_tl 2><f3d_p 2 3><f3d_i 2>
+<f3d 3 rina_01><f3d_tl 3><f3d_p 3 3>
+<f satoru_n><f3d_wa>妹？<k><p>
+<f tokita_n><f3d_wa>
+そうさ
+かわいいだろ？<k><p>
+今日は親が留守だから
+俺が子守りしてんだ<k><p>
+<f satoru_n><f3d_wa>へー…<k><p>
+<f tokita_n><f3d_wa>
+リナ<k>
+ちょっとあっちで待ってろ<k><p>
+<f3d_o 2><f3d_i 3>
+<f rina_n><f3d_wa>はーい<k><p><f3d_t 3><f3d_ro 3>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_tokita_greet_07
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>よぅ！
+妹元気か！？<k><p>
+<f tokita_n><f3d_wa>おっす、みんな元気だぜ！<k><p>
+
+=== ctr_tokita_battle_start1
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>始めようぜ！<k><p>
+<f satoru_n><f3d_wa>よろしく～<k><p>
+
+=== ctr_tokita_battle_start2_win
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>まずは１勝<k><p>
+<f tokita_n><f3d_wa>ふん<k><p>
+
+=== ctr_tokita_battle_start2_lose
+<f3d 0 tokita_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+あ、なんだ、俺の勝ちか…<k><f3d_o 0><f3d_i 2>
+自然過ぎてわかんなかったぜ<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_tokita_battle_start3
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_05><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+１勝１敗か…<k><f3d_o 0><f3d_i 2>
+あんまりマジにさせんなよ…<k><p>
+<f satoru_n><f3d_wa>さっさとやろうぜ<k><p>
+
+=== ctr_tokita_battle_draw
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>ちっ、なんだよ引き分けか…<k><p>
+<f satoru_n><f3d_wa>やり直しだ…<k><p>
+
+=== ctr_tokita_battle_end_win
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+へへっ
+ワリぃな、勝っちまった<k><p>
+<f tokita_n><f3d_wa>………<k><p>
+
+=== ctr_tokita_battle_end_lose
+<f3d 0 tokita_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+お前、最近
+マジメに練習してたか？<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_tokita_trade_start
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+そうだ<k>
+余ってるカードがあんだけど
+なんかと交換してやろうか？<k><p>
+「%s」を<k>
+その「%s」と
+交換してやるよ<k><p>
+<f satoru_n><f3d_wa>
+え？
+ちょっと待って<k><p>
+
+=== ctr_tokita_trade_please
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+どうする？
+いやなら別にいいんだぜ？<k><p>
+<f satoru_n><f3d_wa>どうしよ<k><p>
+
+=== ctr_tokita_trade_ok
+<f3d 0 tokita_05><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+ふっ
+感謝しろよ<k><p>
+<f satoru_n><f3d_wa>お前もな<k><p>
+
+=== ctr_tokita_trade_ng
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>ちっ…<k><p>
+<f satoru_n><f3d_wa>
+ねぇねぇ
+もうスパルタスはくれないの？<k><p>
+
+=== ctr_tokita_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tl 1>
+<f satoru_n><f3d_wa>じゃあな～<f3d_o 0><f3d_i 1><k><p>
+<f tokita_n><f3d_wa><shake 30>待てーーー！！！<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_04><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+なんだよ
+急いでんだよ<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+いいから俺の話を聞け！<k><p>
+<f3d_of 2><f3d_on 1>
+今からなぁ
+副部長を決めんだよ！<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+あ<k>
+お前やっていいよ<k>
+じゃ！<wf 30><f3d_t 3><f3d_lo 3><k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa><shake 10>おいっ！<k><p>
+
+=== ctr_tokita_byebye_02
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+よくよく考えたら<k>
+強い方が副部長という決め方は
+おかしいと思うんだ<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+なんだよ
+お前が言い出したんじゃんかよ<k><p>
+<f3d_ca>
+<f3d 0 tokita_04><f3d_tl 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+役職につく人間に必要なのは
+やっぱり人望だと思う<k><p>
+というわけで副部長は
+今度、投票で決めよう<k><p>
+<f satoru_n><f3d_wa>
+え？
+お前それでいいの？<k><p>
+
+=== ctr_tokita_byebye_03
+<f3d 0 tokita_04><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 tokita_03><f3d_tl 3><f3d_p 3 2>
+<f3d 4 tokita_01><f3d_tl 4><f3d_p 4 2>
+<f tokita_n><f3d_wa>
+兄弟が多い家庭の長男はな<k>
+背負ってるものの重さが違うんだ<k><p>
+<f satoru_n><f3d_wa>はあ<k><p>
+<f3d_of 0><f3d_on 2>
+<f tokita_n><f3d_wa>
+お兄ちゃんというものはだな<k>
+いつだって弟や妹の見本…<k>
+憧れ的存在でなくちゃ
+ならないんだぜ<k><p>
+<f satoru_n><f3d_wa>
+へー…そうなんだ…<k>
+大変だね…<k><p>
+<f3d_of 2><f3d_on 3>
+<f tokita_n><f3d_wa>
+だから俺には
+肩書きが必要なんだよ<k><p>
+わかるだろ？<k><p>
+<f satoru_n><f3d_wa>うん<k><p>
+<f3d_of 3><f3d_on 4>
+<f tokita_n><f3d_wa>
+よし<k><p>
+じゃ、俺は
+帰って投票用紙作るからな<k><p>
+あばよ！<wf 30><f3d_t 4><f3d_ro 4><k><p>
+
+=== ctr_tokita_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tokita_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+あのさー<k>
+その投票用紙
+なんで名前記入するとこがあんの？<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+え？<k><p>
+これはあれだよ、不正防止だよ<k>
+投票したことを確認するためさ<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+確認…<k><p>
+ってか普通、投票って
+無記名でやるだろ？<k><p>
+<f3d_ca>
+<f3d 0 tokita_01><f3d_tl 0><f3d_on 0>
+<f tokita_n><f3d_wa>
+誰が俺に入れなかったか
+知りたいんだよ！<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+<shake 20>それがまずいから
+無記名でやるんだろうが！<k><p>
+ってか集計もお前がやんの！？<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f tokita_n><f3d_wa>
+あたりまえだろ<k>
+お前も一緒にやるか？<k><p>
+<f satoru_n><f3d_wa>（もうむちゃくちゃだな…）<k><p>
+
+=== ctr_tokita_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tokita_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+で、誰なの？
+次期部長<k><p>
+<f tokita_n><f3d_wa>
+ふっ<k>
+なんだかんだ言って
+お前も気になってんだな<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>早く言えよ<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tokita_03><f3d_tl 1>
+<f3d 2 tokita_05><f3d_tl 2>
+<f tokita_n><f3d_wa>
+一条部長はこう言った…<k><p>
+<f3d_o 0><f3d_i 1>
+次期部長は<k>
+自分と違うタイプの人間に
+任せてみたい、と…<k><p>
+<f3d_o 1><f3d_i 0>
+一条先輩は末っ子だろ？<k>
+その逆っていうと長男だよな<k><p>
+<f3d_o 0><f3d_i 2>
+長男っていうと
+つまり俺だよな<k><p>
+<f satoru_n><f3d_wa>すごい解釈の仕方だな…<k><p>
+<f3d_ca>
+<f3d 0 tokita_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>
+というわけで俺は<k>
+選挙なんかやらなくても<k>
+次期部長になれることが
+決定したのさ！<k><p>
+<f satoru_n><f3d_wa>
+そうなんだ
+おめでとー<k><p>
+
+=== ctr_tokita_byebye_06
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tokita_03><f3d_tl 2><f3d_p 2 2>
+<f tokita_n><f3d_wa>
+これからリナ連れて公園行くんだ<k><p>
+<f3d_o 0><f3d_i 2>
+全く大変だぜ
+お兄ちゃんってやつはさ…<k><p>
+<f3d_ca>
+<f3d 0 rina_n><f3d_tl 0><f3d_ri 0>
+<f rina_n><f3d_wa>お兄ちゃーん<k><p>
+<f3d 0 tokita_02><f3d_tr 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+あ！リナ、いつの間に…<k>
+あっちで待ってろって言ったろ！？<k><p>
+<f3d 0 rina_n><f3d_tl 0><f3d_i 0>
+<f3d 1 rina_02><f3d_tl 1>
+<f rina_n><f3d_wa>
+お兄ちゃんは部長なんだよね？<k>
+<f3d_o 0><f3d_i 1>
+この人は部下で合ってる？<k><p>
+<f3d_ca>
+<f3d 0 tokita_n><f3d_tr 0><f3d_i 0>
+<f tokita_n><f3d_wa>
+ああ、合ってるよ<k>
+リナはおりこうさんだな<k><p>
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 rina_n><f3d_tl 1><f3d_p 1 3><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+じゃな！
+また会おうぜ！<k><p>
+
+=== ctr_tokita_byebye_07
+<f3d 0 tokita_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tokita_n><f3d_wa>じゃな、あばよ！<k><p>
+<f satoru_n><f3d_wa>またな！<k><p>

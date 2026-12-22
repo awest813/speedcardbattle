@@ -1,0 +1,51 @@
+=== sc10_2_B_msg_01
+<bgm 124 0>
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f usami_n><f3d_wa>
+Welcome,
+<pl>-sama!<k><p>
+You're going to
+challenge Master<k><p>
+X again, right!?<k><p>
+Please head into
+the special<k><p>
+room!<k><p>
+I hope you can
+win this time!<k><p>
+<f satoru_n><f3d_wa>Here I go!<k><p><win_off><bgm_stop fast>
+<fout_main 15>
+<excmd bgoff_main bg_14 0>
+<fwait>
+<jump sc10_2_B_msg_02>
+
+=== sc10_2_B_msg_02
+<excmd bgload_main bg_28 0>
+<fin_main 15>
+<bgm 77 normal><f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><win_on>Master X!<k>
+I'm back again!<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Um~ I was just
+thinking,<k><p>
+your true
+identity might<k><p>
+actually be...<k><p>
+<f3d 0 master_04><f3d_i 0><f3d_tl 0>
+<f master_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Aw, so you
+really don't<k><p>
+talk after<k><p>
+all.<k><p>
+I was just
+trying to bluff<k><p>
+you.<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 master_04><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f master_n><f3d_wa>.........<k><p>
+<f satoru_n><f3d_wa>Well then, here
+we go~<k><p>
+Battle start!<k><p><bgm_stop normal>

@@ -1,0 +1,181 @@
+=== sc10_1_msg_01
+<bgm 124 0>
+<f3d 0 usami_02><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+Congrats!!!<k><p>
+<se 33>You've finally
+ranked up to Pro<k><p>
+Class!<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 12>All right! Thank
+you very much!<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+With a <color 1>30-card<color 0>
+deck<k><p>
+and <color 1>10 HP<color 0>,
+Professional<k><p>
+Rules<k><p>
+let you enjoy
+the true appeal<k><p>
+of Card Hero to
+the fullest!<k><p>
+You can even use
+a forbidden<k><p>
+technique called
+<color 1><se 33>Make Card<color 0>!<k><p>
+<j sc10_1_msg_01_02>
+
+=== sc10_1_msg_01_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f3d 2 satoru_01><f3d_tr 2>
+<f satoru_n><f3d_wa>
+Make Card?<k><p>
+<f usami_n>
+Yes.<k><p>
+In exchange for
+sacrificing 1 of<k><p>
+the Master's own
+HP,<k><p>
+you can draw 1
+card!<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n>
+Whoa! This keeps
+getting<k><p>
+deeper...<k><p>
+<f usami_n>
+The "Make Card"
+command is<k><p>
+inside the <color 1>menu
+screen<color 0> that<k><p>
+appears when you
+press Start,<k><p>
+so please be
+aware of that.<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yes,
+understood!<k><p>
+
+=== sc10_1_msg_02
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f usami_n><f3d_wa>
+By the way,
+<pl>-sama.<k><p>
+Did you know
+that recently<k><p>
+a special room
+was set up in a<k><p>
+corner of Center
+Mall?<k><p>
+<f satoru_n><f3d_wa>No, I didn't
+know that...<k><p>
+What is it?
+That room<k><p>
+<f3d_of 1>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+I've never been
+inside myself,<k><p>
+so<k><p>
+I don't know the
+details, but<k><p>
+I hear that in
+there<k><p>
+is the world's
+strongest<k><p>
+battler,<k>
+<se 33>"<color 1>Master X<color 0>", and<k><p>
+if you can beat
+him,<k><p>
+you can get a<k><p>
+"<color 1>Phantom
+Master<color 0>"!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+"Phantom
+Master"!?<k><p>
+Whoa!<k><p>
+<j sc10_1_msg_02_02>
+
+=== sc10_1_msg_02_02
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usami_n><f3d_wa>
+Under the
+system,<k><p>
+once you get <color 1>5
+wins<color 0> in Pro<k><p>
+Rules,<k><p>
+you can
+challenge Master<k><p>
+X!<k><p>
+So please do
+your best and<k><p>
+win lots<k><p>
+of matches!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Yes! I'll do my
+best and win<k><p>
+lots!<k><p>
+
+=== sc10_1_msg_create
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n><f3d_wa>
+Well then,<k><p>
+I will now make
+a sample deck<k><p>
+for<k><p>
+Pro Rules!<k><se 33><wf 60><p>
+It's complete!<k><p>
+Please check it
+over!<k><p>
+Feel free to
+adjust it<k><p>
+however<k><p>
+you like!<k><p>
+
+=== sc10_1_msg_hajiku
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n><f3d_wa>
+Ah...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hm?<k><p>
+<f3d 0 usami_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_wa>
+<pl>-sama...
+um... I really<k><p>
+hate to have to
+say this, but<k><p>
+with the number
+of cards you<k><p>
+currently have,
+<pl>-sama,<k><p>
+it's impossible
+to make a deck<k><p>
+for<k><p>
+Pro Rules...<k><p>
+If you wish to
+advance to Pro<k><p>
+Class,<k><p>
+please gather a
+few more cards<k><p>
+and then come
+speak with me<k><p>
+again!<k><p>
+<f satoru_n>
+..............<wf 60><k><p>
+
+=== sc10_1_msg_01_r
+<f3d 0 usami_02><f3d_tl 0><f3d_ri 0>
+<bgm 124 0><f usami_n><f3d_wa>
+Looks like
+you've gathered<k><p>
+the<k><p>
+cards!<k><p>

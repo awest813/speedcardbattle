@@ -1,0 +1,8 @@
+=== sc7_4_C_msg_01
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+It's a draw.<k><p>
+<f satoru_n><f3d_wa>
+Let's go one
+more time!<k><p>

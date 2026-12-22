@@ -1,0 +1,13 @@
+=== c_bat_hlp_107
+The holy light brought
+from the heavens has the
+power to restore the
+life of any creature. It
+is a fleeting light, but
+when crisis approaches,
+you will surely
+realize... this is what
+you were seeking.
+
+=== c_alias_hlp_107
+Blessing from Heaven

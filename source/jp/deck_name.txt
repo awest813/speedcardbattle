@@ -1,0 +1,388 @@
+# deck_name.txt: 129 entries, 1329 Japanese chars
+
+=== dn_sc1_12_ichijo
+ホンキでいくよ！デッキ
+
+=== dn_sc2_4_kiriwo
+キリヲＬＶ１デッキ
+
+=== dn_sc3_3_makoto
+スマートビーム！デッキ
+
+=== dn_sc3_5_tokita
+ばくれつボムゾウデッキ
+
+=== dn_sc4_3_omakase
+おまかせきのうデッキ
+
+=== dn_sc5_3_komai
+コマイのプライドデッキ
+
+=== dn_sc5_5_ika
+イっカいしょうぶデッキ
+
+=== dn_sc5_7_kyoto
+なぞのじょおうデッキ
+
+=== dn_sc6_3_p
+レンタルデッキ
+
+=== dn_sc6_3_e
+レンタルデッキ
+
+=== dn_sc6_4_jr
+てんちょうJrデッキ
+
+=== dn_sc7_2_makoto
+Ｊｒでもビーム！デッキ
+
+=== dn_sc7_3_tokita
+まけるハズがないデッキ
+
+=== dn_sc7_4_ichijo
+ぶかつたのしい！デッキ
+
+=== dn_sc8_4_fukumen
+ふぉふぉふぉふぉデッキ
+
+=== dn_sc8_6_kazuma
+うなるてっけんデッキ
+
+=== dn_sc8_8_kiriwo
+ソード＆サンダーデッキ
+
+=== dn_sc9_2_satoru
+キリヲホワイトデッキ
+
+=== dn_sc9_4_satoru
+キリヲブラックデッキ
+
+=== dn_sc9_2_haruka
+ハルカブラック！デッキ
+
+=== dn_sc9_4_haruka
+ハルカホワイト！デッキ
+
+=== dn_sc10_3_master
+なぞのマスターデッキ
+
+=== dn_sb_rujyu_p
+sbrujyup
+
+=== dn_sb_rujyu_e
+sbrujyue
+
+=== dn_sb_fururu_p
+sbfururup
+
+=== dn_sb_fururu_e
+sbfururue
+
+=== dn_sb_speed_e
+sbspeede
+
+=== dn_bt_spd1_yuki
+はじめまして！デッキ
+
+=== dn_bt_spd1_kiyomi
+キヨミだよアハハデッキ
+
+=== dn_bt_spd1_mariko
+キリンのうなじ…デッキ
+
+=== dn_bt_spd1_tawarada
+いっぽんがちデッキ
+
+=== dn_bt_spd1_tomoya
+チューニングずみデッキ
+
+=== dn_bt_spd_yuki
+がんばります！デッキ
+
+=== dn_bt_spd_kiyomi
+キヨミがんばるーデッキ
+
+=== dn_bt_spd_mariko
+わたしはシカ…デッキ
+
+=== dn_bt_spd_tawarada
+やわらのみちデッキ
+
+=== dn_bt_spd_tomoya
+チューニングOKデッキ
+
+=== dn_bt_spd_mustafa
+アラブのしんぴデッキ
+
+=== dn_bt_spd_ika
+イカのしんずいデッキ
+
+=== dn_bt_spd_komai
+ほのおのコマイデッキ
+
+=== dn_bt_spd_kyoto
+れいぎはただしくデッキ
+
+=== dn_bt_spd_ichijo
+おぼえてるかな？デッキ
+
+=== dn_bt_jr_piero
+ようきなピエロデッキ
+
+=== dn_bt_jr_sensei
+こくばんけしデッキ
+
+=== dn_bt_jr_mutsugorou
+かわいいですネ～デッキ
+
+=== dn_bt_jr_tameo
+おとこのロマンデッキ
+
+=== dn_bt_jr_reggae
+ラブアンドピースデッキ
+
+=== dn_bt_jr_jockey
+ダークホースデッキ
+
+=== dn_bt_jr_sugiyama
+いまでもサンダーデッキ
+
+=== dn_bt_jr_erika
+あのかたのためにデッキ
+
+=== dn_bt_jr_mario
+レッツ・ダンス！デッキ
+
+=== dn_bt_jr_haruka
+アンデッドハルカデッキ
+
+=== dn_bt_sr_kisaragi
+あのコのために…デッキ
+
+=== dn_bt_sr_tameko
+ゆうめいになるべデッキ
+
+=== dn_bt_sr_uzumasa
+せいばいしてやるデッキ
+
+=== dn_bt_sr_sennin
+しぜんのめぐみデッキ
+
+=== dn_bt_sr_panda
+みんなのアイドルデッキ
+
+=== dn_bt_sr_ayumi
+たのしくバトル♪デッキ
+
+=== dn_bt_sr_racer
+フルスロットル！デッキ
+
+=== dn_bt_sr_narimiya
+おかねがすべてデッキ
+
+=== dn_bt_sr_mizutori
+むしのいきデッキ
+
+=== dn_bt_sr_wariorosu
+きょうきこうげきデッキ
+
+=== dn_bt_pro_billy
+ロックはむようデッキ
+
+=== dn_bt_pro_hiirachan
+あなたのうしろ…デッキ
+
+=== dn_bt_pro_bobokofu
+ヤマトダマシイデッキ
+
+=== dn_bt_pro_makoto
+ビーム！ビーム！デッキ
+
+=== dn_bt_pro_usamimisa
+わたしはいもうとデッキ
+
+=== dn_bt_pro_tokita
+これがホンキさデッキ
+
+=== dn_bt_pro_ranko
+あそんでアゲルデッキ
+
+=== dn_bt_pro_takumi
+ルージュのためにデッキ
+
+=== dn_bt_pro_n2007
+カガクノチカラデッキ
+
+=== dn_bt_pro_kiriwo
+ブラックソードデッキ
+
+=== dn_default
+%sのデッキ
+
+=== dn_default_cmd
+<pl>のデッキ
+
+=== dn_tnm_spd5_makoto
+スピードビーム！デッキ
+
+=== dn_tnm_spd5_tokita
+オレのじつりょくデッキ
+
+=== dn_tnm_spd5_ayumi
+あゆみスピードデッキ
+
+=== dn_tnm_spd5_fukumen
+しょうたいふめいデッキ
+
+=== dn_tnm_spd5_kazuma
+オトコのさけびデッキ
+
+=== dn_tnm_spd12_haruka
+ラブ♪アンデッドデッキ
+
+=== dn_tnm_spd12_kasumi
+…まけない……デッキ
+
+=== dn_tnm_spd12_kiriwo
+キリヲＬｖＭＡＸデッキ
+
+=== dn_tnm_spd12_erika
+ごきげんようデッキ
+
+=== dn_tnm_spd12_kisaragi
+うつくしさはツミデッキ
+
+=== dn_tnm_jr6_enemy1
+わかってきたぜいデッキ
+
+=== dn_tnm_jr6_enemy2
+よいこのトトリデデッキ
+
+=== dn_tnm_jr6_enemy3
+ちいさなはっぱ…デッキ
+
+=== dn_tnm_jr6_enemy4
+１ねんせいですデッキ
+
+=== dn_tnm_jr6_enemy5
+ＯＨ！セクシーデッキ
+
+=== dn_tnm_jr6_enemy6
+ジュニアもいいねデッキ
+
+=== dn_tnm_jr6_enemy7
+ねんりきではないデッキ
+
+=== dn_tnm_jr6_enemy8
+リハビリちゅう…デッキ
+
+=== dn_tnm_jr6_enemy9
+ジュニアもいいぜデッキ
+
+=== dn_tnm_jr6_enemy10
+ジュニアもスキ！デッキ
+
+=== dn_tnm_jr9_fukumen
+かおなきバトラーデッキ
+
+=== dn_tnm_jr9_ranko
+かわいいじゃないデッキ
+
+=== dn_tnm_jr9_kiyomi
+ちょーつよいデッキ
+
+=== dn_tnm_jr9_haha
+ママもやるわよ！デッキ
+
+=== dn_tnm_jr9_racer
+ついてこれまい！デッキ
+
+=== dn_tnm_sr10_rina
+リナ、つよいよ！デッキ
+
+=== dn_tnm_sr10_kurama
+たまにはわたしもデッキ
+
+=== dn_tnm_sr10_usami
+フタゴのチカラデッキ
+
+=== dn_tnm_sr10_makoto
+いつでもビーム！デッキ
+
+=== dn_tnm_sr10_tokita
+いよいよほんきだデッキ
+
+=== dn_tnm_sr13_enemy1
+チャンプいずこへデッキ
+
+=== dn_tnm_sr13_enemy2
+オトボケかちょうデッキ
+
+=== dn_tnm_sr13_enemy3
+３ねんせいですデッキ
+
+=== dn_tnm_sr13_enemy4
+わらにんぎょう…デッキ
+
+=== dn_tnm_sr13_enemy5
+ものどもであえぃデッキ
+
+=== dn_tnm_sr13_enemy6
+アミブラック！デッキ
+
+=== dn_tnm_sr13_enemy7
+やせいのさけびデッキ
+
+=== dn_tnm_sr13_enemy8
+ファイト１ぱつ！デッキ
+
+=== dn_tnm_sr13_enemy9
+どうとんぼり～デッキ
+
+=== dn_tnm_sr13_enemy10
+コドモあいてようデッキ
+
+=== dn_tnm_pro11_ichijo
+ここまできたね！デッキ
+
+=== dn_tnm_pro11_makoto
+ビビビビビーム！デッキ
+
+=== dn_tnm_pro11_tokita
+わがなはトキタデッキ
+
+=== dn_tnm_pro11_haruka
+ハルカパワー！！デッキ
+
+=== dn_tnm_pro11_kiriwo
+カードヒーローデッキ
+
+=== dn_tnm_pro14_enemy1
+シロウホワイト！デッキ
+
+=== dn_tnm_pro14_enemy2
+おだまりなさい！デッキ
+
+=== dn_tnm_pro14_enemy3
+ホワイトスターデッキ
+
+=== dn_tnm_pro14_enemy4
+ニッポンのこころデッキ
+
+=== dn_tnm_pro14_enemy5
+なにわのオカンデッキ
+
+=== dn_tnm_pro14_enemy6
+もえるとうこんデッキ
+
+=== dn_tnm_pro14_enemy7
+サンダーボルト！デッキ
+
+=== dn_tnm_pro14_enemy8
+ちからまかせ！デッキ
+
+=== dn_tnm_pro14_enemy9
+シルバーパワーデッキ
+
+=== dn_tnm_pro14_enemy10
+ダメかもしれないデッキ

@@ -1,0 +1,12 @@
+=== c_bat_hlp_161
+A sudden ominous dark
+cloud drops deadly black
+rain. Dark rain falls
+equally on friend and
+foe... Only those
+unafraid of being hurt
+themselves will know
+this card's true value.
+
+=== c_alias_hlp_161
+Indiscriminate Disaster

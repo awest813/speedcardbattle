@@ -1,0 +1,45 @@
+=== sc6_3_B_msg_01
+<bgm 100 slow><f3d 0 satoru_12><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa><se 31>
+I-I lost...!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<shake 10>Kyaa!!!
+<shake 10>I won!!!<k><p>
+I beat <pl>,
+that's<k><p>
+rare---!!!!!<k><p>
+<f satoru_n>
+Darn it, I want
+to go one more<k><p>
+time...<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>Even though it
+was your first<k><p>
+time, you fought
+really well!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>Thank you very
+much!<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+That's right!<k><p>
+You two, why
+don't you go to<k><p>
+Maruhige Shop
+right now!?<k><p>
+<se 33>A lot of new
+cards for Junior<k><p>
+Rules<k><p>
+should be out!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Ehh!
+For real!?<k><p>
+<f satoru_n><f3d_wa>
+All right! Let's
+go right away!<k><p>
+<f haruka_n><f3d_wa>Yeah!<k><p><bgm_stop normal>

@@ -1,0 +1,184 @@
+=== sc8_2_msg_01
+<bgm 91 0>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 tokita_01><f3d_p 2 1><f3d_tl 2>
+<f makoto_n><f3d_wa>
+Ah, <pl>-san,
+Haruka-san!<k><p>
+Good morning!<k><p>
+<f satoru_n><f3d_wa>Morning!<k><p>
+<f3d_of 1><f3d_on 2>
+<f tokita_n><f3d_wa>
+You're late!!!
+Registration's<k><p>
+already started,
+you know!?<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tokita_04><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+Sorry, sorry!<k><p>
+You're pretty
+pumped up,<k><p>
+Tokita!
+Condition all<k><p>
+set?<k><p>
+<f tokita_n><f3d_wa>
+P-piece of cake!<k><p>
+I went to bed at
+4 with plenty of<k><p>
+time to spare.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>That's late.<k><p>
+<jump sc8_2_msg_02>
+
+=== sc8_2_msg_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Huh? Where's
+Ichijo-senpai?<k><p>
+<f3d 0 makoto_04><f3d_i 0><f3d_tl 0>
+<f3d 1 makoto_05><f3d_tl 1>
+<f makoto_n><f3d_wa>
+If you're
+looking for<k><p>
+Ichijo-senpai,
+he just<k><p>
+went to take
+care of the<k><p>
+entry<k><p>
+procedures.<k><p>
+<f3d_of 0><f3d_on 1>
+Ah, he's back!<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+Hey, you two! So
+you've arrived.<k><p>
+The matchups are
+decided!<k><p><win_off>
+<fo_m 30><fw>
+<jump sc8_2_msg_03>
+
+=== sc8_2_msg_03
+<excmd bgload_sub vw_13 3>
+<fi_m 40><fw><wf 60>
+<f makoto_n><f3d_wa><win_on>
+We're in Block
+A...<k><p>
+Kiriwo-san's
+school is... F!<k><p>
+<f tokita_n><f3d_wa>
+Looks like we
+can get to the<k><p>
+finals<k><p>
+without running
+into them!<k><p>
+How lucky is
+that!<k><p><win_off><fo_m 120><fw>
+<excmd bgoff_sub vw_13 3><fi_m 30><fw>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0><bgm_stop veryslow>
+<f satoru_n><win_on><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Somehow... I'm
+suddenly getting<k><p>
+nervous...<k><p>
+<f_of><center2><se 29>
+To everyone
+participating in<k><p>
+the Card Hero
+National<k><p>
+Tournament.<k><p><p>
+The opening
+ceremony will<k><p>
+begin shortly,
+so please gather<k><p>
+in<k><p>
+the gymnasium.<k><p><p>
+<center>I repeat.<k><p><p>
+<center2>To everyone
+participating in<k><p>
+the Card Hero
+National<k><p>
+Tournament...<k><p><p><l_l>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+Ah, it's about
+to start. Let's<k><p>
+head<k><p>
+to the venue.<k><p>
+<win_off>
+<fout_main 60><fw>
+<excmd bgoff_main bg_19 0>
+<jump sc8_2_msg_04>
+
+=== sc8_2_msg_04
+<excmd bgload_main bg_20 3>
+<fin_main 180>
+<se 15><wf 180><wf 120>
+<f_of><center2><win_on>
+No<se_s 15 60>w then, the
+battler<k><p>
+representative,
+Kiriwo<k><p>
+Nasuka-kun,<k><p><p><center>
+<s 0><se 19>will give the
+athlete's oath!<wf 60><p><l_l>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_01><f3d_tr 1>
+<f3d 2 haruka_16><f3d_tr 2>
+<f haruka_n><f3d_wa><se 26><s -1>
+Kiriwo-kun is
+giving the<k><p>
+athlete's oath!<k><p>
+<f3d_o 0><f3d_i 1>
+Hey, <pl>,
+Kiriwo-kun is...<k><p>
+<f3d_o 1><f3d_i 2>
+Hah...!!!<k><p><se_stop 15 200>
+<f3d_of 2>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0><f3d_wa>
+(<pl>, you're
+staring too<k><p>
+much...)<k><p>
+<win_off>
+<fo_a 120><fw><f3d_ca><bgm 126 0>
+<excmd bgload_sub vw_14 0><bgoff_sub>
+<wf 20><win_on><fi_a 0>
+<f_of>
+<center><s 0>
+I pledge!<wf 60><p><p><s -1>
+We...<wf 40><p><p><center2>
+in accordance
+with the Card<k><p>
+Hero Spirit...<wf 80><p><p><l_l>
+<f satoru_n><f3d_wa>
+Card Hero
+Spirit!?<k><p>
+Someone who'd go
+easy in a match<k><p>
+has the nerve to
+say that so<k><p>
+boldly...<k><p>
+I'm definitely
+gonna beat<k><p>
+him...<k><p><win_off><wf 60><fo_a 120><fw>
+<jump sc8_2_msg_05>
+
+=== sc8_2_msg_05
+<excmd bgoff_sub vw_14 3><bg_sub cardhero><fi_a 30>
+<f_of><win_on>
+<se 38><center>
+Now then, we
+will begin the<k><p>
+first<k><p>
+match!<k><p><center2>
+All competitors,
+please proceed<k><p>
+to<k><p>
+your respective
+stages.<k><p><p><l_l><se_stop 38 slow><bgm_stop normal>

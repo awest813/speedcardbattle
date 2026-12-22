@@ -1,0 +1,12 @@
+=== c_bat_hlp_103
+Summons a demon servant
+to lower a monster's
+level by 1. Instantly
+returning an opponent's
+carefully raised monster
+to its original form is
+truly worthy of the name
+"demon."
+
+=== c_alias_hlp_103
+Super Card Killer

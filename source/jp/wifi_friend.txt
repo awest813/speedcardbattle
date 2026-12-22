@@ -1,0 +1,131 @@
+# wifi_friend.txt: 28 entries, 419 Japanese chars
+
+=== wifi_msg_mode
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+モードを選択してください。
+
+=== wifi_msg_select_friend_battle
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのトモダチとバトルしますか？
+
+=== wifi_msg_select_friend_trade
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのトモダチとトレードしますか？
+
+=== wifi_msg_select_friend_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+どのトモダチと
+レシピコウカンしますか？
+
+=== wifi_msg_search_friend_battle
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+<color 1>バトル<color 0>を希望している
+トモダチを探しています
+
+=== wifi_msg_search_friend_trade
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+<color 1>トレード<color 0>を希望している
+トモダチを探しています
+
+=== wifi_msg_search_friend_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+<color 1>レシピコウカン<color 0>を希望している
+トモダチを探しています
+
+=== wifi_msg_found_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+トモダチがみつかりました！
+
+=== wifi_msg_mic
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ボイスチャットの設定を
+選んでください。
+
+=== wifi_msg_deside_rule
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+ルールが決まりました。
+
+=== wifi_msg_deside_mic
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+設定が決まりました。
+
+=== wifi_msg_recipe_change
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+レシピを交換しています
+
+=== wifi_msg_recipe_ok
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+レシピ交換が終わりました。
+
+=== wifi_msg_save_friend
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+トモダチのデータを
+保存しています。
+
+=== wifi_msg_save_recipe
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+レシピデータを
+保存しています。
+
+=== wifi_dw_rule
+あなた　%s
+
+相　手　%s
+
+抽選の結果　%s
+
+ボイスチャット　%s　で
+
+試合を始めます。
+
+=== wifi_dw_voice
+ボイスチャット%sで
+トレードを始めます。
+
+=== wifi_dw_voice_enable
+あり
+
+=== wifi_dw_voice_disable
+なし
+
+=== wifi_dw_get_recipe
+新しいレシピを%dコもらいました。
+
+=== wifi_dw_no_recipe
+新しいレシピはありませんでした。
+
+=== wifi_button_battle_friend
+バトル
+
+=== wifi_button_trade_friend
+トレード
+
+=== wifi_button_recipe_friend
+レシピコウカン
+
+=== wifi_button_any_friend
+だれとでも
+
+=== wifi_button_select_friend
+トモダチリストからえらぶ
+
+=== wifi_button_voice_off
+ＯＦＦ
+
+=== wifi_button_voice_on
+ＯＮ

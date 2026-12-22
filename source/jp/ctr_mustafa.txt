@@ -1,0 +1,260 @@
+# ctr_mustafa.txt: 23 entries, 1177 Japanese chars
+
+=== ctr_mustafa_greet_01
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>………<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f3d 2 satoru_13><f3d_tr 2>
+<f3d 3 satoru_13><f3d_tl 3>
+<f satoru_n><f3d_wa>
+ハ、ハロー…<wf 30><f3d_o 0><f3d_i 1>いや、アラブ…<wf 30>
+や、<f3d_o 1><f3d_i 2>エジプト…エジプトか！？<wf 30><k><p>
+<f3d_o 2><f3d_i 3>
+エジプト語で「こんにちは」って
+なんて言うんだ？<k><p>
+<f3d_ca>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tl 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mustafa_n><f3d_wa>こんにちは<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>あ、こんにちは<k><p>
+
+=== ctr_mustafa_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mustafa_n><f3d_wa>
+コニチハ<k><p>
+ワタシノーナマエハー
+ティモーシーデース<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ははは<k><p>
+
+=== ctr_mustafa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+コニチハーニホンデー
+イチバンスキナーバショハー<k><p>
+ナカメグロデース<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ははは<k><p>
+
+=== ctr_mustafa_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f mustafa_n><f3d_wa>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+コニチハーニホンデー
+イチバンスキナータベモノハー<k><p>
+レイトウバナナデース<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ははは<k><p>
+
+=== ctr_mustafa_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+<f mustafa_n><f3d_wa>
+コニチハーワタシノー
+イチバンスキナーヒラガナハー<k><p>
+「ひ」<wf 20>デース<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>ははは<k><p>
+
+=== ctr_mustafa_greet_06
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f mustafa_n><f3d_wa>
+コニチハー
+ワタシニホンダイスキー<k><p>
+
+=== ctr_mustafa_battle_start1
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>では始めましょう。<k><p>
+<f satoru_n><f3d_wa>よろしくお願いしまーす！<k><p>
+
+=== ctr_mustafa_battle_start2_win
+<f3d 0 mustafa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>よしっ<k><p>
+<f mustafa_n><f3d_wa>正直、今のは痛いですね。<k><p>
+
+=== ctr_mustafa_battle_start2_lose
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>ぬぬぬ…<k><p>
+<f mustafa_n><f3d_wa>ちょっと調子いいかもです。<k><p>
+
+=== ctr_mustafa_battle_start3
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>決着つけますか。<k><p>
+<f satoru_n><f3d_wa>つけますか<k><p>
+
+=== ctr_mustafa_battle_draw
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>
+おー
+引き分けですかー<k><p>
+<f satoru_n><f3d_wa>
+珍しいですねー
+もう１回やりましょう<k><p>
+
+=== ctr_mustafa_battle_end_win
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>勝っちゃいました！<k><p>
+<f mustafa_n><f3d_wa>普通に悔しいですね。<k><p>
+
+=== ctr_mustafa_battle_end_lose
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>負けちゃいました…<k><p>
+<f mustafa_n><f3d_wa>すみませんね。<k><p>
+
+=== ctr_mustafa_trade_start
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+あのー
+もしよろしかったらなんですが<k><p>
+私の「%s」と
+あなたの「%s」<k><p>
+交換しませんか？<k><p>
+<f satoru_n><f3d_wa>
+あ、はい
+ちょっと待ってください<k><p>
+
+=== ctr_mustafa_trade_please
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>どうなさいます？<k><p>
+<f satoru_n><f3d_wa>そうですねぇ～<k><p>
+
+=== ctr_mustafa_trade_ok
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+あ、交渉成立ですか。<k>
+ありがとうございます。<k><p>
+<f satoru_n><f3d_wa>いえいえ
+こちらこそ<k><p>
+
+=== ctr_mustafa_trade_ng
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+あ、いいですいいです。
+気にしないでください。<k><p>
+<f satoru_n><f3d_wa>
+すみません
+ご期待に添えなくて…<k><p>
+
+=== ctr_mustafa_byebye_01
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f mustafa_n><f3d_wa>エジプト人に見えたんですね？<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+え、ええ
+日本の方とは知らずに…<k><p>
+すみません…<k><p>
+<f3d_o 2><f3d_i 1>
+てっきり
+中近東方面の方だと思いました…<k><p>
+<f mustafa_n><f3d_wa>
+いえいえ、いいんです。
+それでいいんです。<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+むしろそっち系の人に
+見られたいんですか？<k><p>
+<f mustafa_n><f3d_wa>
+そうですね。
+完全になりきってますからね。<k><p>
+<f3d_o 3><f3d_i 1>
+<f satoru_n><f3d_wa>
+じゃ、みんなに<k><p>
+「あの人エジプト人だぜ」<k><p>
+って言っておきます。<k><p>
+<f mustafa_n><f3d_wa>
+あ、ほんとですか。<k><p>
+すみません。
+よろしくお願いします。<k><p>
+
+=== ctr_mustafa_byebye_02
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+あの…<k>
+そのコスプレをしようと思った
+きっかけは、なんなんですか？<k><p>
+<f mustafa_n><f3d_wa>ノリですよね。<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>なんでエジプトなんですか？<k><p>
+<f mustafa_n><f3d_wa>んー…それもまあ<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>ノリですよね<k><p>
+<f mustafa_n><f3d_wa>ですね。<k><p>
+
+=== ctr_mustafa_byebye_03
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>
+おかげさまでみんな<k>
+エジプト人だと思ってくれてる
+みたいなんですよ。<k><p>
+<f satoru_n><f3d_wa>
+ええ
+みんなに言っときましたから<k><p>
+<f mustafa_n><f3d_wa>ほんとありがとうございます。<k><p>
+
+=== ctr_mustafa_byebye_04
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+その格好してて<k>
+ご家族のみなさんは
+何か言わないんですか？<k><p>
+<f mustafa_n><f3d_wa>
+実はまだちゃんとこの姿を
+見せたことがないんですよ。<k><p>
+うすうすは
+気づいてるみたいですけどね。<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>１回見せてみたらどうですか？<k><p>
+<f mustafa_n><f3d_wa>
+そうですか？<k><p>
+じゃあ今日は
+このまま帰ってみます。<k><p>
+
+=== ctr_mustafa_byebye_05
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+どうでした？
+ご家族の反応…<k><p>
+前回そのままの格好で
+帰られたんですよね？<k><p>
+<f mustafa_n><f3d_wa>
+反応ですか？<k><p>
+「あ、おかえりなさい」<k><p>
+って言われました。<k><p>
+
+=== ctr_mustafa_byebye_06
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>それじゃまた～<k><p>
+<f mustafa_n><f3d_wa>あ、さようなら～<k><p>

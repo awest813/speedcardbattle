@@ -1,0 +1,182 @@
+=== designation_00
+Connection Trouble
+
+=== designation_01
+Apprentice Battler
+
+=== designation_02
+Apprentice Battler
+
+=== designation_03
+Scouting Members
+
+=== designation_04
+Rookie Battler
+
+=== designation_05
+Team's Trump Card
+
+=== designation_06
+Jr. in Training
+
+=== designation_07
+Skill No. 1?
+
+=== designation_08
+National Tournament Entrant
+
+=== designation_09
+National Champion
+
+=== designation_10
+Aiming for Phantom Master
+
+=== designation_11
+First Tournament Win
+
+=== designation_12
+Second Championship!
+
+=== designation_13
+Rising Hero
+
+=== designation_14
+Tournament Killer
+
+=== designation_15
+Fifth Championship!
+
+=== designation_16
+Wave of the Future
+
+=== designation_17
+Iron-Wall Hero
+
+=== designation_18
+Tournament King
+
+=== designation_19
+Razor Sharp
+
+=== designation_20
+Astonishing 10-Time Champ
+
+=== designation_21
+Invincible Hero
+
+=== designation_22
+Unstoppable
+
+=== designation_23
+Tournament King
+
+=== designation_24
+Card Hero
+
+=== designation_25
+Better Than Adults
+
+=== designation_26
+Master Technician
+
+=== designation_27
+How Long Can They Win?
+
+=== designation_28
+Everyone's Stunned
+
+=== designation_29
+Pretty Amazing
+
+=== designation_30
+Shocking 20-Time Champ
+
+=== designation_31
+Never Forgets the Basics
+
+=== designation_32
+Always Cheerful
+
+=== designation_33
+Thanks for Playing
+
+=== designation_34
+Two Moves in Real Life
+
+=== designation_35
+That Evolved Guy
+
+=== designation_36
+Undefeated Champion
+
+=== designation_37
+Seeking Rivals
+
+=== designation_38
+Card Fiend
+
+=== designation_39
+Full of Spirit
+
+=== designation_40
+30 Championships!
+
+=== designation_41
+Legendary Hero
+
+=== designation_42
+King of Kings
+
+=== designation_43
+This Is Fun!
+
+=== designation_44
+Never Loses
+
+=== designation_45
+Card King
+
+=== designation_46
+Hero of Rumors
+
+=== designation_47
+Hard Worker
+
+=== designation_48
+Practically a Preacher
+
+=== designation_49
+Even the Devs Are Shocked
+
+=== designation_50
+40 Championships?
+
+=== designation_51
+Card Boss
+
+=== designation_52
+Loves Bones.
+
+=== designation_53
+Go Easy on Me
+
+=== designation_54
+Loves Battling
+
+=== designation_55
+Quite the Fighter
+
+=== designation_56
+Regular Customer
+
+=== designation_57
+King of the Manatots
+
+=== designation_58
+I'm Amazing, Right?
+
+=== designation_59
+I Made It This Far!
+
+=== designation_60
+Card Hero

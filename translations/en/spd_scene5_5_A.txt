@@ -1,0 +1,96 @@
+=== sc5_5_A_msg_01
+<bgm 125 slow>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><se 31>
+Ugh... I lost...
+Ika-n't help it,<k><p>
+I was weak...<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 33>
+All right! I
+beat two people!<k><p>
+<f3d 0 haruka_11><f3d_i 0><f3d_tr 0>
+<f haruka_n><pl>! You're
+on a good pace!<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+I can't take
+it... I'm so<k><p>
+bummed...<k><p>
+<f_of><center>Daddy, hang in
+there!<k><p><l_l><f3d_wa>
+<j_c sc5_5_A_msg_02>
+
+=== sc5_5_A_msg_02
+<f ika_n><f3d_wa>
+It can't be
+helped...<k><p>
+As a
+commemoration of<k><p>
+defeating me,
+shall I give you<k><p>
+a<k><p>
+card?<k><p>
+<f satoru_n><f3d_wa>
+Really!?
+Yay!<k><p>
+<f ika_n><f3d_wa>
+Here, this is
+"<cd 73>"!<k><p>
+<excmd show_card 0 73 0>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Huh? It's not a
+squid?<k><p>
+<f haruka_n><f3d_wa>
+Really, I
+totally thought<k><p>
+it would<k><p>
+be a squid.<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>
+L-like I could
+give away an<k><p>
+Ika!!!<k><p>
+It's a
+collection more<k><p>
+precious<k><p>
+than my life!!!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Ah, I see. That
+makes sense.<k><p>
+<f haruka_n><f3d_wa>
+Besides, this
+one is nicer,<k><p>
+right?<k><p>
+That one isn't
+very cute.<k><p>
+<f3d_of 1>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>............<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 haruka_16><f3d_p 2 -1><f3d_tr 2>
+<w 32><f3d_of 0><f3d_on 2>
+<f haruka_n><f3d_wa>Hah...<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 1>
+<excmd close_card>
+<j sc5_5_A_msg_03>
+
+=== sc5_5_A_msg_03
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa><win_on>It's not
+uncute... it's<k><p>
+cute...<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+Congratulations!<k><p><bgm_stop normal>
+Well then, I'll
+go call the last<k><p>
+tough opponent.<k><p>
+Wait here.<k><p>

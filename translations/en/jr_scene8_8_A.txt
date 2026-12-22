@@ -1,0 +1,59 @@
+=== sc8_8_A_msg_01
+<bgm_s 0><center><s 0><sof>
+<f_of>The champion is
+Kadohiro Middle<k><p>
+School!!!<wf 15><se 12><wf 120><p><p><l_l><s -1>
+<f haruka_n>
+<pl>!!!
+We did it!!!!!<bgm 108 0><excmd bgload_sub vw_15 3><fi_m 1><k><p>
+<f satoru_n><f3d_wa>H-hey...
+Don't hug me!<k><p>
+<f tokita_n><f3d_wa>
+We did it!!! We
+actually won the<k><p>
+championship!!!<k><p>
+<f makoto_n><f3d_wa>I'm so happy...
+Waaaaaah!!!<k><p>
+<jump sc8_8_A_msg_02>
+
+=== sc8_8_A_msg_02
+<f ichijo_n><sof><f3d_wa><pl>-kun,
+you did great!<k><p>
+<f haruka_n><f3d_wa>
+To think you'd
+actually beat<k><p>
+Kiriwo-kun,
+that's really<k><p>
+amazing, <pl>!<k><p>
+<f makoto_n><f3d_wa><pl>-san, I
+respect you!<k><p>
+<f tokita_n><f3d_wa>
+I figured you
+were at least<k><p>
+somewhat
+capable, but<k><p>
+to go this far!<k><p>
+<f satoru_n><f3d_wa>
+No...<k><p>
+The reason I
+could make it<k><p>
+this far is
+thanks to all of<k><p>
+you!<k><p><sof>
+Ichijo-senpai...<wf 30>
+Tokita...<wf 30><k><p>
+Makoto...<wf 61><k><p>
+<s 12>.........<s 0>Haruka<wf 60><p><p><s -1>
+Thank you!<k><p><son>
+<jump sc8_8_A_msg_03>
+
+=== sc8_8_A_msg_03
+<f_of><center><sof>
+<se 29>Now then, we
+will proceed to<p>
+the awards
+ceremony.<wf 90><p><p><center2>
+Kadohiro Middle
+School,<p>
+please come up
+to the podium.<bgm_stop 120><se 38><wf 60><wf 60><wf 60><wf 60><win_off><wf 60>

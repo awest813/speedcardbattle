@@ -1,0 +1,69 @@
+=== sc9_6_msg_01
+<bgm 124 0>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Huh?<wf 30><f3d_o 0><f3d_i 1>
+Where did Haruka<k><p>
+go?<k><p>
+Well,
+whatever...<k><p>
+<f3d_ca>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>Welcome! Welcome
+to Center Mall!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Ah, I'd like to
+apply for a<k><p>
+battle,<k><p>
+Um... can I rank
+up from<k><p>
+Junior...?<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f3d 1 usami_02><f3d_tl 1>
+<f usami_n><f3d_wa>So you'll be
+ranking up to<k><p>
+<color 1>Senior Class<color 0>!<k><p>
+<f3d_of 0><f3d_on 1>
+<se 12>Congratulations!<k><p>
+At this rate,
+please also aim<k><p>
+<se 33>to rank up to
+<color 1>Pro Class<color 0>!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 32>Huh!? Pro
+Class!? There's<k><p>
+even more<k><p>
+above!?<k><p>
+<jump sc9_6_msg_02>
+
+=== sc9_6_msg_02
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f usami_n><f3d_wa>Yes, that is
+indeed the case.<k><p>
+By battling in
+"Senior Class"<k><p>
+and getting <color 1>5
+wins<color 0>,<k><p>
+<se 33>the system lets
+you rank up to<k><p>
+Pro<k><p>
+Class.<k><p>
+<f satoru_n><f3d_wa>
+So that's how it
+is.........<k><p>
+All right!<k><p><f3d_o 1><f3d_i 2>
+If it's come to
+this, I'm going<k><p>
+all the way to
+the top!<k><p>
+5 wins or so is
+a piece of cake!<k><p>
+<f usami_n><f3d_wa>
+Then,
+<pl>-sama,<k><p>
+please do your
+best!<k><p><bgm_stop normal>

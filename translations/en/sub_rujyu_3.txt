@@ -1,0 +1,40 @@
+=== sub_rujyu_3_msg_01
+<f3d 0 takumi_n><f3d_tl 0>
+<f3d 1 takumi_01><f3d_tl 1>
+<f3d 2 takumi_02><f3d_i 2><f3d_tl 2>
+<f_nm takumi_n>I did it!!!!!
+Rouge!!!!!<k><p>
+I protected you
+to the very<k><p>
+end!!!!!<k><p>
+<f_mon 18>Let me ask you
+one thing.<k><p>
+<f3d_of 2><f3d_on 0>
+<f_nm takumi_n>What is it?<k><p>
+<f_mon 18>You set the
+machine to<k><p>
+"Weak", didn't
+you?<k><p>
+<f_nm takumi_n>Well...<k><p>
+<f_mon 18>Well?<k><p>
+<f_nm takumi_n>Y-yes.<k><p>
+<f_mon 18>Hmm.<k><p>
+<j_c sub_rujyu_3_msg_02>
+
+=== sub_rujyu_3_msg_02
+<f_nm takumi_n>What's going to
+happen to me?<k><p>
+<f_mon 18>I've got a voice
+recording of<k><p>
+everything
+you've ever said<k><p>
+to me on my
+voice recorder.<k><p>
+What are you
+going to do<k><p>
+about<k><p>
+it?<k><p>
+<f_nm takumi_n>Please give me
+one more chance!<k><p>
+<f_mon 18>The end~<k><p>
+<j sub_rujyu_3_msg_03>

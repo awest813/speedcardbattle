@@ -1,0 +1,14 @@
+=== c_bat_hlp_060
+More cards in hand
+greatly widens your
+strategic options. No
+matter how much HP or
+how many stones you
+have, they won't always
+let you defeat the
+enemy. Use this card's
+power to call a trump
+card into your hand.
+
+=== c_alias_hlp_060
+Hand Size = Options

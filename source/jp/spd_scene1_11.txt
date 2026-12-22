@@ -1,0 +1,387 @@
+# spd_scene1_11.txt: 21 entries, 2571 Japanese chars
+
+=== sc1_11_msg_01
+<f3d 0 haruka_16><f3d 1 satoru_11><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f3d_on 0><f3d_on 1>
+<f haruka_n><f3d_wa>
+うわー！！！
+これが一条先輩のお部屋ー！？<k><p>
+<f satoru_n>すっげぇ！！！
+キレイ！！！<k><p>
+<f haruka_n>
+一見すごくモノが多いのに
+なんでこんなに片付いてるワケ！？<k><p>
+<f satoru_n>
+一条先輩は
+整理整頓が趣味ですね！？<k><p>
+<f haruka_n>
+<pl>と大違い<k><p>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>
+おい！俺の部屋だって
+けっこう片付いてるほうだろ？<k><p>
+<f haruka_n>
+っていうか、この部屋<k>
+カードヒーローグッズが
+いっぱいなんだけど！<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+まあまあ
+２人とも、くつろいでよ。<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+一条先輩って<k>
+いつからカードヒーロー
+やってるんですか？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+う～ん、もう
+７年くらい前になるかなぁ。<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_t 0><f haruka_n><f3d_wa>
+え！
+そんなに前から！？<k><p>
+<j sc1_11_msg_02>
+
+=== sc1_11_msg_02
+<f3d 0 ichijo_n><f3d 1 ichijo_01><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+カードヒーローは<k><p>
+戦略性が高くて<k>
+とっても
+奥の深いゲームなんだよ。<k><p>
+昔から熱狂的なファンが
+けっこういたんだけど<k><p>
+ここ最近<k>
+なんだかブームに火がつきそうな
+気配だよね。<k><p>
+<f satoru_n>俺もテレビで見ました！<k><p>
+<f3d_of 0><f3d_on 1><f3d_t 1><f3d_wa>
+<f ichijo_n>長年カードヒーローを
+愛してきた僕としては<k>
+ブームになってくれたら
+すごく嬉しいんだけどなぁ…。<k><p>
+<f3d_of 1><f3d_on 0><f3d_wa>
+って、おっと…
+雑談が過ぎてしまったね。<k><p>
+ごめんごめん。
+そろそろ本題に入ろうか。<k><p>
+<j sc1_11_msg_03>
+
+=== sc1_11_msg_03
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+カードヒーローの
+正式なルール、でしたっけ？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+そう。<k><p>
+君達は今まで<k><p>
+カードの枚数とか<k>
+ストーンゲージとか<k>
+先攻後攻とか<k><p>
+適当に決めて
+プレイしていたと思うけど<k>
+一応、正式なルールが
+ちゃんとあるんだよ。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa><se 26>
+ちょっと待ってください！
+メモします！<k><p>
+<j sc1_11_msg_04>
+
+=== sc1_11_msg_04
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+じゃあ、まず
+ゲームの正式名称から行こうか！<k><p>
+それはズバリ！<k><p>
+<color 1><se 13>カードヒーロースピードバトル<color 0>
+だよ！<k><p>
+<f haruka_n>スピードバトル！<k><p>
+<f ichijo_n>
+勝ち条件は<k>
+<color 1>相手のモンスターを<se 19>５体倒す<color 0>こと！<k><p>
+逆の言い方をすると<k>
+ストーンゲージが６…
+まあ、満タンになったら負けだね。<k><p>
+<f haruka_n><sof><s 4>５、た、い、た、お、す…と<k><p><s -1>
+はい！<k><p><son>
+<j_c sc1_11_msg_04_02>
+
+=== sc1_11_msg_04_02
+<f ichijo_n>
+いいかな？<k><p>
+それじゃカードの枚数について。<k><p>
+<color 1>モンスターカードは１０枚<color 0><k>
+<color 1>マジックカードは４枚<color 0><k><p>
+計<se 33><color 1>１４枚<color 0>のカードで戦うよ。<k><p>
+このカードの束のことを
+<color 1><se 33>デッキ<color 0>というんだ。<k><p>
+<f haruka_n><sof><s 4>も、ん、す、たー、１０枚…<k>
+ま、じ、っ、く、４枚…と<k><p><son><s -1>
+<f ichijo_n>
+１つのデッキに入れられる
+同じカードは<color 1>２枚<color 0>までだ。<k><p>
+<f haruka_n><sof><s 4>２、ま、い…<son><s -1><k><p>
+<f ichijo_n>カードはバトルスタート時に
+<color 1>自動的にシャッフルされる<color 0>よ。<k><p>
+<f haruka_n><sof><s 4>シャ、…、フ、ル…<son><s -1><k><p>
+<f ichijo_n><color 1>先攻後攻は
+コイントスで決める<color 0>んだ。<k><p>
+<f haruka_n><sof><s 4>コ、イントス…<son><s -1><wf 30><k><p>
+よし、書けた！<k><p><win_off><f3d_oa><f3d_wa>
+<f_of><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_06 0><fi_m 60><fw>
+<excmd touch>
+<excmd bgoff_sub vw_06 3>
+<j sc1_11_msg_05>
+
+=== sc1_11_msg_05
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa><win_on>書いたメモ
+後で俺にもちょうだい<k><p>
+<f haruka_n>わかった
+<color 1><se 33>メール<color 0>で送っとくね<k><p><p>
+<f_of>
+<color 2><center2>
+メールはメニュー画面で
+確認することができます。<k><p><p>
+ゲームのルールや
+操作説明に関する情報の他<k><p><p>
+思わぬ人からの
+プレゼントもあったりするので<k><p><p>
+<center>
+各章が終わったタイミングで<k><p><p>
+<center2>
+こまめにチェックされることを
+オススメします！<k><p><p><win_off>
+<l_l><color 0>
+<j sc1_11_msg_05_02>
+
+=== sc1_11_msg_05_02
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa><win_on>
+よし、そしたらさっそく<k>
+正式ルールでバトルしてみるか！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+頑張ってね<@><pl>！<k><p>
+<f3d 0 satoru_05><f3d 1 satoru_13><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 21>え！？
+俺か！？<k><p>
+<f3d_o 0><f3d_i 1><f3d_tl 1><f3d_wa>
+ちょっと待ってくれ<k>
+俺カード１４枚も持ってないぜ！？<k><p><f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+あ、そうかそうか。<k><p>
+じゃあ足りない分は<k>
+僕のコレクションから
+プレゼントするよ。<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+えっ！？
+ほんとですか！？<k><p>
+<j sc1_11_msg_05_03>
+
+=== sc1_11_msg_05_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+<pl>君のデッキは
+今どんな状況？<k><p>
+<f_of><f3d_oa><f3d_wa><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_07 0><fi_m f><fw>
+<@>
+<f satoru_n><win_on>えっと…<k><p>
+<cd 132>が３枚<k>
+<cd 1>が２枚<k>
+<cd 4>が１枚<k>
+<cd 17>が２枚<k><p>
+それから…<k><p>
+<cd 27>が１枚<k>
+<cd 34>が１枚<k><p>
+計１０枚です。<k><p>
+<excmd bgoff_sub vw_03 3>
+<j sc1_11_msg_06>
+
+=== sc1_11_msg_06
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+正式なルールで戦うためには<k><p>
+あとモンスターカードが２枚<k>
+マジックカードが２枚必要<k><p>
+というわけだね。<k><p>
+あ、<cd 132>は
+２枚までしか入れられないから<k><p>
+モンスターはもう１枚か。<k><p>
+ちょっと待ってて。<k><p><f3d_oa><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+どんなカードくれるんだろ<wf 30>
+ワクワクだね<k><p>
+<j sc1_11_msg_07_01>
+
+=== sc1_11_msg_07_01
+<f3d 0 ichijo_n><f3d_ri 0><f3d_t 0><f ichijo_n><f3d_wa>
+お待たせ。<wf 30>
+まずは、このカード。<k><p>
+<excmd show_card 0 20 0>
+<f3d_oa><f satoru_n><se 26>
+うぉっ！見たことねぇ！<wf 30>
+鳥、ですか？<k><p>
+<f ichijo_n><se 33>「<cd 20>」という
+モンスターだよ。<k><p>
+<cd 17>と同じ
+後衛モンスターなんだけど<k>
+<color 1>ＨＰが
+<cd 17>より高い<color 0>んだ。<k><p>
+すごく使い勝手がいいから
+オススメだよ。<k><p>
+<f satoru_n>ありがとうございます！<k><p>
+<excmd close_card>
+<f ichijo_n>続いてこれだ。<k><p>
+<excmd show_card 0 18 0>
+<se 33>「<cd 18>」という
+モンスターだよ。<k><p>
+これも後衛モンスターなんだけど
+なんと<color 1>レベルが３まで上がる<color 0>んだ！<k><p>
+すごいだろう！<k><p>
+<f haruka_n>すごい！
+しかもかわいい！<k><p>
+<j_c sc1_11_msg_07_02>
+
+=== sc1_11_msg_07_02
+<f ichijo_n>
+最初は攻撃力が低いけど
+レベル３になったらこわいよ！<k><p>
+しかもコイツは
+<color 1>どこにでも攻撃ができる<color 0>からね！<k><p>
+<f satoru_n>
+え！？
+どこにでも！？<k><p>
+そんなことできるヤツもいるのか<k><p>
+すげーっ！<k><p>
+<f ichijo_n>
+ただし、この
+どこにでも攻撃できる技を使うには<k>
+ストーンが必要なんだ。<k><p>
+忘れがちだから気をつけてね。<k><p>
+<f satoru_n>
+ストーンがいるんですね？
+わかりました！<k><p>
+<j_c sc1_11_msg_08>
+
+=== sc1_11_msg_08
+<excmd close_card>
+<f ichijo_n>それから、これ。<k><p>
+<excmd show_card 0 38 0>
+<se 19>「<cd 38>」という
+モンスターだよ。<k><p>
+前衛モンスターなんだけど
+後ろにいても攻撃ができるんだ。<k><p>
+いわば<color 1>中衛モンスター<color 0>。<k><p>
+このタイプは
+初めて見るんじゃないかな？<k><p>
+<f satoru_n>はい、初めてです！<wf 40>
+使ってみてぇー！<k><p>
+<excmd close_card>
+<f3d 0 ichijo_n><f3d_i 0><f3d_wa>
+<excmd show_card 20 18 38>
+<f ichijo_n>モンスターカードは
+その３枚でどうかな。<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa><win_on>
+次はマジックカード。<k><p>
+まずは、これ。<k><p><f3d_oa>
+<j sc1_11_msg_09>
+
+=== sc1_11_msg_09
+<excmd show_card 0 82 0>
+<f ichijo_n><se 33>「<cd 82>」だ。<k><p>
+<color 1>ストーン１個で
+１パワーの攻撃<color 0>ができるよ。<k><p>
+<f satoru_n>ふむふむ、なるほど！
+便利そうだな！<k><p>
+<excmd close_card>
+<f ichijo_n>それから、これ。<k><p>
+<excmd show_card 0 32 0>
+<se 33>「<cd 32>」だ。<k><p>
+<color 1>ストーン２個で
+モンスターのレベルを<k>
+上げる<color 0>か、<color 1>下げる<color 0>か<k>
+それは使ってみないと
+わからないという…<k><p>
+ギャンブル的なカードだよ。<k><p>
+<f satoru_n>ギャンブル的かー！
+面白そうだなー！<k><p>
+<excmd close_card>
+<excmd show_card 82 0 32>
+<f ichijo_n>
+マジックカードは
+その２枚でどうだろ。<k><p>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo3 0>
+<excmd close_card>
+<j sc1_11_msg_09_02>
+
+=== sc1_11_msg_09_02
+<f3d 0 satoru_01><f3d 1 satoru_03><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa><win_on>
+ありがとうございますっ！！<k><p>
+<f3d_o 0><f3d_i 1><f3d_tr 1><f3d_wa>
+うぉー！！！<k><p>
+なんか俺
+<se 12>バトラーっぽくなってきた！？<k><p><f3d_of 1>
+<f3d 0 haruka_01><f3d_i 0><f haruka_n><f3d_wa>
+よかったね、バトラー！<k><p>
+<j sc1_11_msg_10>
+
+=== sc1_11_msg_10
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+さて、そしたら
+デッキを編集しないと。<k><p>
+カードの<color 1>コレクション<color 0>が全部で
+<color 1>１５枚<color 0>になったはずだからね。<k><p>
+正式ルールの<color 1>１４枚<color 0>で
+バトルをするためには<k>
+いらないカードを１枚
+抜く必要があるんだ。<k><p>
+とりあえずやってみよう！<k><p><f3d_oa><f3d_wa>
+
+=== sc1_11_msg_10_help
+デッキ編集画面へ移ります。
+
+=== sc1_11_msg_10_01
+１　スパルタスを１枚　　　
+　　デッキから抜いて…　　
+
+２　ラッフィーを入れよう！
+
+=== sc1_11_msg_10_02
+デッキはこれで完成です！
+「ＯＫ」ボタンを押そう！
+
+=== sc1_11_msg_10_03
+ＬボタンかＲボタンを使って
+カード詳細画面を見る機能は
+ここでも使うことができます。
+
+確認が終わったら「ＯＫ」を
+タッチして終了してください。
+
+=== sc1_11_msg_11
+<f3d 0 ichijo_n><f3d_i 0><f ichijo_n><f3d_wa>
+編集できた？<k><p>
+デッキ編集画面の詳しい解説も
+後で<color 1>メール<color 0>しておくよ！<k><p>
+よし！
+じゃあ、さっそく戦おう！<k><p>
+デッキは、<pl>君と
+全く同じものを使うよ。<k><p>
+<f3d 0 haruka_01><f3d 2 satoru_02><f3d_li 0><f3d 1 satoru_00><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+同じデッキだって！<k><p>
+実力が試されちゃうね
+<pl>！<k><p>
+<f3d_of 1><f3d_on 2><f3d_p 2 1><f satoru_n><f3d_wa>
+うるせえ！<k><p>
+お前、バトルの最中にも
+余計なこと言うなよ！？<k><p>
+<f haruka_n>（ぷぷっ…ムキになってるし）<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_03><f3d_i 0><f satoru_n><f3d_wa>
+よ…よしっ！
+<se 19>準備はＯＫです！<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+じゃ、行くよ！
+バトルスタート！<k><p><f3d_oa><f3d_wa>
+
+=== dedit_unable_exit
+ラッフィーをデッキに入れよう！

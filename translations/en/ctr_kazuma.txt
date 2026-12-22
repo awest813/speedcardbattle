@@ -1,0 +1,193 @@
+=== ctr_kazuma_greet_01
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>Yo.<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Hey.<k><p>
+<f3d 0 kazuma_n><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>So you're still
+getting along<k><p>
+just fine with
+your girl, huh.<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_n><f3d_tl 1>
+<f kazuma_n><f3d_wa>
+Tch. If only you
+weren't<k><p>
+around...<k>
+<f3d_of 0><f3d_on 1>
+Whatever.<k><p>
+
+=== ctr_kazuma_greet_02
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>
+Hmph... it's
+you... Is she...<k><p>
+doing well?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Let's just get
+started already.<k><p>
+
+=== ctr_kazuma_battle_start1
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+I won't go easy
+on you!<k>
+
+=== ctr_kazuma_battle_start2_win
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+I won't lose
+next time!<k>
+
+=== ctr_kazuma_battle_start2_lose
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+I'll be taking
+this match too!<k>
+
+=== ctr_kazuma_battle_start3
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+I'm the one
+who'll win in<k><p>
+the<k><p>
+end!<k>
+
+=== ctr_kazuma_battle_draw
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+It was a draw,
+wasn't it. One<k><p>
+more battle!<k>
+
+=== ctr_kazuma_battle_end_win
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+Kuuu! How
+frustrating!!<k>
+
+=== ctr_kazuma_battle_end_lose
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+Ohohoho. That
+was a piece of<k><p>
+cake!!<k>
+
+=== ctr_kazuma_trade_start
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+My "%s"
+and your<k><p>
+"%s"-- how
+about trading<k><p>
+them?<k>
+
+=== ctr_kazuma_trade_please
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+Will you trade
+with me?<k>
+
+=== ctr_kazuma_trade_ok
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+Thanks! I'll
+take good care<k><p>
+of it!<k>
+
+=== ctr_kazuma_trade_ng
+<f kazuma_n> <f3d 0 kazuma_n> <f3d_i 0> <f3d_wa>
+I see.
+That's a shame.<k>
+
+=== ctr_kazuma_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 kazuma_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 kazuma_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tl 3>
+<f satoru_n><f3d_wa>
+Come to think of
+it, didn't you<k><p>
+say something
+about exchanging<k><p>
+letters?<k><p>
+<f kazuma_n><f3d_wa>Yeah.<k><p>
+<f satoru_n><f3d_wa>Are you doing
+it?<k><p>
+<f3d_of 1><f3d_on 2>
+<f kazuma_n><f3d_wa>Hmph.<k><p>
+<f satoru_n><f3d_wa>
+Well, whatever.<f3d_o 0><f3d_i 3>
+Later.<k><p>
+<f kazuma_n><f3d_wa>
+<f3d_of 2><f3d_of 3>
+<f3d 0 kazuma_04><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_02><f3d_tl 1>
+Hey... wait a
+second. Don't<k><p>
+you<k><p>
+want to hear?<k><p>
+<f satoru_n><f3d_wa>Not really.<k><p>
+<f3d_o 0><f3d_i 1>
+<f kazuma_n><f3d_wa>It came, a reply
+from her!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f3d 0 kazuma_03><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>Gah...<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 kazuma_03><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>See ya.<k><p>
+
+=== ctr_kazuma_byebye_02
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>Well then, good
+work<f3d_o 0><f3d_i 1>today~<wf 30><k><p>
+<f kazuma_n><f3d_wa>What do you
+think she<k><p>
+wrote!?<k><p>
+<f3d_o 1><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 kazuma_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kazuma_n><f3d_tl 1>
+<f3d 2 kazuma_02><f3d_tl 2>
+<f kazuma_n><f3d_wa>
+I'm talking
+about the<k><p>
+letters!<k><p>
+<f3d_of 0><f3d_on 2>
+What do you
+think was<k><p>
+written in<k><p>
+the letter from
+her!?<k><p>
+<f satoru_n><f3d_wa>Who knows.<k><p>
+<f3d_of 2><f3d_on 0>
+<f kazuma_n><f3d_wa>
+"Kazuma-san,
+which do you<k><p>
+prefer, foreign
+films or<k><p>
+Japanese<k><p>
+films?<k><p>
+If you don't
+mind, would you<k><p>
+like to go see
+something<k><p>
+together
+sometime?"...<k><p>
+<f3d_of 0><f3d_on 2>
+Heh heh. She
+asked me out!<k><p>
+Pretty awesome,
+right?<k><p>
+<f3d_of 2>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f3d 0 kazuma_02><f3d_i 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>Are you jealous?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>That guy doesn't
+even know the<k><p>
+word "Japanese
+films."<k><p>
+<f3d 0 kazuma_04><f3d_on 0><f3d_tl 0>
+<f kazuma_n><f3d_wa>!!!<k><p>
+<f3d 0 kazuma_04><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tl 2>
+<f satoru_n><f3d_wa>See ya.<f3d_o 1><f3d_i 2><wf 60><k><p>

@@ -1,0 +1,48 @@
+=== sub_fururu_3_msg_01
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>You summoned
+her! Well? Did<k><p>
+the<k><p>
+flower bloom?<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>Sorry, you're
+stepping on the<k><p>
+flower.<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>Ah.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm haha_n>By the way, I'd
+already heard<k><p>
+about the rules
+of Card Hero<k><p>
+from<k><p>
+my son before,<k><p>
+so I mostly knew
+them already.<k><p>
+<f_nm sennin_n>Ah... is that
+so.<k><p>
+<f_nm haha_n>Yes. I did my
+best with that<k><p>
+knowledge.<k><p>
+<j sub_fururu_3_msg_02>
+
+=== sub_fururu_3_msg_02
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>Well then, I
+suppose it is<k><p>
+about time I
+headed home.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>Is that so?
+Please stay and<k><p>
+relax a while.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm sennin_n>Then I shall
+take you up on<k><p>
+that.<k><p>
+<f_nm haha_n>The police will
+be here soon,<k><p>
+after all.<k><p>
+<j sub_fururu_3_msg_03>

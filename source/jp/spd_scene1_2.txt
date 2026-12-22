@@ -1,0 +1,234 @@
+# spd_scene1_2.txt: 7 entries, 1190 Japanese chars
+
+=== sc1_2_msg_01
+<f3d 0 haruka_07><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f haruka_1><f3d_wa>
+あ、<pl>、来た来た
+こっちこっちー<k><p>
+<f3d 1 satoru_09><f3d_p 1 2><f3d_ri 1>
+<f satoru_1><f3d_wa>
+ハルカ、もう来てたのか
+はやいな<k><p>
+<f3d_oa><f3d_wa>
+<f haruka_1>
+<f3d 0 haruka_07><f3d 1 haruka_10><f3d_i 0><f3d_wa>
+あのねあのね<k>
+今カードヒーローが話題になってる
+って話、したでしょ？<k><p>
+でね、私
+ひらめいちゃったんだけどー…<k><p>
+<f3d_o 0><f3d_i 1><f3d_t 1><f3d_wa>
+私達も<color 1><se 13>
+カードヒーロー部<color 0>を作らない！？<k><p><f3d_of 1>
+<f3d 0 satoru_16><f3d_tl 0><f3d_on 0>
+<f satoru_1><f3d_wa>
+へっ！？<wf 30><k><p>
+あ！<k>
+まさか、さっき言ってた
+全国大会に出るつもりか！？<k><p>
+<jump sc1_2_msg_02>
+
+=== sc1_2_msg_02
+<f3d 0 haruka_08><f3d_tr 0>
+<f3d 1 haruka_07><f3d_tr 1>
+<f3d 2 haruka_10><f3d_tr 2>
+<f3d_i 0><f haruka_1><f3d_wa>
+全国大会？<wf 30><k>
+<f3d_of 0><f3d_on 1>
+ん～
+まあ、それもいいんだけどー…<k><p>
+<f3d_o 1><f3d_i 2>
+それより
+私は<se 33>テレビに出たいの！<k><p>
+<f3d_o 2><f3d_i 1>
+部を作れば
+きっと話題になるし…<k><p>
+キリヲ君のところみたいに<k>
+テレビ局が取材に来るかも
+知れないでしょ？<k><p>
+<f3d_of 1>
+<f3d 0 satoru_16><f3d_tl 0>
+<f3d 1 satoru_07><f3d_tl 1>
+<f3d_i 0><f satoru_1><f3d_wa>
+え！<k>
+でも、さっきもうすでに
+各地で部ができてるって…<k><p>
+まあいいや…<k><p>
+<f3d_o 0><f3d_i 1>
+ってか、それ以前に<k>
+俺、そのカードヒーローってやつを
+全然やったことがないんだけどー…<k><p>
+<f3d_of 1>
+<f3d 0 haruka_10><f3d_tr 0>
+<f3d 1 haruka_07><f3d_tr 1>
+<f3d_i 0><f haruka_1><f3d_wa>
+大丈夫大丈夫！
+私やったことあるし！<k><p>
+<f satoru_1>
+じゃ
+どんなゲームか説明して<k><p>
+<f haruka_1>
+うん！<k><p>
+<f3d_o 0><f3d_i 1>
+えっとねぇ！<k><p>
+まずー<k>
+カードを並べるでしょー…<k><p>
+それでー…<k>それでー…<k>
+えっとー…<k><p>
+<jump sc1_2_msg_03>
+
+=== sc1_2_msg_03
+
+<f3d 0 ichijo_n><f3d_tl 0><f3d_on 0>
+<f_hat ichijo_n><f3d_wa>
+君達、<bgm_stop 8><se_stop 15 0>ちょっといい？<k><p>
+<se 26>
+<f3d 0 haruka_18><f3d_tr 0><f3d_on 0>
+<f haruka_1><f3d_wa>
+へっ！？
+な、なんですか！？<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f_hat ichijo_n><f3d_wa>
+君達の話に僕もいれてよ。
+すごく面白そうだね。<k><p>
+<f3d 0 haruka_08><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_ri 1>
+<f3d 2 haruka_07><f3d_tr 2><f3d_p 2 -2>
+<f haruka_1><f3d_wa>
+あの…
+どなた…ですか？<k><p>
+<f ichijo_n>
+あ、ごめんごめん。
+僕は、３年Ａ組の<se 33>一条明宏。<k><p>
+カードヒーローには
+ちょっと詳しいんだよ。<k><p>
+<f ichijo_n>
+君が説明に
+困ってたみたいだったからさ。<k><p>
+よかったら僕にその説明役を<k>
+やらせてもらえないかなぁ
+と、思ってね。<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_1><f3d_wa>
+あ、ほんとですか！
+助かります～、一条先輩<k><p>
+<f ichijo_n>
+ははは<k><p>
+じゃ、まず<k>
+君の持ってるカードを
+見せてもらってもいい？<k><bgm 101 0><p>
+<jump sc1_2_msg_04>
+
+=== sc1_2_msg_04
+<f3d 0 haruka_07><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+はい
+えっとー、これです！<k><p>
+<excmd show_card 132 132 132>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+<cd 132>が３枚。<k><p>
+うんうん、それから？<k><p>
+<f3d 0 haruka_07><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+あ、それで全部ですー<k><p><excmd close_card>
+<f3d 0 haruka_07><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ichijo_01><f3d_tl 2>
+<f ichijo_n><f3d_wa>
+え！<k><p>
+君、
+<cd 132>３枚で戦ってるの？<k><p>
+<f haruka_1>はいっ！<k><p>
+<f ichijo_n>
+<f3d_o 1><f3d_i 2><f3d_p 2 2><f3d_tl 2><f3d_wa>
+は…ははは…
+そうかそうか<k><p>
+<cd 132>３枚でも
+バトルはできるからね！<k><p>
+<jump sc1_2_msg_05>
+
+=== sc1_2_msg_05
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+じゃ、そっちの君！<k><p>
+君にも
+<cd 132>を３枚あげるよ。<k><p>
+<f3d 0 satoru_16><f3d_tr 0><f3d_on 0>
+<f satoru_1><f3d_wa>
+え、俺に！？
+何か、くれるんですか！？<k><p>
+<excmd show_card 132 132 132>
+<f_of><center><color 2><se 14>
+<cd 132>を３枚ＧＥＴした！<k><p>
+<f3d_ca><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<color 0><l_l>
+<f3d 0 satoru_15><f3d_tr 0><f3d_i 0>
+<f satoru_1><f3d_wa><win_on>
+うおーっ！！！<k><p>
+よくわかんないけど
+なんか燃えてきたぁー！！！<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+よし、今から練習だ！<k>
+君達２人でバトルをしてみよう！<k><p>
+<f3d 0 haruka_17><f3d_tr 0><f3d_i 0>
+<f haruka_1><f3d_wa>
+よぉーっし！
+バトルやっちゃうぞー！！！<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+ははは！
+じゃ、２人はこれをつけて！<k><p><win_off><fo_m vf><fw>
+<jump sc1_2_msg_06>
+
+=== sc1_2_msg_06
+<excmd bgload_sub vw_04 3>
+<fi_m f><fw><wf 60>
+<f satoru_1><win_on>
+なんですか…コレは！！！<k><p>
+<f ichijo_n><color 1>プレイターミナル<color 0>と<color 1>エルバイザー<color 0>。<k><p>
+カードヒーローをやる時は
+必ずこれを装着するんだよ。<k><p>
+<f haruka_1>
+知らなかった…
+これがないとできなかったんだ…<k><p>
+<win_off><wf 40>
+<excmd bgoff_sub vw_04 3>
+<jump sc1_2_msg_07>
+
+=== sc1_2_msg_07
+<f3d 0 haruka_08><f3d_tr 0><f3d_p 0 92><f3d_i 0>
+<f3d 1 haruka_18><f3d_tr 1><f3d_p 1 92><f3d_i 2>
+<f3d 2 satoru_18><f3d_tr 2><f3d_p 2 -3><f3d_i 3>
+<f3d 3 ichijo_n><f3d_tl 3><f3d_p 3 3>
+<f3d 4 ichijo_01><f3d_tl 4><f3d_p 4 3>
+<f3d 5 satoru_19><f3d_tr 5><f3d_p 5 -3>
+<f satoru_1><f3d_wa><win_on>
+一条先輩<k>
+なんでこんなすごいもの
+２人分も持ってるんですか！？<k><p>
+<f3d_of 3><f3d_on 4>
+<f ichijo_n><f3d_wa>
+いやぁ…<k>
+それをきかれると
+ちょっと恥ずかしいなぁ…<k><p>
+まあ、いつか君達みたいな人が
+現れるんじゃないかと思って<k>
+その時のために
+常に持ち歩いてたっていうか…<k><p>
+<f3d_o 0><f3d_i 1>
+<f haruka_1><f3d_wa>
+常に持ち歩いていた…
+すご！！！<k><p>
+<f satoru_1>
+つけてみていいですか！？<k><p>
+<f3d_of 4><f3d_on 3>
+<f ichijo_n><f3d_wa>いいよ！<k><p>
+<f3d_o 2><f3d_i 5>
+<f satoru_1>こうかな？<k><p><se 36><bgm_s 0>
+<f3d_ca><win_off><fo_m vf><fw>
+<excmd bgload_sub vw_05 3>
+<fi_m vf><fw><wf 30>

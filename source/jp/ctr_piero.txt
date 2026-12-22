@@ -1,0 +1,299 @@
+# ctr_piero.txt: 21 entries, 1491 Japanese chars
+
+=== ctr_piero_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+お！
+ピエロだ！<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+あ、どうもこんにちはー
+よろしくお願いしまーす<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+なんか普通だなぁ…<k><p>
+<f piero_n><f3d_wa>
+こんなもんすよ<k>
+ああやっておどけてる人達に限って
+プライベートは案外普通なんす<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>夢をぶち壊さないでくださいよー<k><p>
+
+=== ctr_piero_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f piero_n><f3d_wa>
+あ、どうもー
+よろしくですー<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+あの…
+素人じゃない人は<k>
+サーカスの中で何の演目を
+好むんでしょうか<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+ズバリ言っちゃいましょうか？<k><p>
+竹渡りですよ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+竹…？
+綱じゃなくて？<k><p>
+じゃ
+かなり細い竹なんですね<k><p>
+<f piero_n><f3d_wa>いや
+けっこう太いっす<k><p>
+<f satoru_n><f3d_wa>え？
+あ…はあ…<k><p>
+
+=== ctr_piero_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちはー<k><p>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>どーもー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+あの…他に
+オススメの見どころってあります？<k><p>
+サーカスの<k><p>
+<f piero_n><f3d_wa>
+んー…しいて言うなら
+動物ショーですかねー<k><p>
+山口先生んとこから
+大量に借りてるんすよー<k><p>
+<f satoru_n><f3d_wa>
+へー
+動物ショーねぇ<k><p>
+
+=== ctr_piero_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+こんにちは～<k><p>
+あの…すみません<k>
+サーカスって
+<f3d_o 0><f3d_i 1>どこでやってるんでしたっけ<k><p>
+<f3d_ca>
+<f3d 0 piero_02><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+えー？<k><p>
+ちょっとちょっと
+カンベンしてくださいよー<k><p>
+遊園地っすよ、遊園地<k><p>
+<f3d 0 piero_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 piero_n><f3d_tl 2><f3d_p 2 2>
+こっから電車で２駅っす！<k><p>
+２１０円で行けるんで<f3d_o 0><f3d_i 2>
+よろしくお願いします！<k><p>
+<f satoru_n><f3d_wa>
+電車で２駅ですね！
+わかりました！<k><p>
+
+=== ctr_piero_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f piero_n><f3d_wa>
+あ、どーもー
+よろしくお願いしますー<k><p>
+
+=== ctr_piero_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>さっそく始めます？<k><p>
+<f piero_n><f3d_wa>
+サーカスのオープニングは
+ピエロの技の見せ所ですよ！<k><p>
+
+=== ctr_piero_battle_start2_win
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>よしっ！
+次も勝つぜ！<k><p>
+<f piero_n><f3d_wa>まさに綱渡りっす…<k><p>
+
+=== ctr_piero_battle_start2_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f piero_n><f3d_wa>
+空中ブランコ飛び移り成功！
+ってとこっすかね<k><p>
+
+=== ctr_piero_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>３回戦までもつれこみましたね<k><p>
+<f piero_n><f3d_wa>火の輪くぐり３連発ってとこっすね<k><p>
+
+=== ctr_piero_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+引き分けっすかー
+この後バイトなんすけどねー<k><p>
+<f satoru_n><f3d_wa>
+もう１回やりましょう<k><p>
+
+=== ctr_piero_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+いえーい！！！
+空中ブランコで１回転だぜ！！！<k><p>
+<f piero_n><f3d_wa>それ危ないっすよ、普通に…<k><p>
+
+=== ctr_piero_battle_end_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+いやーっ！
+嬉しいっすー！<k><p>
+バイクであの…<k>
+なんか…球体の中を
+ブンブン回りたい気分っすよー<k><p>
+<f satoru_n><f3d_wa>ちゃんと言えてないじゃないっすか<k><p>
+
+=== ctr_piero_trade_start
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+あ、すみません
+お願いがあるんすよー<k><p>
+カードを
+交換して欲しいんすけどね<k><p>
+自分の「%s」と<k>
+<pl>さんの
+「%s」で<k><p>
+どうっすかねー<k><p>
+<f satoru_n><f3d_wa>
+どうしよっかな
+ちょっとお待ちください<k><p>
+
+=== ctr_piero_trade_please
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>よろしくお願いしますー<k><p>
+<f satoru_n><f3d_wa>うーん…<k><p>
+
+=== ctr_piero_trade_ok
+<f3d 0 piero_02><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+やーった！
+マジやーった！<k><p>
+<f satoru_n><f3d_wa>はははっ<k><p>
+
+=== ctr_piero_trade_ng
+<f3d 0 piero_01><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+えー…？
+考え直してくださいよおー<k><p>
+<f satoru_n><f3d_wa>かわいこぶってもダメですよ<k><p>
+
+=== ctr_piero_byebye_01
+<f3d 0 piero_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+あ、えっと…<k>
+お名前なんでしたっけ…
+すみません<k><p>
+<pl>…さん
+でしたっけ…<k><p>
+<f satoru_n><f3d_wa>はい<k><p>
+<f piero_n><f3d_wa>
+<pl>さんは<k>
+サーカスの演目の中で
+何が一番好きっすか？<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+え？<k>
+んー…そうですねー<k><p>
+やっぱり空中ブランコですかねぇ<k><f3d_o 0><f3d_i 1>
+花形って感じがしますもん<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+あー素人っすねー
+申し訳ないっすけど<k><p>
+<f satoru_n><f3d_wa>は…はあ<k><p>
+<f3d 0 piero_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+あ！
+すみません！<k><p>
+そろそろ行かないと！<k><p>
+うちは時間厳守なんで！
+失礼します！<k><p>
+
+=== ctr_piero_byebye_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>
+今度、観に行っていいですか？
+サーカス<k><p>
+<f piero_n><f3d_wa>あ、是非来てくださいよー！<k><p>
+<f satoru_n><f3d_wa>
+その竹渡りってやつが
+観てみたいです！<k><p>
+<f piero_n><f3d_wa>たぶんびっくりすると思いますよ！<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>楽しみだなー<k><p>
+
+=== ctr_piero_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+動物ショーの一番の目玉は
+なんですか？<k><p>
+<f piero_n><f3d_wa>やっぱりシマウマですよねー<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>シマウマ？<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1>
+<f piero_n><f3d_wa>
+いろんな動物いますけどー<k><p>
+シマウマに芸を覚えさせることは
+最も難しいと言われてるんす！<k>
+そのシマウマが<f3d_o 0><f3d_i 1>みんな
+同じ方向に歩くんすよ！？<k><p>
+これはもう
+奇跡としかいいようがないっす！<k><p>
+<f satoru_n><f3d_wa>へ、へー…<k><p>
+
+=== ctr_piero_byebye_04
+<f3d 0 piero_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f piero_n><f3d_wa>
+来ていただけるんなら
+割引券渡しときましょうか？<k><p>
+<f satoru_n><f3d_wa>
+ありがとうございます！<k><p>
+ピエロさんも出てるんですよね？<k><p>
+<f3d_ca>
+<f3d 0 piero_n><f3d_tl 0><f3d_i 0>
+<f piero_n><f3d_wa>
+あ、僕は
+客席の誘導係なんすよー！<k><p>
+会場で会ったら
+声かけてくださいね！<k><p>
+<f satoru_n><f3d_wa>えーーーっ！？<k><p>
+
+=== ctr_piero_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 piero_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f piero_n><f3d_wa>
+あ、そろそろ
+バイトの時間なんで失礼します！<k><p>
+<f satoru_n><f3d_wa>
+あ、どうも
+さようなら～<k><p>

@@ -1,0 +1,145 @@
+=== sc1_8_msg_01
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 2><f3d_wa><f3d_m 0 -1>
+<f3d 1satoru_01><f3d_p 1 1><f3d_rwi 1>
+<f3d 2 haruka_n>
+<f haruka_n>
+We got tons of
+free cards!<k><p>
+<f satoru_n><f3d_w 3><f3d_m 3 1>
+Were those tears
+fake or real?<k><p>
+<f haruka_n>Totally real
+tears!<k><p>
+<f3d_wa>
+<f3d_of 0><f3d_on 2><f3d_p 2 -1><f3d_w 2>
+<f3d_of 3><f3d_on 1><f3d_p 1 1><f3d_w 1><f3d 3 satoru_02>
+<f haruka_n>How do I use
+Magic Cards?<k><p>
+<f3d_of 1><f3d_on 3><f3d_p 3 1><f satoru_n><f3d_wa>
+Tch, lucky you!
+I have zero.<k><p>
+You pulled way
+ahead of me.<k><p><f3d_oa><f3d_wa>
+<j sc1_8_msg_02>
+
+=== sc1_8_msg_02
+<f3d 0 haruka_01><f3d 1 haruka_n><f3d_i 0><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+Heheh, jealous?<k><p>
+<f3d_of 0><f3d_on 1><f3d_wa>
+Okay, I'll...
+these cards...<k><p><f3d_of 1>
+<f3d 0 satoru_11><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 13><shake 10>Give 'em to me?<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 16><shake 10>Just lend them!<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Tch, whatever.<k><p>
+<f3d_oa><f3d 0 haruka_n><f3d 1 haruka_05><f3d_i 0><f3d_t 0>
+<f3d 2 haruka_01><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<bgm_stop slow>
+In exchange...<k><p>
+<f satoru_n>In exchange?<k><p>
+<j_c sc1_8_msg_02_02>
+
+=== sc1_8_msg_02_02
+<f3d_oa><f3d_o 0><f3d_i 2><f haruka_n><f3d_wa>
+Beat me using
+my <color 1>2 Magic Cards<color 0><k><p><f3d_o 2><f3d_i 1>
+and <se 12>you can
+keep them!<k><p><f3d_ca>
+<f3d 0 satoru_11><f3d_on 0><f3d 1 satoru_03><f3d_t 0><f satoru_n><f3d_wa>
+Eh! For real!?<k><p>
+<f haruka_n>Yeah!<k><p>
+<f satoru_n><wf 40><f3d_o 0><f3d_i 1><f3d_t 1>All right!
+Let's do this!<k><p><f3d_oa><f3d_wa>
+<j sc1_8_msg_03>
+
+=== sc1_8_msg_03
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<bgm 109 0>Draw one card
+from these!<excmd select_card4 27 27 27 27><p>
+<f satoru_n>This one!<k><p>
+<excmd close_select_card>
+<f haruka_n>Draw another!<excmd select_card 34 34 34><p>
+<f satoru_n>This one!<k><p>
+<excmd close_select_card>
+<excmd show_card 27 0 34>
+<f haruka_n>Those two, then!<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<f3d_oa><f3d 0 haruka_01><f3d_i 0>
+<f haruka_n><f3d_wa><win_on>
+Let's battle at
+that park!<k><p>
+<f satoru_n>Okay!<k><p><f3d_oa><f3d_wa>
+
+=== sc1_8_msg_04
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0><f ichijo_n><f3d_wa>
+Hey, you two.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1satoru_01><f3d 2 ichijo_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1><f haruka_n><f3d_wa><se 26>
+Ichijo-senpai!<k><p>
+<f3d_oa><f3d_wa>
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+How was the
+shop? <wf 10><f3d_of 0><f3d_on 2><f3d_wa>Oh, hey!<k><p>
+You got tons of
+new cards!<k><p>
+Buy Magic Cards?<k><p><f3d_of 2>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Got 'em free!
+Hehehe!<k><p>
+<f3d 0 ichijo_03><f3d_on 0><f3d_t 0><f ichijo_n><f3d_wa>
+Whoa, even
+"<cd 34>"!<k><p>
+<j sc1_8_msg_04_02>
+
+=== sc1_8_msg_04_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0><f3d_p 0 -1><f3d 1 satoru_n><f3d_i 1><f3d_tr 1><f3d_p 1 1><f satoru_n><f3d_wa>
+Is <cd 34> that
+amazing?<k><p><f3d_of 1>
+<f3d 0 ichijo_03><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Yeah, <cd 34> is
+really good.<k><p>
+A real killer
+card!<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 haruka_n><f3d_tr 1><f3d_p 1 -1><f3d_i 1>
+<f3d 2 haruka_04><f3d_tr 2><f3d_p 2 -1>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 1>
+<f haruka_n><f3d_wa>
+(Uh-oh...<f3d_o 1><f3d_i 2>
+bad <f3d_o 0><f3d_i 3>promise!)<k><p><f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>How do Magic
+Cards work?<k><p>
+<j sc1_8_msg_05>
+
+=== sc1_8_msg_05
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+<color 1><se 33>Magic Cards stay
+in your hand<color 0>.<k><p>
+<f haruka_n>Can I use them
+anytime?<k><p>
+<f ichijo_n>Yep! Just <color 1><se 33>pay
+the stones<color 0>.<k><p>
+If you have the
+stones, fire!<k><p>
+<j sc1_8_msg_06>
+
+=== sc1_8_msg_06
+<f3d_oa><f3d 0 haruka_n><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+I see... Can I
+do it?<k><p>
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+Easy! Try a
+battle with 'em!<k><p>
+I'll give hints
+when needed.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_03><f3d 2 haruka_11><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f3d_t 1><f satoru_n><f3d_wa>
+Let's go,
+<shake 0><se 13>Haruka!<k><p>
+<f3d_of 0><f3d_on 2><f3d_p 2 -2><f3d_tr 2><f3d_wa>
+<f haruka_n><shake 0><se 16>Bring it on!<k><p><f3d_oa><f3d_wa>

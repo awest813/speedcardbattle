@@ -1,0 +1,338 @@
+=== ctr_tameko_greet_01
+<f3d 0 tameko_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tameko_01><f3d_tl 1>
+<f tameko_n><f3d_wa>
+Hm?<wf 50><f3d_o 0><f3d_i 1>What the~ You
+ain't Kisaragi,<k><p>
+are ya...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+Gotta force my
+spirits up, I<k><p>
+reckon.<k><p>
+<f3d_ca>
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 tameko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d_i 0><f3d_i 3>
+<wf 40><f3d_o 0><f3d_i 1>
+Howdy, the
+name's Fusako!<k><p>
+A 15-year-old
+maiden workin'<k><p>
+on<k><p>
+a ranch, I'll
+have ya know!<k><p>
+<f3d_o 1><f3d_i 2>
+I reckoned if I
+started Card<k><p>
+Hero, I might
+just become a<k><p>
+celebrity...<k><p>
+<f3d_o 2><f3d_i 1>
+So that's why I
+decided to give<k><p>
+it a try!<k><p>
+<f satoru_n><f3d_wa>
+She's just like
+somebody I know.<k><p>
+
+=== ctr_tameko_greet_02
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f tameko_n><f3d_wa>You again,
+huh...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+That spear
+you're always<k><p>
+carrying<k><p>
+is kind of
+scary,<k><p>
+honestly...<k><p>
+<f tameko_n><f3d_wa>Let's get
+started!<k><p>
+
+=== ctr_tameko_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>W-what's wrong?<k><p>
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 tameko_n><f3d_tl 3><f3d_p 3 2>
+<f3d 4 tameko_03><f3d_tl 4><f3d_p 4 2>
+<f tameko_n><f3d_wa>
+I hear Kisaragi
+has somebody he<k><p>
+likes...<k><p>
+<wf 30><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Is that so...<k><p>
+<f tameko_n><f3d_wa>
+Feelin' down...<wf 45><k><p><f3d_o 0><f3d_i 3>
+But I ain't
+gonna let that<k><p>
+get me<k><p>
+down...<wf 30><k><p><f3d_of 3><f3d_on 4>
+<shake 10><f3d_o 2><f3d_i 1>I'm gonna find
+me a new<k><p>
+love~!!!<k><p>
+
+=== ctr_tameko_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tameko_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_02><f3d_tr 4><f3d_p 4 -2>
+<f satoru_n><f3d_wa>Howdy.<k><p>
+<f tameko_n><f3d_wa><wf 30><f3d_o 1><f3d_i 2>Feelin' down...<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>...W-what's
+wrong?<k><p>
+<f tameko_n><f3d_wa>
+The girl
+Kisaragi likes<k><p>
+seems to like
+the guy I've got<k><p>
+my<k><p>
+eye on now...<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>That's kind of
+complicated...<k><p>
+
+=== ctr_tameko_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Howdy~<k><p>
+<f tameko_n><f3d_wa>
+Ya want my
+autograph? If<k><p>
+yer<k><p>
+gonna get it,
+get it now!<k><p>
+
+=== ctr_tameko_battle_start1
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>I'm goin' all
+out!<k><p>
+<f satoru_n><f3d_wa>Oh!<k><p>
+
+=== ctr_tameko_battle_start2_win
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f tameko_n><f3d_wa>
+My strength
+ain't just this<k><p>
+much,<k><p>
+y'know...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>All right! Show
+me that<k><p>
+strength!<k><p>
+
+=== ctr_tameko_battle_start2_lose
+<f3d 0 tameko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>I'm gonna take
+this second win<k><p>
+too, y'know!<k><p>
+<f satoru_n><f3d_wa>I won't let you!<k><p>
+
+=== ctr_tameko_battle_start3
+<f3d 0 tameko_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>
+<shake 10>Grrr~! I'm
+definitely gonna<k><p>
+win this last
+one, I tell ya!<k><p>
+<f satoru_n><f3d_wa>Your speech is
+changing.<k><p>
+
+=== ctr_tameko_battle_draw
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>A draw, huh.<k><p>
+<f tameko_n><f3d_wa>
+You get to
+battle me one<k><p>
+more time,<k><p>
+must be nice
+bein' so lucky.<k><p>
+
+=== ctr_tameko_battle_end_win
+<f3d 0 tameko_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa><shake 20>Kii~!!! Next
+time I'm gonna<k><p>
+win,<k><p>
+y'know!<k><p>
+<f satoru_n><f3d_wa>What a face...<k><p>
+
+=== ctr_tameko_battle_end_lose
+<f3d 0 tameko_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>What'll I do if
+a scout shows<k><p>
+up~<k><p>
+<f satoru_n><f3d_wa>
+Even if you get
+famous, don't<k><p>
+forget about me.<k><p>
+
+=== ctr_tameko_trade_start
+<f3d 0 tameko_n><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+I've got a favor
+to ask, y'know~<k><p>
+My "%s"
+and yer<k><p>
+"%s"<k><p>
+Would ya trade
+'em with me~?<k><p>
+<f satoru_n><f3d_wa>A trade, huh~<k><p>
+
+=== ctr_tameko_trade_please
+<f3d 0 tameko_01><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>Please! I'm
+beggin' ya like<k><p>
+this...<k><p>
+<f satoru_n><f3d_wa>If you're gonna
+go that far...<k><p>
+
+=== ctr_tameko_trade_ok
+<f3d 0 tameko_02><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+Yay~ You're a
+good guy, ya<k><p>
+know<k><p>
+that!<k><p>
+<f satoru_n><f3d_wa>Take good care
+of it, okay?<k><p>
+
+=== ctr_tameko_trade_ng
+<f3d 0 tameko_03><f3d_tl 0><f3d_i 0>
+<f tameko_n><f3d_wa>
+<shake 10>Grrrr!!! Was
+that a feint?!<k><p>
+<f satoru_n><f3d_wa>Sorry, sorry.<k><p>
+
+=== ctr_tameko_byebye_01
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 tameko_02><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f tameko_n><f3d_wa>
+That was fun~<wf 30><f3d_o 0><f3d_i 1>
+Yer the<k><p>
+second-best guy<k><p>
+after Kisaragi!<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+Th-thanks...<wf 30><f3d_o 3><f3d_i 4>
+Well, see ya~<k><p>
+
+=== ctr_tameko_byebye_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Let's do this
+again!<k><p>
+<f tameko_n><f3d_wa>
+This ain't a
+spear, it's<k><p>
+called a fork,
+I'll have ya<k><p>
+know.<k><p>
+
+=== ctr_tameko_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 tameko_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 tameko_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 tameko_03><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+You liked him so
+much, and you're<k><p>
+already running
+off to a new<k><p>
+love?<k><p>
+<f3d_o 1><f3d_i 2>
+<f tameko_n><f3d_wa>Actually,
+there's one more<k><p>
+guy I've got my
+eye on...<k><p>
+<f satoru_n><f3d_wa>Who?<k><p>
+<f3d_of 2><f3d_on 3>
+<f tameko_n><f3d_wa>
+<shake 10>I can't just go
+tellin' ya<k><p>
+somethin' like
+that!<k><p>
+<f satoru_n><f3d_wa>
+.........<k><p>
+
+=== ctr_tameko_byebye_04
+<f3d 0 tameko_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f tameko_n><f3d_wa>
+I'm already
+tired of<k><p>
+romance,<k><p>
+y'know...<k><p>
+<f satoru_n><f3d_wa>
+Hey... Didn't
+you want to<k><p>
+become<k><p>
+everyone's idol?<k><p>
+<f3d_ca>
+<f3d 0 tameko_01><f3d_tl 0><f3d_on 0>
+<f tameko_n><f3d_wa>
+That's true,
+but...<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Everyone's idol
+can't be fallin'<k><p>
+in love and all
+that.<k><p>
+<f3d 0 tameko_n><f3d_tl 0><f3d_on 0>
+<f3d 1 tameko_03><f3d_tl 1>
+<f3d 2 tameko_02><f3d_tl 2>
+<f tameko_n><f3d_wa>
+!!!<wf 45><k><p>
+Y-you're
+right!!! That's<k><p>
+exactly right!!!<k><p><f3d_of 0><f3d_on 1>
+<shake 10>I ain't allowed
+to be fallin' in<k><p>
+love or
+nothin'!!!<k><p><f3d_o 1><f3d_i 2>
+You... thanks a
+lot!!!<k><p>
+
+=== ctr_tameko_byebye_05
+<f3d 0 tameko_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 tameko_03><f3d_tl 2><f3d_p 2 2>
+<f tameko_n><f3d_wa>
+Sorry, but today
+I ain't got time<k><p>
+to talk with ya!<k><p>
+<f3d_of 0><f3d_on 2>
+I'm headin' to
+an audition<k><p>
+right<k><p>
+now!<k><p>
+<f satoru_n><f3d_wa>
+Have fun!
+I hope you pass~<k><p>

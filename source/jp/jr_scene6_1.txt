@@ -1,0 +1,227 @@
+# jr_scene6_1.txt: 9 entries, 1214 Japanese chars
+
+=== sc6_1_msg_01
+<bgm 100 0>
+<f3d 0 haruka_01><f3d_li 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<pl>ーっ！
+お待たせー！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+おーハルカ！
+全国大会の案内状届いたって？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa>
+そうなの！
+へへへっ<k>
+さっそく来たよー！<f3d_of 0><f3d_on 1>
+だけどね…<k><p>
+<f satoru_n><f3d_of 2><f3d_on 3><f3d_wa>
+<se 32>ん？
+どうした？<k><p>
+<f haruka_n><f3d_wa>
+気になることがあるの…
+これ、ちょっと見て<k><p><bgm_silent 60 normal>
+<f satoru_n><f3d_wa>
+どこが気になるんだ？<k><p>
+<face3d_out_all>
+<jump sc6_1_msg_02>
+
+=== sc6_1_msg_02
+<win_off><fo_m vf><fw>
+<excmd bgload_sub vw_10 3>
+<fi_m f><fw>
+<excmd touch>
+<f haruka_n><f3d_wa><win_on>
+ここ！
+ルールのとこ！<k><p>
+<se 33>じぇい…あーる…
+どっと…ルール…<k><p>
+ってなんのことかなぁ…<k><p>
+<f satoru_n><f3d_wa>
+「<color 1>ジュニアルール<color 0>」じゃねーの？<k>
+聞いたことないなぁ<k><p>
+<excmd bgoff_sub vw_10 3>
+<f haruka_n><f3d_wa>
+それにね
+こんなものが<excmd show_card_lb 0 2 0>ついてきたの<k><p>
+<f satoru_n><f3d_wa>
+<se 33>「<color 1>マスターカード<color 0>」
+って書いてあるなぁ<k><p>
+なんだこりゃ<k><p>
+<excmd close_card>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa><bgm_stop normal>
+やっぱり、こんな時は…？<k><p>
+<se 19><f satoru_n><f3d_wa><se 19>一条先輩、だな！<k><p>
+<fout_main 15>
+<excmd bgoff_main bg_01 3>
+<fwait>
+<jump sc6_1_msg_03>
+
+=== sc6_1_msg_03
+<bgm 101 0>
+<excmd bgload_main bg_07 0>
+<fin_main 15>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+やあ、いらっしゃい！<k><p>
+全国大会の案内状が
+もう来たんだって？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_02><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+はい、そうなんです！<wf 40>
+<f3d_of 0><f3d_on 1>
+でも…わからないことがあって<k><p>
+<f ichijo_n><f3d_wa>
+なんだい？<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>
+大会は「ジュニアルール」で
+行われるそうなんです。<k><p>
+「ジュニアルール」って
+なんですか？<k><p>
+<jump sc6_1_msg_04>
+
+=== sc6_1_msg_04
+<f3d 0 ichijo_03><f3d_on 0><f3d_tl 0>
+<f3d 1 ichijo_02><f3d_tl 1>
+<f3d 2 ichijo_n><f3d_tl 2>
+<f ichijo_n><f3d_wa><se 26>
+なに！？
+ジュニアルール！？<wf 60><k><p>
+<f3d_o 0><f3d_i 1>
+ふむふむそうか
+そうなのか…。<k><p>
+<f haruka_n><f3d_wa>
+今まで私たちがやってきたのと
+違うんですか？<k><p><f ichijo_n><f3d_wa>
+<f3d_of 1><f3d_on 2>
+うん…実はね<k>
+あえて言わないでいたけど<k><p>
+君達が今までやってきた
+スピードバトルは<k><p>
+あくまでも<k>
+カードヒーローの中の<k>
+１つのバトル方式
+でしかなかったんだよ。<k><p>
+<j_c sc6_1_msg_04_02>
+
+=== sc6_1_msg_04_02
+<f satoru_n><f3d_wa>
+<se 32>！？<k><p>
+<f ichijo_n><f3d_wa>
+スピードバトルは<k>
+ここ数年で開発された
+新しいバトル方式なんだ。<k><p>
+素早く決着がつくし
+簡単で覚えやすいということで<k>
+最近このルールでプレイする人が
+増えてきたんだけど…<k><p>
+本当は<k>
+もっと本格的なルールというものが
+存在するんだよ。<k><p>
+カードヒーローを極めるのは<bgm_stop 0><se 13>
+ここからって言ってもいいんだ！<k><p>
+<f haruka_n><f3d_wa><se 26>
+<se 26>！！！<k><p>
+<j sc6_1_msg_05>
+
+=== sc6_1_msg_05
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+スピードとジュニアって
+一体どう違うんですか？<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa><bgm 109 slow>
+うん。
+えっとね…<k><p>
+例えば
+スピードバトルの時<k>
+バトルフィールドに<k>
+モンスターは２体しか
+置けなかったでしょ？<k><p>
+だけど、ジュニアルールの場合<k>
+モンスターは<se 33>
+<color 1>４体<color 0>まで置けるんだ！<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+<se 26>えっ！？４体！？
+す、すげー…！<k><p>
+<j_c sc6_1_msg_05_02>
+
+=== sc6_1_msg_05_02
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+４体置けると
+それだけ戦略の幅も広がるよ。<k><p>
+それから<k>
+これは一番大きな違い
+といってもいいんだけど…<k><p>
+なんと、フィールドに
+<bgm_silent 0 fast><se 13>君達自身が登場するんだ！！！<bgm_silent 100 normal><k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_on 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+<se 26><se_wait 20><se 26>ええっ！？！？！？<k><p>
+<f satoru_n><f3d_wa>
+モンスターと一緒に
+フィールドに立つんですか！？<k><p>
+<f ichijo_n><f3d_wa>
+<se 33>そうだよ！
+<color 1>マスター<color 0>としてね。<k><p>
+<jump sc6_1_msg_06>
+
+=== sc6_1_msg_06
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa><se 26>
+あ！
+もしかしてさっきの…<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><se 19>
+<color 1>マスターカード<color 0>！！！<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+まさか…<k>
+このカードが
+私達ってことじゃ…<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+そのまさかだよ！<k><p>
+プレイターミナルに
+マスターカードをセットすることで<k>
+君達もバトルフィールドに
+登場するってわけ！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><bgm_stop normal><se 12>
+ウッソー！すごーい！<k>
+なんかワクワクしてきちゃった！<k><p>
+<jump sc6_1_msg_07>
+
+=== sc6_1_msg_07
+<bgm 123 normal>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f3d 1 ichijo_01><f3d_tl 1>
+<f ichijo_n><f3d_wa>
+口で説明するより
+実際にやってみた方がはやいよね。<k><p>
+さっそく<se 33>ジュニアルールで
+バトルしてみよう！<k><p>
+とりあえずデッキは
+練習用のをレンタルするからね。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+よしっ！ハルカ！
+心の準備はＯＫか！？<k><p>
+<f haruka_n><f3d_wa>
+OK！<k>
+バトルスタート！<k><p><bgm_stop normal>

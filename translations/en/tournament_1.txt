@@ -1,0 +1,736 @@
+=== tournament_1_msg_first
+<bgm 125 0>
+<f3d 0 satoru_01><f3d_tr 0><f3d_li 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n><f3d_wa>
+Hey, welcome!<k><p>
+<f satoru_n><f3d_wa>Um...<k><p>
+I heard a rumor
+that<k><p>
+some kind of
+event is being<k><p>
+held here, so I
+came...<k><p>
+<f kurama_n><f3d_wa>Ah<f3d_o 0><f3d_i 1> So you want
+to join the<k><p>
+event!<k><p>
+You're very
+welcome!<k><p><f3d_of 1><f3d_on 0>
+At our Kurama
+Club,<k><p>
+we regularly
+hold all kinds<k><p>
+of<k><p>
+battle events.<k><p>
+<j tournament_1_msg_first_02>
+
+=== tournament_1_msg_first_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Ooh! I see! What
+kinds are there?<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Events are
+broadly divided<k><p>
+into 2 types!<k><p>
+One is<k><p>
+a
+tournament-type<k><p>
+event where you
+fight through<k><p>
+active battlers<k><p>
+and aim for the
+championship!<k><p>
+The other is<k><p>
+a type of event
+where you just<k><p>
+keep challenging
+Master X,<k><p>
+who uses a
+variety of<k><p>
+decks.<k><p>
+Altogether,<k><p>
+there are <se 33><color 1>14
+titles<color 0>.<k><p>
+Can you conquer
+them all?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Ooh!<k><p>
+I feel like I've
+got a new goal<k><p>
+now!<k><p>
+By the way, do
+you get anything<k><p>
+if<k><p>
+you win?<k><p>
+<j tournament_1_msg_first_03>
+
+=== tournament_1_msg_first_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kurama_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f kurama_n><f3d_wa>
+Of course!<k><p>
+As a reward, the
+winner gets<k><p>
+a prize money
+amount matching<k><p>
+the level of the
+tournament, and<k><p>
+besides that,<k><p>
+<se 13>a wonderful
+surprise...<wf 40><k><p><f3d_of 0><f3d_on 2>
+Oops! I'd better
+not say any<k><p>
+more.<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>
+!!!<k><p>
+I wonder what it
+is...<k><p>
+I'm curious...
+<se 19>I have no choice<k><p>
+but to win...!<k><p>
+<f kurama_n><f3d_wa>Do your best.<k><p>
+
+=== tournament_1_msg_second
+<bgm 90 0>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Hey. Thanks for
+coming all this<k><p>
+way.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~<k><p>
+
+=== tournament_1_msg_01
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Spd
+Tournament<color 0>".<k><p>
+If you defeat <color 1>5
+people<color 0> in <color 1>Speed<k><p>
+Battle<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>500 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_02
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Jr.
+Tournament<color 0>".<k><p>
+If you defeat <color 1>5
+people<color 0> in <color 1>Junior<k><p>
+Rules<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1000 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_03
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Sr. White
+Tournament<color 0>"!<k><p>
+In <color 1>Senior Rules<color 0>,<k><p>
+using <color 1>White
+Master<color 0>,<k><p>
+if you defeat <color 1>5
+people<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1200 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_04
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Pro Black
+Tournament<color 0>"!<k><p>
+In <color 1>Pro Rules<color 0>,<k><p>
+using <color 1>Black
+Master<color 0>,<k><p>
+if you defeat <color 1>5
+people<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>2000 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_05
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Spd Student
+Tournament<color 0>".<k><p>
+If you win<k><p>
+through <color 1>5
+students<color 0><k><p>
+battling in
+<color 1>Speed Battle<color 0>,<k><p>
+you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1000 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim to
+be the top<k><p>
+student!<k><p>
+
+=== tournament_1_msg_06
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+Today, <se 33>you'll be
+challenging the<k><p>
+battlers of
+ancient times.<k><p>
+The decks of
+past battlers<k><p>
+that<k><p>
+slept quietly in
+the basement of<k><p>
+Center Mall...<k><p>
+Today, <color 1>Master X<color 0>
+will break their<k><p>
+seal, and<k><p>
+accept your
+challenge under<k><p>
+<color 1>Junior Rules<color 0>!<k><p>
+There are <color 1>5
+decks<color 0>!<k><p>
+If you win them
+all,<k><p>
+<se 33>you'll receive
+<color 1>1200 p<color 0>!<k><p>
+Do your best and
+win through!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Yes! Please do!
+I'm looking<k><p>
+forward to it!<k><p>
+
+=== tournament_1_msg_07
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Sr. Black
+Tournament<color 0>"!<k><p>
+In <color 1>Senior Rules<color 0>,<k><p>
+if you defeat <color 1>5
+people<color 0> who use<k><p>
+<color 1>Black Master<color 0>,
+you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1200 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_08
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Pro White
+Tournament<color 0>"!<k><p>
+In <color 1>Pro Rules<color 0>, if<k><p>
+you defeat <color 1>5
+people<color 0> who use<k><p>
+<color 1>White Master<color 0>,
+you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>2000 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim
+for the<k><p>
+championship!<k><p>
+
+=== tournament_1_msg_09
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Jr.
+Gambling<k><p>
+Tournament<color 0>"!
+<k><p>
+You'll battle<k><p>
+under <color 1>Junior
+Rules<color 0>, but the<k><p>
+rules are a bit
+unusual...<k><p>
+The Master's HP
+is <color 1>3<color 0>!<k><p>
+The key to
+victory is,<k><p>
+frankly, luck!<k><p>
+It's truly a
+gamble.<k><p>
+If you defeat <color 1>5
+people<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1500 p<color 0> as prize
+money.<k><p>
+Do your best to
+reach the top!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Yes! I'll aim to
+be the King of<k><p>
+Gamblers!<k><p>
+
+=== tournament_1_msg_10
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Sr.
+Advanced<k><p>
+Tournament<color 0>".<k><p>
+If you defeat <color 1>5
+people<color 0> in <color 1>Senior<k><p>
+Rules<color 0>, you win.<k><p>
+Any kind of
+Master is<k><p>
+allowed.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>2000 p<color 0> as prize
+money.<k><p>
+<j tournament_1_msg_10_02>
+
+=== tournament_1_msg_10_02
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+<se 19><color 1>2000 p<color o>!!!<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Since it's the
+advanced level<k><p>
+this time,<k><p>
+the prize money
+is high for a<k><p>
+Senior
+tournament...<k><p>
+Everyone will
+surely come at<k><p>
+it<k><p>
+with a fire in
+their eyes.<k><p>
+Their momentum
+will probably be<k><p>
+different from
+usual!?<k><p>
+<f satoru_n><f3d_wa>
+I'm getting
+fired up too!<k><p>
+<f kurama_n><f3d_wa>
+Then aim for the
+top and do your<k><p>
+best!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Yes!
+I shall reign!<k><p>
+
+=== tournament_1_msg_11
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Pro
+Advanced<k><p>
+Tournament<color 0>".<k><p>
+If you defeat <color 1>5
+people<color 0> in <color 1>Pro<k><p>
+Rules<color 0>, you win.<k><p>
+Any kind of
+Master is<k><p>
+allowed.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>3000 p<color 0> as prize
+money.<k><p>
+<j tournament_1_msg_11_02>
+
+=== tournament_1_msg_11_02
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>
+<se 19><color 1>3000 p<color o>!?<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Since it's the
+advanced level<k><p>
+this time, the
+prize money is<k><p>
+on<k><p>
+another scale...<k><p>
+Everyone will
+surely come at<k><p>
+it<k><p>
+with a different
+look in their<k><p>
+eyes.<k><p>
+Their momentum
+will probably be<k><p>
+different from
+usual!?<k><p>
+<f satoru_n><f3d_wa>
+My eyes are
+turning<k><p>
+triangular too!<k><p>
+<f kurama_n><f3d_wa>
+If you win,
+you'll truly be<k><p>
+a<k><p>
+god! Do your
+best!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Yes!
+I shall descend!<k><p>
+
+=== tournament_1_msg_12
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+This time, what
+will be held is<k><p>
+<se 33>the "<color 1>Spd
+Advanced<k><p>
+Tournament<color 0>".<k><p>
+If you defeat <color 1>5
+people<color 0> in <color 1>Speed<k><p>
+Rules<color 0>, you win.<k><p>
+All matches are
+<color 1>single-game<color 0>! If<k><p>
+you lose, you're
+eliminated on<k><p>
+the<k><p>
+spot.<k><p>
+The winner will
+receive<k><p>
+<se 33><color 1>1500 p<color 0> as prize
+money.<k><p>
+Winning the
+Speed Battle<k><p>
+advanced<k><p>
+tournament is,<k><p>
+in fact, harder
+than winning the<k><p>
+Pro advanced
+tournament,<k><p>
+some fans
+rumor.<k><p>
+Aim to be the
+hidden master<k><p>
+and<k><p>
+do your best!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_i 0><f satoru_n>
+Yes! I want to
+master it!<k><p>
+
+=== tournament_1_msg_13
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+Today, <se 33>you'll be
+challenging the<k><p>
+battlers of
+ancient times.<k><p>
+The decks of
+past battlers<k><p>
+that<k><p>
+slept quietly in
+the basement of<k><p>
+Center Mall...<k><p>
+Today, <color 1>Master X<color 0>
+will break their<k><p>
+seal, and<k><p>
+accept your
+challenge under<k><p>
+<color 1>Senior Rules<color 0>!<k><p>
+There are <color 1>5
+decks<color 0>!<k><p>
+If you win them
+all,<k><p>
+<se 33>you'll receive
+<color 1>1500 p<color 0>!<k><p>
+Do your best and
+win through!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Yes! Please do!
+I'm looking<k><p>
+forward to it!<k><p>
+
+=== tournament_1_msg_14
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f kurama_n><f3d_wa>
+Then let's get
+started right<k><p>
+away.<k><p>
+Today, <se 33>you'll be
+challenging the<k><p>
+battlers of
+ancient times.<k><p>
+The decks of
+past battlers<k><p>
+that<k><p>
+slept quietly in
+the basement of<k><p>
+Center Mall...<k><p>
+Today, <color 1>Master X<color 0>
+will break their<k><p>
+seal, and<k><p>
+accept your
+challenge under<k><p>
+<color 1>Pro Rules<color 0>!<k><p>
+There are <color 1>5
+decks<color 0>!<k><p>
+If you win them
+all,<k><p>
+<se 33>you'll receive
+<color 1>2500 p<color 0>!<k><p>
+Do your best and
+win through!<k><p>
+<f3d 0 satoru_03><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Yes! Please do!
+I'm looking<k><p>
+forward to it!<k><p>
+
+=== tournament_1_msg_cleared_a
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n>
+Oh!<k><p>
+<pl>-kun,
+you've won this<k><p>
+tournament in
+the past.<k><p>
+So you're aiming
+for the throne<k><p>
+again!<k><p><f3d_o 0><f3d_i 1>
+Hahaha! Amazing!
+Do your best!<k><p>
+
+=== tournament_1_msg_cleared_b
+<f3d 0 kurama_n><f3d_tl 0><f3d_on 0>
+<f3d 1 kurama_01><f3d_tl 1>
+<f kurama_n>
+Oh!<k><p>
+<pl>-kun, in
+this event<k><p>
+before,<k><p>
+you won against
+Master X<k><p>
+completely.<k><p>
+So you're
+challenging<k><p>
+again!<k><p><f3d_o 0><f3d_i 1>
+Hahaha! Amazing!
+Do your best!<k><p>
+
+=== tournament_1_msg_next_a
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Well then, I'll
+go call your<k><p>
+first opponent.<k><f3d_o 0><f3d_wa><wf 60><f3d_oa><f3d_wa><p>
+
+=== tournament_1_msg_next_b
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kurama_n><f3d_wa>
+Well then, let's
+call Master X.<k><p>
+<f3d_ca>
+<f3d 0 kurama_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kurama_n><f3d_tr 1>
+<f kurama_n><f3d_wa>
+Master X<f3d_o 0><f3d_i 1>
+this way...<k><wf 30><p>
+<f3d_ca>
+<f3d 0 master_04><f3d_tl 0>
+<f master_n><wf 30><f3d_ri 0><f3d_wa>
+.........<k><p>
+<f3d 0 kurama_n><f3d_tl 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 master_04><f3d_tl 1><f3d_p 1 1><f3d_i 1>
+<f3d 2 kurama_n><f3d_tr 2><f3d_p 2 -1>
+<f kurama_n><f3d_wa>
+Along with the
+comments of the<k><p>
+battlers of
+ancient times<k><p>
+attached to the
+remaining decks,<k><p>
+enjoy the
+matches with a<k><p>
+nostalgic<k><p>
+feeling.<k><p>
+<f3d_o 0><f3d_i 2>
+Well then,
+Master X, I<k><p>
+leave it to<k><p>
+you.<k><p>

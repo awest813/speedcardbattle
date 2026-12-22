@@ -1,0 +1,13 @@
+=== c_bat_hlp_080
+An adult ice dragon. Its
+"Cold Breath" is a
+silver wave that freezes
+everything. People think
+they live in glacier
+regions, but that's
+wrong. Where Coldra is
+becomes a glacier
+region.
+
+=== c_alias_hlp_080
+Silver Wave

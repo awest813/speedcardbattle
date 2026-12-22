@@ -1,0 +1,10 @@
+=== c_bat_hlp_139
+Rotation spins the whole
+field, friend and foe
+alike, spreading chaos.
+When using it, predict
+the positions after
+rotation in your head.
+
+=== c_alias_hlp_139
+Invited Chaos

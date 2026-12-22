@@ -1,0 +1,9 @@
+=== ans_yes
+YES
+=== ans_no
+NO
+=== use_default
+Use the default
+deck?
+=== edit_deck
+Edit this deck?

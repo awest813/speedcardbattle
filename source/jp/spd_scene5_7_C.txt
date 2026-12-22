@@ -1,0 +1,17 @@
+# spd_scene5_7_C.txt: 1 entries, 62 Japanese chars
+
+=== sc5_7_C_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+げげっ…引き分け！？<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+なかなかやりますね。<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+決着がつくまでやりますよね！？<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+当然です。
+かかってきなさい。<k><p><bgm_stop normal>

@@ -1,0 +1,573 @@
+=== ctr_tameo_greet_01
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>Man~ I'm plumb
+worn out, I tell<k><p>
+ya~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello~ What's
+the matter?<k><p>
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tameo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f tameo_n><f3d_wa>
+I just got back
+this very<k><p>
+minute,<k><p>
+I tell ya~<k><p>
+I'm soaked with
+sweat, I tell<k><p>
+ya~<k><p>
+<f satoru_n><f3d_wa>Were you doing
+tunnel<k><p>
+construction or
+something?<k><p>
+<f3d_o 0><f3d_i 2>
+<f tameo_n><f3d_wa>
+No sir, I
+wasn't!!!<k><p>
+I'm a "Treasure
+Hunter," I tell<k><p>
+ya!<k><p>
+<f satoru_n><f3d_wa>Treasure Hunter?<k><p>
+<f3d_o 2><f3d_i 0>
+<f tameo_n><f3d_wa>
+Put simply, I go
+looking for<k><p>
+treasure, I tell
+ya!<k><p>
+And on foot, no
+less, I travel<k><p>
+all over the
+country, I tell<k><p>
+ya~<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Whoa! So far,
+what kind of<k><p>
+stuff have you
+found?<k><p>
+<f3d_ca>
+<f3d 0 tameo_03><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>I haven't found
+a single thing<k><p>
+yet,<k><p>
+I tell ya...<k><p>
+
+=== ctr_tameo_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f tameo_n><f3d_wa><shake 30>I did it, I tell
+ya!!!<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>Huh!?<k><p>
+<f3d_ca>
+<f3d 0 tameo_02><f3d_tl 0><f3d_on 0>
+<f tameo_n><f3d_wa><shake 30>
+At long last, I
+found a golden<k><p>
+kamaboko board,
+I tell ya!!!<k><p>
+<f satoru_n><f3d_wa>For real!?<k><p>
+<f tameo_n><f3d_wa>
+Going on that
+overnight trip<k><p>
+was worth it, I
+tell ya~<k><p>
+<f3d 0 satoru_11><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_02><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>Where was it?<k><p>
+<f tameo_n><f3d_wa>In Odawara, I
+tell ya!<k><p>
+
+=== ctr_tameo_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>Sigh~...<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 tameo_03><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>What's wrong?<k><p>
+<f3d_o 1><f3d_i 2>
+<f tameo_n><f3d_wa>
+I set out the
+golden kamaboko<k><p>
+board in the
+sea, I tell ya,<k><p>
+but<k><p>
+not a single
+kamaboko is<k><p>
+biting, I tell
+ya...<k><p>
+<f3d_ca>
+<f3d 0 satrou_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Um...
+By any chance,<k><p>
+do you think
+kamaboko are<k><p>
+living creatures
+that swim in the<k><p>
+sea?<k><p>
+<f tameo_n><f3d_wa>
+Huh!?
+They're not!?<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Kamaboko is a
+processed food,<k><p>
+so...<k><p>
+<f tameo_n><f3d_wa>
+Oh!<k><p>
+By any chance,<k><p>
+is that what
+"nerimono"<k><p>
+(kneaded
+product)<k><p>
+actually means!?<k><p>
+<f3d_ca>
+<f3d 0 tameo_03><f3d_tl 0><f3d_i 0>
+I thought they
+were creatures<k><p>
+that swim like
+they're kneading<k><p>
+the sea, I tell
+ya...<k><p>
+
+=== ctr_tameo_greet_04
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 tameo_01><f3d_p 3 2><f3d_tl 3>
+<f tameo_n><f3d_wa>Hello~
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f tameo_n><f3d_wa>
+Sigh~ That
+kamaboko board<k><p>
+business was a
+shame, I tell<k><p>
+ya...<k><p>
+<f satoru_n><f3d_wa>That really was
+a shame...<k><p>
+<f tameo_n><f3d_wa>
+But I'll pull
+myself together<k><p>
+and go looking
+for new<k><p>
+treasure,<k><p>
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 1><f3d_i 2>
+Pfft...<k><p>
+No, <f3d_of 2><f3d_on 1>yes!
+Do your best!<k><p>
+<f tameo_n><f3d_wa>
+Huh? Was
+something<k><p>
+strange, I tell
+ya?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+No...<k><p>
+I just imagined
+kamaboko<k><p>
+swimming like
+they were<k><p>
+kneading...<k>
+It's a little...<k><p>
+<f3d_o 0><f3d_i 3>
+<f tameo_n><f3d_wa>Please don't
+laugh at me, I<k><p>
+tell ya!<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Okay.
+Sorry.<k><wf 60><p>
+<f3d_o 1><f3d_i 2>
+Pfft...<k><p>
+
+=== ctr_tameo_greet_05
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tl 3>
+<f tameo_n><f3d_wa>Hello~
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f tameo_n><f3d_wa>
+Well now~ I
+finally found<k><p>
+it,<k><p>
+I tell ya.<k><p>
+A 10-billion-yen
+treasure, I tell<k><p>
+ya!<k><p>
+<f satoru_n><f3d_wa>
+Whoa!
+That's amazing!<k><p>
+<f tameo_n><f3d_wa>
+This time I'm
+worn out for<k><p>
+real, I tell ya~<k><p>
+Pretty soon I'd
+like to give up<k><p>
+walking around
+searching for<k><p>
+treasure, I tell
+ya...<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Huh!<k>
+On foot...<k><p>
+That
+10-billion-yen<k><p>
+treasure, if I
+recall... wasn't<k><p>
+it in
+America...?<k><p>
+<f tameo_n><f3d_wa>It is, I tell
+ya.<k><p>
+<f satoru_n><f3d_wa>
+Huh...<k><p>
+Wait...<k><p><f3d_o 2><f3d_i 3>
+What's the
+meaning of<k><p>
+this!?<k><p>
+
+=== ctr_tameo_greet_06
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>Hello~
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>Is the treasure
+hunting going<k><p>
+well?<k><p>
+
+=== ctr_tameo_battle_start1
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f tameo_n><f3d_wa>Battle star, I
+tell ya!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Star it is, I
+tell ya!<k><p>
+
+=== ctr_tameo_battle_start2_win
+<f3d 0 tameo_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>I'm tired from
+walking and<k><p>
+can't<k><p>
+muster any
+strength, I tell<k><p>
+ya...<k><p>
+<f satoru_n><f3d_wa>Fight it is, I
+tell ya!<k><p>
+
+=== ctr_tameo_battle_start2_lose
+<f3d 0 tameo_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>Fight it is, I
+tell ya! Fight<k><p>
+it<k><p>
+is!<k><p>
+<f satoru_n><f3d_wa>Ugh...<k><p>
+
+=== ctr_tameo_battle_start3
+<f3d 0 tameo_01><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>We settle this,
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>We gotta settle
+it, I tell ya!<k><p>
+
+=== ctr_tameo_battle_draw
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>A draw, is it?<k><p>
+<f satoru_n><f3d_wa>We gotta go
+again, I tell<k><p>
+ya...<k><p>
+
+=== ctr_tameo_battle_end_win
+<f3d 0 satoru_04><f3d_p 0 -2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_04><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tameo_01><f3d_p 2 2><f3d_tl 2><f3d_i 2>
+<f satoru_n><f3d_wa>I did it<f3d_o 0><f3d_i 1><f3d_wa>I did
+it<f3d_o 1><f3d_i 0><f3d_wa>I did iiiit!!!<k><p>
+<f tameo_n><f3d_wa>You're way too
+happy, I tell<k><p>
+ya...<k><p>
+
+=== ctr_tameo_battle_end_lose
+<f3d 0 tameo_02><f3d_p 0 2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_02><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>I won!<f3d_o 0><f3d_i 1><f3d_wa> I won!<f3d_o 1><f3d_i 0><f3d_wa><k><p>
+I won, I tell
+ya!!!<k><p>
+<f satoru_n><f3d_wa>Aren't you way
+too happy?<k><p>
+
+=== ctr_tameo_trade_start
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+Won't you trade
+cards? I'll give<k><p>
+you a treasure,
+I tell ya?<k><p>
+Instead of my
+"%s",<k><p>
+I want your
+"%s", I<k><p>
+tell ya!<k><p>
+<f satoru_n><f3d_wa>Hmm...<k><p>
+
+=== ctr_tameo_trade_please
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>It's a precious
+treasure, I tell<k><p>
+ya?<k><p>
+<f satoru_n><f3d_wa>Really?<k><p>
+
+=== ctr_tameo_trade_ok
+<f3d 0 tameo_02><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+Thank you, I
+tell ya! You're<k><p>
+a kind<k><p>
+person, I tell
+ya!<k><p>
+<f satoru_n><f3d_wa>You're welcome!<k><p>
+
+=== ctr_tameo_trade_ng
+<f3d 0 tameo_01><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+I got turned
+down, I tell ya!<k><p>
+That's trauma, I
+tell ya!<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_tameo_byebye_01
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>
+Actually, right
+now there's a<k><p>
+treasure I'm
+secretly after,<k><p>
+I<k><p>
+tell ya!<k><p>
+<f satoru_n><f3d_wa>Oh!
+What is it?<k><p>
+<f3d_ca>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+"The Golden
+Kamaboko Board,"<k><p>
+I tell ya!<k><p>
+They say its
+market value is<k><p>
+over a billion
+yen, I tell ya.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Huh.<k><p>
+<f tameo_n><f3d_wa>I throw that
+into the sea and<k><p>
+set it<k><p>
+out, I tell ya.<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Set it out?<k><p>
+<f3d_ca>
+<f3d 0 tameo_02><f3d_tl 0><f3d_i 0>
+<f tameo_n><f3d_wa>
+I'm sure a
+golden kamaboko<k><p>
+will<k><p>
+bite, I tell ya!<k><p>
+
+=== ctr_tameo_byebye_02
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>
+Well then! I'm
+hurrying home, I<k><p>
+tell ya!<k><p><f3d_o 0><f3d_i 1>
+I'm gonna set
+the kamaboko<k><p>
+board<k><p>
+out in the sea,
+I tell ya!<k><p>
+<f satoru_n><f3d_wa>Have a safe
+trip...<k><p>
+
+=== ctr_tameo_byebye_03
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satrou_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f tameo_n><f3d_wa>
+Sigh~...<k><p>
+So the kamaboko
+weren't in the<k><p>
+sea after all, I
+tell ya...<k><p>
+<f satoru_n><f3d_wa>That's a
+shame...<k><p>
+<f3d_ca>
+<f3d 0 tameo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_03><f3d_tl 1>
+<f tameo_n><f3d_wa>
+The kamaboko
+board I went to<k><p>
+all that trouble
+to find, I went<k><p>
+and sank it to
+the bottom of<k><p>
+the<k><p>
+sea, I tell
+ya...<k><p>
+<f satoru_n><f3d_wa>
+Huh? Couldn't
+you just<k><p>
+retrieve it?<k><p>
+<f tameo_n><f3d_wa>
+Since no
+kamaboko bit, I<k><p>
+can't<k><p>
+retrieve it, I
+tell ya...<k><p>
+<f satoru_n><f3d_wa>
+Huh... why not?<k><p>
+Didn't you tie
+some kind of<k><p>
+string to it?<k><p>
+<f tameo_n><f3d_wa>
+Because I was
+sure a kamaboko<k><p>
+would bite, I
+tell ya...<k><p>
+<f satoru_n><f3d_wa>
+I mean,<k><p>
+if there wasn't
+a string in the<k><p>
+first place,<k><p>
+even if a
+kamaboko did<k><p>
+bite, you
+couldn't<k><p>
+retrieve it,
+right?<k><p>
+<f tameo_n><f3d_wa>
+Ah...<k><f3d_o 0><f3d_i 1>
+Ah... right...<k><p>
+
+=== ctr_tameo_byebye_04
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f tameo_n><f3d_wa>
+Actually, right
+now<k><p>
+there's a new
+treasure I'm<k><p>
+after, I tell
+ya.<k><p>
+<f satoru_n><f3d_wa>
+Whoa!
+What is it!?<k><p>
+<f tameo_n><f3d_wa>It's supposedly
+somewhere in<k><p>
+America, I tell
+ya, but<k><p>
+<f satoru_n><f3d_wa>America!<k><p>
+<f tameo_n><f3d_wa>
+They say its
+market value is<k><p>
+over 10 billion
+yen, I tell<k><p>
+ya...<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 1><f3d_i 3>
+Pfft...<k>
+Oh... <f3d_o 3><f3d_i 1>yes.<k><p>
+<f tameo_n><f3d_wa>Did you just
+laugh again?<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+No... it's just,
+the fish paste<k><p>
+thing... got me
+giggling...<k><p>
+<f3d_ca>
+<f3d 0 satoru_10><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 tameo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_01><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_10><f3d_p 4 -2><f3d_tr 4>
+<f3d 5 satoru_06><f3d_p 5 -2><f3d_tl 5>
+<f tameo_n><f3d_wa>Please don't
+laugh at me, I<k><p>
+tell ya!!!<k><p>
+<f satoru_n><f3d_wa>
+<f3d_o 0><f3d_i 2>
+Okay!
+Sorry!<k><p><wf 45><f3d_o 2><f3d_i 3>
+Pfft...<k><wf 24><f3d_o 3><f3d_i 4>
+Hehe...<k><p><wf 24><f3d_o 4><f3d_i 3><wf 40><f3d_o 3><f3d_i 5>
+Ahahahaha!!!<k><p>
+<f tameo_n><f3d_wa>Please don't
+laugh at me, I<k><p>
+tell ya!!!<k><p>
+
+=== ctr_tameo_byebye_05
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f tameo_n><f3d_wa>
+Actually, the
+next treasure<k><p>
+I'm<k><p>
+after is in an
+amazing place, I<k><p>
+tell ya...<k><p>
+<f satoru_n><f3d_wa>Where is it?<k><p>
+<f tameo_n><f3d_wa>It's on the
+moon, I tell ya!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>The moon!?<k><p>
+<f tameo_n><f3d_wa>
+But honestly,
+I'm torn about<k><p>
+whether to go, I
+tell ya...<k><p>
+There's no air
+on the moon, I<k><p>
+tell<k><p>
+ya...<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>(I don't think
+there's any in<k><p>
+the sea
+either...)<k><p>
+
+=== ctr_tameo_byebye_06
+<f3d 0 tameo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tameo_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+<f tameo_n><f3d_wa>I'm off to
+search for new<k><p>
+treasure,<k><p>
+I tell ya!<f3d_o 0><f3d_i 1><k><p>
+<f satoru_n><f3d_wa>Take care!<k><p>

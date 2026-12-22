@@ -1,0 +1,849 @@
+=== sc6_2_msg_01
+<excmd cam_super 1>
+<f satoru_n><shake 30>
+Whoaaaaaa!!!!!<k><p>
+I'm... right
+now... standing<k><p>
+on the battle
+field... I'm<k><p>
+standing!!!<k><p>
+<excmd cam_super 7>
+<f haruka_n><se 12><shake 30>
+Amaziiing!!! I'm
+so moved-----!!!<k><p>
+<excmd cam_default>
+<f ichijo_n>
+Hahaha<k><p>
+Were you
+surprised?<k><p>
+<f satoru_n>
+Compared to
+Speed Battle,<k><p>
+there seem to be
+all sorts of<k><p>
+differences...<k><p>
+<f haruka_n>
+First, let's ask
+how you win and<k><p>
+such!<k><p>
+<f ichijo_n>
+All right!<k><p>
+Then... I'll
+state the<k><p>
+victory<k><p>
+condition
+clearly first!<k><p>
+<se 33><color 1>The first to
+attack and<k><p>
+defeat<k><p>
+the opponent's
+Master wins!<color 0><k><p>
+That's all!<k><p>
+<f satoru_n>
+!!!!!<k><p>
+<jump sc6_2_msg_01_02>
+
+=== sc6_2_msg_01_02
+<excmd spot_set 30 10>
+<excmd spot_set 30 150>
+<excmd spot_on 0 -1 100>
+<f ichijo_n>Look here!<k><p>
+These stones are
+your HP.<k><p><excmd spot_off>
+By the way,<excmd spot_set 64 64><excmd spot_set 64 96><excmd spot_on 0 -1 100> it's
+also displayed<k><p>
+over here.<k><p>
+<f haruka_n>It only says
+"1"!<k><p>
+<f ichijo_n>That's right!<k><p>
+I thought it
+would be easier<k><p>
+to understand,
+so I set it to<k><p>
+1.<k><excmd spot_off><p>
+<f satoru_n>This is so
+tense...!<k><p>
+<f haruka_n>
+Defeat it! I'm
+definitely going<k><p>
+to defeat it!<k><p>
+<jump sc6_2_msg_02>
+
+=== sc6_2_msg_02
+<f ichijo_n><f3d_wa>
+Well then, let's
+get started<k><p>
+right<k><p>
+away!<k><p>
+First, you draw
+<se 33><color 1>5<color 0> cards.<k><p>
+<f satoru_n><f3d_wa>
+Hm!? 5 cards?
+Not 3?<k><p>
+<f ichijo_n><f3d_wa>
+Yeah.<k><p>
+In Junior Rules,
+you draw 5 cards<k><p>
+at the start.<k><p>
+<f haruka_n><f3d_wa>
+Ooh...<k><p>
+Huh, <se 32>wait?
+Speaking of<k><p>
+which, what
+about Magic<k><p>
+Cards?<k><p>
+<f satoru_n><f3d_wa>
+Ah... you're
+right.<k><p>
+There are no
+Magic Cards!<k><p>
+<f ichijo_n><f3d_wa>
+In Junior Rules,<k><p>
+Magic Cards and
+Super Cards too,<k><p>
+<se 33><color 1>are all mixed
+together and put<k><p>
+inside the
+Player Terminal<color 0>!<k><p>
+<f satoru_n><f3d_wa>
+Hm!<k>...That means<k><p>
+unless you draw
+them,<k><p>
+you can't use
+Magic or Super<k><p>
+Cards...!<k><p>
+<f ichijo_n><f3d_wa>
+Exactly!<k><p>
+<f haruka_n><f3d_wa>
+Wow<k><p>
+I hope we draw
+them at a good<k><p>
+rate~<k><p>
+
+=== sc6_2_msg_03
+<f ichijo_n><f3d_wa>
+You drew 5
+cards, right?<k><p>
+Then let's
+begin!<k><p>
+Who goes first?<k><p>
+<f satoru_n><f3d_wa><se 19>
+Yes! Me!<k><p>
+I want to go
+first!<k><p>
+<f ichijo_n><f3d_wa>
+Is that okay?
+Haruka-kun.<k><p>
+<f haruka_n><f3d_wa>
+Ehh... Can't be
+helped<k><p>
+Sure, go ahead!<k><p>
+
+=== sc6_2_msg_03a
+<excmd spot_on 112 150 100>
+<f satoru_n><f3d_wa><se 32>
+Hm?
+What is it?<k><p>
+There are 3
+stones...<k><p>
+<f ichijo_n><f3d_wa>
+Yes!<k><p>
+In Junior Rules,<k><p>
+at the start of
+every turn, you<k><p>
+get <se 33><color 1>3<color 0> stones.<k><p>
+You manage your
+resources with<k><p>
+those 3 stones
+added each time.<k><p>
+<f haruka_n><f3d_wa>
+Like getting a
+little bit of<k><p>
+pocket money
+every day...<k><p>
+Right?<k><p>
+<f ichijo_n>
+Yeah, pretty
+much<k><p>
+<excmd spot_off>
+<jump sc6_2_msg_04>
+
+=== sc6_2_msg_04
+<f ichijo_n><f3d_wa>
+Now then...
+<pl>-kun, you<k><p>
+draw <color 1>1 card<color 0>!<k><p>
+<f satoru_n><f3d_wa>
+Draw?
+<se 26>Ah, I draw one<k><p>
+more card?<k><p>
+Even though I
+have 5 cards in<k><p>
+my<k><p>
+hand, I draw
+another one?<k><p>
+<f ichijo_n><f3d_wa>
+Yeah.<k><p>
+When your turn<k><p>
+comes, first <se 33><color 1>3
+stones are<k><p>
+added<color 0>.<k><p>
+And then,
+you <se 33><color 1>draw 1 card<color 0>.<k><p>
+After that, you
+move on to<k><p>
+actions...<k><p>
+That's
+the basic flow!<k><p>
+<f satoru_n><f3d_wa>
+<color 1>3 stones
+added<color 0>... <color 1>draw 1<k><p>
+card<color 0>...<k><p>
+And then
+actions...<k><p>
+Got it!<k><p>
+
+=== sc6_2_msg_04a
+<f ichijo_n><f3d_wa>
+You drew 1 card.<k><p>
+Then, let's try
+placing some<k><p>
+cards.<k><p>
+<f satoru_n><f3d_wa>
+All right!<k><p>
+...Front row and
+back row are the<k><p>
+same as before,
+right?<k><p>
+For now, I guess
+I'll place them<k><p>
+in all 4
+spots...<k><p>
+
+=== sc6_2_msg_05
+<f satoru_n><f3d_wa>
+<se 26>Huh!?<k><p>
+A stone got
+used!?<k><p>
+<f ichijo_n><f3d_wa>
+That's right.<k><p>
+In Junior Rules,<k>
+<se 33>placing <color 1>1 card<color 0><k><p>
+requires <color 1>1
+stone<color 0>.<k><p>
+<f satoru_n><f3d_wa>
+Huh,
+I see......<k><p>
+Hm!?<k><p>
+Which means?<k><p>
+Since I only
+have 3 stones,<k><p>
+I can't suddenly
+place cards in<k><p>
+all 4 spots?<k><p>
+<f ichijo_n><f3d_wa>
+Right, right,
+that's how it<k><p>
+is.<k><p>
+<f satoru_n><f3d_wa>
+Huh?<k><p>
+But, if I
+recall,<k><p>
+you can't have
+empty spots on<k><p>
+the field,
+right?<k><p>
+<jump sc6_2_msg_06>
+
+=== sc6_2_msg_06
+<f ichijo_n><f3d_wa>
+Good catch!<k><p>
+Actually,<k><p>
+in Junior Rules,<k><p>
+<se 33><color 1>there is no rule
+that says you<k><p>
+can't leave
+empty spots on<k><p>
+the<k><p>
+field<color 0>.<k><p>
+<f satoru_n><f3d_wa>
+<se 26>Eh!
+Really!?<k><p>
+<f ichijo_n><f3d_wa>
+If you don't
+want to place<k><p>
+one, you<k><p>
+don't have to...<k><p>
+That kind of
+strategy is also<k><p>
+allowed.<k><p>
+<f satoru_n><f3d_wa>
+Ooh! It feels
+pretty deep!<k><p>
+Hm... then, what
+should I do...<k><p>
+I can't decide
+whether to place<k><p>
+3 cards or just
+1...<k><p>
+<f ichijo_n><f3d_wa>
+This is
+practice, so for<k><p>
+now, let's<k><p>
+just place as
+many as we can!<k><p>
+<f satoru_n><f3d_wa>
+You're right!
+Got it.<k><p>
+
+=== sc6_2_msg_07
+<f ichijo_n><f3d_wa>
+Then,
+<pl>-kun, end<k><p>
+your turn!<k><p>
+<f satoru_n><f3d_wa>
+<se 32>Eh?
+Turn end?<k><p>
+The monsters
+won't appear?<k><p>
+<f ichijo_n><f3d_wa>
+Yeah.
+In Junior Rules,<k><p>
+after a card is
+placed, until<k><p>
+the<k><p>
+monster appears,<k><p>
+<se 33><color 1>it takes 1 turn<color 0>.<k><p>
+It takes time
+for life to be<k><p>
+breathed into
+them!<k><p>
+<f satoru_n><f3d_wa>
+I-is that how it
+is... This is<k><p>
+pretty serious!<k><p>
+Then the
+monsters will<k><p>
+appear on<k><p>
+the next turn,
+right?<k><p>
+All right, then,
+turn end!<k><p>
+
+=== sc6_2_msg_08
+<f haruka_n><f3d_wa>
+All right! My
+turn!<k><p>
+I'll place 3
+cards too~<k><p>
+
+=== sc6_2_msg_08a
+<f satoru_n><f3d_wa>
+<se 13><shake 10>Whoa!!!<k><p>
+A monster is
+next to me!!!<k><p>
+What an amazing
+sense of<k><p>
+presence!!!<k><p>
+<f haruka_n><f3d_wa>
+So cool!!!<k><p>
+
+=== sc6_2_msg_08b
+<f satoru_n><f3d_wa>
+Um, attack,
+attack...<k><p>
+<se 32>Ah...<k><p>
+I wanted to
+attack, but<k><p>
+Haruka's
+monsters haven't<k><p>
+appeared yet...<k><p>
+I can't do
+anything like<k><p>
+this... What
+should I do?<k><p>
+<f ichijo_n>
+Let's see. You
+can end your<k><p>
+turn, or<k><p>
+if you have
+cards you can<k><p>
+place,<k><p>
+placing as many
+as you can is<k><p>
+probably the
+basic idea, I<k><p>
+think!<k><p>
+<f satoru_n>
+Got it.
+Hmm...<k><p>
+
+=== sc6_2_msg_09
+<f satoru_n><f3d_wa>
+<se 19>Hmmm!?
+What, what!?<k><p>
+Just now, for a
+moment, a<k><p>
+monster<k><p>
+flashed red,
+right!?<k><p>
+<f haruka_n><f3d_wa>
+<excmd spot_set 120 90 100>
+<excmd spot_set 120 130 100>
+<excmd spot_set 10 90 100>
+<excmd spot_set 10 130 100>
+<excmd spot_on 0 -1 100>
+Yeah, I saw it
+too! And it has<k><p>
+some weird mark
+on it!<k><p>
+<excmd spot_off>
+<f ichijo_n><f3d_wa>
+Yes! This means
+the monster is<k><p>
+<se 33>"<color 1>charging up<color 0>"!<k><p>
+<f satoru_n><f3d_wa>
+Charging up???<k><p>
+<f ichijo_n><f3d_wa>
+A monster that
+takes no action<k><p>
+during that turn<k><p>
+builds up its
+fighting spirit<k><p>
+when the turn
+ends.<k><p>
+<f haruka_n><f3d_wa>
+What happens
+when it charges<k><p>
+up?<k><p>
+<f ichijo_n><f3d_wa>
+You'll see the
+effect later!<k><p>
+Watch the next
+turn.<k><p>
+<f haruka_n>Hm? I wonder
+what will<k><p>
+happen...<k><p>
+
+=== sc6_2_msg_10
+<f haruka_n><f3d_wa>
+My monster
+appears too!!!<k><p>
+And I attack the
+Master right<k><p>
+away!<k><p>
+<f satoru_n>
+Ah...!<shake 5>Oops!
+<shake 10>So that was an<k><p>
+option!!!<k><p>
+
+=== sc6_2_msg_10a
+<f satoru_n><f3d_wa>
+.........<k><p>
+<f haruka_n><f3d_wa>
+Huh?<k><p>
+The HP didn't go
+down<k><p>
+What's going
+on!?<k><p>
+<f ichijo_n><f3d_wa>
+Hehehe.<k><p>
+The Master has
+<se 33><color 1>a shield<color 0>, you<k><p>
+see.<k><p>
+<f haruka_n><f3d_wa>
+A shield???<k><p>
+<f ichijo_n><f3d_wa>
+Yes.<k><p>
+The area around
+the Master is<k><p>
+glowing faintly
+blue, right?<k><p>
+Even if you
+attack the<k><p>
+Master, attacks
+of <color 1>2 P<color 0> or less<k><p>
+are absorbed by
+that shield.<k><p>
+<f haruka_n><f3d_wa>
+I-is that so!?<k><p>
+So my attack was
+completely<k><p>
+wasted...<k><p>
+<f satoru_n><f3d_wa>
+Of course it
+was!<k><p>
+If you could
+attack with<k><p>
+that,<k><p>
+the first player
+would always<k><p>
+win!<k><p>
+There's no way
+things would be<k><p>
+that easy!<k><p>
+<f haruka_n>
+Even though you
+just said "so<k><p>
+that was an
+option!"<k><p>
+
+=== sc6_2_msg_11
+<f haruka_n><f3d_wa>
+Well, let me
+pull myself<k><p>
+together<k><p>
+and attack that
+monster over<k><p>
+there!<k><p>
+
+=== sc6_2_msg_11a
+<f haruka_n><f3d_wa>
+...How is it?<k><p>
+Huh?<k><p>
+It should have 2
+attack power,<k><p>
+but<k><p>
+I feel like its
+HP only went<k><p>
+down by<k><p>
+1...<k><p>
+Why is that?<k><p>
+<f ichijo_n><f3d_wa>
+Right. This is
+the <color 1>first<color 0> effect<k><p>
+of charging up!<k><p>
+<color 1>A monster that
+has charged up<k><p>
+<se 33>temporarily
+becomes tougher<color 0>!<k><p>
+<f satoru_n><f3d_wa>
+Tougher!<k>
+Ooh...<k><p>
+And...? When it
+gets attacked,<k><p>
+does the charge
+wear off?<k><p>
+<f haruka_n>
+You're right,
+the mark is<k><p>
+gone!<k><p>
+<f ichijo_n><f3d_wa>
+Right, right.
+Exactly!<k><p>
+
+=== sc6_2_msg_12
+<f haruka_n><f3d_wa>
+Ahhh!<k><p>
+Now that it's
+come to this,<k><p>
+I have no choice
+but to level up!<k><p>
+
+=== sc6_2_msg_12a
+<f satoru_n><f3d_wa>
+Gah!
+It leveled up!<k><p>
+<f haruka_n>
+Hehe<k><p>
+Now its attack
+power is 3...<k><p>
+It only has 1
+turn left to<k><p>
+live,<k><p>
+<pl>...<k>
+Farewell.<k><p>
+
+=== sc6_2_msg_13
+<f satoru_n><excmd ui_select 0 0>
+Huh?<k><p>
+What's this...?
+<excmd powanm_on 0 3>
+Didn't its power<k><p>
+go up?<k><p>
+<f ichijo_n>
+Ah, you noticed?<k><p>
+Actually, this
+is the <color 1>second<color 0><k><p>
+effect<k><p>
+of charging up!<k><p>
+<f satoru_n>
+Hm!!!<k><p>
+Could it be that
+while a monster<k><p>
+has charged up,<k><p>
+not only does it
+become tougher,<k><p>
+<color 1>its attack power
+also goes up<color 0>!?<k><p>
+<f ichijo_n>
+Exactly!!!<k><p>
+<f satoru_n>
+Which means?<k><p>
+<f haruka_n>
+Which means?<k><p>
+<excmd powanm_off>
+
+=== sc6_2_msg_14
+<f satoru_n>
+<excmd ui_select 0 2>
+Huh?<k><p>
+What's this...?
+<excmd powanm_on 0 3>
+Didn't its power<k><p>
+go up?<k><p>
+<f ichijo_n>
+Ah, you noticed?<k><p>
+Actually, this
+is the <color 1>second<color 0><k><p>
+effect<k><p>
+of charging up!<k><p>
+<f satoru_n>
+Hm!!!<k><p>
+Could it be that
+while a monster<k><p>
+has charged up,<k><p>
+not only does it
+become tougher,<k><p>
+<color 1>its attack power
+also goes up<color 0>!?<k><p>
+<f ichijo_n>
+Exactly!!!<k><p>
+<f satoru_n>
+Which means?<k><p>
+<f haruka_n>
+Which means?<k><p>
+<excmd powanm_off>
+
+=== sc6_2_msg_15
+<f satoru_n>The goal is to
+attack the<k><p>
+Master<k><p>
+and defeat it...<k><p>
+Then, isn't it
+fine to just do<k><p>
+this?<k><p>
+...No, it can't
+be that easy...<k><p>
+If I could
+attack with<k><p>
+this, the<k><p>
+first player
+would definitely<k><p>
+win...<k><p>
+<f ichijo_n>You're thinking
+about it well,<k><p>
+<pl>-kun.<k><p>
+That's right!
+Actually, that<k><p>
+action is
+wasted.<k><p>
+Because the
+Master has a<k><p>
+<color 1>shield<color 0>!<k><p>
+<f satoru_n>
+A shield?<k><p>
+<f ichijo_n>
+Yes.<k><p>
+The Master's
+body is always<k><p>
+protected by a
+shield,<k><p>
+and attacks up
+to <color 1>2 P<color 0> are<k><p>
+absorbed.<k><p>
+<f satoru_n>
+Ooh!
+I see!<k><p>
+So that's why
+the area around<k><p>
+us is<k><p>
+glowing faintly
+blue...<k><p>
+Well then...
+what should I<k><p>
+do...<k><p>
+
+=== sc6_2_msg_16
+<f haruka_n>It's my turn!<k><p>
+All right! Then,
+I'll suddenly<k><p>
+attack the
+Master!!!<k><p>
+<f satoru_n><shake 30>Eeeeeeh!?<k><p>
+
+=== sc6_2_msg_16a
+<f haruka_n>Huh...? Why
+didn't the<k><p>
+attack<k><p>
+hit?<k><p>
+<f satoru_n><shake 5>Hey, listen when
+people talk!<k><p>
+The area around
+us is glowing<k><p>
+faintly<k><p>
+because we're
+protected by a<k><p>
+shield,
+Ichijo-senpai<k><p>
+said that,
+right!?<k><p>
+<f haruka_n>I
+see...<wf 40>Somehow...<k><p>
+I was staring at
+Manatot's mouth<k><p>
+the whole time,
+so...<k><p>
+<f satoru_n>You're the one
+who's spacing<k><p>
+out!<k><p>
+
+=== sc6_2_err_plc3
+<f ichijo_n><f3d_wa>
+This is
+practice, so<k><p>
+for now, let's
+just place as<k><p>
+many as we can!<k><p>
+
+=== sc6_2_err_front
+<f ichijo_n><f3d_wa>
+Yeah...<k><p>
+Putting a
+front-row<k><p>
+monster in the
+back is a fine<k><p>
+strategy, but<k><p>
+this is
+practice, so<k><p>
+let's place<k><p>
+them in the
+basic positions!<k><p>
+
+=== sc6_2_err_front2
+<f ichijo_n><f3d_wa>
+You're placing
+it there?<k><p>
+There's<k><p>
+already a
+front-row<k><p>
+monster in
+front?<k><p>
+Front-row
+monsters don't<k><p>
+do<k><p>
+much even if
+they're in the<k><p>
+back, and<k><p>
+for now, let's
+use the basic<k><p>
+placement!<k><p>
+
+=== sc6_2_err_front3
+<f ichijo_n><f3d_wa>
+If you place it
+like that,<k><p>
+the front-row
+monster placed<k><p>
+in<k><p>
+the back won't
+be able to come<k><p>
+out,<k><p>
+you know?<k><p>
+Front-row
+monsters don't<k><p>
+do<k><p>
+much even if
+they're in the<k><p>
+back, and<k><p>
+for now, let's
+use the basic<k><p>
+placement!<k><p>
+
+=== sc6_2_err_front4
+<f ichijo_n><f3d_wa>
+You're placing a
+front-row<k><p>
+monster there?<k><p>
+We said we'd
+place 3 cards<k><p>
+for<k><p>
+now, right?<k><p>
+With that
+placement,<k><p>
+won't you have
+trouble placing<k><p>
+the last one?<k><p>
+Having a
+front-row<k><p>
+monster in the
+back or a<k><p>
+back-row monster
+in front<k><p>
+puts you at a
+disadvantage,<k><p>
+you know?<k><p>
+<f satoru_n><f3d_wa>
+Haha... I was
+just trying it<k><p>
+out a little...<k><p>
+
+=== sc6_2_err_back
+<f ichijo_n><f3d_wa>
+Yeah...<k><p>
+Putting a
+back-row monster<k><p>
+in front isn't
+entirely out of<k><p>
+the question as
+a strategy, but<k><p>
+this is
+practice, so<k><p>
+let's place<k><p>
+them in the
+basic positions!<k><p>
+
+=== sc6_2_err_back2
+<f ichijo_n><f3d_wa>
+If you place it
+like that,<k><p>
+on the next turn
+the back-row<k><p>
+monster will
+come out to the<k><p>
+front!<k><p>
+Putting a
+back-row monster<k><p>
+in front isn't
+entirely out of<k><p>
+the question as
+a strategy, but<k><p>
+this is
+practice, so<k><p>
+let's place<k><p>
+them in the
+basic positions!<k><p>
+
+=== sc6_2_err_trn
+Please place a
+monster or end
+your turn.
+
+=== sc6_2_err_mst
+<f ichijo_n><f3d_wa>
+Huh?<k><p>
+Aren't you going
+to attack the<k><p>
+Master with your
+charged-up<k><p>
+front-row
+monster?<k><p>
+
+=== sc6_2_err_dame
+<f ichijo_n><f3d_wa><shake 0>
+Right now,
+before taking<k><p>
+that<k><p>
+action, there's
+something you<k><p>
+should do first!<k><p>

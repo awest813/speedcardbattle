@@ -1,0 +1,21 @@
+# ROMs & generated patch binaries (copyrighted / build artifacts)
+*.nds
+*.bps
+*.sav
+*.dsv
+*.dst
+
+# Extracted ROM files & scratch workspace
+extracted/
+work/
+
+# Third-party tools / vendored directories
+crystaltile2/
+melonds-traduzido-main/
+ndspy-master/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

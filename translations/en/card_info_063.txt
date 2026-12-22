@@ -1,0 +1,12 @@
+=== c_bat_hlp_063
+Calls thunderclouds to
+the sky and drops a
+lethal bolt. There is no
+escape... A deadly magic
+card. Perhaps because of
+its power, it has become
+one of the hardest cards
+to obtain.
+
+=== c_alias_hlp_063
+Strike from the Sky

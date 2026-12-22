@@ -1,0 +1,12 @@
+=== c_bat_hlp_176
+This chain firmly binds
+an ally monster and an
+enemy monster together.
+Then, if either is hurt,
+the other takes the same
+damage. Truly a chain of
+death.
+
+=== c_alias_hlp_176
+Curse Another, Dig Two
+Graves

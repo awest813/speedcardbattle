@@ -1,0 +1,14 @@
+=== c_bat_hlp_113
+A heavy cavalry unit
+with both high mobility
+and attack power. But
+the civilization that
+made it is gone, so
+maintenance is
+impossible. It has lost
+its head and cannot
+aim... yet it keeps
+advancing.
+
+=== c_alias_hlp_113
+Wandering Heavy Cavalry

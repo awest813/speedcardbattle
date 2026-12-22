@@ -1,0 +1,13 @@
+=== c_bat_hlp_116
+The key to the right
+wing that guards the
+Master. It is capable
+enough alone, but its
+true worth shows when
+Leon is on the left
+wing. Together they can
+deal amazing damage to
+the enemy Master.
+
+=== c_alias_hlp_116
+Right Wing Guardian

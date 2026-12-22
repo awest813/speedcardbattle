@@ -1,0 +1,257 @@
+# ctr_hiirachan.txt: 21 entries, 984 Japanese chars
+
+=== ctr_hiirachan_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>ばぁ…っ<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 hiirachan_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>ども<k><p>
+<f hiirachan_n><f3d_wa>あたし…ヒイラちゃん<k><p>
+<f satoru_n><f3d_wa>おばけなの？<k><p>
+<f3d_o 0><f3d_i 2>
+<f hiirachan_n><f3d_wa>うん<k><p>
+<f satoru_n><f3d_wa>なんのおばけ？<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+あ…んっと…
+おばけじゃない…<k><p>
+
+=== ctr_hiirachan_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>よっ<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>ばぁ…っ<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 hiirachan_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_19><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_11><f3d_tr 5><f3d_p 5 -2>
+<f satoru_n><f3d_wa>いつも顔色悪いけど
+だいじょーぶ？<k><p>
+<f3d_o 1><f3d_i 2>
+<f hiirachan_n><f3d_wa>あなたの方が悪いでしょ…
+体調…<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+え？<k><f3d_o 3><f3d_i 4>
+あ…でも…そういえば最近
+額のあたりがしめつけられるような…<k><p>
+<f hiirachan_n><f3d_wa>
+それ…呪い…<k><p>
+<f3d_o 4><f3d_i 5>
+<f satoru_n><f3d_wa>え！？
+何の呪い！？<k><p>
+<f hiirachan_n><f3d_wa>バトル…はじめましょ…<k><p>
+
+=== ctr_hiirachan_greet_03
+<f3d 0 satoru_19><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+最近ますます額のあたりが
+しめつけられるんだけど…<k><p>
+パンダの呪い
+なんとかなんないの？<k><p>
+<f hiirachan_n><f3d_wa>
+無理…<k>
+食い込んでるもの…ツメが…<k><p>
+<f satoru_n><f3d_wa>呪いがとけないとどうなるの？<k><p>
+<f hiirachan_n><f3d_wa>黒くなってくる…
+目の周りが…<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>マジでー！？<k><p>
+
+=== ctr_hiirachan_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんちは<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+ばぁ…っ<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_19><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_02><f3d_tr 5><f3d_p 5 -2>
+<f3d_i 0><f3d_i 2>
+<f hiirachan_n><f3d_wa>
+………<k><p><f3d_o 0><f3d_i 1>
+そのヘアバンドしてるから
+頭が痛いのかも…<k><p>
+はずしたら…？<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>これか？
+これはダメ<k><p>
+<f hiirachan_n><f3d_wa>どうして…？<k><p>
+<f satoru_n><f3d_wa>
+だってこれは…あれだもん…<wf 16><f3d_o 3><f3d_i 4>
+俺の…<wf 16><f3d_of 4><f3d_on 5>ステータスだもん…<k><p>
+<f hiirachan_n><f3d_wa>ふっ…<k><p>
+<f satoru_n><f3d_wa>
+ヒイラちゃんだって<k>
+その髪しばってるゴムみたいなの
+取れって言われたらやだろ？<k><p>
+<f hiirachan_n><f3d_wa>そうね…<k><p>
+
+=== ctr_hiirachan_greet_05
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>ばぁ…っ<k><p>
+<f satoru_n><f3d_wa>よおっ<k><p>
+
+=== ctr_hiirachan_battle_start1
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>ふふふ…
+もう帰れない…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_hiirachan_battle_start2_win
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>へへへっ<k><p>
+<f hiirachan_n><f3d_wa>消えちゃえ…<k><p>
+
+=== ctr_hiirachan_battle_start2_lose
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>ふふふ…
+負けしらず…<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_hiirachan_battle_start3
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>ひひひひひひひひひ…<k><p>
+<f satoru_n><f3d_wa>（こわ…）<k><p>
+
+=== ctr_hiirachan_battle_draw
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>よくわからなかった…<k><p>
+<f satoru_n><f3d_wa>
+だね
+もう１回やろう<k><p>
+
+=== ctr_hiirachan_battle_end_win
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>勝ったー<k><p>
+<f hiirachan_n><f3d_wa>消えちゃえ消えちゃえ消えちゃえ…<k><p>
+
+=== ctr_hiirachan_battle_end_lose
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f hiirachan_n><f3d_wa>ふっ…<k><p>
+
+=== ctr_hiirachan_trade_start
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+あたしの「%s」と…
+あなたの「%s」…<k><p>
+交換してあげる…<k><p>
+<f satoru_n><f3d_wa>
+ほんと？
+ちょっと待って<k><p>
+
+=== ctr_hiirachan_trade_please
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>どうするの…<k><p>
+<f satoru_n><f3d_wa>どうしよう…<k><p>
+
+=== ctr_hiirachan_trade_ok
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>よかった…<k><p>
+<f satoru_n><f3d_wa>ありがとう<k><p>
+
+=== ctr_hiirachan_trade_ng
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>やっぱいいや<k><p>
+<f hiirachan_n><f3d_wa>あっそ…<k><p>
+
+=== ctr_hiirachan_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>またバトルしてね<k><p>
+<f hiirachan_n><f3d_wa>なんか立ってる…
+あなたの後ろ…<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+え？<wf 20><f3d_o 0><f3d_i 1><wf 90><f3d_o 1><f3d_i 0>
+立ってないじゃん<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f hiirachan_n><f3d_wa>見えるんだもの…<k><p>
+<f satoru_n><f3d_wa>何が立ってるの？<k><p>
+<f hiirachan_n><f3d_wa>パンダ<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>なんでパンダなんだ？<k><p>
+
+=== ctr_hiirachan_byebye_02
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 hiirachan_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+ちょっとー
+何の呪いか教えてよー<k><p>
+<f hiirachan_n><f3d_wa>パンダ…<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>だからなんでパンダなの？<k><p>
+<f hiirachan_n><f3d_wa>
+パンダが…あなたのこめかみを…
+<f3d_o 1><f3d_i 3>ガッ<wf 60><f3d_o 3><f3d_i 1><k><p>
+<f3d_of 2><f3d_on 0>
+<f satoru_n><f3d_wa>
+なんでそんな仕打ちを
+受けなきゃいけないんだよー<k><p>
+<f hiirachan_n><f3d_wa>いじめたでしょ…<k><p>
+<f satoru_n><f3d_wa>
+いじめないよー！<k><p>
+
+=== ctr_hiirachan_byebye_03
+<f3d 0 satoru_13><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 hiirachan_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+イテテテ…生米神社で
+お払いしてもらおうかな…<k><p>
+<f hiirachan_n><f3d_wa>
+パンダって…<f3d_o 0><f3d_i 2>
+２００万年前も主食が竹だったの…<k><p>
+<f satoru_n><f3d_wa>ふーん<k><p>
+<f hiirachan_n><f3d_wa>すごいでしょ…<k><p>
+<f satoru_n><f3d_wa>
+思いっきりどうでもいい
+情報だなー<k><p>
+<f hiirachan_n><f3d_wa>だから呪われるの…<k><p>
+
+=== ctr_hiirachan_byebye_04
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tr 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f hiirachan_n><f3d_wa>帰る…<k><p>
+<f satoru_n><f3d_wa>どこに帰るの？<k><p>
+<f hiirachan_n><f3d_wa>え？家<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>墓場じゃなくて？<k><p>
+<f hiirachan_n><f3d_wa>うん…<k><p>
+
+=== ctr_hiirachan_byebye_05
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>さよなら…<k><p>
+<f satoru_n><f3d_wa>またな<k><p>

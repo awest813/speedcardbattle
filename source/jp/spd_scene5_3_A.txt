@@ -1,0 +1,50 @@
+# spd_scene5_3_A.txt: 2 entries, 255 Japanese chars
+
+=== sc5_3_A_msg_01
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f3d 1 komai_01><f3d_tl 1>
+<f komai_n><f3d_wa>
+ま、負けた…<k><p>
+<f3d_of 0><f3d_on 1><bgm 125 normal><se 33>
+でもなんか嬉しいよ<k><p>
+こうやって、若い世代が<k>
+僕達を越えていって
+くれるんだなって思うとね…<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+よし！
+１人目に勝ったぞ！<k><p>
+<j sc5_3_A_msg_02>
+
+=== sc5_3_A_msg_02
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0>
+<f komai_n><f3d_wa>
+じゃあ、僕に勝った記念に
+カードをあげよう<k><p>
+<f satoru_n><f3d_wa>
+え！
+ほんとですか！？<k><p>
+<f komai_n><f3d_wa>
+これ…僕の大好きな
+<excmd show_card 0 15 0>ポリスピナーだ<k><p>
+<f satoru_n><f3d_wa>
+やったー！<k><p>
+これレアなんじゃないですか？
+ありがとうございます！<k><p><f3d_oa><f3d_wa><win_off>
+<excmd cardinfo 1>
+<excmd close_card>
+<f3d 0 komai_n><f3d_tl 0><f3d_i 0>
+<f komai_n><f3d_wa><win_on>
+ポリスピナーは<k>
+<color 1>２行動<color 0>ができる、数少ない
+貴重なモンスターなんだ<k><p>
+大事にしてあげてくれよな<k><p>
+<f satoru_n><f3d_wa>
+はいっ！<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>
+１人勝ち抜き
+おめでとう、<pl>君。<k><p>
+それじゃあ
+２人目を呼んでくるよ。<k><p>

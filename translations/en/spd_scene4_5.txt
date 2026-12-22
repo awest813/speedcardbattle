@@ -1,0 +1,126 @@
+=== sc4_5_msg_vs_yuki
+<f yuki_n>This is my trump
+card, <color 1><cd 68><color 0>!<k><p>
+<f satoru_n>Whoa! Something
+strong-looking<k><p>
+came out!<k><p>
+<f yuki_n>Its special
+move,<k><p>
+<color 1>Power Horn<color 0>, has
+<color 1>3 P<color 0> attack<k><p>
+power.<k><p>
+But after
+attacking, the<k><p>
+opponent gets a
+<color 1>power up<color 0>, so<k><p>
+the timing is
+a bit tricky.<k><p>
+<f satoru_n>I see.<k><p>
+Maybe the trick
+is to use it at<k><p>
+a<k><p>
+timing when you
+won't get<k><p>
+counterattacked.<k>
+
+=== sc4_5_msg_vs_kiyomi
+<f kiyomi_n>Bye-bye~<k><p>
+<f satoru_n>Huh? I didn't
+even defeat it,<k><p>
+but the monster
+disappeared?!<k><p>
+<f kiyomi_n>This is the <color 1><cd 56><color 0>
+Magic: it got<k><p>
+too<k><p>
+painful, so I'm
+escaping~<k><p>
+<f satoru_n>Kiyomi-cchi's
+stone gauge is<k><p>
+increasing,
+though...<k><p>
+Is this a
+convenient<k><p>
+magic?<k><p>
+<f kiyomi_n>Yeah.<k><p>
+Because,
+<pl>-cchi, you<k><p>
+defeated my
+monster<k><p>
+but couldn't
+level up, right?<k><p>
+<f satoru_n>...I see. So
+there's that<k><p>
+kind<k><p>
+of strategy too.<k>
+
+=== sc4_5_msg_vs_mariko
+<f satoru_n>Huh?<k><p>
+I'm sure I
+defeated <color 1>Barbas<color 0>,<k><p>
+but it's
+revived?!<k><p>
+<f mariko_n><color 1>Barbas<color 0>-san
+overcame the<k><p>
+harsh winter<k><p>
+and was reborn
+as <color 1>Puff<color 0>-san.<k><p>
+Warm<k><p>
+spring is almost
+here...<k><p>
+<f satoru_n>A monster that
+revives even<k><p>
+when<k><p>
+defeated is
+tough...<k>
+
+=== sc4_5_msg_vs_tawarada
+<f tawarada_n>From <color 1>my back row<color 0><k><p>
+to <color 1>the
+opponent's back<k><p>
+row<color 0>, it<k><p>
+attacks for <color 1>3 P<color 0>.<k><p>
+This guy's the
+<color 1>Killer Bee<color 0>, ssu!<k><p>
+<f satoru_n><color 1>3 P<color 0>, you say?!<k><p>
+Any ordinary
+back-row monster<k><p>
+would be taken
+out in one hit.<k><p>
+<f tawarada_n>But its flaw is
+that if it gets<k><p>
+dragged to the
+front row, it<k><p>
+can't do
+anything, ssu.<k><p>
+Though that
+clumsy side of<k><p>
+it<k><p>
+is to my liking
+too, ssu.<k>
+
+=== sc4_5_msg_vs_tomoya
+<f tomoya_n>A Magic Card
+that<k><p>
+<color 1>makes attack
+power 2 P no<k><p>
+matter what<color 0>:<k><p>
+<color 1>Power 2<color 0>!<k><p>
+<f satoru_n>Not Power 1, not
+Power 3, but<k><p>
+Power 2?<k><p>
+That's kinda...
+iffy.<k><p>
+<f tomoya_n>That iffiness is
+the best part of<k><p>
+this card!<k><p>
+It's a handy
+card that can be<k><p>
+used<k><p>
+for both attack
+and defense!<k><p>
+A bit technical
+and mechanical,<k><p>
+right?<k><p>
+<f satoru_n>I don't think
+it's<k><p>
+mechanical...<k>

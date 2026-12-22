@@ -1,0 +1,29 @@
+=== sc1_12_B_msg_01
+<f3d 0 satoru_02><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>
+(Ugh, I lost...<k><p>
+Guess 7 years of
+experience is<k><p>
+tough to beat!)<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_wa>
+<f haruka_n>
+<pl>! Hey!
+Stop zoning out!<k><p>
+Get ready for
+the battle!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_wa>
+<f satoru_n>
+(Huh?<wf 60> Oh, just
+a daydream...<k><p>
+It hasn't even
+started yet!<k><p>
+No more doubts!
+I'll win this!)<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f ichijo_n>
+<pl>,
+are you ready?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>
+Ready!
+Battle Start!<k><p><f3d_oa><f3d_wa>

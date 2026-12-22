@@ -1,0 +1,32 @@
+=== sc8_4_B_msg_01
+<f3d 0 fukumen_02><f3d_i 0><f3d_tl 0>
+<f fukumen_n>Fo-o-fo-fo-fo,
+fo-o-fo-fo-fo.<k><p>
+<f3d 0 satoru_12><f3d_i 0><f3d_tr 0>
+<f satoru_n><se 21>Uuuugh...<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n>What's wrong,
+<pl>?<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0><bgm 96 slow>
+<f satoru_n>Huh?
+Didn't I lose?<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n>You didn't lose!
+The battle<k><p>
+hasn't<k><p>
+even started
+yet!<k><p>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n>O-oh, right...<k><p>
+Those guys laugh
+so much that I<k><p>
+felt like I'd
+already lost.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n>Do your best,
+<pl>!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><se 19>Yeah! I'm
+definitely gonna<k><p>
+win!<k><p><bgm_stop normal>
+<jump sc8_4_B_msg_02>

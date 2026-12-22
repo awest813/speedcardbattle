@@ -1,0 +1,270 @@
+# sr_scene9_1.txt: 10 entries, 1673 Japanese chars
+
+=== sc9_1_msg_01
+<bgm 127 0>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+いらっしゃい！
+迷わなかった？<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+キ、キリヲ君
+キリヲ君て…<k><p>
+<f satoru_n><f3d_wa>お前んち…
+ハンパねーのな…<k><p>
+<f kiriwo_n><f3d_wa>そうでもないよ<k><p>
+<f3d_of 1>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+あのー
+お父さんは何のお仕事を？<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+んー、まあ
+経営してる、会社を<k><p>
+<f3d 0 haruka_06><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_05><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>会社を経営！？
+<se 26>社長さん！？<k><p>
+<f satoru_n><f3d_wa><se 13>社長の息子か！！<k><p>
+<jump sc9_1_msg_02>
+
+=== sc9_1_msg_02
+<f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f haruka_n><f3d_wa>
+そっかー！<k><p>
+だからこんなすごいおうちに
+住んでるんだー！<k><p>
+<f3d_o 0><f3d_i 1>
+いいなーっ！！！
+お父さんが社長さんなんて！！！<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_04><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+そうかなぁ
+僕はあんまりいいと思わないけど<k><p>
+<f3d_o 0><f3d_i 1><bgm_stop slow>
+だって、親父の顔
+ロクに見たことないんだ…<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_01><f3d_tr 1>
+<f haruka_n><f3d_wa>
+そうなんだ…<k><p>
+<f3d_of 0>
+<f3d_on 1>
+<se 26><bgm 109 normal>
+あ…キリヲ君！<k><p>
+私達にくれた<k>
+「ブラックマスター」と
+「ホワイトマスター」って<k><p>
+一体なんなの？<k><p>
+<jump sc9_1_msg_03>
+
+=== sc9_1_msg_03
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+あ、うん、あれは<k>
+<se 33>「<color 1>マジカルマスター<color 0>」
+っていうんだ<k><p>
+今までのマスターとは違う<k>
+特別な能力を持った
+マスターカードだよ！<k><p>
+マジカルマスターを
+使えるようになれば<k>
+ジュニアルールから<k>
+<color 1>シニアルール<color 0>へ
+ランクアップできるんだ！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 26>さらに上があったのか！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+特別な能力って
+どんな能力なの？<k><p>
+<jump sc9_1_msg_04>
+
+=== sc9_1_msg_04
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+まず
+どちらのマスターも<k>
+<se 33>「<color 1>アタック<color 0>」
+という技を持っている<k>
+ストーン「<color 1>３コ<color 0>」で
+「<color 1>２Ｐ<color 0>」の攻撃ができるんだ<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+私達も攻撃が
+できるようになるの！？<k><p>
+<f kiriwo_n><f3d_wa>
+そうだよ！<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+それからね<k>
+「<color 1>特技<color 0>」が使えるんだ<k><p>
+<f satoru_n>
+特技ってどんなの？<k><p>
+<j_c sc9_1_msg_05>
+
+=== sc9_1_msg_05
+<f kiriwo_n><f3d_wa>
+うん<k><p>
+ブラックマスターは
+<color 1>相手を攻める<color 0>ような特技を…<k><p>
+ホワイトマスターは<k>
+<color 1>味方を守る<color 0>ような特技を
+持ってるよ！<k><p>
+<jump sc9_1_msg_06>
+
+=== sc9_1_msg_06
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+ブラックが攻撃系
+ホワイトが防御系か…<k><p>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+具体的に言うと…<k><p>
+ブラックマスターは<k><p>
+「バーサクパワー」<k>
+「かまいたち」<k>
+「大地の怒り」<k><p>
+ホワイトマスターは<k><p>
+「ウェイクアップ」<k>
+「鉄の盾」<k>
+「ヒーリング」<k><p>
+それぞれ
+これら３つの能力を持ってるんだ<k><p>
+まあ、説明だけ聞いてても
+あんまりピンと来ないと思うし<k><p>
+とりあえずバトルしてみようか！<k><p>
+<f haruka_n>
+うん！
+したい、したい！<k><p>
+<f kiriwo_n>
+じゃ、ハルカちゃんが<color 1>ブラック<color 0><k>
+<pl>君が<color 1>ホワイト<color 0>でどう？<k><p>
+<f haruka_n>
+ＯＫ！<k><p>
+<f satoru_n>
+ＯＫ！<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+ちなみに、私にまず
+ブラックをやらせるのはなんで？<k><p>
+そういうイメージ？<k><p>
+<f kiriwo_n>
+そ、そういうわけじゃないよ…<k><p>
+<j sc9_1_msg_06_02>
+
+=== sc9_1_msg_06_02
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kiriwo_n><f3d_tl 1>
+<f3d 2 kiriwo_07><f3d_tl 2>
+<f kiriwo_n><f3d_wa>
+あ、そうそう！<k>
+もう１点！<k><p>
+シニアルールではね<k>
+モンスターがフィールドから
+逃げ出せるようになってるんだ！<k><p>
+<f haruka_n>
+え！？
+どういうこと！？<k><p>
+<f kiriwo_n>
+例えば
+もう残りＨＰが少ない…！<k>
+このままここにいたら<k>
+敵のレベルアップの
+えじきになってしまう…<k><p>
+って時とかさ…<k><p>
+モンスターにしてみたら、きっと
+逃げたい気持ちでいっぱいだろう？<k><p>
+<f haruka_n>
+あー…わかる<k>
+その気持ち…わかる<k><p>
+<j_c sc9_1_msg_06_03>
+
+=== sc9_1_msg_06_03
+<f3d_o 0><f3d_i 1>
+<f kiriwo_n>
+モンスターが逃げ出したら<k>
+マスターは
+ペナルティを受けるんだけど<k><p>
+それでも逃げて欲しい時って
+たまにあるんだよね<k><p>
+逃げたモンスターは<k>
+倒れたモンスターと一緒で<k><f3d_o 1><f3d_i 2>
+もうフィールドには
+戻ってこないんだけど…<k><p><f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n>
+へー…<k><p>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n>
+モンスターをタッチすると<k><p>
+「<color 1>にげる<color 0>」っていうコマンドが
+出てくるようになってるはずだから<k><p>
+それを見たら
+今の話を思い出してね。<k><p>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f haruka_n>
+うん！
+わかった！<k><p>
+<j sc9_1_msg_07>
+
+=== sc9_1_msg_07
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+じゃ、デッキを作ろうか！<k><p>
+シニアルールには<k>
+シニアルール専用のデッキが
+必要だからね！<k><p>
+しかも<k>
+ホワイトには
+ホワイトに合ったデッキ<k>
+ブラックには<k>
+ブラックに合ったデッキ
+を組むべきなんだけど<k><p>
+とりあえず今回は<k><p>
+僕がサンプルの
+デッキを作っておくよ。<k>
+<se 33><wf 60><p>
+<f kiriwo_n>
+よし、できた！<k><p>
+もし
+カードを調整したかったら<k>
+自由にいじってもらって
+かまわないよ！<k><p>
+でも、もしやるなら
+気をつけて欲しいことがあるんだ<k><p>
+例えばマスターの持っている能力と<k>
+同じ能力を持ったマジックカードを
+入れてしまったりするのは<k><p>
+もったいないよね？<k><p>
+<j sc9_1_msg_08>
+
+=== sc9_1_msg_08
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>
+ん？<k>
+あーなるほど…<k><p>
+ホワイトマスターはもともと
+ウェイクアップが使えるんだよな…<k><p>
+<f3d_o 0><f3d_i 1>
+なのにマジックカードに
+ウェイクアップを入れちゃったら<k>
+確かに
+もったいなさ過ぎだなぁ…<k><p>
+その分、別のカードを
+入れとくべきだよなぁ…<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+そうそう！<k>
+わかってるみたいだね！<k><p>
+それじゃ<k>
+確認と調整が済んだら
+バトルを始めてもらうよ！<k><p><bgm_stop normal>

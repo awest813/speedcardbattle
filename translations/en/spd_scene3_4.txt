@@ -1,0 +1,136 @@
+=== sc3_4_msg_01
+<f3d 0 haruka_n><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_li 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 haruka_n><f3d_p 2 -1><f3d_tl 2>
+<f haruka_n><f3d_wa>
+Well then, we
+have to find one<k><p>
+more person.<k><p>
+<bgm_stop normal>
+<f_hat tokita_n>Ah, ah, you two.<k><p>
+Weren't you
+looking for me?<k><p>
+<f haruka_n><se 32>!?
+<f3d_o 0><f3d_i 2><wf 60><k><p><w_of>
+<f3d_of 2>
+<f3d_of 1>
+<f_of>
+<bgm 118 0>
+<f3d 0 tokita_n><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1><f3d_wa>
+<wf 60>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<wf 60>
+<f3d_o 1><f3d_i 0><f3d_wa>
+<f3d_wa><w_on>
+<f satoru_n>Ah, from
+earlier...<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+We're busy, I
+told you that<k><p>
+earlier, right?<k><p>
+<f3d_o 0><f3d_i 1>Let's go,
+<pl>!<bgm_stop normal><f3d_o 2><f3d_i 3><wf 30><k><p>
+<f3d_of 1><f3d_of 3>
+<f3d 0 tokita_01><f3d_i 0><f3d_tr 0>
+<f_hat tokita_n><f3d_wa>Wa- wait a
+moment!<k><p>
+How about you
+listen to people<k><p>
+a little!<k><p>
+<j sc3_4_msg_02>
+
+=== sc3_4_msg_02
+<f3d 0 haruka_02><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+What's your
+deal, anyway?<k><p>
+Who are<k><p>
+you!?<k><p>
+<f3d_of 1>
+<f3d 0 tokita_n><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1>
+<f3d_wa><bgm 118 0>
+<f_hat tokita_n>Heh. You don't
+know me...<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+My name is...<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa><bgm_stop 0><se 26>
+Ah, is that El
+Vice?<k><p>
+So you play
+Card Hero too.<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0><f_hat tokita_n>
+<f3d 1 tokita_05><f3d_tr 0><f3d_wa>
+Calling me "you"
+is rude!<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa><bgm 118 0>
+Heh.
+My name is...<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_tl 0>
+<f3d 1 haruka_01><f3d_tl 1><f3d_wa>
+<f haruka_n>If you play Card
+Hero, say so<k><p>
+right away!<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa><se 33>
+With this, we
+finally have all<k><p>
+5...<k><p>
+<j sc3_4_msg_03>
+
+=== sc3_4_msg_03
+<f3d 0 tokita_01><f3d_on 0><f3d_tr 0><f3d_wa><se 13>
+<f_hat tokita_n><shake 30>Gahhh!!! So I'm
+telling you to<k><p>
+wait a moment!<k><p>
+<shake 30>Listen to what I
+have to say!!!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f satoru_n>What do you want
+to say?<k><p>
+<f3d 0 tokita_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 tokita_01><f3d_p 3 -2>
+<f_hat tokita_n><f3d_wa>
+You're looking
+for members of<k><p>
+the Card Hero
+Club, right?<k><p>
+Then it's not
+like I wouldn't<k><p>
+become a member
+for you.<k><p>
+<f3d_of 0><f3d_on 3>
+<shake><se 26><bgm_stop veryslow>However!<k><p>
+I have a
+condition!<k><p>
+It's...<k><p>
+<f3d_of 1><f3d_of 2><f3d_of 3>
+<f3d 0 tokita_05><f3d_tr 0><f3d_on 0><f3d_wa>
+<se 19><bgm 117 0>Make me the club
+president!<k><p>
+<f3d 0 haruka_16><f3d_on 0><f3d_tl 0><f3d_wa>
+<f haruka_n><se 32>Hah!? You, the
+president!?<k><p>
+<f3d 0 tokita_05><f3d_i 0><f3d_tr 0><f3d_wa>
+<f_hat tokita_n>
+But that's only
+natural, right?<k><p>
+Who do you think
+I am?<k><p>
+My name is...<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tl 1><f haruka_n><f3d_wa><bgm_stop 0><se 22>
+<pl>, go ahead
+and let him have<k><p>
+it!<k><p>
+<f_hat tokita_n><shake><se 16>Please just ask
+my name!!!<k><p>
+<bgm_stop normal>

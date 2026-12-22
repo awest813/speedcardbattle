@@ -1,0 +1,143 @@
+=== save_msg_write
+Saving data...
+Do not turn off
+power or remove
+the DS Card.
+
+
+
+　
+
+=== save_msg_ok
+Data saved.
+
+=== save_msg_ok_suspend_next
+Data saved
+for now.
+
+=== save_msg_ok_suspend
+　
+Please turn off
+the power.
+Next time, choose
+
+"Resume Suspended"
+
+to pick up where
+you left off.
+　
+
+=== save_msg_write_clear
+　
+Erasing data.
+
+
+
+　
+
+=== save_msg_ok_clear
+Data erased.
+
+=== save_msg_write_return
+Please wait a bit...
+Do not turn off
+power or remove
+the DS Card.
+
+
+
+　
+
+=== save_msg_ok_return
+Thanks for
+waiting!
+
+=== save_msg_error
+　　
+Saving failed...
+
+Turn off the power
+and reinsert
+the DS Card.
+　
+
+=== save_msg_suspend_start
+　
+To resume where
+you left off,
+choose
+
+"Resume Suspended"
+
+　
+
+=== save_msg_suspend_delete
+　
+Your "Suspended
+Data"
+　
+will be lost!
+　
+Is that okay...?
+　
+
+=== save_button_suspend
+Resume Suspended
+
+=== save_button_gamestart
+Start from the Menu
+
+=== save_story_suspend
+Suspend for now
+
+=== save_story_return
+Return to Menu
+
+=== save_story_continue
+Continue Story
+
+=== save_msg_suspend_end
+　
+The story will
+be saved.
+
+
+After saving,
+turn off the power.
+Is that okay?
+　
+
+=== save_msg_return_end
+　
+Force-quit the
+story and return
+to the menu?
+
+*Progress made in
+this chapter will
+be lost!
+　
+
+=== save_msg_read_error
+Read error.
+
+Turn off the power
+and reinsert
+the DS Card.
+
+=== save_msg_write_start
+Creating save
+data. Please
+wait a moment.
+
+
+
+
+　
+
+=== save_msg_write_error
+Write error.
+
+Turn off the power
+and reinsert
+the DS Card.

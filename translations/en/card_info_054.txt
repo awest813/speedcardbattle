@@ -1,0 +1,12 @@
+=== c_bat_hlp_054
+Hunter Zeke has sent
+many monsters to their
+graves with an ancestral
+boomerang. The boomerang
+is nearly as tall as he
+is, and can easily take
+off even an elephant's
+head.
+
+=== c_alias_hlp_054
+Masked Hunter

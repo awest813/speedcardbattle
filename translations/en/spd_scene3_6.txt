@@ -1,0 +1,138 @@
+=== sc3_6_msg_01
+<f ichijo_n>
+For example,
+let's say there<k><p>
+was a situation
+like this.<k><p>
+It's your turn,
+<pl>-kun.<k><p>
+<f satoru_n>
+Um...?<k><p>
+Yeah yeah, I
+see...<k><p>
+If <cd 8> stays
+here, it'll get<k><p>
+defeated next
+turn...<k><p>
+I don't want to
+self-destruct,<k><p>
+but it's better
+than letting the<k><p>
+enemy level up!<k><p>
+All right!<k><p>
+Then I'll go for
+a self-destruct<k><p>
+attack!<k><p>
+
+=== sc3_6_msg_02
+<f satoru_n>
+Ah, an empty
+space opened up!<k><p>
+I have to place
+Beyond...<k><p>
+But... if I
+place it, it'll<k><p>
+be<k><p>
+defeated right
+away and I'll<k><p>
+lose just like
+that...<k><p>
+<f ichijo_n>
+<pl>-kun,
+actually, you<k><p>
+know, <se 19>you can't
+place Beyond<k><p>
+there.<k><p>
+<f satoru_n>
+Eh!?
+Why is that?<k><p>
+<f ichijo_n>
+The empty space
+opened up just<k><p>
+now because
+Bomzo<k><p>
+self-destructed,<k><p>
+right?<k><p>
+Like that,<k><p>
+<se 33><color 1>when a monster
+disappears in<k><p>
+the middle of
+a turn,<k><p>
+you can't place
+new cards for<k><p>
+that space<color 0>.<k><p>
+<f satoru_n>
+Whoa! There's a
+rule like that?<k><p>
+<j sc3_6_msg_03>
+
+=== sc3_6_msg_03
+<f satoru_n>
+Hm...?
+Wait...?<k><p>
+Speaking of
+which,<k><p>
+Ichijo-senpai,<k><p>
+when you first
+taught me to<k><p>
+battle, you said
+it...<k><p>
+<color 1>One card remains
+in your hand<color 0>...<k><p>
+you said that's
+how it should<k><p>
+be...<k><p>
+<f ichijo_n>
+That's right!
+You remembered<k><p>
+well!<k><p>
+<f satoru_n>
+I see!<k><p>
+With this, one
+monster card<k><p>
+really does
+remain in my<k><p>
+hand.<k><p>
+Somehow that
+clicks!<k><p>
+Hmm hmm hmm...<k><p>
+So... right now,
+for me,<k><p>
+even if I wanted
+to place a card,<k><p>
+I<k><p>
+can't place any
+more...<k><p>
+But, in this
+case, not being<k><p>
+able to place it
+is actually<k><p>
+lucky!<k><p>
+
+=== sc3_6_err_01
+<f ichijo_n>
+Self-destruct
+attack with<k><p>
+Bomzo!<k><p>
+
+=== sc3_6_err_02
+<f ichijo_n>
+You're bringing
+<cd 1> forward?<k><p>
+That doesn't
+seem like a very<k><p>
+good<k><p>
+move.<k><p>
+It's like
+sending it off<k><p>
+to be<k><p>
+defeated, you
+know?<k><p>
+<f satoru_n>
+Y-you're
+right...<k><p>
+
+=== sc3_6_err_03
+<f ichijo_n>
+Let's finish the
+match!<k><p>

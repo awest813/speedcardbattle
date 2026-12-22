@@ -1,0 +1,325 @@
+=== ctr_mustafa_greet_01
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f3d 2 satoru_13><f3d_tr 2>
+<f3d 3 satoru_13><f3d_tl 3>
+<f satoru_n><f3d_wa>
+H-hello...<wf 30><f3d_o 0><f3d_i 1>No,
+Arab...<wf 30><k><p>
+E-, <f3d_o 1><f3d_i 2>Egypt...
+Egypt, right!?<wf 30><k><p>
+<f3d_o 2><f3d_i 3>
+How do you say
+"hello" in<k><p>
+Egyptian?<k><p>
+<f3d_ca>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tl 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mustafa_n><f3d_wa>Hello.<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Oh, hello.<k><p>
+
+=== ctr_mustafa_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mustafa_n><f3d_wa>
+Hallo~<k><p>
+My naaame is
+Timothyyy.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_mustafa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+Hallo~ My
+favorite place<k><p>
+in<k><p>
+Japan is~<k><p>
+Nakameguro~<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_mustafa_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f mustafa_n><f3d_wa>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+Hallo~ My
+favorite thing<k><p>
+to<k><p>
+eat in Japan is~<k><p>
+Frozen banana~<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_mustafa_greet_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2><f mustafa_n><f3d_wa>
+<f mustafa_n><f3d_wa>
+Hallo~ My
+favorite<k><p>
+hiragana is~<k><p>
+"hi",<wf 20> you see.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Hahaha.<k><p>
+
+=== ctr_mustafa_greet_06
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f mustafa_n><f3d_wa>
+Hallo~
+I love Japan~<k><p>
+
+=== ctr_mustafa_battle_start1
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>Well then, let
+us begin.<k><p>
+<f satoru_n><f3d_wa>Please treat me
+well~!<k><p>
+
+=== ctr_mustafa_battle_start2_win
+<f3d 0 mustafa_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>All right!<k><p>
+<f mustafa_n><f3d_wa>Honestly, that
+one hurt.<k><p>
+
+=== ctr_mustafa_battle_start2_lose
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Grrr...<k><p>
+<f mustafa_n><f3d_wa>I might be doing
+pretty well.<k><p>
+
+=== ctr_mustafa_battle_start3
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>Shall we settle
+this?<k><p>
+<f satoru_n><f3d_wa>Let's settle it.<k><p>
+
+=== ctr_mustafa_battle_draw
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>
+Oh~
+A draw, is it~<k><p>
+<f satoru_n><f3d_wa>
+That's rare~
+Let's go one<k><p>
+more<k><p>
+round.<k><p>
+
+=== ctr_mustafa_battle_end_win
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I actually won!<k><p>
+<f mustafa_n><f3d_wa>I'm honestly
+kind of<k><p>
+frustrated.<k><p>
+
+=== ctr_mustafa_battle_end_lose
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f mustafa_n><f3d_wa>My apologies.<k><p>
+
+=== ctr_mustafa_trade_start
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+Um~ If you
+wouldn't mind,<k><p>
+My "%s"
+and your<k><p>
+"%s"<k><p>
+Would you care
+to trade?<k><p>
+<f satoru_n><f3d_wa>
+Oh, yes. Please
+wait a moment.<k><p>
+
+=== ctr_mustafa_trade_please
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>What will you
+do?<k><p>
+<f satoru_n><f3d_wa>Hmm, let me
+think~<k><p>
+
+=== ctr_mustafa_trade_ok
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+Oh, the deal is
+made.<k><p>
+Thank you very
+much.<k><p>
+<f satoru_n><f3d_wa>Not at all,
+thank you.<k><p>
+
+=== ctr_mustafa_trade_ng
+<f3d 0 mustafa_n><f3d_tl 0><f3d_i 0>
+<f mustafa_n><f3d_wa>
+Oh, that's fine,
+that's fine.<k><p>
+Please don't
+worry about it.<k><p>
+<f satoru_n><f3d_wa>
+Sorry for not
+living up to<k><p>
+your<k><p>
+expectations...<k><p>
+
+=== ctr_mustafa_byebye_01
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f mustafa_n><f3d_wa>So I looked like
+an Egyptian to<k><p>
+you?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Y-yes. I had no
+idea you were<k><p>
+Japanese...<k><p>
+I'm sorry...<k><p>
+<f3d_o 2><f3d_i 1>
+I was sure you
+were from the<k><p>
+Middle East...<k><p>
+<f mustafa_n><f3d_wa>
+No, no, it's
+fine. That's<k><p>
+exactly how it
+should be.<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+Rather, you want
+people to see<k><p>
+you<k><p>
+as someone from
+that region?<k><p>
+<f mustafa_n><f3d_wa>
+Yes, that's
+right. I'm<k><p>
+completely in
+character, after<k><p>
+all.<k><p>
+<f3d_o 3><f3d_i 1>
+<f satoru_n><f3d_wa>
+Then I'll tell
+everyone,<k><p>
+"That guy is
+Egyptian."<k><p>
+I'll go tell
+them.<k><p>
+<f mustafa_n><f3d_wa>
+Oh, really?<k><p>
+Thank you.
+I appreciate it.<k><p>
+
+=== ctr_mustafa_byebye_02
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Um...<k><p>
+What made you
+decide to do<k><p>
+this<k><p>
+cosplay?<k><p>
+<f mustafa_n><f3d_wa>It was just for
+fun, I suppose.<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Why Egypt?<k><p>
+<f mustafa_n><f3d_wa>Hmm... that too
+is, well,<k><p>
+<f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>Just for fun,
+right?<k><p>
+<f mustafa_n><f3d_wa>That's right.<k><p>
+
+=== ctr_mustafa_byebye_03
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mustafa_n><f3d_wa>
+Thanks to you,
+it seems<k><p>
+everyone<k><p>
+thinks I'm
+Egyptian.<k><p>
+<f satoru_n><f3d_wa>
+Yes. I've told
+everyone about<k><p>
+it.<k><p>
+<f mustafa_n><f3d_wa>Thank you very
+much, really.<k><p>
+
+=== ctr_mustafa_byebye_04
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+When you dress
+like that,<k><p>
+doesn't your
+family say<k><p>
+anything about
+it?<k><p>
+<f mustafa_n><f3d_wa>
+Actually, I
+still haven't<k><p>
+shown<k><p>
+them what I look
+like in this<k><p>
+outfit.<k><p>
+They seem to
+have a vague<k><p>
+idea,<k><p>
+though.<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Why not show
+them once?<k><p>
+<f mustafa_n><f3d_wa>
+You think so?<k><p>
+Then today I'll
+try going home<k><p>
+like this.<k><p>
+
+=== ctr_mustafa_byebye_05
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+How did it go?
+Your family's<k><p>
+reaction...<k><p>
+You went home in
+that same outfit<k><p>
+last time,
+right?<k><p>
+<f mustafa_n><f3d_wa>
+Their reaction?<k><p>
+"Ah, welcome
+home,"<k><p>
+that's what they
+said.<k><p>
+
+=== ctr_mustafa_byebye_06
+<f3d 0 mustafa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>See you later~<k><p>
+<f mustafa_n><f3d_wa>Ah, goodbye~<k><p>

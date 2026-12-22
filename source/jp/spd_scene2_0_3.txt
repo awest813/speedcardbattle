@@ -1,0 +1,66 @@
+# spd_scene2_0_3.txt: 4 entries, 302 Japanese chars
+
+=== sc2_0_3_msg_01
+<f3d 0 haruka_01><f3d_p 0 -1><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 1><f3d_tl 1><f3d_i 1>
+<f3d 2 haruka_05><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 1><f3d_tl 3>
+<f3d 4 haruka_03><f3d_p 4 -1><f3d_tr 4>
+<f3d 5 satoru_n><f3d_p 5 1><f3d_tl 5>
+<bgm 109 slow><f haruka_n><f3d_wa><se 33>正解おめでとー<k><p>
+<f satoru_n><f3d_wa>
+なるほどー<k><p>
+倒した敵のレベルが高ければ<k>
+その分、自分も一気に
+レベルアップできるってわけだな！<k><p>
+<f3d_o 0><f3d_i 2>
+<f haruka_n><f3d_wa>
+どう？どう？
+勉強になった？<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>
+うん
+サンキュー<k><p>
+<f3d_o 2><f3d_i 4>
+<f haruka_n><f3d_wa>
+じゃあ、もう１個
+いいコト教えちゃおっかなー<k><p>
+<f3d_of 3><f3d_on 5>
+<f satoru_n><f3d_wa>まだなんかあんの？<k><p>
+<j sc2_0_3_msg_02>
+
+=== sc2_0_3_msg_02
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+あのさ<k>
+ちょっと気になってなかった？<k><p>
+レベルアップする時に毎回<k>
+「レベルアップしますか？」
+ってきかれること…<k><p>
+<f3d 0 satoru_02><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+ん？<wf 30><k><f3d_of 0><f3d_on 1>
+あー…言われてみれば<k><p>
+<f haruka_n><f3d_wa>
+レベルアップは
+した方がいいに決まってるのに<k>
+なんでわざわざ
+きかれるか…<k><p>
+<f satoru_n><f3d_wa>
+うん
+なんで？<k><p>
+<f3d_ca>
+<f3d 0 haruka_05><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+では
+この問題をどうぞ！<k><p><bgm_stop normal>
+
+=== sc2_0_4_msg_01
+<f haruka_n><f3d_wa>
+このターンで勝負を
+決めちゃってください！<k><p>
+<f satoru_n><f3d_wa>んんん？？？<k><p>
+
+=== sc2_0_4_msg_02
+<f haruka_n><f3d_wa>残念！もう１回！<k><p>

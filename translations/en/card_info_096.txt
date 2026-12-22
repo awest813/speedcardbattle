@@ -1,0 +1,14 @@
+=== c_bat_hlp_096
+The mermaid's beautiful
+singing once lured many
+sailors and sank many
+ships, it is said. But
+her song is a song of
+life that heals and
+cherishes the wounded...
+Tonight too, her
+beautiful voice resounds
+toward the sky.
+
+=== c_alias_hlp_096
+Healing Song

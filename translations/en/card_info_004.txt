@@ -1,0 +1,9 @@
+=== c_bat_hlp_004
+Stands on the field as
+the player's avatar and
+can use these actions:
+Attack, Rotation, Dragon
+Shield, Healing.
+
+=== c_alias_hlp_004
+Wonder Master

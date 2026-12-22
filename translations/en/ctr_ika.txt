@@ -1,0 +1,256 @@
+=== ctr_ika_greet_01
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>Takonoashihapon?<k>
+Ikanoashijupon!<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Ah, that sounds
+kind of French.<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>The more you
+chew, the more<k><p>
+flavor comes
+out...<k><p>
+Who turned me
+into such a man?<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>Ah, you there.<k><p>
+Squid ink is
+extremely<k><p>
+delicious.<k><p>
+But octopus ink
+tastes awful.<k><p>
+Do you know why?<k><p>
+<f satoru_n><f3d_wa>Beats me...<k><p>
+
+=== ctr_ika_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>Hello~...<k><p>
+<f ika_n><f3d_wa>Hey, you!<wf 8><f3d_of 0><f3d_on 1><k><p>
+<f3d_ca>
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f3d 1 ika_01><f3d_tl 1>
+There's
+something I've<k><p>
+been wanting to
+tell you!<k><p>
+If you're gonna
+spit the same<k><p>
+ink<k><p>
+to escape from
+an enemy,<k><p>
+wouldn't it be
+better if it was<k><p>
+actually tasty!?<k><p>
+Don't you think
+so, squidn't<k><p>
+you!?<k><p>
+<f satoru_n><f3d_wa>I-I guess so...<k><p>
+<f3d_of 0><f3d_on 1>
+<f ika_n><f3d_wa>I'm glad you
+understand. Now<k><p>
+you're a member
+of the Squid<k><p>
+Faction too.<k><p>
+<f satoru_n><f3d_wa>I wonder what
+other factions<k><p>
+exist...<k><p>
+
+=== ctr_ika_greet_03
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>Takonoashihapon?<k><p>
+<f satoru_n><f3d_wa>Ikanoashi-
+mohapoon<k><p>
+
+=== ctr_ika_battle_start1
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>Shall we get
+started right<k><p>
+away?<k><p>
+<f satoru_n><f3d_wa>Wouldn't "Shall
+we start,<k><p>
+squidn't we?"
+sound better?<k><p>
+
+=== ctr_ika_battle_start2_win
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>I'm so squiddin'
+mad!<k><p>
+<f satoru_n><f3d_wa>Does that mean
+you're angry?<k><p>
+
+=== ctr_ika_battle_start2_lose
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>Grrr...<k><p>
+<f ika_n><f3d_wa>Just because you
+lost, don't make<k><p>
+such a squidly
+face.<k><p>
+
+=== ctr_ika_battle_start3
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>Shall we have
+the deciding<k><p>
+match,<k><p>
+squidn't we?<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I'll make you
+say you can't<k><p>
+move a<k><p>
+hand, a foot, or
+an ink!<k><p>
+
+=== ctr_ika_battle_draw
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_06><f3d_p 3 -2><f3d_tr 3>
+<f ika_n><f3d_wa>A draw, huh...
+A draw is<k><p>
+<f satoru_n><f3d_wa>Not very
+squiddy, right?<k><p>
+<f ika_n><f3d_wa>I was going to
+say that!<wf 8><f3d_o 2><f3d_i 3><k><p>
+
+=== ctr_ika_battle_end_win
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_04><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>I lost... I'll
+spit ink and run<k><p>
+away.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Now I've got it
+in ink!<k><p>
+
+=== ctr_ika_battle_end_lose
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_12><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f3d_of 0><f3d_on 1>
+<f ika_n><f3d_wa>Squidn't it be
+because you've<k><p>
+been eating
+nothing but<k><p>
+octopus?<k><p>
+
+=== ctr_ika_trade_start
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>Yes! I'll raise
+a leg to make a<k><p>
+proposal!<k><p>
+My "%s"
+and your<k><p>
+"%s",<k><p>
+how 'bout we
+swap them,<k><p>
+squidn't<k><p>
+we!<k><p>
+<f satoru_n><f3d_wa>A swap...? Just
+a moment,<k><p>
+please.<k><p>
+
+=== ctr_ika_trade_please
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>Won't you trade,
+squidn't you?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+<s 4>No, what to do,
+dried squid...<wf 30><s -1><k><p>
+Eh, never mind.<k><p>
+
+=== ctr_ika_trade_ok
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>I thank you,
+in squid-unison!<k><p>
+<f satoru_n><f3d_wa>Ah, you
+abbreviated it.<k><p>
+
+=== ctr_ika_trade_ng
+<f3d 0 ika_n><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>That's no
+squidding<k><p>
+good!!!<k><p>
+<f satoru_n><f3d_wa>I'm so-ink
+sorry...<k><p>
+
+=== ctr_ika_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>So, why does
+octopus ink<k><p>
+taste<k><p>
+bad?<k><p>
+<f ika_n><f3d_wa>Octopus ink
+tastes bad<k><p>
+because it's
+meant for<k><p>
+attacking the
+enemy.<k><p>
+When an octopus
+is attacked, it<k><p>
+spits foul ink!<k><p>
+And while the
+enemy is reeling<k><p>
+from it, it
+makes its<k><p>
+escape!<k><p>
+<f3d_of 1>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>And squid?<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>When a squid is
+attacked, it<k><p>
+spits delicious
+ink!<k><p>
+And while the
+enemy is<k><p>
+captivated by
+how tasty it is,<k><p>
+it<k><p>
+makes its
+escape!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 ika_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>In other words,
+it's the same<k><p>
+either way.<k><p>
+
+=== ctr_ika_byebye_02
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 ika_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f ika_n><f3d_wa>Let's meet
+again!<f3d_of 0><f3d_on 1><k><p>
+Takonoashihapon?<k><p>
+<f satoru_n><f3d_wa>Ikanoashi-
+mohapoon<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 ika_01><f3d_i 0><f3d_tl 0>
+<f ika_n><f3d_wa>Huh?<k><p>
+<f3d 0 ika_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>No, I just
+figured the<k><p>
+extra<k><p>
+two must be
+hands.<k><p>
+<f ika_n><f3d_wa>Ah... I see, I
+see.<k><p>
+
+=== ctr_ika_byebye_03
+<f3d 0 ika_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f ika_n><f3d_wa>Takonoashihapon?<k><p>
+<f satoru_n><f3d_wa>Takonoashi-
+hallopon?<k><p>

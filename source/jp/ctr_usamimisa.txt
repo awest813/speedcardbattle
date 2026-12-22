@@ -1,0 +1,344 @@
+# ctr_usamimisa.txt: 23 entries, 1577 Japanese chars
+
+=== ctr_usamimisa_greet_01
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>あ、あ、あれ？<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>ふふっ<k><p>
+<f satoru_n><f3d_wa>今、受付にいましたよね？<k><p>
+<f3d 1 usamimisa_02><f3d_tl 1>
+<f usamimisa_n><f3d_wa>
+あれは姉なんです。<k><f3d_o 0><f3d_i 1>
+私は妹のミサでーす。<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>そっくり！！！<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>両親でも
+区別がつかないんですよ。<k><p>
+
+=== ctr_usamimisa_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+いらっしゃいませ！
+センターモールへようこそ！<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f usamimisa_n><f3d_wa>
+どうです<f3d_o 0><f3d_i 2>か？
+似てました？姉のモノマネです！<k><p>
+<f satoru_n><f3d_wa>は、はい…<f3d_o 1><f3d_i 3>
+似てました…<k><p>
+
+=== ctr_usamimisa_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+はい！
+こちらセンターモール<k><p>
+担当の宇佐美です！<k><p>
+本日は
+どういったご用件でしょうか。<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>へ？<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>
+いつもこんな感じで
+電話応対してるんですよ。<k><p>
+ふふっ<k>
+私は電話の受付係なんです。<k><p>
+
+=== ctr_usamimisa_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+こんにちは～<k><p>
+あれから
+いいイタズラ思いつきました？<k><p>
+<f usamimisa_n><f3d_wa>
+え？
+イタズラ？<k><p>
+<f satoru_n><f3d_wa>
+え？
+だから…<k>
+双子ってことを利用して
+みんなを驚かせるって…<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>え、え、なんのことですか？<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>あれ…？<k><p>
+
+=== ctr_usamimisa_greet_05
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+それにしても本当にそっくりですね！<k>
+ご両親でさえ区別がつかない
+っていうのもうなずけます。<k><p>
+<f usamimisa_n><f3d_wa>
+ええ
+でも実はですね…<k><p>
+ひとつだけ
+見分ける方法があるんです。<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+え！？
+違いがあるんですか？<k><p>
+<f usamimisa_n><f3d_wa>後でお話しします。<k><p>
+
+=== ctr_usamimisa_greet_06
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f usamimisa_n><f3d_wa>
+こんにちは～<k><p>
+わかりました？
+姉と私の違い…<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>う～ん…
+まだわかりません…<k><p>
+
+=== ctr_usamimisa_battle_start1
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+それでは
+１回戦を始めさせていただきます！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>お願いします！<k><p>
+
+=== ctr_usamimisa_battle_start2_win
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+１回戦<k>
+<pl>様の
+勝利でございます！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ありがとうございます！<k><p>
+
+=== ctr_usamimisa_battle_start2_lose
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+１回戦
+私の勝ちでございます！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>うっ…<k><p>
+
+=== ctr_usamimisa_battle_start3
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+１勝１敗ですので
+決勝戦を行いたいと思います！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>負けませんよ！<k><p>
+
+=== ctr_usamimisa_battle_draw
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>
+引き分けでしたので
+再戦とさせていただきます。<k><p>
+<f satoru_n><f3d_wa>常に冷静ですね…<k><p>
+
+=== ctr_usamimisa_battle_end_win
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>やったぜー！<k><p>
+<f usamimisa_n><f3d_wa>
+おめでとうございます！<k>
+<pl>様の
+勝利でございます！<k><p>
+
+=== ctr_usamimisa_battle_end_lose
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>がくっ…<k><p>
+<f usamimisa_n><f3d_wa>
+申し訳ありません。
+私の勝利でございます。<k><p>
+
+=== ctr_usamimisa_trade_start
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+<pl>様。<k><p>
+今でしたら
+私の「%s」と<k>
+<pl>様の
+「%s」を<k><p>
+無料で交換して差し上げますよ。<k><p>
+<f satoru_n><f3d_wa>お！？<k><p>
+
+=== ctr_usamimisa_trade_please
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>どうなさいますか？<k><p>
+<f satoru_n><f3d_wa>どうしようかな…<k><p>
+
+=== ctr_usamimisa_trade_ok
+<f3d 0 usamimisa_02><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+トレード成立です。
+大切にしてくださいませ！<k><p>
+<f satoru_n><f3d_wa>へへっ<k><p>
+
+=== ctr_usamimisa_trade_ng
+<f3d 0 usamimisa_01><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+トレード不成立です。
+残念です…。<k><p>
+<f satoru_n><f3d_wa>すみません…<k><p>
+
+=== ctr_usamimisa_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+それだけそっくりだと
+いろんなイタズラができそうですねー<k><p>
+<f usamimisa_n><f3d_wa>え？<k><p>
+<f satoru_n><f3d_wa>
+そっくりなのを利用して<k>
+なんかいろいろ人を驚かせることが
+できそうじゃないですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>
+あー！なるほどー！
+その発想は無かったですー！<k><p>
+
+=== ctr_usamimisa_byebye_02
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>
+あのー、前におっしゃってた
+イタズラの話ですけど<k><p>
+こんなのはどうでしょう。<k><p>
+姉がお客様と普通に
+世間話をしますよねー<k><p>
+<f satoru_n><f3d_wa>はい<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>
+で、
+次またそのお客様と話す時<k>
+あらかじめ、私と
+入れ換わっておくんです。<k><p>
+すると、前回、話したはずのことが
+全く理解できてないという…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+うんうん…なるほど…<k>
+………<wf 50>で？<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+え、それだけですけど。
+あんまり驚かないですか？<k><p>
+<f satoru_n><f3d_wa><f3d_o 1><f3d_i 2>
+そ、そう…ですねぇ<k>
+別のイタズラを考えましょうか<k><p>
+
+=== ctr_usamimisa_byebye_03
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>
+イタズラの件ですけど…実は
+究極のを思いついちゃったんです！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>え！
+どんなんですか！？<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_on 0>
+<f usamimisa_n><f3d_wa>受付に２人で並んで立つんです！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>！！！！！<k><p>
+<f3d_ca>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f usamimisa_n><f3d_wa>すごいでしょ<k><p>
+<f satoru_n><f3d_wa>
+それはちょっと…<k><f3d_o 1><f3d_i 2>
+いきなりネタを
+バラし過ぎじゃないですかね…<k>
+もったいないと思いますよ…<k><p>
+<f usamimisa_n><f3d_wa>そっか…<k><p>
+
+=== ctr_usamimisa_byebye_04
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 usamimisa_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+あなた、もしかして
+お姉さんの方ですか？<k><p>
+<f3d_o 1><f3d_i 2>
+<f usamimisa_n><f3d_wa>違いますよ、私です。<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+なんだ～
+さっきのは演技だったのか…<k><p>
+<f3d_o 2><f3d_i 1>
+<f usamimisa_n><f3d_wa>ちょっとびっくりしました？<k><p>
+
+=== ctr_usamimisa_byebye_05
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>で、
+２人を見分ける方法というのは？<k><p>
+<f usamimisa_n><f3d_wa>
+いいですか？
+では私の顔をよーく見てください。<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<sof><s 8>
+<f satoru_n><f3d_wa>………………………<k><p>
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_i 0>
+<f usamimisa_n><f3d_wa>………………………<k><p>
+<son><s -1>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 usamimisa_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+わかりました？<k><p>
+<f satoru_n><f3d_wa>全くわからないです。<k><p>
+<f usamimisa_n><f3d_wa>
+私の顔をよく見て覚えてから<k>
+受付に行って
+姉の顔を見てください。<k><p>
+きっと違いに気づきますから。<k><p><f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>どこかな～<k><p>
+
+=== ctr_usamimisa_byebye_06
+<f3d 0 usamimisa_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usamimisa_n><f3d_wa>さようなら～<k><p>
+<f satoru_n><f3d_wa>
+お姉さんと
+どこが違うんだろう…<k><p>

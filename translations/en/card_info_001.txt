@@ -1,0 +1,10 @@
+=== c_bat_hlp_001
+Stands on the field as
+the player's avatar in
+Jr. Rule battles.
+Protected by a shield
+that reduces incoming
+power by 2.
+
+=== c_alias_hlp_001
+Master

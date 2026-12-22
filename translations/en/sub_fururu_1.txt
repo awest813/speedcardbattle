@@ -1,0 +1,103 @@
+=== sub_fururu_1_msg_01
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>Sigh...<k><p>
+I had so much
+free time during<k><p>
+the<k><p>
+day that I took
+up gardening,<k><p>
+but<k><p>
+nothing seems to
+bloom... The<k><p>
+flowers I want
+to bloom just<k><p>
+won't<k>
+I wonder why...<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>That is because
+the power of the<k><p>
+fairies is
+lacking.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>!!!
+Who are you!!!<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>Ho-ho-ho.<k><p>
+I am a hermit. I
+have come down<k><p>
+from the
+mountain.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm haha_n>Which mountain
+would that be?<k><p>
+<f_nm sennin_n>Mt. Funaoka.<k><p>
+<f_nm haha_n>That's quite
+small-scale,<k><p>
+isn't it.<k><p>
+<j_c sub_fururu_1_msg_02>
+
+=== sub_fururu_1_msg_02
+<f_nm sennin_n>You must summon
+a fairy.<k><p>
+If you do, any
+bud will blossom<k><p>
+into<k><p>
+a big flower in
+no time.<k><p>
+<f_nm haha_n>How do I summon
+one?<k><p>
+<f_nm sennin_n>Do you know of
+Fleur?<k><p>
+<f_nm haha_n>What's that? A
+second-rate<k><p>
+coffee shop?<k><p>
+<f_nm sennin_n>Fleur, the
+flower fairy.<k><p>
+You shall battle
+me in Card Hero.<k><p>
+If you can
+summon Fleur,<k><p>
+your wish<k><p>
+will come true.<k><p>
+<f_nm haha_n>Card Hero...<k><p>
+Ah, that's the
+thing my son<k><p>
+plays all the
+time.<k><p>
+<j_c sub_fururu_1_msg_03>
+
+=== sub_fururu_1_msg_03
+<f_nm sennin_n>It seems you
+don't know much<k><p>
+about Card Hero,<k><p>
+so I shall cast
+a spell on you<k><p>
+so<k><p>
+that you
+understand the<k><p>
+rules.<k><p>
+<f3d_of 1>
+<f3d 0 sennin_02><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>There, there,
+there~<k><p>
+How is that?<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>I've got it.<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm sennin_n>Then here we go!<k><p>
+Summon Fleur,
+and win the<k><p>
+battle as<k><p>
+well!<k><p>
+<f_nm haha_n>Um, I have to
+win on top of<k><p>
+summoning her?<k><p>
+<f_nm sennin_n>Is there some
+problem?<k><p>
+<f_nm haha_n>No, it's fine.
+Please begin.<k><p>
+<f_nm sennin_n>
+Battle start!<k><p>
+<j sub_fururu_1_msg_04>

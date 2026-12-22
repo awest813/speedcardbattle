@@ -1,0 +1,75 @@
+=== sc8_1_msg_01
+<f3d 0 haha_n><f3d_ri 0><f3d_tl 0><bgm 100 0>
+<f haha_n><f3d_wa>
+<pl>! Your
+lunch is ready~<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Thanks!<k><p>
+<f3d 0 haha_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f haha_n><f3d_wa>
+What on earth is
+going on today?<k><p>
+Leaving so early
+in the<k><p>
+morning...<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Mm... just
+something.<k><p>
+Hehe...<k><p>
+<f haha_n><f3d_wa>
+<pl> never
+tells his mom<k><p>
+anything...<k><p>
+Well, fine!
+Don't stay out<k><p>
+too<k><p>
+late!<k><p>
+<f satoru_n><f3d_wa>Okaaay.<k><p>
+<center>
+<se 27><f_of>Ding-dong!<k><p>
+<f3d_of 2><l_l>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Ah, that must be
+Haruka!<k><p>
+Well then, I'm
+off!<k><p><f3d_ro 0><f3d_wa>
+
+=== sc8_1_msg_02
+<bgm 100 slow><f3d 0 haruka_01><f3d_li 0><f3d_tr 0>
+<f haruka_n><f3d_wa>Morning, <pl>!<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>Oh, morning.<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_02><f3d_p 3 -1><f3d_tr 3>
+<f haruka_n><f3d_wa>Huh? Your face
+looks kinda<k><p>
+tense.<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+No way! You've
+got bags under<k><p>
+your eyes too,
+Haruka!<k><p>
+Bet you couldn't
+sleep at all<k><p>
+last<k><p>
+night!?<k><p>
+<f3d_of 0><f3d_on 3>
+<f haruka_n><f3d_wa>
+That's not true
+at all!<k><p>
+I got a proper
+13 hours of<k><p>
+sleep to<k><p>
+prepare for the
+tournament!<k><p>
+<f satoru_n><f3d_wa>That's way too
+much sleep!!!<k><p>
+<f3d_of 3><f3d_on 0>
+<f haruka_n><f3d_wa><se 30>Ah, the bus is
+here! Hurry!<k><p><bgm_stop normal>

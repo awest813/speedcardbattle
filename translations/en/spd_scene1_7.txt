@@ -1,0 +1,142 @@
+=== sc1_7_msg_01
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa>
+Congratulations,
+<pl>!<k><p>
+As promised,
+pick a 3-card<k><p>
+pack to draw!<k><p>
+Pick any pack
+you like!<k><excmd lite_shop_old 1 17 4>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<p>
+<f3d 0 satoru_04><f3d_i 0><f satoru_n><f3d_wa><win_on><se 14>
+<shake 0>Yesss!
+More cards!<k><p>
+Sorry 'bout
+that, Haruka!<k><p>
+<f3d 0 haruka_04><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+Boo. I wanted
+a pack too...<k><p>
+<j sc1_7_msg_01_02>
+
+=== sc1_7_msg_01_02
+<f3d 0 satoru_01><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+Haha, don't sulk
+like that.<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+But...<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+Haruka just had
+bad luck today.<k><p>
+You never drew
+Beyond in time.<k><p>
+Even with a good
+deck, bad draws<k><p>
+can cost you
+the match.<k><p>
+<j sc1_7_msg_02>
+
+=== sc1_7_msg_02
+<f3d 0 haruka_02><f3d 1 haruka_15><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>But...<wf 30> but...<wf 30><k><p>
+<wf 60><f3d_o 0><f3d_i 1><f3d_t 1><f3d_wa>
+<shake 60><se 17>Uwaaaaan!<k><p>
+<f3d_o 1>
+<f3d 0 tencho_01><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+Okay, okay.
+I'll give you<k><p>
+cards too,
+Haruka!<k><p>
+<f3d 0 haruka_15><f3d 1 haruka_03><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 19>!!!<k><p>
+<f3d_of 0><f3d_on 1><f3d_wa>
+<f haruka_n>Re-really...?<k><p>
+<f3d_o 1><f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<excmd show_card 132 132 132>
+<f tencho_n>Here.
+Three <cd 132>.<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_t 0><f3d_wa>
+<f haruka_n><shake 60><se 17>Bwhooo!
+<shake 0><cd 132> again?!<k><p>
+<f3d 0 satoru_06><f3d_i 0><f3d_t 0><f3d_wa>
+<f satoru_n>Ahahahaha!<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_wa>
+<f tencho_n>Hahaha! Just
+kidding!<k><p>
+<excmd close_card_r>
+<excmd show_card 1 1 1>
+For real, take
+three <cd 1>.<k><p>
+<j sc1_7_msg_03>
+
+=== sc1_7_msg_03
+<f3d 0 haruka_13><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>Really? You're
+so nice, mister!<k><p>
+<excmd close_card>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f tencho_n>Ho ho,
+you think so?<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_t 0>
+<f3d 1 haruka_05><f3d_tr 1><f3d_wa>
+<f haruka_n>Super nice!<wf 60>
+<f3d_o 0><f3d_i 1>The best!<k><p><f3d_of 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f3d_wa>
+<f tencho_n>I see, I see.
+Since you're a<k><p>
+good kid, here's
+something extra:<k><p>
+<excmd show_card 32 27 82>
+<se 14>
+3 <color 1>Magic Cards<color 0>!<k><p>
+<win_off>
+<j sc1_7_msg_03_02>
+
+=== sc1_7_msg_03_02
+<excmd cardinfo3 0>
+<excmd close_card>
+<win_on>
+<f3d 0 tencho_n><f3d_wa>
+<excmd show_card 0 34 0>
+<f tencho_n>And one more
+<se 13>bonus card!<k><p>
+<f satoru_n>!!!!!<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d 0 haruka_06><f3d 1 haruka_03><f3d_on 0><f3d_t 0>
+<f haruka_n><f3d_wa><win_on>
+<shake 0>Whaaaat!?
+<shake 0>Really!?<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<shake 0><se 12>Yay! I love you,
+mister!<k><p>
+<shake 0>Eheh! Eheh!<k><p>
+<j sc1_7_msg_04>
+
+=== sc1_7_msg_04
+<f3d 0 satoru_00><f3d_i 0><f3d 1 tencho_n><f3d 2 satoru_10><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f3d_t 1><f3d_wa>
+<f tencho_n>Talk about easy
+to read...<k><p>
+<f3d_o 0><f3d_i 2><f3d_p 2 -2><f3d_t 2><f3d_wa>
+<f satoru_n>Haha... yeah.<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f3d_wa>
+<f haruka_n>Let's go,
+<pl>!<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_00><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 1><f3d 2 satoru_11><f3d_tl 2><f3d_wa>
+We'll come
+again! Bye-bye!<k><p>
+<f3d_o 0>
+<wf 30>
+<f3d_o 1><f3d_i 2><f3d_p 2 2><f3d_wa>
+<f satoru_n>H-hey, wait up!
+See ya, mister!<k><p><se 34><f3d_oa><f3d_wa>
+<f3d 0 tencho_01><f3d 1 tencho_n><f3d_i 0><f3d_t 0><f3d_tl 1><f3d_wa>
+<f tencho_n>Hey, kids...
+return <cd 17>...<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+Oh well. Call it
+on the house.<k><p><fo_a 60><fw>

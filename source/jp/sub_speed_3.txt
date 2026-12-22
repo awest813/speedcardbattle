@@ -1,0 +1,10 @@
+# sub_speed_3.txt: 1 entries, 30 Japanese chars
+
+=== sub_speed_3_msg_01
+<f3d 0 racer_n><f3d_i 0><f3d_tr 0>
+<f_nm racer_n>勝った…<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tr 1>
+<f_nm racer_n>おや、俺の前に俺がいる。<k>
+どういうことだ。<k><p>
+<j sub_speed_3_msg_02>

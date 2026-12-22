@@ -1,0 +1,62 @@
+# spd_scene5_6.txt: 2 entries, 302 Japanese chars
+
+=== sc5_6_msg_01
+<bgm 125 slow>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+いよいよ最後の１人かー
+どんな人なんだろう<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+どんなヤツだろうと
+<se 13>絶対に倒すぜ！<k><p>
+部の発足がかかってるんだ！
+見てろよ、教頭先生！<k><p><bgm_stop normal>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa><bgm 121 0>
+ごきげんよう<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_n><f3d_p 2 -1><f3d_tr 2>
+<f satoru_n><f3d_wa><se 26>
+！！！<k><p>
+<f haruka_n>
+！！！<k><p>
+<f satoru_n>あ、あなたは、きょ…<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n>しっ！
+<pl>、だまって！<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+私が３人目のツワモノです。<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+３人目のツワモノっていうか
+きょ…<k><p>
+<f haruka_n>しっ！<k><p>
+よくわからないけど、空気的に
+ここは気づかないフリしましょ<k><p>
+<j sc5_6_msg_02>
+
+=== sc5_6_msg_02
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 kyoutou_03><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+彼女が最後のツワモノだ。<k><p>
+彼女を倒すことができれば
+部が発足するというわけだね。<k><p>
+言っておくが彼女は強いぞ。<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+直接対決というわけか！
+負けないぜ！<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+直接対決？
+なんのことかしら。<k><p>
+あなたなんぞには
+負けませんよ！<k><p>
+<bgm_stop normal>

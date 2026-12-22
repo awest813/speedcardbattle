@@ -1,0 +1,29 @@
+=== wifi_msg_select_opp
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Battle people
+who
+have
+<color 1>rarity 8<color 0> cards
+in
+their deck?
+
+=== wifi_msg_matching
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Searching with
+<color 1>%s<color 0>
+
+=== wifi_msg_found
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Opponent found!
+
+=== wifi_button_star_free
+"8" is fine!
+
+=== wifi_button_star_lower
+No "8" please!
+
+=== wifi_deck_name
+%s's Deck

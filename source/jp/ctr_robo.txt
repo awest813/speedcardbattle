@@ -1,0 +1,346 @@
+# ctr_robo.txt: 25 entries, 1293 Japanese chars
+
+=== ctr_robo_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>………<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>あ
+ロボットだからしゃべれないか<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1>
+<f robo_n><f3d_wa>シャベレルヨ…<k><p>
+<f satoru_n><f3d_wa>お？<k><p>
+<f3d_o 0><f3d_i 1>
+<f robo_n><f3d_wa>アツイ…<k><p>
+<f satoru_n><f3d_wa>え？<k><p>
+<f3d 0 satoru_11><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f robo_n><f3d_wa>
+ナンカ、ムシムシスルヨネ
+キョウ…<k><p>
+<f satoru_n><f3d_wa>う、うん<k><p>
+
+=== ctr_robo_greet_02
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 robo_03><f3d_p 3 2><f3d_tr 3>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>ア～イ…<k><p>
+<f satoru_n><f3d_wa>なぞなぞ考えてきたよ<k><p>
+<f robo_n><f3d_wa>ダシテダシテー<k><p>
+<f satoru_n><f3d_wa>
+えっとー…
+麦は麦でも<k><p>
+<f robo_n><f3d_wa>
+ア…チョットマッテ…<k>
+<f3d_o 2><f3d_i 3>
+カユイ…<k><p>
+
+=== ctr_robo_greet_03
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>アロ～<k><p>
+<f satoru_n><f3d_wa>別のなぞなぞ考えてきたよ<k><p>
+<f robo_n><f3d_wa>ダシテヨー<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+えっとー…<k>
+冷蔵庫の炭酸飲料を
+勝手に飲んだら怒られたよ<k><p>
+なんでかな？<k><p>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+ナニソレ
+チョームズカシーネ…<k><p>
+<f satoru_n><f3d_wa>そう？<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f robo_n><f3d_wa>
+バトルオワルマデ
+カンガエサセテ<k><p>
+
+
+=== ctr_robo_greet_04
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_01><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f robo_n><f3d_wa>
+アロアロ～<k><p>
+<f satoru_n><f3d_wa>
+なぞなぞ出すよ！<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+えっと…
+冷蔵庫の炭酸飲料を<k>
+ちゃんと一言ことわってから
+飲んだのに怒られたよ<k><p>
+なんでかな？<k><p>
+<f robo_n><f3d_wa>
+エー…？
+カンガエトク…<k><p>
+
+=== ctr_robo_greet_05
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 robo_01><f3d_p 3 2><f3d_tl 3><f3d_i 3>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f robo_n><f3d_wa>アー…<k><p>
+<f satoru_n><f3d_wa>どしたの？<k><p>
+<f robo_n><f3d_wa>ナンカダルイ…<k><p>
+<f3d_of 0><f3d_on 1>
+<f satoru_n><f3d_wa>え…？<k><p>
+<f robo_n><f3d_wa>
+カラダノフシブシガ
+イタムンダヨネ…<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>大丈夫？<k><p>
+
+=== ctr_robo_greet_06
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f robo_n><f3d_wa>
+コナイダアリガトネ<k><p>
+<f satoru_n><f3d_wa>
+まいったよ～
+単２は意外と売ってなくてさ～<k><p>
+<f robo_n><f3d_wa>
+デキレバ<k>
+アルカリデンチノホウガ
+ヨカッタンダケドネー<k><p>
+
+=== ctr_robo_greet_07
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_02><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>エヘ…<k><p>
+
+=== ctr_robo_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>バトルスタートだよ<k><p>
+<f robo_n><f3d_wa>アイア～イ<k><p>
+
+=== ctr_robo_battle_start2_win
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+へへっ
+勝ったよ<k><p>
+<f robo_n><f3d_wa>ア～イ<k><p>
+
+=== ctr_robo_battle_start2_lose
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>ぬぬっ<k><p>
+<f robo_n><f3d_wa>カユイ…<k><p>
+
+=== ctr_robo_battle_start3
+<f3d 0 satoru_03><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+よーっし！
+最後は絶対勝つぞー！<k><p>
+<f robo_n><f3d_wa>
+ツカレテキチャッタ…<k><p>
+
+=== ctr_robo_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+引き分けだってさ
+もう１回やろ！<k><p>
+<f robo_n><f3d_wa>ア、ソウ<k><p>
+
+=== ctr_robo_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>やったねーっ！<k><p>
+<f robo_n><f3d_wa>ア～…<k><p>
+
+=== ctr_robo_battle_end_lose
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 robo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>負けちゃったー<k><p>
+<f robo_n><f3d_wa>
+アンマリ
+クヤシソウナカンジガシナイネ<k><p>
+
+=== ctr_robo_trade_start
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+ネエ…<k>
+「%s」アルケドイル？<k>
+「%s」ト
+コウカンデドウ？<k><p>
+<f satoru_n><f3d_wa>
+あ、ほんと？
+ちょっと待って<k><p>
+
+=== ctr_robo_trade_please
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>ドウスル？<k><p>
+<f satoru_n><f3d_wa>ん～…<k><p>
+
+=== ctr_robo_trade_ok
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>ヨカッタネ<k><p>
+<f satoru_n><f3d_wa>うん<k><p>
+
+=== ctr_robo_trade_ng
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>アッソ<k><p>
+<f satoru_n><f3d_wa>ごめん<k><p>
+
+=== ctr_robo_byebye_01
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_n><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>ロボットってことは頭いいの？<k><p>
+<f robo_n><f3d_wa>モンダイダシテミ<k><p>
+<f satoru_n><f3d_wa>
+パンはパンでも
+食べられないパンは？<k><p>
+<f robo_n><f3d_wa>
+ンー…ムズカシーネ…<k>
+クサッタパン…<wf 45><f3d_o 1><f3d_i 2>デ…イイヤ<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f robo_n><f3d_wa>チガウノ？<k><p>
+<f satoru_n><f3d_wa>正解はパンダだよ<k><p>
+<f robo_n><f3d_wa>
+モットカンタンナノダシテ<k><p>
+<f satoru_n><f3d_wa>
+わかった
+次回までに考えとくよ…<k><p>
+
+
+=== ctr_robo_byebye_02
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>なぞなぞ出していい？<k><p>
+<f robo_n><f3d_wa>イイヨ<k><p>
+<f satoru_n><f3d_wa>
+えっとー
+麦は麦でも飲める麦茶ってなーんだ<k><wf 20><p>
+<f3d_o 0><f3d_i 2>あ…麦茶って言っちゃった…<k><p>
+
+=== ctr_robo_byebye_03
+<f3d 0 robo_n><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tr 2>
+<f robo_n><f3d_wa>
+サッキノコタエ
+ワカッタヨ<k><p>
+<f satoru_n><f3d_wa>なになに？<k><p>
+<f3d_ca>
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+炭酸ダッケ？<k>
+カッテニノンダッテノガ
+マズカッタンジャナイノ？<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？<k><p>
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_03><f3d_p 2 2><f3d_tr 2>
+<f robo_n><f3d_wa>
+ノンデイイ？ッテ
+ヒトコトイエバ<k>
+オコラレズニスンダノニネ…<k><p>
+<f satoru_n><f3d_wa>え、えっと…<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>ア…カユイ…<k><p>
+
+=== ctr_robo_byebye_04
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>答わかった？<k><p>
+<f robo_n><f3d_wa>ナンノ？<k><p>
+<f satoru_n><f3d_wa>え、さっきのなぞなぞ<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>
+アー…
+ワスレテタ…<k><p>
+<f satoru_n><f3d_wa>
+えー…
+じゃ、もう１回言うよ？<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+冷蔵庫のコーラをー<k><wf 20><f3d_o 0><f3d_i 1>
+あ、コーラって言っちゃった…<k><p>
+
+
+=== ctr_robo_byebye_05
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>微熱とかあったりするの？<k><p>
+<f robo_n><f3d_wa>
+熱ハ、ソンナニナイケド…<k><p>
+<f satoru_n><f3d_wa>他に症状は？<k><p>
+<f robo_n><f3d_wa>……<wf 30>……<wf 40>……<wf 50><k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ん？<k><p><win_off>
+<f3d 0 robo_n><f3d_tl 0><f3d_i 0>
+<f3d 1 robo_01><f3d_tl 1><wf 120>
+<f satoru_n><f3d_wa><win_on>あれ？
+どうしたの？<k><p>
+<f3d_o 0><f3d_i 1>
+<f robo_n><f3d_wa>
+<wf 60>ア・・・ナンカ…
+デンチキレカカッテルッポイ<k><p>
+<f satoru_n><f3d_wa>え！？
+マジで！？<k><p>
+<f3d 0 satoru_n><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 robo_01><f3d_p 2 2><f3d_tl 2><f3d_i 2>
+<f robo_n><f3d_wa>
+デンチカッテキテ…<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>へ！？
+売ってるの！？<k><p>
+<f3d_ca>
+<f3d 0 robo_01><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+単２<wf 30><k>
+ヨロシク…<k><p>
+
+=== ctr_robo_byebye_06
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>またバトルしような<k><p>
+<f3d 0 robo_02><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>
+ヘヘ…
+グヘヘ…<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>ど、どうしたの！？<k><p>
+<f3d 0 robo_02><f3d_tl 0><f3d_i 0>
+<f robo_n><f3d_wa>エヘ…エヘ…エヘ…<k><p>
+<f3d 0 satoru_13><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_02><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f satoru_n><f3d_wa>
+マンガン電池が
+体に合わなかったのかな…<k><p>
+
+
+=== ctr_robo_byebye_07
+<f3d 0 satoru_01><f3d_p 0 -2><f3d_tr 0><f3d_i 0>
+<f3d 1 robo_n><f3d_p 1 2><f3d_tl 1><f3d_i 1>
+<f3d 2 robo_02><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>またね～<k><p>
+<f3d_o 1><f3d_i 2>
+<f robo_n><f3d_wa>グヘヘ…<k><p>

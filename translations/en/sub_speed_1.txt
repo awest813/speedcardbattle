@@ -1,0 +1,48 @@
+=== sub_speed_1_msg_01
+<f3d 0 racer_n><f3d_i 0><f3d_tr 0>
+<f_nm racer_n>I am the prince
+of the speed of<k><p>
+sound.<k><p>
+No, the prince
+of the speed of<k><p>
+light.<k><p>
+I'm pretty sure
+light is faster<k><p>
+than sound.<k><p>
+<f_nm racer_n>There is no one
+faster than me<k><p>
+in<k><p>
+this world.<k><p>
+There must not
+be.<k><p>
+<j sub_speed_1_msg_02>
+
+=== sub_speed_1_msg_02
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tr 1>
+<f_nm racer_n>Oh my, there I
+am, in front of<k><p>
+me.<k><p>
+What does this
+mean?<k><p>
+This guy is
+faster than me,<k><p>
+but he is me.<k><p>
+Is it all right
+for me to<k><p>
+forgive<k><p>
+him?<k><p>
+<f_nm racer_n>No, I cannot
+forgive him.<k><p>
+Those who stand
+before me must<k><p>
+be<k><p>
+crushed with all
+my might.<k><p>
+<f_nm racer_n>5 turns.<k><p>
+I'll settle this
+match in 5<k><p>
+turns.<k><p>
+Because I am the
+speed of light.<k><p>
+<j sub_speed_1_msg_03>

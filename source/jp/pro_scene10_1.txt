@@ -1,0 +1,134 @@
+# pro_scene10_1.txt: 7 entries, 809 Japanese chars
+
+=== sc10_1_msg_01
+<bgm 124 0>
+<f3d 0 usami_02><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+おめでとうございます！！！<k>
+<se 33>ついにプロクラスへ
+ランクアップですね！<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+<se 12>やったぜ！
+ありがとうございます！<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+<color 1>３０枚<color 0>のデッキ<k>
+<color 1>１０ＨＰ<color 0>で行う
+プロフェッショナルルールでは<k>
+カードヒーローの本当の魅力を<k>
+存分に堪能していただけることと
+思いますよ！<k><p>
+<color 1><se 33>メイクカード<color 0>という
+禁断の技も使えるのです！<k><p>
+<j sc10_1_msg_01_02>
+
+=== sc10_1_msg_01_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f3d 2 satoru_01><f3d_tr 2>
+<f satoru_n><f3d_wa>
+メイクカード？<k><p>
+<f usami_n>
+えぇ。<k><p>
+マスター自身のＨＰを
+１つ犠牲にするかわりに<k>
+カードを１枚
+ドローすることができるのです！<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n>
+へーっ！
+ますます奥が深くなりますね…<k><p>
+<f usami_n>
+「メイクカード」のコマンドは<k>
+スタートボタンで表示される
+<color 1>メニュー画面<color 0>の中にありますので<k><p>
+ご注意くださいませ。<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+はい
+わかりました！<k><p>
+
+=== sc10_1_msg_02
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f usami_n><f3d_wa>
+ところで、<pl>様。<k><p>
+最近
+このセンターモールの一角に<k>
+特別ルームが設けられたのを
+ご存知ですか？<k><p>
+<f satoru_n><f3d_wa>いや
+知りませんけど…<k><p>
+なんですか？
+それ<k><p>
+<f3d_of 1>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+私も入ったことがないので
+詳しいことはわからないのですが<k><p>
+なんでも、そこには<k>
+世界最強のバトラー
+<se 33>「<color 1>マスターＸ<color 0>」がいて<k><p>
+もし勝つことができたら<k>
+「<color 1>幻のマスター<color 0>」を手に入れる
+ことができるそうですよ！<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+「幻のマスター」！？<k>
+へーっ！<k><p>
+<j sc10_1_msg_02_02>
+
+=== sc10_1_msg_02_02
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f usami_n><f3d_wa>
+プロルールで<color 1>５勝<color 0>されましたら<k>
+マスターＸに
+挑戦することができる<k>
+というシステムに
+なっておりますので<k>
+頑張って
+勝ちまくってくださいね！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+はい！
+頑張って勝ちまくります！<k><p>
+
+=== sc10_1_msg_create
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n><f3d_wa>
+それでは<k><p>
+プロルール用のサンプルデッキを
+お作り致します！<k><se 33><wf 60><p>
+完成致しました！<k><p>
+ご確認ください！<k>
+調整の方はご自由にどうぞ！<k><p>
+
+=== sc10_1_msg_hajiku
+<f3d 0 usami_n><f3d_tl 0><f3d_i 0>
+<f usami_n><f3d_wa>
+あ…<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+ん？<k><p>
+<f3d 0 usami_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f usami_n><f3d_wa>
+<pl>様…あの…
+誠に申し上げにくいのですが<k>
+<pl>様が<k>
+現在持っていらっしゃる
+カードの枚数では<k>
+プロルール用のデッキを
+作ることができないのです…。<k><p>
+プロクラスに
+進まれたいようでしたら<k>
+カードをもう少し集めてから
+またお声をかけてくださいませ！<k><p>
+<f satoru_n>
+………………<wf 60><k><p>
+
+=== sc10_1_msg_01_r
+<f3d 0 usami_02><f3d_tl 0><f3d_ri 0>
+<bgm 124 0><f usami_n><f3d_wa>
+カードが集まったみたいですね！<k><p>

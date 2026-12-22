@@ -1,0 +1,909 @@
+# ctr_info.txt: 274 entries, 3713 Japanese chars
+
+=== ctr_info_name
+なまえ
+
+=== ctr_info_sex
+せいべつ
+
+=== ctr_info_age
+ねんれい
+
+=== ctr_info_rank
+ランク
+
+=== ctr_info_comment
+コメント
+
+=== ctr_info_free_haruka
+好きな映画
+
+=== ctr_info_free_ichijo
+大切なもの
+
+=== ctr_info_free_kiriwo
+愛しているもの
+
+=== ctr_info_free_ika
+好きな果物
+
+=== ctr_info_free_kiyomi
+趣味
+
+=== ctr_info_free_komai
+趣味
+
+=== ctr_info_free_kyoto
+特技
+
+=== ctr_info_free_makoto
+特技
+
+=== ctr_info_free_mariko
+あこがれているもの
+
+=== ctr_info_free_mustafa
+好きなもの
+
+=== ctr_info_free_sensei
+座右の銘
+
+=== ctr_info_free_sugiyama
+好きなもの
+
+=== ctr_info_free_tawarada
+座右の銘
+
+=== ctr_info_free_tokita
+趣味
+
+=== ctr_info_free_tomoya
+好きなもの
+
+=== ctr_info_free_usami
+干支
+
+=== ctr_info_free_yuki
+好きな言葉
+
+=== ctr_info_free_billy
+生きざま
+
+=== ctr_info_free_bobokofu
+好きな日本語
+
+=== ctr_info_free_fukumen
+嫌いな教科
+
+=== ctr_info_free_hiirachan
+特技
+
+=== ctr_info_free_mutsugorou
+家族
+
+=== ctr_info_free_panda
+特技
+
+=== ctr_info_free_racer
+生活スタイル
+
+=== ctr_info_free_ranko
+好きな言葉
+
+=== ctr_info_free_reggae
+探しているもの
+
+=== ctr_info_free_sennin
+長生きのヒケツ
+
+=== ctr_info_free_tameko
+将来の夢
+
+=== ctr_info_free_tameo
+好きな食べ物
+
+=== ctr_info_free_jockey
+嫌いな言葉
+
+=== ctr_info_free_ayumi
+好きな言葉
+
+=== ctr_info_free_mizutori
+苦手なもの
+
+=== ctr_info_free_piero
+愛読書
+
+=== ctr_info_free_wariorosu
+大切な人
+
+=== ctr_info_free_usamimisa
+干支
+
+=== ctr_info_free_mario
+好きな色
+
+=== ctr_info_free_kurama
+じゆう
+
+=== ctr_info_free_erika
+嫌いな言葉
+
+=== ctr_info_free_kisaragi
+悩み
+
+=== ctr_info_free_kazuma
+最近ハマっていること
+
+=== ctr_info_free_uzumasa
+好きなドラマ
+
+=== ctr_info_free_narimiya
+好きな単位
+
+=== ctr_info_free_takumi
+嫌いなもの
+
+=== ctr_info_free_robo
+毎日欠かさず行くところ
+
+=== ctr_name_haruka
+尾之上　遥
+
+=== ctr_name_ichijo
+一条　明宏
+
+=== ctr_name_kiriwo
+那須加　キリヲ
+
+=== ctr_name_ika
+イカ男
+
+=== ctr_name_kiyomi
+田村　キヨミ
+
+=== ctr_name_komai
+木舞　克章
+
+=== ctr_name_kyoto
+槍杉　早苗
+
+=== ctr_name_makoto
+小山内　真
+
+=== ctr_name_mariko
+戸辺　真理子
+
+=== ctr_name_mustafa
+ティモーシー
+
+=== ctr_name_sensei
+油留木　泰三
+
+=== ctr_name_sugiyama
+杉山　政美
+
+=== ctr_name_tawarada
+俵田　陸郎
+
+=== ctr_name_tokita
+時田　俊介
+
+=== ctr_name_tomoya
+沖　智也
+
+=== ctr_name_usami
+宇佐美　ミヨ
+
+=== ctr_name_yuki
+洲山　裕樹
+
+=== ctr_name_billy
+ビリー山田
+
+=== ctr_name_bobokofu
+ボボコフ・バトルスキー
+
+=== ctr_name_fukumen
+春日部　計
+
+=== ctr_name_hiirachan
+ヒイラちゃん
+
+=== ctr_name_mutsugorou
+山口　勘助
+
+=== ctr_name_panda
+パン太くん
+
+=== ctr_name_racer
+速見　駿
+
+=== ctr_name_ranko
+犬飼　蘭子
+
+=== ctr_name_reggae
+モーリー沢田
+
+=== ctr_name_sennin
+福禄　寿
+
+=== ctr_name_tameko
+保科　房子
+
+=== ctr_name_tameo
+河口　靖
+
+=== ctr_name_jockey
+ジョッキー長沢
+
+=== ctr_name_ayumi
+是枝　あゆみ
+
+=== ctr_name_mizutori
+水取　討太
+
+=== ctr_name_piero
+ピエロ
+
+=== ctr_name_wariorosu
+ワリオロス
+
+=== ctr_name_usamimisa
+宇佐美　ミサ
+
+=== ctr_name_mario
+カルロ　バンデラス
+
+=== ctr_name_kurama
+鞍馬　昌之輔
+
+=== ctr_name_erika
+西園寺　エリカ
+
+=== ctr_name_kisaragi
+如月　聖
+
+=== ctr_name_kazuma
+周防　一馬
+
+=== ctr_name_uzumasa
+太秦　右京
+
+=== ctr_name_narimiya
+成宮　金子
+
+=== ctr_name_takumi
+匠　研一
+
+=== ctr_name_robo
+N２００７
+
+=== ctr_kana_haruka
+おのうえ　はるか
+
+=== ctr_kana_ichijo
+いちじょう　あきひろ
+
+=== ctr_kana_kiriwo
+なすか　きりを
+
+=== ctr_kana_ika
+いかおとこ
+
+=== ctr_kana_kiyomi
+たむら　きよみ
+
+=== ctr_kana_komai
+こまい　かつあき
+
+=== ctr_kana_kyoto
+やりすぎ　さなえ
+
+=== ctr_kana_makoto
+おさない　まこと
+
+=== ctr_kana_mariko
+とべ　まりこ
+
+=== ctr_kana_mustafa
+てぃもーしー
+
+=== ctr_kana_sensei
+ゆるぎ　たいぞう
+
+=== ctr_kana_sugiyama
+すぎやま　まさみ
+
+=== ctr_kana_tawarada
+たわらだ　ろくろう
+
+=== ctr_kana_tokita
+ときた　しゅんすけ
+
+=== ctr_kana_tomoya
+おき　ともや
+
+=== ctr_kana_usami
+うさみ　みよ
+
+=== ctr_kana_yuki
+すやま　ゆうき
+
+=== ctr_kana_billy
+びりー　やまだ
+
+=== ctr_kana_bobokofu
+ぼぼこふ　ばとるすきー
+
+=== ctr_kana_fukumen
+かすかべ　けい
+
+=== ctr_kana_hiirachan
+ひいらちゃん
+
+=== ctr_kana_mutsugorou
+やまぐち　かんすけ
+
+=== ctr_kana_panda
+ぱんたくん
+
+=== ctr_kana_racer
+はやみ　しゅん
+
+=== ctr_kana_ranko
+いぬかい　らんこ
+
+=== ctr_kana_reggae
+もーりー　さわだ
+
+=== ctr_kana_sennin
+ふくろく　ことぶき
+
+=== ctr_kana_tameko
+ほしな　ふさこ
+
+=== ctr_kana_tameo
+かわぐち　やすし
+
+=== ctr_kana_jockey
+じょっきー　ながさわ
+
+=== ctr_kana_ayumi
+これえだ　あゆみ
+
+=== ctr_kana_mizutori
+もんどり　うった
+
+=== ctr_kana_piero
+ぴえろ
+
+=== ctr_kana_wariorosu
+わりおろす
+
+=== ctr_kana_usamimisa
+うさみ　みさ
+
+=== ctr_kana_mario
+かるろ　ばんでらす
+
+=== ctr_kana_kurama
+くらま　しょうのすけ
+
+=== ctr_kana_erika
+さいおんじ　えりか
+
+=== ctr_kana_kisaragi
+きさらぎ　ひじり
+
+=== ctr_kana_kazuma
+すおう　かずま
+
+=== ctr_kana_uzumasa
+うずまさ　うきょう
+
+=== ctr_kana_narimiya
+なりみや　かねこ
+
+=== ctr_kana_takumi
+たくみ　けんいち
+
+=== ctr_kana_robo
+えぬにせんなな
+
+=== ctr_sex_01
+男
+
+=== ctr_sex_02
+女
+
+=== ctr_sex_03
+？
+
+=== ctr_age_haruka
+１４歳
+
+=== ctr_age_ichijo
+１５歳
+
+=== ctr_age_kiriwo
+１４歳
+
+=== ctr_age_ika
+不詳
+
+=== ctr_age_kiyomi
+１６歳
+
+=== ctr_age_komai
+１９歳
+
+=== ctr_age_kyoto
+４３歳
+
+=== ctr_age_makoto
+１３歳
+
+=== ctr_age_mariko
+不詳
+
+=== ctr_age_mustafa
+３２歳
+
+=== ctr_age_sensei
+４５歳
+
+=== ctr_age_sugiyama
+２０歳
+
+=== ctr_age_tawarada
+１６歳
+
+=== ctr_age_tokita
+１４歳
+
+=== ctr_age_tomoya
+１３歳
+
+=== ctr_age_usami
+２０歳
+
+=== ctr_age_yuki
+10歳
+
+=== ctr_age_billy
+３３歳
+
+=== ctr_age_bobokofu
+２９歳
+
+=== ctr_age_fukumen
+１４歳
+
+=== ctr_age_hiirachan
+不詳
+
+=== ctr_age_mutsugorou
+７２歳
+
+=== ctr_age_panda
+人間なら２４歳
+
+=== ctr_age_racer
+２３歳
+
+=== ctr_age_ranko
+ヒミツ
+
+=== ctr_age_reggae
+３３歳
+
+=== ctr_age_sennin
+推定１２０歳
+
+=== ctr_age_tameko
+１５歳
+
+=== ctr_age_tameo
+２２歳
+
+=== ctr_age_jockey
+５２歳
+
+=== ctr_age_ayumi
+１４歳
+
+=== ctr_age_mizutori
+２１歳
+
+=== ctr_age_piero
+２７歳
+
+=== ctr_age_wariorosu
+２８歳
+
+=== ctr_age_usamimisa
+２０歳
+
+=== ctr_age_mario
+３４歳
+
+=== ctr_age_kurama
+ねんれい
+
+=== ctr_age_erika
+１４歳
+
+=== ctr_age_kisaragi
+１４歳
+
+=== ctr_age_kazuma
+１７歳
+
+=== ctr_age_uzumasa
+３６歳
+
+=== ctr_age_narimiya
+５８歳
+
+=== ctr_age_takumi
+３７歳
+
+=== ctr_age_robo
+２００７年製
+
+=== ctr_rank
+%d位
+
+=== ctr_rank_out
+なし
+
+=== ctr_comment_haruka
+カードヒーローを始めた頃は
+負けることの多かったハルカさんですが
+持ち前のガッツで今じゃ立派なバトラーに！
+
+=== ctr_comment_ichijo
+カードヒーロー歴はトップクラスの一条さん。
+持ち前の優しさからか、あと一歩で
+勝ちを逃してしまうことが多いそうです。
+
+=== ctr_comment_kiriwo
+カードヒーローブームの立役者、キリヲさん。
+何事においても、向かうところ敵無し状態。
+その雰囲気からは王者の風格さえ漂ってきます。
+
+=== ctr_comment_ika
+イカの中の男、いや男の中のイカ、イカ男さん。
+その素顔は謎のベールに包まれていますが
+実態は、スミもしたたるいい男…だとか。
+
+=== ctr_comment_kiyomi
+現役女子高生のキヨミさん。
+熱しやすく冷めやすい彼女の性格には
+スピードバトルが１番しっくりくるようです。
+
+=== ctr_comment_komai
+クラマクラブで　３番目に強い　コマイさん。
+実力はあるけど、最近スランプ気味だとか。
+めざせ、Ｎｏ１！
+
+=== ctr_comment_kyoto
+公立門広中学校の教頭先生。
+教え子であっても手を抜かないのは
+彼女なりの愛のムチなのだそうです。
+
+=== ctr_comment_makoto
+普段は気弱でおとなしいマコトさんですが
+バトルでのプレイスタイルは大胆そのもの。
+その二面性がお姉さま方に密かに人気だとか。
+
+=== ctr_comment_mariko
+詩人であるまりこさんは
+語る言葉そのものがポエム。
+驚異のまりこワールドがあなたを包みます。
+
+=== ctr_comment_mustafa
+ききたいことが山ほどあるんですけど
+彼に見つめられると何もきけません。
+謎のバトラー、ティモーシーさんです。
+
+=== ctr_comment_sensei
+中学校で社会科を教えられているユルギさん。
+最近カードヒーローを始められたそうですが
+いろいろと悩んでいることがおありのようです。
+
+=== ctr_comment_sugiyama
+見かけによらず熟練バトラーのスギヤマさん。
+今も昔も豪快なバトルで
+みんなをシビレさせてくれるバトラーです。
+
+=== ctr_comment_tawarada
+地元の柔道道場に通っているタワラダさん。
+その大きな声は、隣のバトルステージにまで
+響き渡っているそうです。
+
+=== ctr_comment_tokita
+カードヒーロー界の爆弾野郎、トキタさん。
+私生活でも自爆気味なのは
+ボムゾウを使っているからなのでしょうか？
+
+=== ctr_comment_tomoya
+機械いじりが好きなトモヤさんは
+デッキのチューンナップにも余念がありません。
+油断しているとデッキを解体されちゃうかも！？
+
+=== ctr_comment_usami
+え？私もカードヒーローできるんですよ？
+ただのオペレーターだと思って甘く見ていると
+痛い目に合うかも知れませんよ？
+
+=== ctr_comment_yuki
+最年少バトラーのユウキさんは
+若いのにとっても謙虚でしっかり者。
+将来がとても楽しみなバトラーの1人です。
+
+=== ctr_comment_billy
+さすらいのシンガーソングライター、ビリーさん。
+ひょうひょうとしているように見えますが
+体の奥では熱いロックの血が騒いでいるとか。
+
+=== ctr_comment_bobokofu
+ロシアからはるばるやってきたボボコフさん。
+どんなに暑くても、毛皮の帽子を絶対に脱がない
+ロシアンホワイトマスターです。
+
+=== ctr_comment_fukumen
+私立ロイヤルパウチ学園の生徒さん。
+学園の規則で皆、仮面を付けているそうですが
+どうやってお互いを見分けているのでしょうか。
+
+=== ctr_comment_hiirachan
+ナゾ多き女性のヒイラちゃんさん。
+見た目とは裏腹にお茶目な面もあるのですが
+それもまた彼女のナゾの１つです。
+
+=== ctr_comment_mutsugorou
+動物愛護団体の会長でもあられる山口さんは
+バトル中も仲良しの動物たちと一緒。
+みんながいれば、どんなピンチも怖くない！
+
+=== ctr_comment_panda
+パンダのバトラー、パン太くん。
+愛くるしい姿をしてらっしゃいますが、両目から
+ただならぬ思いを感じるのは私だけでしょうか？
+
+=== ctr_comment_racer
+高速の男、速見さん。思考時間は他の方々と
+あまり変わらないように見えますが、次の展開を
+５００パターンほど検証しているそうです。
+
+=== ctr_comment_ranko
+オトナの魅力たっぷりのオネエ様、ランコさん。
+スリルいっぱいの、お色気ギャンブルデッキで
+あつ～いバトル、しませんか？
+
+=== ctr_comment_reggae
+自分を探して旅するバトラー、モーリーさん。
+ここでのバトルを通して
+いつか本当の自分に出会えるといいですね。
+
+=== ctr_comment_sennin
+自然を愛し、山で暮らすコトブキさんは
+仙人だそうです。
+亀の甲より年の功と言いますが、果たして…？
+
+=== ctr_comment_tameko
+ふさこさんは牧場で働く女の子。
+彼女のつぶらな瞳は純朴そのもの。
+ホワイトマスターはそんな彼女にぴったりです。
+
+=== ctr_comment_tameo
+放浪のトレジャーハンター、河口さん。
+このセンターモールでは「勝利」という名の
+お宝探しをしているのだとか。
+
+=== ctr_comment_jockey
+ダンディな長沢さんはナント現役のジョッキー。
+幾千ものレースを戦い抜いてきた勝負勘には
+バトラーの皆さんも一目置いているそうです。
+
+=== ctr_comment_ayumi
+あゆみさんは中学生です。
+明るく、おだやかそうに見えますが、実は
+ブラックマスターを操る本格派バトラーです。
+
+=== ctr_comment_mizutori
+なぜかいつも大ケガをしている水取さん。
+それでもセンターモールに来ていただけるのは
+嬉しいですけど、本当に大丈夫かしら？
+
+=== ctr_comment_piero
+ピエロさんのデッキはヘンテコモンスター中心。
+そんなピエロさんとバトルをしていると
+まるでサーカス会場にいるみたい！
+
+=== ctr_comment_wariorosu
+泣く子も黙る覆面レスラー、ワリオロスさん。
+今日はリングをバトルフィールドに変えて
+迫力満点のファイトを見せてくれるでしょう。
+
+=== ctr_comment_usamimisa
+センターモールのテレフォンオペレーター
+ミサです。チャームポイントは瞳！
+私によく似て、かわいいでしょう？
+
+=== ctr_comment_mario
+情熱のダンシングバトラー、カルロさん。
+バトルもダンスも手抜きは一切ナシ。
+さあ、あなたも一緒にレッツ・ダンシング！！
+
+=== ctr_comment_kurama
+コメント
+
+=== ctr_comment_erika
+名門西園寺家の１人娘であるエリカさん。
+最近カードヒーローを始めたそうなのですが
+準備の方は万全なのかしら？
+
+=== ctr_comment_kisaragi
+エリカさんのクラスメイトでもあるキサラギさん。
+頭が良く、ルックスもバッチリの彼ですが
+どうしても手に入らないものがあるそうです。
+
+=== ctr_comment_kazuma
+超筋肉系のカズマさん。
+<pl>さんに対しては、ただならぬ
+思いがあるようですが、なぜなのかしら？
+
+=== ctr_comment_uzumasa
+いつもテンションの高いウズマサさん。
+常に時代劇風の格好をしてらっしゃいますが
+いったい何の仕事をしておられるのでしょうか…
+
+=== ctr_comment_narimiya
+関西のお金持ちおばさま、成宮さん。
+バトルでも、ストーン集めは天下一品。
+油断してると根こそぎ奪われてしまうかも。
+
+=== ctr_comment_takumi
+美少女系カードコレクターのタクミさん。
+いつもカードに向かって、なにやらボソボソと
+話しかけているようです。
+
+=== ctr_comment_robo
+地球に優しいハイテクロボ、Ｎ２００７。
+頭脳はスーパーコンピュータ並みだそうですが
+省エネのため全体の２％しか使えないそうです。
+
+=== ctr_free_haruka
+ホラー、サクセスストーリーもの
+
+=== ctr_free_ichijo
+仲間、カードヒーローグッズ
+
+=== ctr_free_kiriwo
+カードヒーロー
+
+=== ctr_free_ika
+スイカ
+
+=== ctr_free_kiyomi
+メール
+
+=== ctr_free_komai
+野球
+
+=== ctr_free_kyoto
+変装
+
+=== ctr_free_makoto
+すぐ泣きやむ
+
+=== ctr_free_mariko
+かにのおなか
+
+=== ctr_free_mustafa
+ピーチティー、かき
+
+=== ctr_free_sensei
+長いものには巻かれろ
+
+=== ctr_free_sugiyama
+バイク、コマイとのバトル
+
+=== ctr_free_tawarada
+柔よく剛を制す
+
+=== ctr_free_tokita
+ＤＶＤ観賞
+
+=== ctr_free_tomoya
+バラずし、バラライカ、カピバラ
+
+=== ctr_free_usami
+うさぎ
+
+=== ctr_free_yuki
+一日一善
+
+=== ctr_free_billy
+ロックandソウル
+
+=== ctr_free_bobokofu
+島国根性
+
+=== ctr_free_fukumen
+科学
+
+=== ctr_free_hiirachan
+まじない
+
+=== ctr_free_mutsugorou
+イヌ、ネコ、ウシ、ウマ、マナティー
+
+=== ctr_free_panda
+笹早食い、タイヤ乗り、カメラ目線
+
+=== ctr_free_racer
+早寝早起き
+
+=== ctr_free_ranko
+翻弄
+
+=== ctr_free_reggae
+本当の自分
+
+=== ctr_free_sennin
+欲望に忠実に生きること
+
+=== ctr_free_tameko
+国民的アイドル
+
+=== ctr_free_tameo
+おにぎり
+
+=== ctr_free_jockey
+頭隠して尻隠さず
+
+=== ctr_free_ayumi
+ピュア・ハート！
+
+=== ctr_free_mizutori
+点滴
+
+=== ctr_free_piero
+アルバイト情報誌
+
+=== ctr_free_wariorosu
+おばあちゃん
+
+=== ctr_free_usamimisa
+うさぎ
+
+=== ctr_free_mario
+情熱の赤
+
+=== ctr_free_kurama
+じゆう
+
+=== ctr_free_erika
+敗北
+
+=== ctr_free_kisaragi
+自分がカンペキ過ぎること
+
+=== ctr_free_kazuma
+文通
+
+=== ctr_free_uzumasa
+ラブコメディ、ヒューマンドラマ
+
+=== ctr_free_narimiya
+円、ドル、フラン、ポンド、ルピー
+
+=== ctr_free_takumi
+３次元
+
+=== ctr_free_robo
+サウナ、１００きんショップ

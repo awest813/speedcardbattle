@@ -1,0 +1,13 @@
+=== c_bat_hlp_136
+Truly mad flames. Their
+destructive power is
+immeasurable, and
+sometimes fire spreads
+to the area around the
+impact. Depending on
+where you attack, you
+may also become prey to
+the flames. Be prepared.
+
+=== c_alias_hlp_136
+Spreading Pillar of Fire

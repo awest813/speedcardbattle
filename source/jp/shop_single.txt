@@ -1,0 +1,58 @@
+# shop_single.txt: 13 entries, 297 Japanese chars
+
+=== shop_msg_single_first
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+今の品ぞろえはこんな感じだよ！
+お目当てのカードはあるかな？
+
+=== shop_msg_single
+<f tencho_n>
+ちょっと高いけど
+貴重なカードばかりだよ！
+
+=== shop_msg_regi_card
+<f tencho_n>
+買いたいカードが全部決まったら
+カートをタッチしてね。
+
+=== shop_msg_ask_card
+<f tencho_n>
+これらのカードを買うかい？
+買いたくないカードにはタッチ！
+
+=== shop_msg_rev_card
+<f tencho_n>
+買いたくないカードは
+マルヒゲマークに戻してね。
+
+=== shop_msg_card
+<f tencho_n>
+「%s」だよ。
+%s
+
+=== shop_msg_card_info_01
+１枚も持っていないみたいだね。
+
+=== shop_msg_card_info_02
+<color 1>%d枚<color 0>持ってるみたいだね！
+
+=== shop_msg_card_info_03
+そのカードはもう持ちきれないね…
+
+=== shop_msg_other_card
+<f tencho_n>
+他にお目当てのカードはあるかい？
+
+=== shop_msg_not_buy
+<f tencho_n>
+一度に購入できる枚数を
+越えてしまう…ごめんねぇ…
+
+=== shop_msg_no_single
+<f tencho_n><f3d 0 tencho_n><f3d_i 0><f3d_wa>
+シングルカードは売り切れだよ。
+またしばらくしたら来てみてね。
+
+=== shop_single_dw_00
+カートにカードが入っています。
+買わずに戻ってよろしいですか？

@@ -1,0 +1,191 @@
+# ctr_mario.txt: 17 entries, 887 Japanese chars
+
+=== ctr_mario_greet_01
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>
+<shake 2>ハァイ、<wf 8><shake 2>ハァイ、<wf 8><shake 2>ハァイ、<wf 8><shake 2>ハァイ<wf 8>
+<shake 2>ワァン、<wf 8><shake 2>チュウ、<wf 8><shake 2>スリー、<wf 8><shake 2>フォー<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f mario_n><f3d_wa>
+ストップ、ストップ
+<shake 10><f3d_o 0><f3d_i 1>ストーーーップ！！！<k><p>
+<f satoru_n><f3d_wa>はい！？<k><p>
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+<shake 2>なんなのアンタ！<k>
+<shake 2>だれなのアンタ！<k><p>
+そんなんでダンス☆ヒーローに
+出られると思ったら<shake 2>大間違いよ！？<k><p>
+<f satoru_n><f3d_wa>
+ダンス☆ヒーローって
+なんですか？<k><p>
+<f mario_n><f3d_wa>さっさとレッスン始めるわよ！<k><p>
+
+=== ctr_mario_greet_02
+<f3d 0 mario_n><f3d_tl 0><f3d_on 0>
+<f mario_n><f3d_wa>
+ダンス☆ヒーローの
+結果通知が来たわよ！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>マジですか！
+俺の結果どうでした！？<k><p>
+<f mario_n><f3d_wa>あっさり予選落ちよ！
+バカ！<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+ですよね
+受けに行ってないし…<k><p>
+
+=== ctr_mario_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 mario_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 mario_n><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+ごきげんいかがかしら？<wf 40><k><p><f3d_o 1><f3d_i 2>
+さ、
+今日もレッスン始めるわよ！<k><p>
+
+=== ctr_mario_battle_start1
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+レッスンワァ～ン
+まずは基本ステップからよ！<k><p>
+<f satoru_n><f3d_wa>よろしくお願いします…<k><p>
+
+=== ctr_mario_battle_start2_win
+<f3d 0 mario_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+レッスントゥ～ウ
+悲しみをたたえた表情で…<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+ダメです！
+顔がニヤけてしまいます！<k><p>
+
+=== ctr_mario_battle_start2_lose
+<f3d 0 mario_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+レッスントゥ～ウ
+喜びを全身で表現して！<k><p>
+<f satoru_n><f3d_wa>今の僕にはできません…<k><p>
+
+=== ctr_mario_battle_start3
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+レッスンスリ～ィ<k><p>
+ついてこれなかったら
+置いてくわよ！<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>はい！
+頑張ります！<k><p>
+
+=== ctr_mario_battle_draw
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+引き分けよ、アンタ！
+なんなのよ！<k><p>
+<f satoru_n><f3d_wa>もう１回やりますか<k><p>
+
+=== ctr_mario_battle_end_win
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>なんなのアンタ！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>すみません！<k><p>
+
+=== ctr_mario_battle_end_lose
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mario_02><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+こんなことぐらいで
+ヘコむんじゃないわよっ！<k><p><f3d_o 0><f3d_i 2>
+男の子なら男の子らしくなさいっ！<k><p>
+<f satoru_n><f3d_wa>
+先生に言われたくありません…<k><p>
+
+=== ctr_mario_trade_start
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>
+頑張ったご褒美に<k><p>
+先生の「%s」と
+アンタの「%s」を<k><p>
+トレードしてあげるわ<k><p>
+<f satoru_n><f3d_wa>トレードですか
+少々お待ちを…<k><p>
+
+=== ctr_mario_trade_please
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>レッツトレーディ～ング！<k><p>
+<f satoru_n><f3d_wa>う…<k><p>
+
+=== ctr_mario_trade_ok
+<f3d 0 mario_02><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>ユーアンダースタァ～ン！<k><p>
+<f satoru_n><f3d_wa>お～…いぇ～…<k><p>
+
+=== ctr_mario_trade_ng
+<f3d 0 mario_n><f3d_tl 0><f3d_i 0>
+<f mario_n><f3d_wa>なんなのアンタ！<k><p>
+<f satoru_n><f3d_wa>ごめんなさい…<k><p>
+
+=== ctr_mario_byebye_01
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f mario_n><f3d_wa>
+ダンス☆ヒーローは<k>
+国内で最も権威のある
+ダンスの全国大会よ！<k><p>
+<f satoru_n><f3d_wa>へー…<k><p>
+<f3d_ca>
+<f3d 0 mario_n><f3d_tl 0><f3d_on 0>
+<f mario_n><f3d_wa><shake 10>アンタ！！！<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 10>はい！！！<k><p>
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 mario_02><f3d_tl 2><f3d_p 2 2>
+<f mario_n><f3d_wa>
+夢は大きく描くのよ…<k>
+その手に優勝カップを
+おさめるの…<wf 60><f3d_o 0><f3d_i 2>いいわね…<k><p>
+<f satoru_n><f3d_wa>はい…<k><p>
+
+=== ctr_mario_byebye_02
+<f3d 0 mario_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_13><f3d_tr 2><f3d_p 2 -2>
+<f mario_n><f3d_wa>
+アンタまずは
+地区大会優勝目指しなさい！<k><p>
+練習ならその辺で
+いくらでもできるでしょ！？<k><p>
+駅前のロータリーで踊りなさいよ！<k>
+ラジカセ持参よ！？<k><p>
+<f satoru_n><f3d_wa>
+俺が、あの輪に入るのかー…
+大丈夫かなぁ…<k><p>
+
+=== ctr_mario_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 mario_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+レッスン
+ありがとうございました～<k><p>
+<f mario_n><f3d_wa>
+次回までに
+例のステップマスターしとくのよ！<k><p>

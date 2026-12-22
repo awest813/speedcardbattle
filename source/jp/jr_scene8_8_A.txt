@@ -1,0 +1,42 @@
+# jr_scene8_8_A.txt: 3 entries, 257 Japanese chars
+
+=== sc8_8_A_msg_01
+<bgm_s 0><center><s 0><sof>
+<f_of>優勝は門広中学校！！！<wf 15><se 12><wf 120><p><p><l_l><s -1>
+<f haruka_n>
+<pl>ーーーっ！！！
+やったーーー！！！！！<bgm 108 0><excmd bgload_sub vw_15 3><fi_m 1><k><p>
+<f satoru_n><f3d_wa>お、おい…
+抱きつくなよ！<k><p>
+<f tokita_n><f3d_wa>
+やったぜ！！！
+マジで優勝かよ！！！<k><p>
+<f makoto_n><f3d_wa>嬉しいです…
+うわぁぁぁん！！！<k><p>
+<jump sc8_8_A_msg_02>
+
+=== sc8_8_A_msg_02
+<f ichijo_n><sof><f3d_wa><pl>君
+よくやったね！<k><p>
+<f haruka_n><f3d_wa>
+あのキリヲ君に勝っちゃうなんて
+ほんとすごいよ<pl>！<k><p>
+<f makoto_n><f3d_wa><pl>さん、尊敬します！<k><p>
+<f tokita_n><f3d_wa>
+ちょっとは
+デキるヤツだと思ってたけど<k><p>
+ここまでやるとはな！<k><p>
+<f satoru_n><f3d_wa>
+いや…<k>
+ここまでこれたのは
+みんなのおかげだよ！<k><p><sof>
+一条先輩…<wf 30>トキタ…<wf 30>マコト君…<wf 61>
+<s 12>………<s 0>ハルカ<wf 60><p><p><s -1>
+ありがとな！<k><p><son>
+<jump sc8_8_A_msg_03>
+
+=== sc8_8_A_msg_03
+<f_of><center><sof>
+<se 29>それでは、表彰式に移ります。<wf 90><p><p><center2>
+門広中学校の皆さんは
+表彰台へお越しください。<bgm_stop 120><se 38><wf 60><wf 60><wf 60><wf 60><win_off><wf 60>

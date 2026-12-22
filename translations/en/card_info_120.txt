@@ -1,0 +1,14 @@
+=== c_bat_hlp_120
+An extremely ferocious
+stag beetle that has
+lived deep in the forest
+since ancient times. Its
+size and looks far
+exceed insects, and its
+two savagely developed
+blades can defeat
+ordinary monsters in one
+blow.
+
+=== c_alias_hlp_120
+Blades Without Peer

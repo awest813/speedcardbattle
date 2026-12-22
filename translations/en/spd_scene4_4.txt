@@ -1,0 +1,270 @@
+=== sc4_4_msg_01
+<bgm 124 0>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tl 3>
+<f satoru_n><f3d_wa>
+Whoa~ So this is
+Center<f3d_o 2><f3d_i 3> Mall!<k><p>
+<f haruka_n>It feels super<f3d_o 0><f3d_i 1>
+futuristic!<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0>
+<f ichijo_n><f3d_wa>
+You two!
+Reception is<k><p>
+over<k><p>
+here.<k><p>
+<win_off>
+<fout_main 15>
+<excmd bgoff_main bg_14 0>
+<fwait>
+<j sc4_4_msg_02>
+
+=== sc4_4_msg_02
+<excmd bgload_main bg_15 0>
+<fin_main 15><win_on>
+<f3d 0 usami_02><f3d_i 0><f3d_tl 0><f3d_wa>
+<f usami_n>Welcome.<k><p>
+Welcome to the
+Center Mall<k><p>
+Battle Center!<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f ichijo_n><f3d_wa>
+I'd like to
+apply for a Card<k><p>
+Hero<k><p>
+Speed Battle
+match...<k><p>
+<f3d_of 1>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+Certainly.<k><p>
+Then, please set
+the Player<k><p>
+Terminal of the
+applicant into<k><p>
+the portal.<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Ah, this thing.<k><p>
+I set it here
+like this,<k><p>
+right?<k><p>
+<f_of><center><se 11>Click<l_l><k><p>
+<j sc4_4_msg_03>
+
+=== sc4_4_msg_03
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_13><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 usami_02><f3d_p 3 2><f3d_tl 3>
+<f usami_n><f3d_wa>
+<pl>-sama.
+This is your<k><p>
+first time using
+our facility,<k><p>
+correct?<k><p>
+<f satoru_n>Yes, that's
+right.<k><p>
+<f3d_o 0><f3d_i 3>
+<f usami_n><f3d_wa>
+I see!<k><p>
+At Center Mall,<k><p>
+there are many
+battlers from<k><p>
+all over who
+love Card Hero!<k><p>
+Men and women
+of all ages!<k><p>
+Please enjoy
+battling with<k><p>
+everyone!<k><p>
+<f satoru_n>
+Ooh! I'm looking
+forward to it.<k><p>
+<j_c sc4_4_msg_03_02>
+
+=== sc4_4_msg_03_02
+<f3d_o 3><f3d_i 0>
+<f usami_n><f3d_wa>
+By the way,
+<pl>-sama,<k><p>
+do you already
+know the rules<k><p>
+of Speed Battle?<k><p>
+<f satoru_n>Yes...<k><p>
+<f3d_o 1><f3d_i 2>
+Ugh... I wonder
+if I'm really<k><p>
+okay...<k><p>
+<f_of><center2><color 2>
+The story can be
+played any<k><p>
+number<k><p>
+of times.<k><p><p><p>
+If you've
+forgotten the<k><p>
+rules, please
+try playing it<k><p>
+again.<k><p><p><p>
+<center>However,<k><p>
+<center2>from the second
+time onward,<k><p>
+even<k><p>
+if you get cards
+during the<k><p>
+story,<k><p><p><p>
+they will not be
+added to your<k><p>
+collection, so
+please be<k><p>
+careful.<color 0><k><p><p><p><l_l>
+<f3d_o 2><f3d_i 1>
+<f satoru_n>Yes... it's
+okay.<k><p>
+<f usami_n>
+Then, we'll
+begin the match<k><p>
+procedure.<k><p>
+
+=== sc4_4_msg_04
+<bgm 124 0>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f usami_n><f3d_wa>
+At Center Mall,
+we use a<k><p>
+<color 1>best-of-three<color 0>
+format.<k><p>
+When you enter
+the battle<k><p>
+booth,<k><p>
+please first
+play round 1.<k><p>
+Once the match
+is decided,<k><p>
+next you swap
+turn order.<k><p>
+<f satoru_n>
+Hmm hmm...<k><p>
+<f usami_n>
+If you win two
+in a row, that's<k><p>
+a<k><p>
+victory right
+there!<k><p>
+However, if it's
+one win and one<k><p>
+loss,<k><p>
+the third round
+will settle the<k><p>
+match.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+I understand!<k><p>
+<f3d 0 usami_n><f3d_i 0><f3d_tl 0>
+<f3d 1 usami_02><f3d_tl 1>
+<f usami_n><f3d_wa>
+I'm returning
+your Player<k><p>
+Terminal.<k><p>
+Now then,<f3d_o 0><f3d_i 1>
+<pl>-sama,<k><p>
+please head to
+the battle<k><p>
+stage!<k><p>
+<j sc4_4_msg_05>
+
+=== sc4_4_msg_05
+<f3d 0 usami_n><f3d_i 0><f3d_p 0 3><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_01><f3d_i 2><f3d_p 2 -3><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -1><f3d_tl 3>
+<f haruka_n><f3d_wa>Where is the
+battle stage?<k><p>
+<f usami_n>It's up the
+escalator over<k><p>
+there.<k><p>
+<f3d_tl 2>
+<f haruka_n>Dash!<f3d_lo 2><se 34><k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n>Hey Haruka,
+wait!<k><p>
+<f haruka_n><bgm_stop 0>Kyaaa!!!<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 satoru_11><f3d_on 0><f3d_tl 0>
+<f satoru_n>What's wrong!?<k><p>
+<f haruka_n><pl>,
+come quick!!!<k><p>
+Something
+amazing is going<k><p>
+on!!!<k><p>
+<f satoru_n>What, what!?<k><p>
+<f3d_oa><f3d_wa><f3d_ca>
+<win_off><fo_a 60><fw><wf 120>
+<excmd bgload_sub vw_09 0><bgoff_sub><se 13><fi_a 0>
+<f satoru_n><bgm 75 0><wf 10>
+<win_on><shake 30>Whoa!
+Amaaazing!!!<k><p>
+What is this!!!<k><p>
+<f haruka_n>
+It's totally
+different from<k><p>
+what we always
+see!!!<k><p>
+Or rather, is
+this the real<k><p>
+thing!?<k><p>
+<f ichijo_n>
+Hehe, surprised?
+This is a 3D<k><p>
+projection.<k><p>
+This battle
+stage is filled<k><p>
+with<k><p>
+microscopic
+particles.<k><p>
+They react to
+optical lasers<k><p>
+and project into
+the air,<k><p>
+that's how it
+works.<k><p>
+<f haruka_n>
+Whoa!!!<k><p>
+I didn't
+understand at<k><p>
+all, but
+amazing!!!<k><p><bgm_stop 200><fout_all 200><fw>
+<excmd bgoff_sub vw_09 3><bg_sub cardhero>
+<win_off>
+<j sc4_4_msg_06>
+
+=== sc4_4_msg_06
+<fin_all 30><bgm 124 veryslow><f3d 0 satoru_02><f3d_i 0><f3d_p 0 3><f3d_tl 0>
+<f3d 2 haruka_01><f3d_i 2><f3d_p 2 -3><f3d_tr 2>
+<f3d 1 ichijo_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 3 haruka_02><f3d_p 3 -3><f3d_tr 3><win_on>
+<f satoru_02>
+We're battling
+in such an<k><p>
+amazing<k><p>
+place, huh.<k><p>
+Gives me
+chills...<k><p>
+<f haruka_n>
+<pl>, do your
+super best!<k><p>
+<f ichijo_n>
+We'll cheer you
+on from the<k><p>
+spectator seats!<k><p>
+<f satoru_n>
+All right, then,
+I'll go...!<k><p>
+<f3d_of 2><f3d_on 3>
+<f haruka_n>
+You didn't say
+it right?<k><p><bgm_silent 50 normal>

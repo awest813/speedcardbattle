@@ -1,0 +1,433 @@
+=== ctr_mariko_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 mariko_01><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>Spring... is the
+season of<k><p>
+departure.<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 mariko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tr 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+The dandelion
+scatters its<k><p>
+fluff across the
+world.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+So it's a
+poem...<k><p>
+<f mariko_n><f3d_wa>
+The dandelion's
+fluff, carrying<k><p>
+our dreams,<k><p>
+enters deep
+inside our<k><p>
+hearts
+<wf 20>...<wf 20>...<wf 20>...<wf 45><f3d_o 0><f3d_i 3>through<k><p>
+our ears.<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+No.
+Just... no.<k><p>
+
+=== ctr_mariko_greet_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello...<k><p>
+<f3d 0 mariko_01><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>Summer... is the
+season of<k><p>
+burning<k><p>
+love.<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>Here it
+comes...!<k><p>
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 mariko_01><f3d_p 3 2><f3d_tl 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+A cicada who
+slept in the<k><p>
+ground for seven
+long years<k><p>
+sang desperately
+for love.<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>Hmm...<k><p>
+<f mariko_n><f3d_wa>
+On the trunk of
+the big tree in<k><p>
+the middle of
+the forest,<k><p>
+the cicadas'
+backs were<k><p>
+packed<k><p>
+tight,<f3d_o 1><f3d_i 3> with not
+a single gap...<k><p>
+<f3d_o 2><f3d_i 4>
+<f satoru_n><f3d_wa>
+Don't make me
+imagine "packed<k><p>
+tight"! Please
+stop!<k><p>
+
+=== ctr_mariko_greet_03
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>Autumn... is the
+season of<k><p>
+harvest.<k><p>
+<f satoru_n><f3d_wa>
+Um...<k><p>
+Honestly, having
+to hear that<k><p>
+poem<k><p>
+every time is
+rough.<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+Mitsuru-kun
+found a mushroom<k><p>
+in his usual
+forest and was<k><p>
+overjoyed.<k><p>
+He reached out
+right away and<k><p>
+touched its cap.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1>
+<f mariko_n><f3d_wa>
+On the surface
+of the<k><p>
+mushroom's<k><p>
+cap,<k><p>
+as if it were a
+living thing,<k><p>
+fine fuzz was
+growing...<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Ew...<k><p>
+
+=== ctr_mariko_greet_04
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>Winter... is the
+season of<k><p>
+warmth.<k><p>
+<f satoru_n><f3d_wa>
+Um... I'll just
+come out and say<k><p>
+it.<k><p>
+Your poems are
+gross.<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+Mitsuru-kun's
+pet cat, Miko,<k><p>
+is<k><p>
+a chilly little
+thing.<k><p>
+She's curled up
+inside the<k><p>
+kotatsu.<k><p>
+Mitsuru-kun's
+mother said to<k><p>
+him.<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+"Hey Mitsuru, do
+you know what's<k><p>
+inside a cat's
+paw pads?"<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>I have a bad
+feeling about<k><p>
+this...<k><p>
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+"Inside a cat's
+paw pads, you<k><p>
+see,<k><p><f3d_o 0><f3d_i 2>
+warm water is
+stored, my<k><p>
+dear."<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Ewww...<k><p>
+
+=== ctr_mariko_greet_05
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>Spring... is the
+season of<k><p>
+reunion.<k><p>
+<f satoru_n><f3d_wa>Please treat me
+well~<k><p>
+
+=== ctr_mariko_battle_start1
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mariko_n><f3d_wa>Every beginning
+starts with a<k><p>
+squirrel...<k><p>
+<f satoru_n><f3d_wa>A squirrel...<k><p>
+
+=== ctr_mariko_battle_start2_win
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f mariko_n><f3d_wa>Crabs are poor
+losers.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>Is that so...<k><p>
+
+=== ctr_mariko_battle_start2_lose
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f mariko_n><f3d_wa>I want to be
+strong, like<k><p>
+heat-resistant
+paper...<k><p>
+<f satoru_n><f3d_wa>That's an odd
+one...<k><p>
+
+=== ctr_mariko_battle_start3
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_10><f3d_p 3 -2><f3d_tr 3>
+<f mariko_n><f3d_wa>A little pebble
+said,<k><p>
+<f3d_o 0><f3d_i 1>
+"Then let's
+settle it with<k><p>
+rock-paper-
+scissors."<wf 60><k><p>
+<f3d_o 1><f3d_i 0>it said.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Let's settle it
+with a battle,<k><p>
+please.<k><p>
+
+=== ctr_mariko_battle_draw
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_n><f3d_p 2 2><f3d_tl 2>
+<f mariko_n>..............<k><p>
+<f satoru_n>What's wrong?<k><p>
+<f mariko_n>..............<k><p>
+<f satoru_n>It's a draw, so
+we go one more<k><p>
+round.<k><p>
+<f mariko_n>
+..............<wf 90>
+Eh!?<f3d_of 0><f3d_on 2><k><p>
+Ah, I'm sorry!<k><p>
+<f3d_of 2><f3d_on 0>
+Just now, for a
+second, I was my<k><p>
+normal self...<k><p>
+
+=== ctr_mariko_battle_end_win
+<f3d 0 mariko_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_02><f3d_p 2 -2><f3d_tr 2>
+<f mariko_n><f3d_wa>
+"It's okay to
+lose. You did<k><p>
+nothing wrong."<k><p>
+At those words,
+the crab shed<k><p>
+tears.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>That's a nice
+story.<k><p>
+
+=== ctr_mariko_battle_end_lose
+<f3d 0 mariko_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 mariko_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_13><f3d_p 3 -2><f3d_tr 3>
+<f mariko_n><f3d_wa>A squirrel's
+tail...<wf 60><k><p>
+when you stretch
+it out,<f3d_o 0><f3d_i 1>it's<k><p>
+actually pretty
+long.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Now I'm
+picturing it!<k><p>
+
+=== ctr_mariko_trade_start
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>My "%s"
+and your<k><p>
+"%s"<k><p>
+if we traded
+them, they might<k><p>
+make a
+mysterious<k><p>
+sound...<k><p>
+<f satoru_n><f3d_wa>Ah, a trade?
+Please wait a<k><p>
+moment.<k><p>
+
+=== ctr_mariko_trade_please
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>Let me hear the
+sound...<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_mariko_trade_ok
+<f3d 0 mariko_n><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>What kind of
+sound does it<k><p>
+make?<k><p>
+<f satoru_n><f3d_wa>Like a crunching
+sound, I guess?<k><p>
+
+=== ctr_mariko_trade_ng
+<f3d 0 mariko_01><f3d_i 0><f3d_tl 0>
+<f mariko_n><f3d_wa>Tears are silly
+things... I told<k><p>
+them not to come
+out...<k><p>
+<f satoru_n><f3d_wa>Are you crying!?<k><p>
+
+=== ctr_mariko_byebye_01
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_14><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+The dandelion
+fluff that<k><p>
+entered through
+my ears<k><p><f3d_o 1><f3d_i 2>
+goes from my
+bronchi into my<k><p>
+lungs,<wf 30><f3d_o 2><f3d_i 3>
+and spreads its<k><p>
+roots<k><p>
+everywhere.<k><p>
+<f3d_o 3><f3d_i 4>
+<f satoru_n><f3d_wa>
+Waaah! I don't
+want to hear<f3d_lo 4> any<k><p>
+more of this!<k><p>
+
+=== ctr_mariko_byebye_02
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+Summer is coming
+to an end...<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+On a forest
+path, the husk<k><p>
+of a<k><p>
+cicada burned
+out by love<k><p>
+lies all alone.<k><p>
+Mitsuru-kun
+didn't notice it<k><p>
+and accidentally
+crushed it under<k><p>
+his foot.<k><p>
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d 4 satoru_13><f3d_p 4 -2><f3d_tl 4>
+<f3d_i 0><f3d_i 1><sof><s 4>
+...............
+<s -1><wf 40><f3d_of 1><f3d_on 2>Crunch<wf 10><f3d_o 0><f3d_i 3><k><p><son>
+<f3d_o 3><f3d_i 4><f satoru_n><f3d_wa>The sound is so
+real...<k><p>
+
+=== ctr_mariko_byebye_03
+<f3d 0 satoru_02><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 mariko_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+Mitsuru-kun
+plucked the<k><p>
+mushroom and got
+quite a<k><p>
+surprise!<k><p>
+Because, when he
+flipped the<k><p>
+mushroom over,<k><p>
+on the underside
+of its cap<f3d_o 1><f3d_i 2> were<k><p>
+countless
+gills...<k><p>
+<f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>
+Gaaah!!!!!<k><p>
+
+=== ctr_mariko_byebye_04
+<f3d 0 mariko_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_p 1 -2><f3d_tr 1>
+<f3d_i 0><f3d_i 1>
+<f mariko_n><f3d_wa>
+"Mitsuru, shall
+we have hot pot<k><p>
+tonight?"<k>
+"Yay!"<k><p>
+<f3d_ca>
+<f3d 0 mariko_n><f3d_tl 0><f3d_i 0>
+At that moment,
+Miko came out<k><p>
+from under the
+kotatsu.<k><p>
+Miko peered
+curiously<k><p>
+into the
+still-empty pot.<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_i 0>
+<f mariko_n><f3d_wa>
+Mariko's poem...<k>
+The end.<k><p>
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1><f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>
+Whaaat!?<k>
+That's it!?<k><p>
+
+=== ctr_mariko_byebye_05
+<f3d 0 mariko_01><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 mariko_01><f3d_p 2 2><f3d_tr 2>
+<f3d_i 0><f3d_i 1>
+<f satoru_n><f3d_wa>Thank you very
+much~<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Winter... is the
+season of<k><p>
+farewell.<k><p>

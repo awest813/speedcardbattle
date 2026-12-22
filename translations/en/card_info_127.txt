@@ -1,0 +1,15 @@
+=== c_bat_hlp_127
+A bipedal fungal
+lifeform. Its growth is
+tremendous, and once its
+mycelium spreads,
+removal is difficult.
+Its unique shape makes
+it seem highly toxic,
+but depending on the
+breeding environment, it
+is said to grow into a
+beneficial mushroom.
+
+=== c_alias_hlp_127
+A Stroll in the Woods

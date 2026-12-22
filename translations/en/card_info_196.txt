@@ -1,0 +1,12 @@
+=== c_bat_hlp_196
+One who was once human,
+cursed with evil magic
+and revived as an
+undead. Its soulless
+body, even if struck
+down once, rises again
+to attack. A truly
+troublesome foe.
+
+=== c_alias_hlp_196
+Living Corpse

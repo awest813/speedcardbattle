@@ -1,0 +1,161 @@
+=== sc5_1_msg_01
+<bgm 76 0>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+We're here... So
+this is the<k><p>
+Kurama Club...<k><p>
+<f haruka_n>What a splendid
+mansion~<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa><se 26>
+Ah... sorry, you
+two.<k><p>
+I just
+remembered some<k><p>
+business, so<k><p>
+I'll take my
+leave here.<k><p>
+Do your best and
+win through!<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa><se 32>
+Ehh!?
+Really!?<k><p>
+<f satoru_n>It feels lonely
+without<k><p>
+Ichijo-senpai...<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f ichijo_n>It'll be fine!
+I'll be praying<k><p>
+for your
+success, well<k><p>
+then!<se 34><f3d_oa><f3d_wa><k><p>
+<j sc5_1_msg_02>
+
+=== sc5_1_msg_02
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tl 2>
+<f3d 3 satoru_02><f3d_p 3 1><f3d_tr 3>
+<f haruka_n><f3d_wa>
+I wonder what
+kind of<k><p>
+business.<k><p>
+Well, let's <f3d_o 0><f3d_i 1>do
+our best!<k><p>
+<f satoru_n>All right, <f3d_o 2><f3d_i 3>then
+let's press the<k><p>
+intercom.<k><p>
+<f3d_oa>
+<se 27><f_of><center>Ding-dong<l_l><k><p><p>
+<f_of><center2>Yes,
+who is it?<k><p><p><l_l>
+<f satoru_n>Ah, um, I'm from
+Kadohiro Middle<k><p>
+School...<k><p>
+<f_of><center2>Ah, you're
+<pl>-san.<k><p>
+We've been
+expecting you.<k><p><p><center>
+Please come in.<k><p><l_l>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+They said
+"please come<k><p>
+in"! Let's<k><p>
+go, <pl>!<k><p>
+<f satoru_n>O-okay!<bgm_stop normal><k><p>
+<win_off>
+<fout_main 15><se 39>
+<excmd bgoff_main bg_20 0>
+<fwait>
+<j sc5_1_msg_03>
+
+=== sc5_1_msg_03
+<excmd bgload_main bg_17 0>
+<fin_main 15>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f3d 2 haruka_16><f3d_p 2 -1><f3d_tr 2>
+<f3d 3 haruka_01><f3d_p 3 -1><f3d_tl 3>
+<f3d 4 haruka_01><f3d_p 4 -1><f3d_tr 4>
+<f haruka_n><win_on><f3d_wa><se 12>
+Whoa~ It's a
+room with <f3d_o 1><f3d_i 2>a real<k><p>
+luxurious feel~<k><p>
+<f satoru_n>Hey, Haruka...
+don't look<k><p>
+around<k><p>
+so much.<k><p>
+<f3d_o 2><f3d_i 3>
+<f haruka_n>I wonder where
+Kurama-san is.<k><p>
+<f3d_oa>
+<f3d 0 kurama_n><f3d_ri 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+Well, well,
+sorry to keep<k><p>
+you<k><p>
+waiting.<bgm 125 0><k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1><f3d_wa>
+<f haruka_n><se 26>Ah, hello.<k><p>
+<f satoru_n>Are you
+Kurama-san?<k><p>
+<f3d_of 1>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>Indeed.
+I am Kurama.<k><p>
+<j sc5_1_msg_04>
+
+=== sc5_1_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 1><f3d_tl 2>
+<f satoru_n><f3d_wa>
+Um, we heard
+there are<k><p>
+3 Card Hero
+tough opponents<k><p>
+here,<k><p>
+so<k>
+we came...<k><p>
+<f haruka_n>We came<k><p>
+<se 13>to wipe out
+those 3!<k><p>
+Right, <pl>!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><se 26>H-hey...!<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+I've heard about
+you<k><p>
+from your vice
+principal.<k><p>
+Now then,<k><p>
+I wonder if you
+can win through<k><p>
+against our 3?<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><f3d_wa>
+<f satoru_n><se 19>We'll do our
+best!<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0><f3d_wa>
+<f kurama_n>
+Well then, I'll
+go call the<k><p>
+first<k><p>
+one, so<k>
+wait here.<f3d_oa><f3d_wa><k><p><bgm_stop normal>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+I wonder what
+kind of person<k><p>
+will come.<k><p>
+<sc scene5_2>

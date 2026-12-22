@@ -1,0 +1,9 @@
+=== c_bat_hlp_003
+Stands on the field as
+the player's avatar and
+can use these actions:
+Attack, Wake Up, Iron
+Shield, Healing.
+
+=== c_alias_hlp_003
+White Master

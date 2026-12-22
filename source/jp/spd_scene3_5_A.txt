@@ -1,0 +1,94 @@
+# spd_scene3_5_A.txt: 4 entries, 407 Japanese chars
+
+=== sc3_5_A_msg_01
+<f3d 0 tokita_02><f3d_i 0><f3d_tr 0><f3d_wa>
+<f_hat tokita_n>………<se 26>！！！<k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_01><f3d_ri 1><f3d_p 1 2><f3d_tl 1><bgm 118 normal>
+<f haruka_n><f3d_wa>
+残念でした！<k><p>
+というわけで<k>
+部長にはなれないけど
+どうする？<k><p>
+<f_hat tokita_n>ぐ………<k><p>
+<f3d_of 1>
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0><f ichijo_n><f3d_wa><bgm_stop 0><se 33>
+やあ、君達！
+部員は見つかったかい？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+あ、一条先輩<k>
+１人見つかったんですけど
+まだもう１人が…<k><p>
+<j sc3_5_A_msg_02>
+
+=== sc3_5_A_msg_02
+<bgm 109 0>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0><f_hat tokita_n><f3d_wa>
+チッ
+入るよ、入るよ！<k><p>
+俺が入れば
+５人そろうんだろ！？<k><p>
+<f haruka_n><f3d_wa>
+でも、部長は
+一条先輩だけど？<k><p>
+<f_hat tokita_n>いいさ、いいさ…
+俺は影の部長で…<k><p>
+<f satoru_n>
+肩書きにこだわるんだな…<k><p>
+<j sc3_5_A_msg_03>
+
+=== sc3_5_A_msg_03
+<f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+何はともあれ
+<se 12>これで５人そろったね！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+よし、先生のところへ急ごう！<k><p>
+<f_hat tokita_n><se 26>あ！
+ちょっと待った！<k><p>
+<f3d_o 0><f3d_i 1><f satoru_n><f3d_wa><se 32>
+ん？<wf 30><k><p>
+<f3d 0 tokita_04><f3d_i 0><f3d_tr 0>
+<f3d 1 tokita_05><f3d_tr 1><f3d_wa>
+<f_hat tokita_n>
+これ、やるよ…<k><p><f_of>
+<excmd show_card 0 8 0>
+<center><color 2><se 14><cd 8>をＧＥＴした！<color 0><k><p>
+<f3d_of 0>
+<win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<f3d_i 0><l_l>
+<f satoru_n><f3d_wa><win_on><se 26>「<cd 8>」…いいのか？<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+<f_hat tokita_n>ふっ<wf 30><k><p>
+<j sc3_5_A_msg_04>
+
+=== sc3_5_A_msg_04
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+お前、いいヤツだな！<k>
+名前なんてんだ？<k><p>
+<f tokita_n>俺はトキタだ！
+時田俊介！忘れんなよ！<k><p>
+<f satoru_n>
+そっか！<se 12>
+サンキュー、トキタ！<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+<pl>君！<k><p>
+ずいぶんいいカードを
+手に入れたね！<k><p>
+<cd 8>を手に入れたのなら<k>
+１つ
+教えておきたいことがあるんだ。<k><p>
+ちょっといいかな？<k><p>
+<f satoru_n>
+ん？
+なんだろう…<k><p><win_off><fout_main n>
+<bgm_stop normal><wf normal>

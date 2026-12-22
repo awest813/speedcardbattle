@@ -1,0 +1,32 @@
+# sub_fururu_3.txt: 2 entries, 183 Japanese chars
+
+=== sub_fururu_3_msg_01
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>召喚できたのぉ
+どうじゃ？花は咲きおったか？<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>すみません、花踏んでますけど<k><p>
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>あ<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm haha_n>ちなみに
+カードヒーローのルールは<k>
+以前、息子からきいて
+大体知ってたんですよね<k><p>
+<f_nm sennin_n>あ…そうでございましたか<k><p>
+<f_nm haha_n>はい
+その知識で頑張りました<k><p>
+<j sub_fururu_3_msg_02>
+
+=== sub_fururu_3_msg_02
+<f3d 0 sennin_n><f3d_on 0><f3d_tl 0>
+<f_nm sennin_n>それではそろそろ帰るとするかのぉ<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_tr 0>
+<f_nm haha_n>そうですか？
+ゆっくりしていってくださいよ<k><p>
+<f3d 0 haha_n><f3d_on 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_on 1><f3d_p 1 2><f3d_tl 1>
+<f_nm sennin_n>ではお言葉に甘えるとするか<k><p>
+<f_nm haha_n>もうすぐ警察が来ますし<k><p>
+<j sub_fururu_3_msg_03>

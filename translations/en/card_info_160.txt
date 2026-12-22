@@ -1,0 +1,12 @@
+=== c_bat_hlp_160
+A giant Dark Hole
+suddenly appears in the
+air and attacks
+monsters. Stay and
+you'll be swallowed by
+the vortex. The only way
+to escape is to leave
+that spot.
+
+=== c_alias_hlp_160
+Dark Magnetic Field

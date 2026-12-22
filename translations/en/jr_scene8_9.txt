@@ -1,0 +1,214 @@
+=== sc8_9_msg_01
+<bgm 100 120>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+Man~ I can't
+believe we<k><p>
+actually won the
+championship.<k><p>
+<f satoru_n><f3d_wa>The Vice
+Principal's<k><p>
+gonna be so
+shocked!<k><p>
+<f haruka_n><f3d_wa>
+The old man at
+Maruhige Shop<k><p>
+would be shocked
+too!<k><p>
+<bgm_stop 0><f kiriwo_n><f3d_wa><pl>-kun.<k><p>
+<jump sc8_9_msg_02>
+
+=== sc8_9_msg_02
+<bgm 127 0>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_03><f3d_tl 1>
+<f satoru_n><f3d_wa>Ah, Kiriwo...<k><p>
+<f kiriwo_n><f3d_wa>Congrats on
+winning.<k><p>
+<f satoru_n><f3d_wa>Th-thanks.<k><p>
+<f kiriwo_n><f3d_wa>There's
+something I want<k><p>
+to give you
+guys.<k><p>
+<f haruka_n><f3d_wa>What, what~?<k><p>
+<f3d_o 0><f3d_i 1>
+<f kiriwo_n><f3d_wa>This... It's the
+card I couldn't<k><p>
+give you back
+then.<k><p>
+<j_c sc8_9_msg_03>
+
+=== sc8_9_msg_03
+<excmd show_card_p 0 76 0>
+<f3d_ca>
+<f3d 0 haruka_06><f3d_on 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<shake 10>Ahhh!!!<k><p>
+This is<k><p>
+the super rare
+card that <pl><k><p>
+threw away in
+the bushes!!!<k><p>
+You went and
+found it for<k><p>
+us!?<k><p>
+<f3d_ca>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+Well, yeah.<k><p>
+That was
+actually one of<k><p>
+my<k><p>
+favorite cards.<k><p>
+It's a card with
+a different<k><p>
+design<k><p>
+that you can
+rarely get your<k><p>
+hands on.<k><p>
+Take good care
+of it.<k><p>
+<f3d_ca>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa>
+<shake 10>Kyaaaaaaaa!!!
+Thank<k><p>
+youuuuuuu!!!<k><p>
+<f3d_o 0><f3d_i 1>
+<pl> didn't
+need it anyway,<k><p>
+right!<k><p>
+I'll be keeping
+this one then!<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+Hey, wait a
+second!<wf 40><k><p>
+<f3d_tl 2><f3d_o 3><f3d_i 2>
+Actually,
+I...<wf 40>want it<k><p>
+too...<k><p>
+<excmd close_card>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_05><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+Heheh...<wf 50>
+<f3d_o 0><f3d_i 1>
+Ahahahaha.<k><p>
+<f3d_of 1>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>Wh-what's that
+about~<k><p>
+<jump sc8_9_msg_03_02>
+
+=== sc8_9_msg_03_02
+<f3d 0 kiriwo_05><f3d_i 0><f3d_tl 0>
+<f3d 1 kiriwo_03><f3d_tl 1>
+<f kiriwo_n><f3d_wa>
+No, no,<wf 20> sor<f3d_o 0><f3d_i 1>ry.<k><p>
+I'm sure it was
+a promise for 2<k><p>
+people, right?<k><p>
+So I properly
+brought one<k><p>
+more.<k><p>
+<f haruka_n>
+Huh!
+For real!?<k><p>
+<excmd show_select_card_p>
+<f kiriwo_n>
+That one has a
+different design<k><p>
+too.<k><p>
+Giving away 2
+super rare cards<k><p>
+to other people,<k><p>
+that's normally
+impossible, you<k><p>
+know?<k><p>
+But you guys are
+special...<k><p>
+<f satoru_n>
+Are you really
+sure? Thank<k><p>
+you...<k><p>
+<excmd close_card>
+<f3d 0 satoru_n><f3d_tl 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 haruka_01><f3d_tr 1><f3d_p 1 -1><f3d_i 1>
+<f3d 2 satoru_11><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+Which one do you
+want, Haruka?<k><p>
+It's a card you
+got by asking<k><p>
+Kiriwo for us,
+after all...<k><p>
+You can pick
+first!<k><p>
+<f haruka_n>
+No, it's fine.<k><p>
+I don't need
+one.<k><p>
+I'll give both
+of them to<k><p>
+<pl>!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n>
+Huh! Why!? You
+wanted them so<k><p>
+badly!?<k><p>
+<f3d_ca>
+<f3d 0 haruka_01><f3d_tr 0><f3d_i 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f haruka_n>
+Winning the
+championship was<k><p>
+all thanks to
+you, <pl>...<k><p>
+That's my way of
+saying "thank<k><p>
+you"!<f3d_o 0><f3d_i 1><k><p>
+<f satoru_n>!!!<k><p>
+<jump sc8_9_msg_04>
+
+=== sc8_9_msg_04
+<f3d 0 kiriwo_01><f3d_tl 0><f3d_i 0>
+<f kiriwo_n><f3d_wa>
+Ah, that's
+right!<k><p>
+There's one more
+card each I<k><p>
+wanted to give
+you.<k><p>
+<excmd show_card_lb 0 3 4 0>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+What? This says
+Black Master...<k><p>
+<f satoru_n><f3d_wa>
+Mine says
+White Master...<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+That's kind of
+like a written<k><p>
+challenge from
+me.<k><p>
+Bring it and
+come see me<k><p>
+again<k><p>
+sometime.<k><p>
+<excmd close_card>
+See you... Let's
+meet again!<k><p><f3d_o 0><f3d_wa><bgm_stop slow>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>???<k><p>
+<f satoru_n><f3d_wa>???<k><p><fo_a 180><fw>

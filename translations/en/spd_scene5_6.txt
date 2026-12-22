@@ -1,0 +1,81 @@
+=== sc5_6_msg_01
+<bgm 125 slow>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+Finally, the
+last one, huh. I<k><p>
+wonder what kind
+of person.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Whoever it is,
+<se 13>I'll definitely<k><p>
+beat them!<k><p>
+The club's
+founding is on<k><p>
+the line! Watch
+me, Vice<k><p>
+Principal!<k><p><bgm_stop normal>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa><bgm 121 0>
+Good day to you.<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_16><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_n><f3d_p 2 -1><f3d_tr 2>
+<f satoru_n><f3d_wa><se 26>
+!!!<k><p>
+<f haruka_n>
+!!!<k><p>
+<f satoru_n>Y-you are,
+Kyo...<k><p>
+<f3d_o 1><f3d_i 2>
+<f haruka_n>Shh! <pl>,
+stay quiet!<k><p>
+<f3d_of 1><f3d_of 2>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+I am the third
+tough opponent.<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Third tough
+opponent, more<k><p>
+like Kyo...<k><p>
+<f haruka_n>Shh!<k><p>
+I don't really
+get it, but<k><p>
+let's<k><p>
+pretend we don't
+notice, for the<k><p>
+mood.<k><p>
+<j sc5_6_msg_02>
+
+=== sc5_6_msg_02
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 kyoutou_03><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+She is the last
+tough opponent.<k><p>
+If you can
+defeat her, the<k><p>
+club<k><p>
+will be founded.<k><p>
+I'll warn you,
+she's strong.<k><p>
+<f3d_of 1>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+So it's a direct
+showdown! I<k><p>
+won't<k><p>
+lose!<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+Direct showdown?
+What are you<k><p>
+talking about?<k><p>
+Someone like you
+could never beat<k><p>
+me!<k><p>
+<bgm_stop normal>

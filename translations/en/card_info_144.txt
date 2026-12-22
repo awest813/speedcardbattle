@@ -1,0 +1,14 @@
+=== c_bat_hlp_144
+A legendary dragon that
+has protected this star
+since long before
+humanity was born. Proud
+of the oldest history
+and foremost combat
+ability among dragons,
+its deadly flame "Mekido
+Flame" can deeply wound
+even a god.
+
+=== c_alias_hlp_144
+Dragon of Myth

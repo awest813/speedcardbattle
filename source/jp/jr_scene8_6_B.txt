@@ -1,0 +1,39 @@
+# jr_scene8_6_B.txt: 1 entries, 223 Japanese chars
+
+=== sc8_6_B_msg_01
+<bgm 115 0>
+<f3d 0 satoru_05><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>負けた…<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>？？？<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ワリぃ、ハルカ…
+すまないけど<k>
+あいつのこと
+幸せにしてやってくれ<k><p>
+あいつ、そんなに
+悪いヤツじゃないと思うんだ<k><p>
+多分
+お姫様だっことかしてくれるぞ<k><p>
+<f3d 0 haruka_n><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa><bgm_stop 0>何言ってんの？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>え？<k><p><bgm 96 slow>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 haruka_12><f3d_p 2 1><f3d_tl 2>
+<f3d 3 haruka_06><f3d_p 3 1><f3d_tl 3>
+<f haruka_n><f3d_wa>まだ試合始まってないじゃん<k><p>
+なんでもう
+負けた気になってんの？<k><p>
+<f satoru_n><f3d_wa>あれ？<k><p>
+<f3d_of 0><f3d_on 2>
+<f haruka_n><f3d_wa><shake 10>ちょっと！<k>
+<shake 10>そんなんでほんとに勝てるの！？<k><p>
+<shake 10>負けは無いんだからね！？
+<shake 10>許されないんだからね！？<k><p>
+<f satoru_n><f3d_wa>おかしーなー
+俺、夢見てたのか？<k><p>
+<f3d_of 2><f3d_on 3>
+<f haruka_n><f3d_wa>………絶対に勝ちなさいよ！？<k><p><bgm_stop normal>
+

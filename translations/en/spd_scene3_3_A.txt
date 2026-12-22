@@ -1,0 +1,31 @@
+=== sc3_3_A_msg_01
+<f3d 0 makoto_01><f3d_i 0><f3d_tr 0>
+<f3d 1 makoto_04><f3d_tr 1>
+<f3d 2 makoto_05><f3d_tr 2>
+<f makoto_n><f3d_wa><se 31>
+Whoa, I lost...<k><p>
+<bgm 109 0>
+<f3d_o 0><f3d_i 1><f3d_wa>
+But somehow, I
+feel pretty<k><p>
+good.<k><p>
+Card Hero is fun
+when you win,<k><p>
+and<f3d_o 1><f3d_i 2> it's fun
+even when you<k><p>
+lose!<k><p>
+<f3d_of 2>
+<f3d 0 haruka_05><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+Right!? Then
+you'll become a<k><p>
+member, right?<k><p>
+<f3d 0 makoto_05><f3d_i 0><f3d_tr 0><f makoto_n><f3d_wa>
+<se 33>Of course! Thank
+you for having<k><p>
+me!<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f satoru_n><f3d_wa>
+<se 12>
+All right!!
+Got one!!<k><p>

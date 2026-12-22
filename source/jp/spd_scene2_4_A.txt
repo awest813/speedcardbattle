@@ -1,0 +1,221 @@
+# spd_scene2_4_A.txt: 8 entries, 1055 Japanese chars
+
+=== sc2_4_A_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+か、勝った…
+<pl>が勝った…<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+す、すごい…っ
+すごいじゃん！<pl>！<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_03><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+おめでとう<excmd show_card_p 0 76 0>
+約束のレアカードだよ<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_B_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+な、何…？
+今の試合…<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+２人とも真面目に戦ったの！？<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+結果は僕の勝ちだったけど
+君はじゅうぶん僕を追いつめた<k><p>
+カードはあげるよ<k><excmd show_card_p 0 76 0>
+はい、どうぞ<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_C_msg_01
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+な、何…？
+今の試合…<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 haruka_06><f3d_ri 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -1><f3d_tl 1>
+<f haruka_n><f3d_wa>
+２人とも真面目に戦ったの！？<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d_of 1>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>
+結果は引き分けだったけど
+カードはあげるよ<k><excmd show_card_p 0 76 0>
+はい、どうぞ<k><p>
+<j_c sc2_4_A_msg_01_02>
+
+=== sc2_4_A_msg_01_02
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_12><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_02><f3d_i 2><f3d_p 2 -1><f3d_tl 2>
+<f3d 3 satoru_14><f3d_p 3 -1><f3d_tl 3>
+<f haruka_n><f3d_wa><se 12>
+あ、ありがとう！<k><p><f3d_of 0><f3d_on 1>
+ちょっと
+どうしたの<pl>！<k><p>
+もっと喜びなさいよ！<k><p>
+<f satoru_n><f3d_wa><bgm_stop 0>どうしてだ<excmd close_card><k><p>
+<f3d_ca>
+<f3d 0 haruka_16><f3d_on 0><f3d_tl 0>
+<f haruka_n><f3d_wa><se 32>へっ！？<k><p>
+<f3d 0 satoru_02><f3d_on 0><f3d_tl 0>
+<f satoru_n><f3d_wa><bgm 74 0>どうして手を抜いたんだ<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>…抜いてないよ<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>バカにしやがって…<k><p>
+<f3d 0 kiriwo_n><f3d_i 0><f3d_tr 0>
+<f kiriwo_n><f3d_wa>カード…いらないのか？<k><p>
+<f3d 0 satoru_14><f3d_on 0><f3d_tl 0>
+<se 25>
+<f satoru_n><f3d_wa>こんなもん受けとれっか！！！<k><p>
+<f3d 0 haruka_06><f3d_on 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+<shake 20>あーっ！<k>
+なんてことすんのーーーっ！？<k><p>
+<shake 20><pl>のバカーっ！！！<k><p><fo_a 90><fw>
+<j sc2_4_A_msg_01_03>
+
+=== sc2_4_A_msg_01_03
+<f_of><f3d_oa><f3d_wa><win_off><fo_m vf><fw><f3d_ca>
+<bgoff_sub><excmd bgload_sub vw_08 3><fi_a 60><fw>
+<f satoru_n><win_on>
+クソッ…！こっちは
+真剣勝負のつもりだったのに…<k><p>
+手を抜いても俺には
+わからないとでも思ったのか！<k><p>
+<f haruka_n>
+<pl>
+落ち着いて！！！<k><p>
+<f satoru_n>
+最低だ！
+お前は最低だ！<k><p>
+<f haruka_n>
+<shake 10>ちょっと！
+なんてこと言うの！？<k><p>
+失礼にも程があるよ！！！<k><p>
+もう行くよ！！！<k><p>
+<f satoru_n><f3d_wa>ちょ…っ！
+おいっ…はなせよっ！<k><p>
+<f haruka_n><f3d_wa>
+キリヲ君、さよなら！
+ごめんね！<k><p><se 34>
+<f kiriwo_n><f3d_wa>………………<k><p><win_off>
+<bgm_stop 240><fout_all 240>
+<fwait>
+<excmd bgoff_sub vw_08 0>
+<bg_main bg_05>
+<bg_sub cardhero>
+<j sc2_4_A_msg_02>
+
+=== sc2_4_A_msg_02
+<fi_a 30><fw>
+<f3d 0 satoru_02><f3d_i 0><f3d_p 0 1><f3d_tr 0><wf 60>
+<f3d 1 haruka_12><f3d_li 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><win_on><f3d_wa>
+<shake 10>もうっ！<k><p>
+初対面の人相手に
+怒鳴るなんて信じられない！<k><p>
+<f satoru_n><f3d_wa>
+わりぃ…
+つい熱くなった<k><p>
+<f3d_of 1>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+キリヲ君が手を抜いてるのは
+私にもなんとなくわかったけど<k>
+だからって、そこまで怒らなくても
+いいんじゃないの？<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+俺はゲームで手を抜くヤツが
+一番嫌いなんだ<k><p>
+だってそれって心の中で
+相手をバカにしてるってことだろ？<k><p>
+そんなの許せねぇよ！<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>ふ～ん<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>………<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+なんか…くやしいね…
+このままじゃ…<k><p>
+もう１回
+本気で戦ってもらいに行く？<k><p>
+<f3d 0 satoru_02><f3d_on 0><f3d_tr 0>
+<f satoru_n>
+冗談だろ！？<k><p>
+本気でお願いしますなんて
+言いにいくヤツがいるかよ！<k><p>
+カッコ悪い！<k><p>
+<j sc2_4_A_msg_03>
+
+=== sc2_4_A_msg_03
+
+<f3d 0 haruka_02><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_16><f3d_tr 1>
+<f haruka_n><f3d_wa><wf 30><f3d_of 0><f3d_on 1><se 26>あ！<k><p><f3d_ca>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>ん？<f3d_o 0><f3d_i 1><wf 30><k><p>
+<f3d_of 1>
+<f3d 0 haruka_16><f3d_on 0><f3d_tr 0>
+<f3d 1 haruka_06><f3d_tr 1>
+<f3d 2 haruka_05><f3d_tr 2>
+<f haruka_n><f3d_wa><se 19><color 1>全国大会！<color 0><k><p>
+<f satoru_n><f3d_wa><se 32>？？？<k><p>
+<f haruka_n>全国大会に出ればいいんだ！！！<k><p>
+<f3d_o 0><f3d_i 1>キリヲ君<k>
+全国大会に出るって
+テレビで言ってた！<k><p>
+<pl>も全国大会に出て
+キリヲ君と闘えばいいじゃん！<k><p>
+全国大会なら、キリヲ君も
+手を抜いたりしないでしょ！？<k><p>
+<j sc2_4_A_msg_04>
+
+=== sc2_4_A_msg_04
+<f3d 0 satoru_n><f3d_i 0><f3d_tl 0><f3d 1 satoru_03><f3d_tl 1>
+<f satoru_n><f3d_wa>
+全国大会…<k><p><f3d_of 1>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f3d 1 haruka_03><f3d_tr 1>
+<f3d 2 haruka_11><f3d_tr 2>
+<f haruka_n><f3d_wa>そうだよそうだよ！<k><p>
+このクヤシさを<k>
+全国大会の決勝で<f3d_of 0><f3d_on 2><shake><se 16>ぶつけようよ！<k><p>
+<f3d_o 2><f3d_i 1><f3d_wa>
+はい、出場決定ー<se 12>！！！<k><p>
+<f3d_o 1><f3d_i 0><f3d_wa>
+私、家に帰ったら
+事務局に電話してみるね！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tl 0>
+<f3d 1 satoru_03><f3d_tl 1>
+<f satoru_n>
+そ、そうだな…
+出てみるか<k><p>
+じゃ<k><f3d_o 0><f3d_i 1>
+電話の結果がどうだったか
+また連絡してくれよ！<k><p>
+<f haruka_n>
+オッケーオッケー
+まかせて！<k><p><f3d_oa><f3d_wa>
+<bgm_stop normal>

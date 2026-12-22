@@ -1,0 +1,156 @@
+# spd_scene1_1.txt: 6 entries, 824 Japanese chars
+
+=== sc1_1_msg_01
+<wf 30><fi_m 0><fw><sof>
+<center>これで終わりだ…<wf 40><p>
+<center>サンダー！！！<se 49><wf 120>
+<win_off><p>
+<fo_m vf><fw>
+<excmd bgoff_sub vw_01 0>
+
+<excmd bgload_sub vw_02 0>
+<fi_m vf><fw>
+<f announcer_n><win_on>
+<l_l>手に汗にぎる白熱のバトル！<wf 90><p>
+この勝負の行方…
+はたしてどうなるのでしょうか！<wf 120><p>
+<win_off>
+<bg_sub cardhero><excmd bgoff_sub vw_02 0><son>
+<bgm_silent 25 vf><f3d 0 satoru_09><f3d_p 0 1><f3d 1 satoru_07><f3d_p 1 1><f3d_i 0><f satoru_1><f3d 2 announcer_01><f3d_i 2><f3d_p 2 -2><f3d_wa>
+<f3d_of 1>
+<win_on>
+（ん…バトル…？
+　誰だコイツは…何してんだ？）<k><p>
+<f haha_n>
+<pl>！<pl>！<k>
+いつまでテレビ見てるの！？
+遅刻しちゃうわよ！？<k><p>
+<f satoru_1>いや…でも今
+ちょっと気になるヤツが出てて…<k><p>
+<f haha_n>
+ほらほら早く！
+忘れ物ないわね？<k><p>
+<f satoru_1><f3d_of 0><f3d_on 1><f3d_wa>
+ちぇっ
+行ってきまーす<k><p><win_off><f3d_o 1><f3d_wa><fo_a 180><fw>
+
+=== sc1_1_msg_02
+<bgm 100 0>
+<f3d 0 haruka_07><f3d 1 haruka_10><f3d_ri 0>
+<f haruka_1><f3d_wa>
+<pl>ー
+おはよーっ<k><p>
+<f3d 0 satoru_08><f3d_i 0><f3d_tr 0><f satoru_1><f3d_wa>
+お、ハルカ
+おーっす<k><p>
+<f3d 0 haruka_07><f3d_i 0><f3d_tl 0><f haruka_1><f3d_wa>
+ねぇねぇ
+今朝のテレビ見た？<k>
+部長のキリヲ君
+カッコよかったよね～<k><p>
+<f satoru_1>
+あ
+もしかしてさっきの…<k><p>
+<f haruka_1>
+<f3d_o 0><f3d_i 1><f3d_wa>
+そうそう
+<color 1>カード<se 19>ヒーロー！<color 0><k><p>
+<f satoru_1>
+ん…？
+かーどひーろー？<k><p>
+<jump sc1_1_msg_03>
+
+=== sc1_1_msg_03
+<f3d 0 satoru_09><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 haruka_07><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 haruka_10><f3d_tl 2><f3d_p 2 2>
+<f haruka_1><f3d_wa>
+あれ？
+テレビ見てたんじゃなかったの？<k><p>
+<f3d_o 1><f3d_i 2><f3d_wa>
+カードヒーローっていう
+カードゲーム！<k><p>
+知らない？<k><p>
+今、すごい
+話題になってるんだよ！<k><p>
+<f satoru_1>
+そうなの？<k><p>
+<f3d_oa><f3d_wa><win_off><fo_m f><fw>
+<excmd bgload_sub vw_03 0>
+<fi_m 60><fw>
+<l_l><f haruka_1><wf 30><win_on>
+じゃーん！！！
+これがそのカードでーす！！！<k><p>
+<f satoru_1>
+へー
+すごいねー<k><p>
+<jump sc1_1_msg_04>
+
+=== sc1_1_msg_04
+<f haruka_1>
+今朝、テレビに出てた子
+キリヲ君っていうんだけどね<k><p>
+ナントそのキリヲ君！<k><p>
+国内で初めて、自分の学校に<k>
+<se 33>カードヒーロー部を
+作ったんだってー！<k><p>
+<f satoru_1>ほう<k><p>
+<f haruka_1>
+「面白いゲームを
+　友達に広めたい！」<k><p>
+そこまでは
+私も考えると思うの！<k><p>
+でもさ、そのために
+学校に部を作っちゃおうってのは<k>
+普通には出てこない
+発想だなーって思わない！？<k><p>
+<f satoru_1>
+うん…思う<k><p>
+<j sc1_1_msg_04_02>
+
+=== sc1_1_msg_04_02
+<f haruka_1>
+ちょっと前に、その特集番組が
+あったんだけどー<k><p>
+放送直後から、テレビ局には
+問い合わせの電話が殺到だって！<k><p>
+全国のみんなが
+キリヲ君のマネして<k>
+各地にカードヒーロー部を
+作り始めたっていうんだから<k><p>
+すごいよねー！<k><p>
+<f satoru_1>
+すごーい<k><p>
+<f haruka_1>
+でー！<k>
+こんどーついにー<k><p>
+<shake 10><se 19>全国大会が
+開かれることになったんだってー！<k><p>
+優勝候補は
+やっぱりキリヲ君らしいよ！<k><p>
+<f satoru_1>
+へー
+そうなんだー<k><p><win_off><wf 40>
+<excmd bgoff_sub vw_03 3>
+<jump sc1_1_msg_05>
+
+=== sc1_1_msg_05
+<f3d 0 haruka_10><f3d 1 haruka_09><f3d 2 haruka_07><f3d_i 0><f3d_t 0><f haruka_1><f3d_wa><win_on>
+でね、でね、
+私、思ったんだけどー<k><p><win_off>
+<bgm_set_silent_vol 0>
+<se 10><se_w 180>
+<l_l><win_on>
+………<k><p>
+<f sensei_n>ほらー
+みんな席につけー<k><p>
+<f haruka_1>
+<f3d_o 0><f3d_i 1><f3d_wa>
+えーっ！？
+せっかくいいとこだったのにー<k><p>
+<f3d_o 0><f3d_i 2><f3d_wa>
+<pl>
+この続きは放課後ね<k><p><f3d_oa><f3d_wa>
+<f3d 0 satoru_09><f3d_i 0><f3d_t 0><f satoru_1><f3d_wa>
+お、おう<k><p><win_off><fo_a 120><fw>
+<bgm_stop 120>

@@ -1,0 +1,12 @@
+=== c_bat_hlp_031
+A merciless warrior who
+hides in darkness and
+lives by assassination.
+No emotion can be read
+from his mask. He simply
+does his job quietly,
+then vanishes without a
+sound.
+
+=== c_alias_hlp_031
+Assassin of Darkness

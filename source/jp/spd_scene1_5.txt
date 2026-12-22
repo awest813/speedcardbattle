@@ -1,0 +1,97 @@
+# spd_scene1_5.txt: 5 entries, 541 Japanese chars
+
+=== sc1_5_msg_01
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa>
+おや、初めてみる顔だねぇ。<k>
+いらっしゃい。<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_01><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+こんにちは～<k><p>
+<f satoru_n>こんにちは<k><p>
+<f3d_oa><f3d_wa>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+何を買いに来たのかな？<k><p><f3d_of 0><f3d_wa>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 19>カードヒーローを始めたんで
+新しいカードを見に来ましたぁ！<k><p><f3d_of 0><f3d_wa>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+お！君たちも
+カードヒーローを始めたんだね？<k><p>
+最近すごく
+問い合わせが多いんだよ。<k><p>
+どれどれ<k>
+どんなカードを持っているのか
+見せてごらん。<k><p><f3d_of 0><f3d_wa>
+<jump sc1_5_msg_02>
+
+=== sc1_5_msg_02
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+はい、これです！<k><p><f3d_oa><f3d_wa>
+<excmd show_card 132 132 132>
+<f3d 0 tencho_n><f3d_i 0><f3d_t 0><f tencho_n><f3d_wa>
+<cd 132>が３枚に<k><p>
+<excmd close_card>
+<excmd show_card 0 1 0>
+<cd 1>が１枚…<k><p>
+<excmd close_card>
+<color 1><se 33>後衛モンスター<color 0>が
+１枚も無いじゃないか。<k><p>
+始めたばっかりとはいえ
+これはひどいな。<k><p>
+はっはっはっ！<k><p>
+<f satoru_n>コウエイモンスターって
+なんですか？<k><p>
+<f tencho_n>後衛モンスターって
+いうのはね<k>
+<color 1>後ろに置かれて活躍する
+モンスター<color 0>のことだよ。<k><p>
+
+<j sc1_5_msg_02_02>
+
+=== sc1_5_msg_02_02
+<bgm_silent 30 60>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n>
+後ろに置かれて活躍する…<k><p>
+そういえば<cd 132>は<k>
+後ろにいても
+何もできなかったなぁ…<k><p>
+<f3d_of 0><f3d_on 1>
+ひたすら
+待機してたもんなぁ…<k><p><bgm_silent 100 60>
+<jump sc1_5_msg_02_03>
+
+=== sc1_5_msg_02_03
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n>たとえば、これ。<k><p>
+<excmd show_card 0 17 0>
+後衛モンスターの代表格
+「<cd 17>」だ。<k><p>
+<f3d_ca><win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<j sc1_5_msg_03>
+
+=== sc1_5_msg_03
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><win_on>
+試しに<cd 17>を入れたデッキで
+バトルをしてみるかい？<k><p>
+<f haruka_n>うん、するする！<k><p>
+<f tencho_n>よ～し！<k>
+それじゃあ…特別に
+勝った方には…<k><p>
+<excmd show_cardpack 1><f3d_oa><f3d_wa>
+<f tencho_n><se 13>これをひかせてあげよう！
+３枚１組のカードのパックだ！<k><p>
+<se 12>
+<f haruka_n><shake 10>
+３枚も入ってるのー！？<k><p>
+<f satoru_n><shake 10>
+そりゃすげぇな！
+絶対負けらんねぇぜ！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tｌ 0><f tencho_n><f3d_wa>
+はっはっは！
+頑張っておくれよ。<k><p>
+<excmd close_cardpack>
+<f tencho_n>では、始めようか。<k>
+いくよ！バトルスタート！<k><se 36><p>

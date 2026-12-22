@@ -1,0 +1,248 @@
+# spd_scene3_2.txt: 12 entries, 1146 Japanese chars
+
+=== sc3_2_msg_01
+<bgm 109 normal>
+<f3d 1 satoru_01><f3d_li 1><f3d_p 1 1><f3d_tr 1><wf 18><f3d_tl 1><f3d_wf 6>
+<f3d 0 haruka_01><f3d_li 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 2 satoru_03><f3d_p 2 1><f3d_tl 2><f haruka_n>
+<f3d 3 satoru_01><f3d_p 3 1><f3d_tr 3><f3d_wa><se 19>
+<color 1><se 33>５人<color 0>だって！<k>
+私と、<pl>と
+一条先輩で３人だから<k><p>
+あと<color 1>２人<color 0>！<k>
+<color 1>２人<color 0>集めなきゃ！<k><p>
+<f3d_o 1><f3d_i 2><f satoru_n><f3d_wa>
+よし！
+校内を探して回ろう！<k><p>
+<f3d 4 haruka_n><f3d_p 4 -1><f3d_tl 4><bgm_stop 0><se 13>
+<f_nm_hat><shake><center>ちょーっと待ちたまえキミ達！<k><p>
+<f3d_o 0><f3d_i 4><f3d_wa>
+<f haruka_n><l_l><se 32>はいっ！？<k><p>
+<f3d_oa><f3d_wa>
+<bgm 118 0>
+<f3d 0 tokita_05><f3d_tr 0><f3d 1 tokita_n><f3d_tr 1><f3d 2 tokita_03><f3d_tr 2><f3d_wa>
+<f_hat tokita_n><f3d_i 1><wf 60><f3d_o 1><f3d_i 0>ふっ…
+あー、話は全部聞いていたよ<k><p>
+<f3d_o 0><f3d_i 1><f3d_wa>
+新しい部を
+作るそうじゃないか<k><p>
+<f3d_of 1><f3d_on 2>
+そういうことなら、このボクが
+部長をひきうけてやってもいいけど<k><p>
+<f3d_ca>
+<f3d 2 tokita_03><f3d_p 2 -2><f3d_tr 2>
+<f3d 0 haruka_n><f3d_p 0 2><f3d_tl 0>
+<f3d 1 haruka_01><f3d_p 1 2><f3d_tl 1>
+<f3d 3 tokita_02><f3d_p 3 -2><f3d_tr 3><f3d_i 2><f3d_i 0><f haruka_n><f3d_wa>
+え？
+あ…、ごめんなさい<k><p>
+<f3d_of 0><f3d_on 1>
+私達、急いでるので！<k><p>
+<bgm_stop normal>
+<f3d_tr 1><f3d_ro 1><se 34>
+<f3d_o 2><f3d_i 3><f3d_wa>
+<f_hat tokita_n>あ、あ、ちょっと…<wf 30><k><p><win_off><fo_m 90><fw>
+<j sc3_2_msg_02>
+
+=== sc3_2_msg_02
+<wf 120>
+<bg_main bg_02>
+<fin_main 120><fw>
+<wf 60>
+<f3d 0 haruka_02><f3d_i 0><f3d_tl 0>
+<f haruka_n><win_on><f3d_wa>
+はぁ…<k><p>
+<f3d 0 haruka_02><f3d_i 0><f3d_p 0 -1>
+<f3d 1 haruka_02><f3d_p 1 -1><f3d_tr 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 1><f3d_tr 2>
+<f3d 3 satoru_n><f3d_p 3 1><f3d_tl 3><f satoru_n><f3d_wa>
+なかなか<f3d_o 2><f3d_i 3>見つからないな<k><p>
+<f haruka_n>１年の教室も<f3d_o 0><f3d_i 1>まわってみる？<k><p>
+<win_off>
+<fout_main 60><fwait>
+<j sc3_2_msg_03>
+
+=== sc3_2_msg_03
+<bg_main bg_10>
+<fin_main 60><fw>
+<wf 60><f3d 0 haruka_16><f3d_i 0><f3d_tl 0>
+<win_on><f haruka_n><f3d_wa>
+<se 19>あ…！<k><p>
+<f3d 0 satoru_n><f3d_i 0><f satoru_n><f3d_wa>
+？<k><p><win_off><fo_m 30><f3d_ca>
+<excmd bgload_sub vw_21 0><fi_m 30>
+<f haruka_n><f3d_wa><wf 30><win_on>
+<pl>
+ちょっと、見て見て！<k><p>
+あそこ！<k><p>
+１人でカード並べて
+なんかやってる子発見！<k><p>
+<f3d_o 1><f3d_i 3><f satoru_n><f3d_wa>
+ほんとだ<k><p>
+<f3d_o 0><f3d_i 2><f haruka_n><f3d_wa>
+ここからじゃよくわかんないけど
+あれはカードヒーローとみた！<k><p>
+私、声かけてくる！<k><p>
+<win_off><fo_m 90><se 34><fw>
+<bg_main bg_11>
+<excmd bgoff_sub vw_21 3>
+<fin_main 15>
+<j sc3_2_msg_04>
+
+=== sc3_2_msg_04
+<f3d 0 haruka_03><f3d_ri 0><f3d_tl 0>
+<f haruka_n><f3d_wa><win_on>
+ねぇねぇ、そこの君ぃ
+なにやってるの？<k><p>
+<f3d 0 makoto_03><f3d_i 0><f_hat makoto_n><f3d_tr 0><f3d_wa><se 26>
+<bgm 119 0>………！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f haruka_n><f3d_tl 0><f3d_wa>
+あ、やっぱり
+カードヒーローだ！<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f_hat makoto_n><f3d_wa><se 32>
+な…なんですか？<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_p 0 -2>
+<f3d 1 haruka_01><f3d_i 1><f3d_tl 1><f3d_p 1 1>
+<f3d 2 satoru_01><f3d_ri 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 makoto_02><f3d_p 3 -2><f3d_tr 3>
+<f satoru_n><f3d_wa>
+君もカードヒーロー
+やってるんだね<k><p>
+１人でやってるの？<k><p>
+<f_hat makoto_n>は、はい…<k><p>
+カードのデザインが好きで
+いっぱい買ってきたんですけど<k><p>
+<sof><s 4>ボク…<f3d_o 0><f3d_i 3>その…<s 6>対戦する友達が
+いないんです…<k><p><s -1><son>
+<j sc3_2_msg_05>
+
+=== sc3_2_msg_05
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+そっか
+君、名前はなんていうの？<k><p>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f makoto_n><f3d_wa>
+ボクですか？<k><p>
+マコトです。
+小山内真です。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tl 0>
+<f3d 1 haruka_05><f3d_tl 1><f haruka_n><f3d_wa>
+そう！<k>
+そういうことならマコト君<k>
+<f3d_o 0><f3d_i 1><f3d_wa>
+是非カードヒーロー部の部員に
+なってよ！ね☆<k><p>
+<f3d_of 1>
+<f3d 0 makoto_03><f3d_i 0><f3d_tr 0><f makoto_n><f3d_wa><se 26>
+カードヒーロー部！？
+そんなのあるんですか！？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f satoru_n><f3d_wa>
+まだないけどな…<k>
+君が部員になってくれたら
+できるかも知れないんだ！<k><p>
+<f3d_of 1>
+<f3d 0 makoto_05><f3d_i 0><f3d_tr 0>
+<f3d 1 makoto_n><f3d_tr 1>
+<f3d 2 makoto_02><f3d_tr 2><f makoto_n><f3d_wa>
+は、入りたいっ！<k>
+入りたい<f3d_o 0><f3d_i 1><s 8>…けど…<k><p><s -1>
+<f haruka_n>けど？<k><p>
+<f3d_o 1><f3d_i 2>
+<f makoto_n><s 6>ボク、自信ないんです…
+人と戦ったことがないから…<k><p><s -1>
+<f3d_of 2>
+<f3d 0 haruka_05><f3d_i 0><f3d_tl 0>
+<f haruka_n><f3d_wa>
+お！<k>
+じゃ、今から
+私とバトってみる！？<k><p>
+それで自信がついたら
+入るってことで、どう？<k><p>
+<f3d 0 makoto_n><f3d_i 0><f3d_tr 0><f3d_wa>
+<f makoto_n>は、はい…<k><p>
+<bgm_stop normal>
+<f haruka_n>よーし！
+それじゃ、バトルスタート！<k><p>
+
+=== sc3_2_msg_06_01
+<f haruka_n>ごめんね、マコト君
+私の勝ち決定みたい<k><p>
+
+
+=== sc3_2_msg_06_02
+<f haruka_n>な、なに？
+ソイツ…<k><p>
+見たことないんだけど…！<k><p>
+<f makoto_n>あ、すみません。
+<cd 6>です。<k><p>
+<f haruka_n><cd 6>って何！？<k><p>
+
+=== sc3_2_msg_06
+<f haruka_n><se 26><shake 10>ウソっ！
+攻撃が貫通した！？<k><p>
+<f makoto_n><cd 6>は
+貫通攻撃ができるんです。<k><p>
+<f haruka_n><se 21><shake 10>なんですってぇ！？<k><p>
+
+
+=== sc3_2_msg_07
+<f3d 0 haruka_16><f3d_i 0><f3d_tl 0><f haruka_n><f3d_wa>
+<s 8>ま…<se 31>負けちゃった…<k><p><s -1>
+<bgm 119 normal>
+<f3d 0 makoto_05><f3d_i 0><f3d_tr 0><f3d_wa>
+<f makoto_n><se 12>ありがとうございます！<k><p>
+ボク
+なんかすごく自信つきました！<k><p>
+<f3d 0 haruka_04><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_n><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 1><f3d_tl 2>
+<f3d_li 0><f3d_i 1>
+<f haruka_n><pl>、私が負けたのは<k>
+マコト君に自信をつけさせる
+ためだったんだからね！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>うん…わかってる<k><p>
+<f3d_of 2>
+<f3d 0 makoto_05><f3d_i 0><f makoto_n><f3d_wa>
+ボク、<cd 6>が好きで
+いっぱい持ってるんです！<k><p>
+よかったら
+２人にあげますよ！<k><p>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 1><f3d_tl 1><f3d_wa>
+<f haruka_n>え、ホント！？<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<excmd show_card 0 6 0>
+<center><color 2><se 14><cd 6>をＧＥＴした！<color 0><k><p>
+<win_off>
+<excmd cardinfo3 1>
+<excmd close_card>
+<j sc3_2_msg_08>
+
+=== sc3_2_msg_08
+<l_l>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa><win_on>
+貫通攻撃かー！<k>
+いいカードくれてありがとな！<k><p>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 satoru_03><f3d_p 3 3><f3d_tl 3><f3d_wa>
+<f makoto_n>そのかわり、今度は
+<cd 6>を入れたデッキで<k>
+もう一度、ボクと
+バトルしてもらえませんか？<k><p>
+<f3d_o 2><f3d_i 3>
+<bgm_stop normal>
+<f satoru_n>よしっ！
+じゃ、今度は俺が相手だ！<k><p>
+
+=== sc3_2_msg_09_01
+エル・ソルを
+デッキに入れてください。
+
+=== dedit_unable_exit
+エル・ソルをデッキに入れてください。

@@ -1,0 +1,42 @@
+=== sc5_7_B_msg_01
+<bgm 125 slow>
+<f3d 0 satoru_13><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 31>
+Ugh... I-I
+lost...<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+W-well, that's
+the natural<k><p>
+result.<k><p>
+<f3d 0 haruka_02><f3d_tr 0><f3d_i 0>
+<f haruka_n><f3d_wa>
+<pl>, are you
+okay? Can you<k><p>
+win?<k><p>
+<f satoru_n>
+I-I can win...
+someday.<k><p>
+<f haruka_n><f3d_wa>
+Aren't you still
+keeping<k><p>
+Spartacus or
+something<k><p>
+in your deck!?<k><p>
+<f satoru_n>
+Shut up!<k><p>
+Even if it is in
+there,<k><p>
+that's
+my battle style!<k><p>
+Don't butt in!<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+So, one more
+time, please!<k><p>
+<f3d 0 kyoutou_03><f3d_i 0><f3d_tl 0>
+<f_hat kamen_n><f3d_wa>
+Come at me as
+many times as<k><p>
+you<k><p>
+like.<k><p><bgm_stop normal>

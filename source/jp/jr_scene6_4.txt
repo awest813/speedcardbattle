@@ -1,0 +1,437 @@
+# jr_scene6_4.txt: 19 entries, 2343 Japanese chars
+
+=== sc6_4_msg_01
+<bgm 102 0>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>やあ、いらっしゃい！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa>こんにちは～<k><p>
+<f satoru_n><f3d_wa>こんにちは<k><p>
+<f tencho_n><f3d_wa>今日はどうしたのかな？<k><p>
+<f3d_of 1>
+<f3d 0 haruka_05><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+あのね、店長さん<k><p>
+私達
+ジュニアルールを覚えたんですー！<k><p>
+ジュニアルールで使える
+新しいカード見せてください！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><se 26>
+ほほーっ！どうしてまた
+ジュニアルールを始めたんだい？<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+ふふふっ
+私達…、ね、<pl>！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+へへっ
+<se 19>全国大会に出るんです！<k><p>
+<jump sc6_4_msg_02>
+
+=== sc6_4_msg_02
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><se 26>
+ナニ！？
+全国大会！？<k><p>
+<f haruka_n><f3d_wa>へへへへへ<k><p>
+<f tencho_n><f3d_wa>
+そりゃすごい！！！<k><p>
+うちの店の常連さんから
+優勝者が出たなんてことになったら<k><p>
+ますます商売繁盛だ！<k><p>
+はっはっは！
+応援するよ！<k><p>
+よ～し
+それじゃあ特別に<k>
+ジュニアルールで
+使えるカードが入ったパックを<k>
+ひかせて
+あげちゃおうじゃないか！<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa><se 12>
+ほんとですか！？
+やったぜ！！！<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<win_off>
+<f_of>
+<excmd lite_shop_mru 29 38 23>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<jump sc6_4_msg_03>
+
+=== sc6_4_msg_03
+<win_on><f3d 0 haruka_06><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa><bgm_stop normal><se 12>
+わーっ！！！
+見たことないカードだー！<k><p>
+どんなカードか
+教えてもらえますか？<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm 109 0>
+よし！
+では説明するよ。<k><p>
+まず、この<se 33><cd 23>。<k><p>
+カードに「<color 1>１Ｄ<color 0>」と
+書かれているだろう？<k><p>
+<f_of>
+<excmd show_card 0 23 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 17>
+<excmd close_card>
+<l_l><f haruka_n><f3d_wa><win_on>
+確かに書いてあった<k>
+「Ｄ」ってなんですか？<k><p>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n><f3d_wa>
+「Ｄ」はね
+<color 1>ダメージ<color 0>のＤだよ。<k><p>
+「１Ｄ」っていうのは<k>
+１ダメージを与える
+っていう意味なんだ。<k><p>
+<f satoru_n><f3d_wa>
+１ＰのＰと
+どう違うんですか？<k><p>
+<f tencho_n><f3d_wa>
+「Ｄ」のついたダメージ攻撃はね
+<color 1>確実にＨＰをけずる<color 0>攻撃なんだ。<k><p>
+<se 33>シールドでも防ぐことが
+できないんだよ。<k><p>
+<jump sc6_4_msg_04>
+
+=== sc6_4_msg_04
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 26>
+ん！<k>
+シールドでも…<k><p>
+マスターのシールドでもですか？<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+そう！<k><p>
+つまり<k>
+コイツをフィールドに出したら<k>
+<se 13>いきなりマスターに
+攻撃できてしまうということだ。<k><p>
+<f satoru_n><f3d_wa>
+へーっ！
+こえ～っ！<k><p>
+<f tencho_n><f3d_wa>
+しかも、コイツは
+攻撃がどこにでも届くからね！<k><p>
+かなり恐ろしいモンスターだよ。<k><p>
+ただしストーンを３つも使うから
+そう簡単には使えない！<k><p>
+そこだけ注意しておくれ。<k><p><f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+いや～っ！
+使ってみてぇな～っ！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm_stop normal>
+よし！<k><p>
+じゃあ、今から
+ちょっと練習してみよう！<k><p>
+
+
+=== sc6_4_msg_05
+
+<f tencho_n><f3d_wa>
+この状態から
+マスターを倒してごらん！<k><p>
+<f satoru_n><f3d_wa>
+マスターを倒すのか！
+よ～し！<k><p>
+
+
+=== sc6_4_msg_06
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+そうそう！
+そんな感じだよ！<k><p>
+じゃあ次は、<se 33><cd 29>
+いってみようか！<k><p>
+<excmd show_card 0 29 0>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 17>
+<excmd close_card>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<win_on>
+<cd 29>はその名の通り<k>
+<se 33>モンスターを瞬時に
+起こしてくれるカードなんだ！<k><p>
+<f satoru_n>
+瞬時に起こす…
+ということは<k>
+１ターン待たなくても
+いいってことですか！？<k><p>
+<f tencho_n>
+そうだよ！
+便利だろう？<k><p>
+ちなみにこれは
+ストーンを２コ使うマジックだ。<k><p>
+さっそくやってみよう！<k><p>
+<bgm_stop normal>
+
+
+=== sc6_4_msg_07
+<f tencho_n><f3d_wa>
+この状態から<k>
+<cd 1>をレベルアップ
+させてごらん！<k><p>
+<f satoru_n><f3d_wa>
+<cd 1>をレベルアップか…<k>
+<cd 1>がすぐ攻撃したら
+レベルアップできないから…<k><p>
+
+
+=== sc6_4_msg_08
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+お見事！<k><p>
+２問とも大正解だったご褒美に
+もう１パックひかせてあげよう！<k><p>
+<f satoru_n>
+うおー！！
+ほんとですかー！？<k><p>
+<f_of>
+<f3d_of 1>
+<f3d_of 0>
+<win_off>
+<f_of>
+<excmd lite_shop_mru 8 20 9>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<jump sc6_4_msg_08a>
+
+=== sc6_4_msg_08a
+<bgm 102 normal>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><win_on>
+お！
+<cd 9>が出たね！<k><p>
+ちょうどいい。<k><p>
+スーパーカードの<k>
+ジュニアルールでの効果について
+教えておこう。<k><p>
+<se 33>では行くよ！！<k><p><bgm_stop normal>
+
+
+=== sc6_4_msg_09
+<f tencho_n><f3d_wa>
+このターンで、<cd 9>を
+登場させてごらん！<k><p>
+<f satoru_n>
+んー…？<k><p>
+
+
+=== sc6_4_msg_09a
+<f tencho_n><f3d_wa><cd 9>が登場したね！<k><p>
+<f satoru_n><f3d_wa>
+うぉっ！<k><p>
+<se 32>あ、あれ？
+モンスターが吹き飛ばないな…<k><p>
+<f tencho_n><f3d_wa>
+そう。<k><p>
+ジュニアルールでは<k>
+スーパーカードで
+モンスターが登場しても<k>
+<se 33>敵のモンスターが全滅することは
+ないんだよ。<k><p>
+でもね<k>
+ジュニアルールでスーパーが
+登場することの意味は大きいぞ！<k><p>
+なんてったって
+マスターに<k>
+大ダメージを与えることが
+できるんだからね！<k><p>
+<f satoru_n><f3d_wa>
+そっか…！<k><p>
+えっと…ちなみに
+<cd 9>の攻撃力は…<k><p>
+<se 26><excmd ui_select 0 2>
+<excmd powanm_on 0 6><shake 10><color 1>６Ｐ<color 0>！？<k><p>
+ということは…！？<k><p>
+ちょっと<k>
+最後までやらせてもらっても
+いいですか？<k><p>
+
+=== sc6_4_msg_09b
+
+<f satoru_n><f3d_wa><se 13>
+うおーっ！！！
+マスターを一気に倒したぞ！！！<k><p>
+
+=== sc6_4_msg_10
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm 102 slow>
+新しいカードの使い方は
+大体わかってくれたかな？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f satoru_n><f3d_wa><se 19>はいっ！
+バッチリです！<k><p>
+<f haruka_n><f3d_wa>
+私も覚えました！<k><p>
+で、あのー<k><p>
+<f tencho_n>なんだい？<k><p>
+<f3d_of 1>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>私にもパックひかせてください<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+あ…<k><p>
+も、もちろん用意していたとも！<k><p>
+ほら、これだ！
+ちゃんと２パックあるよ！<k><p>
+<f haruka_n>
+わーい！
+さっそく開けてみよー<k><p>
+<j sc6_4_msg_10_02>
+
+=== sc6_4_msg_10_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tl 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f satoru_n><f3d_wa>何入ってた？<k><p>
+<f haruka_n><f3d_wa>教えない<k><p>
+<f3d_o 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+そうそう…<k>
+もうじき新しいシリーズを
+入荷する予定なんだ。<k><p>
+楽しみにしていてくれよ！<k><p>
+<f haruka_n><f3d_wa>
+へーっ！
+すごく楽しみにしてます！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tl 0>
+<f satoru_n><f3d_wa>
+よし！<k><p>
+んじゃ、さっそく
+帰って２人で特訓するか！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa><bgm_stop normal>
+<se 26>あ、そうかい！？<k><p>
+じゃ、ちょっとその前に<k>
+君達に<k>
+ジュニアルールで使う<k>
+デッキのことについて
+教えておこうかな。<k><p><bgm 109 normal>
+まず<k>
+ジュニアルールのデッキに入れる
+カードの枚数は<se 33><color 1>２０枚<color 0>。<k><p>
+<jump sc6_4_msg_11>
+
+=== sc6_4_msg_11
+<f3d 0 haruka_16><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+あ、あ、またメモんなきゃ…<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+いいかい？<k><p>
+<f haruka_n>
+２０、ま、い…
+はい！<k><p>
+<f tencho_n><f3d_wa>
+１つのデッキに入れられる
+同じカードは<se 33><color 1>３枚<color 0>までだよ。<k><p>
+<f haruka_n><f3d_wa>３、ま、い…<k><p>
+<f tencho_n><f3d_wa>
+それからね…これは
+難しい問題なんだけど<k><p>
+デッキに入れる<k>
+カードの種類の
+バランスがとっても重要なんだ。<k><p>
+<f satoru_n><f3d_wa><se 19>
+種類のバランス…ですか？<k><p>
+<f tencho_n><f3d_wa>
+うむ…。<k><p>
+これは
+バトル経験を積んでいくうちに<k>
+自分で見極めていくしか
+ないんだけどね…<k><p>
+一応、目安を言っておこう。<k><p>
+私のオススメは<k>
+<se 33>前衛が<color 1>９枚<color 0>、後衛が<color 1>５枚<color 0>、<k>
+マジック<color 1>５枚<color 0>、スーパー<color 1>１枚<color 0>だ。<k><p>
+<f haruka_n><f3d_wa>
+９…、５…、５…、１…、と<k>
+よし、書けた！<k><p><bgm_silent 60 normal>
+<fout_main 10>
+<fwait>
+<win_off>
+<f3d_of 0>
+<excmd bgload_main vw_11 3>
+<fin_main 10>
+<excmd touch>
+
+=== sc6_4_msg_12
+<fout_main 10>
+<fwait>
+<excmd bgload_main bg_04 3>
+<fin_main 10>
+<fwait>
+<win_on>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+いきなりジュニア用のデッキを
+作ってみなさいと言われても<k>
+最初のうちは
+迷ってしまうだろうから<k><p>
+とりあえずサンプルのデッキを
+作っておいてあげよう！<k><se 33><wf 60><p>
+<f tencho_n>
+よし、できたぞ！<k><p>
+カードを調整したかったら
+自由にいじっておくれ。<k><p>
+でもバランスは崩さないように
+注意するんだよ。<k><p>
+
+=== sc6_4_msg_13
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+それじゃあ<k>
+全国大会まで
+頑張って腕を磨いてくれよ！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><se 12>
+はい！
+ありがとうございます！<k><p>
+<f satoru_n>
+よし！
+行こうぜハルカ！<k><p>
+<f haruka_n><f3d_wa>うん！<k><p><bgm_stop normal>
+
+=== sc6_4_msg_14
+<fout_main 10>
+<fwait>
+<excmd bgload_main bg_04 3>
+<fin_main 10>
+<fwait>
+<win_on>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0><bgm_silent 100 normal>
+<f tencho_n><f3d_wa>
+それじゃあ<k>
+全国大会まで
+頑張って腕を磨いてくれよ！<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -1><f3d_tr 0>
+<f3d 1 satoru_03><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f haruka_n><f3d_wa><se 12>
+はい！
+ありがとうございます！<k><p>
+<f satoru_n>
+よし！
+行こうぜハルカ！<k><p>
+<f haruka_n><f3d_wa>うん！<k><p><f3d_oa><f3d_wa><bgm_stop normal>
+
+=== sc6_4_msg_err
+<w 30><f tencho_n>残念！
+もう一回挑戦しよう。<k><p>

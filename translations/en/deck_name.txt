@@ -1,0 +1,386 @@
+=== dn_sc1_12_ichijo
+I'm Serious! Deck
+
+=== dn_sc2_4_kiriwo
+Kiriwo LV1 Deck
+
+=== dn_sc3_3_makoto
+Smart Beam! Deck
+
+=== dn_sc3_5_tokita
+Blast Bomzo Deck
+
+=== dn_sc4_3_omakase
+Auto-Build Deck
+
+=== dn_sc5_3_komai
+Komai's Pride Deck
+
+=== dn_sc5_5_ika
+Squid Showdown Deck
+
+=== dn_sc5_7_kyoto
+Mystery Queen Deck
+
+=== dn_sc6_3_p
+Rental Deck
+
+=== dn_sc6_3_e
+Rental Deck
+
+=== dn_sc6_4_jr
+Shop Owner Jr. Deck
+
+=== dn_sc7_2_makoto
+Jr. Beam! Deck
+
+=== dn_sc7_3_tokita
+Can't Lose Deck
+
+=== dn_sc7_4_ichijo
+Club Is Fun! Deck
+
+=== dn_sc8_4_fukumen
+Ho Ho Ho Ho Deck
+
+=== dn_sc8_6_kazuma
+Howling Iron Fist Deck
+
+=== dn_sc8_8_kiriwo
+Sword & Thunder Deck
+
+=== dn_sc9_2_satoru
+Kiriwo White Deck
+
+=== dn_sc9_4_satoru
+Kiriwo Black Deck
+
+=== dn_sc9_2_haruka
+Haruka Black! Deck
+
+=== dn_sc9_4_haruka
+Haruka White! Deck
+
+=== dn_sc10_3_master
+Mystery Master Deck
+
+=== dn_sb_rujyu_p
+sbrujyup
+
+=== dn_sb_rujyu_e
+sbrujyue
+
+=== dn_sb_fururu_p
+sbfururup
+
+=== dn_sb_fururu_e
+sbfururue
+
+=== dn_sb_speed_e
+sbspeede
+
+=== dn_bt_spd1_yuki
+Nice to Meet You! Deck
+
+=== dn_bt_spd1_kiyomi
+It's Kiyomi, Ahaha Deck
+
+=== dn_bt_spd1_mariko
+Giraffe's Nape... Deck
+
+=== dn_bt_spd1_tawarada
+One-Strike Win Deck
+
+=== dn_bt_spd1_tomoya
+Tuned-Up Deck
+
+=== dn_bt_spd_yuki
+I'll Do My Best! Deck
+
+=== dn_bt_spd_kiyomi
+Kiyomi Tries Hard Deck
+
+=== dn_bt_spd_mariko
+I'm a Deer... Deck
+
+=== dn_bt_spd_tawarada
+Way of the Arrow Deck
+
+=== dn_bt_spd_tomoya
+Tuning OK Deck
+
+=== dn_bt_spd_mustafa
+Arabian Mystery Deck
+
+=== dn_bt_spd_ika
+Squid Invasion Deck
+
+=== dn_bt_spd_komai
+Flame Komai Deck
+
+=== dn_bt_spd_kyoto
+Mind Your Manners Deck
+
+=== dn_bt_spd_ichijo
+Remember Me? Deck
+
+=== dn_bt_jr_piero
+Cheerful Piero Deck
+
+=== dn_bt_jr_sensei
+Blackboard Eraser Deck
+
+=== dn_bt_jr_mutsugorou
+Cute, Isn't It~ Deck
+
+=== dn_bt_jr_tameo
+Man's Romance Deck
+
+=== dn_bt_jr_reggae
+Love and Peace Deck
+
+=== dn_bt_jr_jockey
+Dark Horse Deck
+
+=== dn_bt_jr_sugiyama
+Still Thunder Deck
+
+=== dn_bt_jr_erika
+For That Person Deck
+
+=== dn_bt_jr_mario
+Let's Dance! Deck
+
+=== dn_bt_jr_haruka
+Undead Haruka Deck
+
+=== dn_bt_sr_kisaragi
+For That Girl... Deck
+
+=== dn_bt_sr_tameko
+Gonna Be Famous Deck
+
+=== dn_bt_sr_uzumasa
+I'll Punish You Deck
+
+=== dn_bt_sr_sennin
+Nature's Blessing Deck
+
+=== dn_bt_sr_panda
+Everyone's Idol Deck
+
+=== dn_bt_sr_ayumi
+Fun Battle♪ Deck
+
+=== dn_bt_sr_racer
+Full Throttle! Deck
+
+=== dn_bt_sr_narimiya
+Money Is Everything Deck
+
+=== dn_bt_sr_mizutori
+Bug's Life Deck
+
+=== dn_bt_sr_wariorosu
+Frenzy Attack Deck
+
+=== dn_bt_pro_billy
+Rock Is Useless Deck
+
+=== dn_bt_pro_hiirachan
+Behind You... Deck
+
+=== dn_bt_pro_bobokofu
+Yamato Spirit Deck
+
+=== dn_bt_pro_makoto
+Beam! Beam! Deck
+
+=== dn_bt_pro_usamimisa
+I'm the Little Sister Deck
+
+=== dn_bt_pro_tokita
+This Is Serious Deck
+
+=== dn_bt_pro_ranko
+I'll Play With You Deck
+
+=== dn_bt_pro_takumi
+For Rouge Deck
+
+=== dn_bt_pro_n2007
+Power of Science Deck
+
+=== dn_bt_pro_kiriwo
+Black Sword Deck
+
+=== dn_default
+%s's Deck
+
+=== dn_default_cmd
+<pl>'s Deck
+
+=== dn_tnm_spd5_makoto
+Speed Beam! Deck
+
+=== dn_tnm_spd5_tokita
+My Real Skill Deck
+
+=== dn_tnm_spd5_ayumi
+Ayumi Speed Deck
+
+=== dn_tnm_spd5_fukumen
+Unknown Identity Deck
+
+=== dn_tnm_spd5_kazuma
+Man's Roar Deck
+
+=== dn_tnm_spd12_haruka
+Love♪ Undead Deck
+
+=== dn_tnm_spd12_kasumi
+...I Won't Lose... Deck
+
+=== dn_tnm_spd12_kiriwo
+Kiriwo Lv MAX Deck
+
+=== dn_tnm_spd12_erika
+How Do You Do Deck
+
+=== dn_tnm_spd12_kisaragi
+Beauty Is Sin Deck
+
+=== dn_tnm_jr6_enemy1
+I'm Getting It Deck
+
+=== dn_tnm_jr6_enemy2
+Good Kid Totride Deck
+
+=== dn_tnm_jr6_enemy3
+Little Leaf... Deck
+
+=== dn_tnm_jr6_enemy4
+First Grader Deck
+
+=== dn_tnm_jr6_enemy5
+OH! Sexy Deck
+
+=== dn_tnm_jr6_enemy6
+Junior's Nice Too Deck
+
+=== dn_tnm_jr6_enemy7
+Not Psychic Power Deck
+
+=== dn_tnm_jr6_enemy8
+Rehabbing... Deck
+
+=== dn_tnm_jr6_enemy9
+Junior's Good Too Deck
+
+=== dn_tnm_jr6_enemy10
+I Like Junior! Deck
+
+=== dn_tnm_jr9_fukumen
+Faceless Battler Deck
+
+=== dn_tnm_jr9_ranko
+Cute, Isn't It Deck
+
+=== dn_tnm_jr9_kiyomi
+Super Strong Deck
+
+=== dn_tnm_jr9_haha
+Mom Plays Too! Deck
+
+=== dn_tnm_jr9_racer
+Keep Up! Deck
+
+=== dn_tnm_sr10_rina
+Rina's Strong! Deck
+
+=== dn_tnm_sr10_kurama
+Sometimes Me Too Deck
+
+=== dn_tnm_sr10_usami
+Twin Power Deck
+
+=== dn_tnm_sr10_makoto
+Beam Anytime! Deck
+
+=== dn_tnm_sr10_tokita
+Now I'm Serious Deck
+
+=== dn_tnm_sr13_enemy1
+Where's the Champ Deck
+
+=== dn_tnm_sr13_enemy2
+Goofy Chairman Deck
+
+=== dn_tnm_sr13_enemy3
+Third Grader Deck
+
+=== dn_tnm_sr13_enemy4
+Straw Doll... Deck
+
+=== dn_tnm_sr13_enemy5
+All Together Now Deck
+
+=== dn_tnm_sr13_enemy6
+Ami Black! Deck
+
+=== dn_tnm_sr13_enemy7
+Wild Cry Deck
+
+=== dn_tnm_sr13_enemy8
+One Good Fight! Deck
+
+=== dn_tnm_sr13_enemy9
+Dotonbori~ Deck
+
+=== dn_tnm_sr13_enemy10
+Playing Kids Deck
+
+=== dn_tnm_pro11_ichijo
+You Made It! Deck
+
+=== dn_tnm_pro11_makoto
+B-B-B-B-Beam! Deck
+
+=== dn_tnm_pro11_tokita
+My Name Is Tokita Deck
+
+=== dn_tnm_pro11_haruka
+Haruka Power!! Deck
+
+=== dn_tnm_pro11_kiriwo
+Card Hero Deck
+
+=== dn_tnm_pro14_enemy1
+Shiro White! Deck
+
+=== dn_tnm_pro14_enemy2
+Silence! Deck
+
+=== dn_tnm_pro14_enemy3
+White Star Deck
+
+=== dn_tnm_pro14_enemy4
+Japanese Spirit Deck
+
+=== dn_tnm_pro14_enemy5
+Naniwa Mom Deck
+
+=== dn_tnm_pro14_enemy6
+Burning Spirit Deck
+
+=== dn_tnm_pro14_enemy7
+Thunderbolt! Deck
+
+=== dn_tnm_pro14_enemy8
+All Strength! Deck
+
+=== dn_tnm_pro14_enemy9
+Silver Power Deck
+
+=== dn_tnm_pro14_enemy10
+Maybe It's Hopeless Deck

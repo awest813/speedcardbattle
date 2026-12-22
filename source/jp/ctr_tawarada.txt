@@ -1,0 +1,273 @@
+# ctr_tawarada.txt: 23 entries, 1318 Japanese chars
+
+=== ctr_tawarada_greet_01
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 60><f3d_wa>あざーーーッス！！！<k><p>
+<f3d 0 satoru_05><f3d_on><f3d_tr 0>
+<f satoru_n><f3d_wa>びくっ！！！<k><p>
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 10><f3d_wa>お初にお目にかかるッス！！！
+<shake 10>自分は俵田陸郎と申すッス！！！<k>
+<shake 10>地元の柔道道場に通ってるッス！！！<k>
+<shake 10>柔道は茶帯ッスが
+<shake 10>カードヒーローはまだ初心者ッス！！！<k>
+<shake 10>よろしくお手合わせ願うッス！！！<k><p>
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_05><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f satoru_n><f3d_wa>よろしくお願いします…
+声、デカイですね…<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>あざーーーッス！！！<k><p>
+
+=== ctr_tawarada_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 tawarada_n><f3d_tl 0><f3d_i 0>
+<f tawarada_n><f3d_wa>
+あ、どうも
+こんにちは～<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>あれ？<k><p>
+<f3d 0 tawarada_02><f3d_tl 0><f3d_on 0>
+<f tawarada_n><f3d_wa>
+あ！<k><p><f3d_ca>
+<f3d 0 tawarada_02><f3d_p 0 2><f3d_tl 0><f3d_i 0>
+<f3d 1 tawarada_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_p 2 -2><f3d_tr 2><f3d_i 2>
+あ、<f3d_o 0><f3d_i 1><shake 30>あざーーーーーッス<k><p>
+
+=== ctr_tawarada_greet_03
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_n><f3d_p 2 2><f3d_tl 2>
+<f tawarada_n><f3d_wa>ウッス！！！
+また会ったッスね！<k><p>
+<f satoru_n><f3d_wa>
+あのー
+前から思ってたんですけど<k><p>
+その帯、茶色じゃなくて
+黄色じゃないですか？<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>あ、これはファッションッス！<k><p>
+
+=== ctr_tawarada_greet_04
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>あざーっす！！！
+今日はピンクの帯をしてきたッス！<k><p><win_off><wf 40>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_11><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_02><f3d_i 2><f3d_p 2 2><f3d_tl 2>
+<f3d 3 tawarada_n><f3d_p 3 2><f3d_tl 3>
+<f satoru_n><win_on><f3d_wa>どう見ても黄色ですけど<k><p>
+<f3d_o 2><f3d_i 3>
+<f tawarada_n><f3d_wa>これは
+日に焼けて色があせてしまったッス<k><p>
+<f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>ピンクつけまくりだったんですね<k><p>
+
+=== ctr_tawarada_greet_05
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 tawarada_n><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_02><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>あざーっす！！！
+約束の金色の帯をしてきたッス！<k><p>
+<f3d_of 2><f3d_on 3>
+<f satoru_n><f3d_wa>だからそれ
+黄色じゃないですか<k><p>
+<f3d_o 0><f3d_i 1>
+<f tawarada_n><f3d_wa>これは
+金粉が取れてしまったんッス！<k><p>
+
+=== ctr_tawarada_greet_06
+<f3d 0 tawarada_01><f3d_on 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_on 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_05><f3d_p 2 -2><f3d_tr 2>
+<f tawarada_n><shake 60><f3d_wa>
+あざあ<f3d_of 1><f3d_on 2>あああああああああああああ
+あああああああああッス！！！！！<k><p>
+<f satoru_n><f3d_wa>何回聞いてもビビるんですけど<k><p>
+
+=== ctr_tawarada_battle_start1
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
+<wf 40><f3d_of 0><f3d_on 2>
+<f tawarada_n><f3d_wa>始め<f3d_of 1><f3d_on 3>！！！ッス！！！<k><p>
+
+=== ctr_tawarada_battle_start2_win
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>技ありッスね…<k><p>
+<f satoru_n><f3d_wa>有効ってとこですかね<k><p>
+
+=== ctr_tawarada_battle_start2_lose
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>このまま抑え込むッス！！！<k><p>
+<f satoru_n><f3d_wa>タップしたら許してくださいね<k><p>
+
+
+=== ctr_tawarada_battle_start3
+<f3d 0 tawarada_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_03><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>
+決勝戦ッス…<k>
+<f3d_o 0><f3d_i 2>
+地区大会を思い出すッス…<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>地獄車をおみまいしてあげます！<k><p>
+
+=== ctr_tawarada_battle_draw
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n>なんすかなんすか！<k><p>
+<f satoru_n>引き分けらしいんで
+もう１回やりましょう<k><w>
+
+=== ctr_tawarada_battle_end_win
+<f3d 0 satoru_04><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_01><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>決まったーーー！！！<k><p>
+<f tawarada_n><f3d_wa>一本とられたッス！！！<k><p>
+
+=== ctr_tawarada_battle_end_lose
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_12><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa><shake 10>あざッス！！！！！<k><p>
+<f satoru_n><f3d_wa>参りました…<k><p>
+
+=== ctr_tawarada_trade_start
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>
+ところで
+折り入ってお願いがあるッス！<k><p>
+自分の「%s」と
+その「%s」<k><p>
+交換してもらえねッスか！<k><p>
+<f satoru_n><f3d_wa>お！
+ちょい待ってください！<k><p>
+
+
+=== ctr_tawarada_trade_please
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>頼んます！
+この通りッス！<k><p>
+<f satoru_n><f3d_wa>そこまで言われちゃなぁ<k><p>
+
+=== ctr_tawarada_trade_ok
+<f3d 0 tawarada_01><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa><shake 30>あっっっざあああああッス！！！！！<k><p>
+<f satoru_n><f3d_wa>こ…声がデカいッス<k><p>
+
+=== ctr_tawarada_trade_ng
+<f3d 0 tawarada_01><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>断られたよ母さーん<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_tawarada_byebye_01
+<f3d 0 tawarada_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 tawarada_01><f3d_p 2 2><f3d_tl 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f tawarada_n><f3d_wa>
+あんたなかなか強かったッス！
+黒帯目指せるッスよ！<k><p>
+<f satoru_n><f3d_wa>
+赤帯目指して頑張ります！<k><p>
+<f3d_of 0><f3d_on 2>
+<f tawarada_n><shake 10><f3d_wa>柔<f3d_of 1><f3d_on 3>道は日本の心ッス
+<shake 10>柔よく剛を制すッスよ！？<k><p>
+<f3d_of 3><f3d_of 2>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>は、はい…
+どういう意味ですか？<k><p>
+<f3d 0 tawarada_n><f3d_i 0><f3d_tl 0>
+<f3d 1 tawarada_02><f3d_tl 1>
+<f tawarada_n><f3d_wa>………………<k><wf 60><p>
+<f3d_of 0><f3d_on 1>
+またお会いしましょうッス！！！！！<k><p>
+
+=== ctr_tawarada_byebye_02
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>
+あのー、ところで
+１つききたいんですけど<k><p>
+<f tawarada_n><f3d_wa>なんスか！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>柔道着って
+なんで丈が短いんですかねー<k><p>
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>………<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>膝ぐらいまでしか
+ないじゃないですかー<k><p>
+<f3d 0 tawarada_n><f3d_on 0><f3d_tl 0>
+<f tawarada_n><shake 10><f3d_wa>ファッションッス！！！<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa>！！！<k><p>
+<f tawarada_n><f3d_wa>そういうファッションなんス！！！<k><p>
+<f satoru_n><f3d_wa>そ、そうですか…！<k><p>
+
+=== ctr_tawarada_byebye_03
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>黄色の帯なんてあるんですね<k><p>
+<f tawarada_n><f3d_wa>ピンクもあるッス！<k><p>
+
+=== ctr_tawarada_byebye_04
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 tawarada_02><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa>帯ってどんな色でもあるんですか？<k><p>
+<f tawarada_n><f3d_wa>無い色は無いッス！<k><p>
+<f satoru_n><f3d_wa>金色とか銀色もあります？<k><p>
+<f3d_of 1>
+<f3d 0 tawarada_02><f3d_i 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>それは…<k><p>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>やっぱ無いか<k><p>
+<f3d 0 tawarada_02><f3d_on 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>いや…
+あるッス！あるッス！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>いやいや…
+無いでしょー<k><p>
+<f3d 0 tawarada_01><f3d_on 0><f3d_tl 0>
+<f tawarada_n><f3d_wa>ほんとにあるッス！
+なんなら次回つけてくるッス！<k><p>
+
+=== ctr_tawarada_byebye_05
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>あ
+黄色の帯、とれちゃってますよ<k><p>
+<f3d 0 tawarada_n><f3d_on 0><f3d_tl 0>
+<f3d 1 tawarada_02><f3d_tl 1>
+<f tawarada_n><f3d_wa>え！
+ほんとッスか！<k>
+って…<f3d_of 0><f3d_on 1>ちょっ！！！
+これは黄色じゃなくて金色ッス！<k><p>
+<f3d_of 1>
+<f3d 0 satoru_10><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>ひっかからなかったか<k><p>
+<f3d 0 tawarada_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_06><f3d_p 2 -2><f3d_tr 2>
+<f tawarada_n><f3d_wa>帯とれてないじゃないッスか！
+あんた意地悪ッスね！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>あははははは<k><p>
+
+=== ctr_tawarada_byebye_06
+<f3d 0 tawarada_01><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_10><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f tawarada_n><f3d_wa>
+あざああああああああああああああ
+ああああああああっした！！！！！<k><p>
+<f satoru_n><f3d_wa>ははは…またやりましょう<k><p>

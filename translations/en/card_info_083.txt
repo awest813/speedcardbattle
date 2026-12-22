@@ -1,0 +1,12 @@
+=== c_bat_hlp_083
+A disc weapon with 16
+blades built into its
+body. Its Omega Beam,
+fired after absorbing 2
+stones, can reliably
+damage any opponent, no
+matter how thick their
+shield.
+
+=== c_alias_hlp_083
+Unblockable Beam

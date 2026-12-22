@@ -1,0 +1,17 @@
+# spd_scene3_5.txt: 2 entries, 82 Japanese chars
+
+=== sc3_5_msg_01
+<f_hat tokita_n>俺が勝ったら、当然
+部長をやらせてもらうからな！<k><p>
+<excmd cam_default>
+<f haruka_n><pl>
+絶対負けちゃダメだからね！<k><p>
+<f satoru_n>お、おう！<k><p>
+
+
+=== sc3_5_msg_02
+<f haruka_n><se 26>ウソっ！爆発した！<k><p>
+<f_hat tokita_n>ボクの自慢は
+<cd 8>の爆発攻撃さ！<k><p>
+<f satoru_n>でも自爆してるぞ！<k><p>
+

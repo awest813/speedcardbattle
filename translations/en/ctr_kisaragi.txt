@@ -1,0 +1,344 @@
+=== ctr_kisaragi_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1>
+<f kisaragi_n><f3d_wa>Good day to you.<k><p>
+<f satoru_n><f3d_wa>Ah, that uniform
+is...<k><p>
+<f kisaragi_n><f3d_wa>Heh...<k><p>
+<f satoru_n><f3d_wa>You must be
+really smart.<k><p>
+<f3d_o 0><f3d_i 1>
+<f kisaragi_n><f3d_wa>Being too smart
+is its own<k><p>
+burden...<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_kisaragi_greet_02
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f kisaragi_n><f3d_wa>
+Hey there, good
+day to you.<wf 30><f3d_o 0><f3d_i 2><k><p>
+You always look
+so happy. Must<k><p>
+be<k><p>
+nice.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_kisaragi_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+Hey.<k><p>
+Have you ever,
+in your past,<k><p>
+loved someone
+who wouldn't<k><p>
+love you<k><p>
+back?<k><p>
+<f satoru_n><f3d_wa>
+I'm still only
+in eighth grade,<k><p>
+so I don't
+really<k><p>
+understand that<k><p>
+kind of thing...<k><p>
+<f3d_o 0><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+You'll
+understand once<k><p>
+you experience
+it too... This<k><p>
+agony...<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_i 0>
+Well, just
+looking at you,<k><p>
+I'm sure you'll
+experience it<k><p>
+someday...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_kisaragi_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d_o 1><f3d_i 2>
+<f kisaragi_n><f3d_wa>Sigh... Erika...<k><p>
+
+=== ctr_kisaragi_battle_start1
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>Shall we begin?<k><p>
+<f satoru_n><f3d_wa>Please go easy
+on me~!<k><p>
+
+=== ctr_kisaragi_battle_start2_win
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+You... you're
+quite good... To<k><p>
+corner yours
+truly like<k><p>
+that...<k><p>
+<f satoru_n><f3d_wa>It was nothing.<k><p>
+
+=== ctr_kisaragi_battle_start2_lose
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+Don't be too
+down about it...<k><p><f3d_o 0><f3d_i 2>
+You and I<k><p>
+were simply born
+with different<k><p>
+gifts...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_kisaragi_battle_start3
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_02><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+The final match,
+huh...<k><p><f3d_o 0><f3d_i 2>
+Please go easy
+on me.<k><p>
+<f satoru_n><f3d_wa>No, I'm coming
+at you with<k><p>
+everything I've
+got!<k><p>
+
+=== ctr_kisaragi_battle_draw
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+A draw, of all
+things... I<k><p>
+don't<k><p>
+have much time,
+either...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_kisaragi_battle_end_win
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>All right!<k><p>
+<f kisaragi_n><f3d_wa>
+I was just a
+little tired<k><p>
+today...<k><p>
+
+=== ctr_kisaragi_battle_end_lose
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+Well, that's
+just how it<k><p>
+is...<k><p>
+The difference
+in natural<k><p>
+gifts...<k><p>
+That's not
+something hard<k><p>
+work can ever
+overcome...<k><p>
+<f satoru_n><f3d_wa>Say whatever you
+like...<k><p>
+
+=== ctr_kisaragi_trade_start
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+I have good news
+for you!<k><p>
+Right now,
+my "%s"<k><p>
+I could
+specially trade<k><p>
+for your<k><p>
+"%s"<k><p>
+Just for you.<k><p>
+<f satoru_n><f3d_wa>
+A trade? Please
+wait a moment.<k><p>
+
+=== ctr_kisaragi_trade_please
+<f3d 0 kisaragi_02><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+What do you say?
+Isn't that a<k><p>
+great offer?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_kisaragi_trade_ok
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>You lucky boy.<k><p>
+<f satoru_n><f3d_wa>Thanks...<k><p>
+
+=== ctr_kisaragi_trade_ng
+<f3d 0 kisaragi_01><f3d_tl 0><f3d_i 0>
+<f kisaragi_n><f3d_wa>
+You're turning
+down such a<k><p>
+great<k><p>
+offer!?<k><p>
+<f satoru_n><f3d_wa>
+I just don't
+really feel like<k><p>
+it right now...<k><p>
+
+=== ctr_kisaragi_byebye_01
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f kisaragi_n><f3d_wa>
+When I was in
+elementary<k><p>
+school,<k><p>
+people often
+suspected me of<k><p>
+cheating on
+tests...<k><p>
+<f satoru_n><f3d_wa>I see.<k><p>
+<f3d_o 0><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+There wasn't any
+student smarter<k><p>
+than me, so<k><p>
+even if I had
+cheated, I<k><p>
+couldn't have
+written better<k><p>
+answers...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_o 2><f3d_i 0>
+<f kisaragi_n><f3d_wa>I am truly
+unfortunate.<k><p>
+<f satoru_n><f3d_wa>Is that so...<k><p>
+
+=== ctr_kisaragi_byebye_02
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kisaragi_n><f3d_wa>
+Being
+unfortunate<k><p>
+isn't only about<k><p>
+being too smart,
+you know...<k><p>
+<f satoru_n><f3d_wa>What else is
+there...?<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_03><f3d_tl 0><f3d_i 0>
+<f3d 1 kisaragi_01><f3d_tl 1>
+<f3d 2 kisaragi_n><f3d_tｌ 2>
+<f kisaragi_n><f3d_wa>
+You think to
+yourself,<wf 20><k><p><f3d_of 0><f3d_on 1>
+"What a guy,
+he's so blessed<k><p>
+with<k><p>
+good looks!"<wf 30><k><p>
+Right?<f3d_o 1><f3d_i 2><k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Huh<f3d_o 0><f3d_i 1>!?<wf 60><k>
+Ah, yes...<k><p>
+<f3d 0 kisaragi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+And yet, you
+see...<k><p>
+Even though I'm
+blessed with<k><p>
+such<k><p>
+looks,<k><p>
+there is one
+girl<k><p>
+who won't even
+look my way...<k><p>
+<f satoru_n><f3d_wa>I see.<k><p>
+<f3d_o 0><f3d_i 1>
+<f kisaragi_n><f3d_wa><sof><s 4>
+Erika.........<wf 40><k><p><son><s -1>
+No<f3d_o 1><f3d_i 0> pretend you
+didn't hear<k><p>
+that.<k><p>
+<f satoru_n><f3d_wa>
+I heard every
+last word of<k><p>
+it...<k><p>
+
+=== ctr_kisaragi_byebye_03
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kisaragi_03><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>That sounds
+rough in all<k><p>
+sorts of<k><p>
+ways.<k><p>
+<f3d_o 1><f3d_i 2>
+<f kisaragi_n><f3d_wa>
+Ahh... why!?<k><p>
+I love her so
+much!<k><p>
+What am I
+lacking!?<k><p>
+<f satoru_n><f3d_wa>
+It's not about
+what you're<k><p>
+lacking.<k><p>
+Maybe she...
+already has<k><p>
+someone else she
+likes?<k><p>
+<f3d_ca>
+<f3d 0 kisaragi_01><f3d_tl 0><f3d_on 0>
+<f3d 1 kisaragi_03><f3d_tl 1>
+<f3d 2 kisaragi_02><f3d_tl 2>
+<f kisaragi_n><f3d_wa>
+!!!<wf 40><k><p><f3d_o 0><f3d_i 1>
+W-well, fine...<k><p>
+That's how it
+is, so don't<k><p>
+feel too<k><p>
+bad about it,
+okay?<k><p>
+<f satoru_n><f3d_wa>Huh?<k><p>
+<f kisaragi_n><f3d_wa>
+Even a looker
+like me can get<k><p>
+his heart
+broken, you see.<k><p><f3d_o 1><f3d_i 2>
+...So there's no
+reason for you<k><p>
+to<k><p>
+be down.<k><p>
+<f satoru_n><f3d_wa>Well, thanks...<k><p>
+
+=== ctr_kisaragi_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kisaragi_03><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_01><f3d_tl 2><f3d_p 2 -2>
+<f kisaragi_n><f3d_wa>
+Erika...
+someday, me...<k><p>
+<f satoru_n><f3d_wa>Good<f3d_o 0><f3d_i 2>bye~<k><p>

@@ -1,0 +1,60 @@
+=== sc5_2_msg_01
+<bgm 125 normal>
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 komai_n><f3d_ri 1><f3d_p 1 1><f3d_tl 1>
+<f komai_n><f3d_wa>
+Sorry to keep
+you waiting,<k><p>
+Kurama-san. Are
+these today's<k><p>
+opponents?<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_01><f3d_i 1><f3d_p 1 -1><f3d_tr 1>
+<f haruka_n><f3d_wa>
+Hello~!<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 komai_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f kurama_n><f3d_wa>
+Let me introduce
+him.<k><p>
+He is the third
+strongest in the<k><p>
+Kurama Club,
+<se 33>Komai-kun.<k><p>
+<f satoru_n>Nice to meet
+you!<k><p>
+<f komai_n>Hahaha,
+likewise.<k><p>
+<f3d_of 1>
+<f3d 0 komai_n><f3d_i 0><f3d_tl 0><f3d_wa>
+...What a
+nostalgic<k><p>
+feeling.<k><p>
+I also started
+Card Hero<k><p>
+right around
+your age.<k><p>
+Back then, I was
+somewhat famous<k><p>
+as "Komai of
+<cd 15>"...<k><p>
+<f satoru_n><cd 15>?<k><p>
+<f3d 0 kurama_n><f3d_i 0><f3d_tl 0>
+<f kurama_n><f3d_wa>
+Now then,
+<pl>-kun,<k><p>
+please get your
+deck ready.<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+Yes!<k><p>
+Komai-san, third
+strongest! Nice<k><p>
+to meet you!<k><p><bgm_stop normal>
+
+=== sc5_2_msg_vs_komai
+<f komai_n><cd 15> enters!<k><p>
+Will it
+come out? Two<k><p>
+actions!<k><p>
+<f satoru_n>Two actions!!<k><p>

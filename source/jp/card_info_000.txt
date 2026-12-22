@@ -1,0 +1,7 @@
+# card_info_000.txt: 2 entries, 6 Japanese chars
+
+=== c_bat_hlp_000
+むこう
+
+=== c_alias_hlp_000
+むこう

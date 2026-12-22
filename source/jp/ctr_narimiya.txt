@@ -1,0 +1,231 @@
+# ctr_narimiya.txt: 17 entries, 1029 Japanese chars
+
+=== ctr_narimiya_greet_01
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>
+あんら～<k>
+本田はんとこの
+おぼっちゃんやんか～<k><p>
+まいどおおきに～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>へ？<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f3d 4 satoru_01><f3d_tr 4><f3d_p 4 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f narimiya_n><f3d_wa>
+おっちゃんに
+よ～似てきはったな～<k><p>
+大きなったらオットコ前なるわ～<k><p><f3d_o 1><f3d_i 2>
+若い女の子ばっかりと
+デートしとらんと<k><p>
+おばちゃんも誘て～<k><p><f3d_of 0><f3d_on 4>
+<f satoru_n><f3d_wa>あの、僕、違いますけど…<k><p>
+<f narimiya_n><f3d_wa>
+本田はんとこの
+ミツグくんやんなあ？<k><p>
+<f3d_o 4><f3d_i 3>
+<f satoru_n><f3d_wa>違います…<k><p>
+<f3d_ca>
+<f3d 1 narimiya_02><f3d_tl 1><f3d_i 1>
+<f3d 0 narimiya_n><f3d_tl 0>
+<f narimiya_n><f3d_wa>なんや
+<f3d_o 1><f3d_i 0>人違いかいな…<k><p>
+
+=== ctr_narimiya_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+あんら～ミツグくんやないの～
+ひさしぶりやねぇ<k><p><f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+え、いや、だから僕
+違いますけど…<k><p>
+<f narimiya_n><f3d_wa>
+あんれ…
+ミツグくんとちゃうの？<k><p>
+<f3d_ca>
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+なんやほんまによう似とるなぁ<k><p>
+
+=== ctr_narimiya_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>こんにちは～<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+あんら～
+ミツグくんやんか～<k><p>
+ひさしぶりやねぇ
+おっちゃん元気にしてはる～？<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+あ、はいー
+おかげさまで<k><p>
+
+=== ctr_narimiya_battle_start1
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f narimiya_n><f3d_wa>ほな、お手やわらかに～<k><p>
+<f satoru_n><f3d_wa>手加減しませんよ！<k><p>
+
+=== ctr_narimiya_battle_start2_win
+<f3d 0 narimiya_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+いぇい！
+まずは１勝！<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>あんたんとこ土地何坪あるん？<k><p>
+
+=== ctr_narimiya_battle_start2_lose
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>うっ…やば…<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+おばちゃんに
+勝たせてくれたんやんな～<k><p>
+おおきに～<k><p>
+
+=== ctr_narimiya_battle_start3
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>次で勝負が決まりますよ！<k><p>
+<f narimiya_n><f3d_wa>
+どうでもええけど
+はよしてちょ～だい<k><p>
+
+=== ctr_narimiya_battle_draw
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>
+引き分けか…
+もう１回ですね<k><p>
+<f narimiya_n><f3d_wa>
+はよしてや～<k><p>
+この後
+歯医者予約してるんやさかい…<k><p>
+
+=== ctr_narimiya_battle_end_win
+<f3d 0 narimiya_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>勝ったぜー！！！！！<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+あんたんとこ
+貯金なんぼあるん？<k><p>
+
+=== ctr_narimiya_battle_end_lose
+<f3d 0 narimiya_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 narimiya_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>がくっ…<k><p><f3d_o 0><f3d_i 2>
+<f narimiya_n><f3d_wa>
+勝たせてくれておおきに～<k><p>
+アメちゃんあげるさかいに
+堪忍してや～<k><p>
+
+=== ctr_narimiya_trade_start
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>
+せや<k>
+おばちゃん、あんたの好きな
+「%s」持ってるで！<k><p>
+あんたの「%s」と
+かえたってもええけど<k><p>
+どないする？<k><p>
+<f satoru_n><f3d_wa>え？
+う～ん…<k><p>
+
+=== ctr_narimiya_trade_please
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>ええ話や思うわ～<k><p>
+<f satoru_n><f3d_wa>どうしようかな～<k><p>
+
+=== ctr_narimiya_trade_ok
+<f3d 0 narimiya_02><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>ぎょーさんつこうたってや！<k><p>
+<f satoru_n><f3d_wa>どうも！<k><p>
+
+=== ctr_narimiya_trade_ng
+<f3d 0 narimiya_01><f3d_tl 0><f3d_i 0>
+<f narimiya_n><f3d_wa>………………<k><p>
+<f satoru_n><f3d_wa>
+僕のカード…
+欲しかったんですね…<k><p>
+
+=== ctr_narimiya_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 narimiya_02><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+すごい服ですね、それ…<k>
+虎ですか？<k><p>
+<f narimiya_n><f3d_wa>
+これはなんや
+虎か豹か、ようわからんわ<k><p>
+安物やわ
+チャネルやわチャネル<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+チャネルですか！
+超高級ですね！<k><p>
+<f3d_o 1><f3d_i 3>
+<f narimiya_n><f3d_wa>
+高級言うたかてアンタ…
+たかが知れてますわな～<k><p>
+ウチんとこは
+チャネルパジャマにしてますわ<k><p>
+<f3d_ca>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>チャネルをパジャマに！？<k><p>
+<f narimiya_n><f3d_wa>旦那にも着せてますわ<k><p>
+
+=== ctr_narimiya_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_11><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+そんでまた
+すんごい宝石をされてますね～<k><p>
+<f narimiya_n><f3d_wa>
+ああ、これかいな～<k><p>
+これは安物やわ
+ただのガラスやわガラス<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+え～
+そうなんですか～？<k><p>
+すごく高そうですけどね～<k><p>
+<f3d_ca>
+<f3d 0 narimiya_n><f3d_tl 0><f3d_i 0>
+<f3d 1 narimiya_02><f3d_tl 1>
+<f narimiya_n><f3d_wa>ほんまにガラスや思たん？<k><p>
+<f satoru_n><f3d_wa>え？<k><p><f3d_o 0><f3d_i 1>
+<f narimiya_n><f3d_wa>アンタよう言わんわ～<k><p>
+<f3d 0 narimiya_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f narimiya_n><f3d_wa>
+おもろい子やね～
+またおばちゃんと遊んでや～<k><p>
+ほなおおきに<k><p>
+
+=== ctr_narimiya_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 narimiya_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f narimiya_n><f3d_wa>
+ほな、ミツグくん<k>
+またおっちゃんによろしく
+言うといてな～<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+はい～
+伝えときます～<k><p>

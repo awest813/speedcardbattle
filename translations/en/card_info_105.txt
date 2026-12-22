@@ -1,0 +1,15 @@
+=== c_bat_hlp_105
+Space magic that
+distorts space and
+instantly swaps the
+positions of two
+objects. It is often
+used to disrupt enemy
+formations, but skilled
+battlers have already
+found many other
+possibilities.
+
+=== c_alias_hlp_105
+Formation Chaos and
+Recovery

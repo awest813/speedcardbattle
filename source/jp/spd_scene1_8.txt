@@ -1,0 +1,162 @@
+# spd_scene1_8.txt: 8 entries, 897 Japanese chars
+
+=== sc1_8_msg_01
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 2><f3d_wa><f3d_m 0 -1>
+<f3d 1satoru_01><f3d_p 1 1><f3d_rwi 1>
+<f3d 2 haruka_n>
+<f haruka_n>
+なんかタダでいっぱい
+カードが手に入っちゃったね<k><p>
+<f satoru_n><f3d_w 3><f3d_m 3 1>
+さっきのって泣きマネ？
+本泣き？<k><p>
+<f haruka_n>あれは正直、本泣きだった<k><p>
+<f3d_wa>
+<f3d_of 0><f3d_on 2><f3d_p 2 -1><f3d_w 2>
+<f3d_of 3><f3d_on 1><f3d_p 1 1><f3d_w 1><f3d 3 satoru_02>
+<f haruka_n>ねえ、このマジックカードって
+どうやって使うのかなぁ<k><p>
+<f3d_of 1><f3d_on 3><f3d_p 3 1><f satoru_n><f3d_wa>
+ちぇっ、いいな<k><p>
+俺、マジックカードなんて
+１枚も持ってないし<k><p>
+一気に差がついちまったぜ<k><p><f3d_oa><f3d_wa>
+<j sc1_8_msg_02>
+
+=== sc1_8_msg_02
+<f3d 0 haruka_01><f3d 1 haruka_n><f3d_i 0><f3d_t 0><f3d_t 1><f haruka_n><f3d_wa>
+ふふっ
+くやしそうだね<k><p>
+<f3d_of 0><f3d_on 1><f3d_wa>
+ん～…
+よし、じゃあ<k>
+優しいハルカ様が特別に
+このマジックカードを…<k><p><f3d_of 1>
+<f3d 0 satoru_11><f3d_on 0><f3d_t 0><f satoru_n><f3d_wa>
+<se 13><shake 10>くれるのか！？<k><p>
+<f3d 0 haruka_02><f3d_on 0><f3d_t 0><f haruka_n><f3d_wa>
+<se 16><shake 10>貸すだけ！<k><p>
+<f3d 0 satoru_02><f3d_i 0><f3d_t 0><f satoru_n><f3d_wa>
+ちぇっ
+なんだよ<k><p>
+<f3d_oa><f3d 0 haruka_n><f3d 1 haruka_05><f3d_i 0><f3d_t 0>
+<f3d 2 haruka_01><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<bgm_stop slow>
+そのかわり…<k><p>
+<f satoru_n>そのかわり？<k><p>
+<j_c sc1_8_msg_02_02>
+
+=== sc1_8_msg_02_02
+<f3d_oa><f3d_o 0><f3d_i 2><f haruka_n><f3d_wa>
+貸してあげた<k>
+<color 1>２枚<color 0>のマジックカードを使って
+私に勝ったら<k><p><f3d_o 2><f3d_i 1>
+そのカード<se 12>
+そのままあげちゃう！<k><p><f3d_ca>
+<f3d 0 satoru_11><f3d_on 0><f3d 1 satoru_03><f3d_t 0><f satoru_n><f3d_wa>
+えっ！
+マジでか！？<k><p>
+<f haruka_n>うんっ！<k><p>
+<f satoru_n><wf 40><f3d_o 0><f3d_i 1><f3d_t 1>よぉーーーし！！！
+やるぞぉぉぉ！！！<k><p><f3d_oa><f3d_wa>
+<j sc1_8_msg_03>
+
+=== sc1_8_msg_03
+
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+じゃあ<bgm 109 0>
+この中からカードを１枚ひいて<excmd select_card4 27 27 27 27><p>
+<f satoru_n>これだ！<k><p>
+<excmd close_select_card>
+<f haruka_n>もう１枚ひいて<excmd select_card 34 34 34><p>
+<f satoru_n>これだぁっ！！<k><p>
+<excmd close_select_card>
+<excmd show_card 27 0 34>
+<f haruka_n>その２枚で決定ね<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd cardinfo3 0>
+<excmd close_card>
+<f3d_oa><f3d 0 haruka_01><f3d_i 0>
+<f haruka_n><f3d_wa><win_on>
+じゃあ
+そこの公園でバトる！？<k><p>
+<f satoru_n>おっけー！<k><p><f3d_oa><f3d_wa>
+
+=== sc1_8_msg_04
+<f3d 0 ichijo_n><f3d_ri 0><f3d_tl 0><f ichijo_n><f3d_wa>
+やあ、君達。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1satoru_01><f3d 2 ichijo_03><f3d_i 1><f3d_p 0 -1><f3d_p 1 1><f3d_tr 0><f3d_tr 1><f haruka_n><f3d_wa><se 26>
+あ、一条先輩！<k><p>
+<f3d_oa><f3d_wa>
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_tl 0><f ichijo_n><f3d_wa>
+どうだった？
+マルヒゲ屋は…<k><p>
+…って、<wf 10><f3d_of 0><f3d_on 2><f3d_wa>おやっ！？
+カードがものすごく増えてるね。<k><p>
+マジックカードを買ったの！？<k><p><f3d_of 2>
+<f3d 0 haruka_01><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+買ったんじゃなくて
+もらったんですけどね<k><p>
+ふふふ<k><p>
+<f3d 0 ichijo_03><f3d_on 0><f3d_t 0><f ichijo_n><f3d_wa>
+「<cd 34>」なんて
+持ってるじゃないか！！<k><p>
+これももらったの！？<k><p>
+<j sc1_8_msg_04_02>
+
+=== sc1_8_msg_04_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0><f3d_p 0 -1><f3d 1 satoru_n><f3d_i 1><f3d_tr 1><f3d_p 1 1><f satoru_n><f3d_wa>
+<cd 34>って、そんなにすごい
+カードなんですか？<k><p><f3d_of 1>
+<f3d 0 ichijo_03><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+うん。
+<cd 34>はね…いいよ…すごく。<k><p>
+いわゆるキラーカードだよね。<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 1><f3d_i 0>
+<f3d 1 haruka_n><f3d_tr 1><f3d_p 1 -1><f3d_i 1>
+<f3d 2 haruka_04><f3d_tr 2><f3d_p 2 -1>
+<f3d 3 satoru_03><f3d_tr 3><f3d_p 3 1>
+<f haruka_n><f3d_wa>
+（そうだっ<f3d_o 1><f3d_i 2>たんだ…<k>
+　あんな約束<f3d_o 0><f3d_i 3>するんじゃなかった）<k><p><f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>マジックカードって
+どうやって使うんですか？<k><p>
+<j sc1_8_msg_05>
+
+=== sc1_8_msg_05
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+マジックカードは
+モンスターカードと違って<k>
+<color 1><se 33>常に手札として
+持った状態で戦う<color 0>んだよ。<k><p>
+<f haruka_n>いつでも使えるってことですか？<k><p>
+<f ichijo_n>うん。
+そういうこと。<k><p>
+ただ<k>
+<color 1>マジックカードを使うには
+<se 33>ストーンが必要<color 0>なんだ。<k><p>
+必要なストーン数を満たしていれば
+いつでも使うことができるよ。<k><p>
+<j sc1_8_msg_06>
+
+=== sc1_8_msg_06
+<f3d_oa><f3d 0 haruka_n><f3d_i 0><f3d_t 0><f haruka_n><f3d_wa>
+なるほど…
+私にできるかな…<k><p>
+<f3d_oa><f3d 0 ichijo_n><f3d_i 0><f3d_t 0><f ichijo_n><f3d_wa>
+簡単、簡単。<k><p>
+さっそく２人で<k>
+マジックカードを使った
+バトルをしてみよう！<k><p>
+僕は、できるだけ
+だまってるようにするけど<k>
+いざ！って時は
+ちゃんとヒントを出すからね。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d 1 satoru_03><f3d 2 haruka_11><f3d_i 1><f3d_p 0 -2><f3d_p 1 2><f3d_t 0><f3d_t 1><f satoru_n><f3d_wa>
+よっしゃ！
+んじゃ、<shake 0><se 13>行くぜ！ハルカ！<k><p>
+<f3d_of 0><f3d_on 2><f3d_p 2 -2><f3d_tr 2><f3d_wa>
+<f haruka_n><shake 0><se 16>かかってきなさいっ！<k><p><f3d_oa><f3d_wa>

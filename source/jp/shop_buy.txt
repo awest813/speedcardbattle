@@ -1,0 +1,47 @@
+# shop_buy.txt: 11 entries, 214 Japanese chars
+
+=== shop_msg_series
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><s 0>
+好きなシリーズを選んでね。
+１パック<color 1>%dｐ<color 0>だよ。
+
+=== shop_msg_series_nomoney
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><s 0>
+１パック<color 1>%dｐ<color 0>だけど…
+ポイントが足りないみたいだね。
+
+=== shop_msg_pack_first
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa>
+欲しいパックをカートに入れてね。
+パックは、まとめ買いもできるよ。
+
+=== shop_msg_pack
+<f tencho_n><s 0>
+欲しいパックをカートに入れてね。
+
+=== shop_msg_regi_pack
+<f tencho_n><s 0>
+買いたいパックが全部決まったら
+カートをタッチしてね。
+
+=== shop_msg_no_pack
+<f tencho_n><s 0>
+カートにパックが入っていないよ？
+
+=== shop_msg_ask_pack
+<f tencho_n><s 0>
+今カートに入れた
+パックを買うかい？
+
+=== shop_buy_00
+買う
+
+=== shop_buy_01
+買わない
+
+=== shop_buy_02
+カートをカラにする
+
+=== shop_buy_dw_00
+カートにパックが入っています。
+買わずに戻ってよろしいですか？

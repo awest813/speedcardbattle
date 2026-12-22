@@ -1,0 +1,142 @@
+# menu.txt: 38 entries, 409 Japanese chars
+
+=== menu_msg_01
+<f_nm_of satoru_n><s 0>
+何をしようかな
+
+=== menu_msg_02
+<f_nm_of satoru_n><s 0>
+カードヒーロー部かー
+なんかワクワクしてきたぞ！
+
+=== menu_msg_03
+<f_nm_of satoru_n><s 0>
+全国大会…
+なんとしても出たいなぁ
+
+=== menu_msg_04
+<f_nm_of satoru_n><s 0>
+センターモールで
+ポイントかせぎまくるぞ！
+
+=== menu_msg_05
+<f_nm_of satoru_n><s 0>
+クラマクラブへ行くか…
+センターモールできたえるか…
+
+=== menu_msg_06
+<f_nm_of satoru_n><s 0>
+できることがいろいろ増えたぞ！
+何をしようかな？
+
+=== menu_msg_07
+<f_nm_of satoru_n><s 0>
+大会にそなえて
+ジュニアルールで練習しとくか…
+
+=== menu_msg_08
+<f_nm_of satoru_n><s 0>
+いよいよ全国大会…か…
+
+=== menu_msg_09
+<f_nm_of satoru_n><s 0>
+さてと…
+どうしようかな
+
+=== menu_msg_10
+<f_nm_of satoru_n><s 0>
+<color 1>センターモール<color 0>で
+ランクアップに挑戦するぞ！
+
+=== menu_msg_11
+<f_nm_of satoru_n><s 0>
+そろそろ
+手続き終わったかな？
+
+=== menu_msg_12
+<f_nm_of satoru_n><s 0>
+<color 1>センターモール<color 0>へ行って
+プロルールで５勝するぞ！
+
+=== menu_msg_13
+<f_nm_of satoru_n><s 0>
+<color 1>幻のマスター<color 0>とやらが
+気になるなぁ…
+
+=== menu_msg_14
+<f_nm_of satoru_n><s 0>
+何をしようかな
+
+=== menu_msg_15
+<f_nm_of satoru_n><s 0>
+クラマクラブで
+イベントやってるらしいぞ！
+
+=== menu_bar_collection
+コレクション
+
+=== menu_bar_debug
+デバッグ
+
+=== menu_bar_deck
+デッキ
+
+=== menu_bar_menu
+メインメニュー
+
+=== menu_bar_partner
+パートナー
+
+=== menu_bar_cardshop
+カードショップ
+
+=== menu_bar_story
+ストーリー
+
+=== menu_bar_battletower
+センターモール
+
+=== menu_bar_wireless
+ワイヤレス
+
+=== menu_bar_wifi
+Ｗｉ-Ｆｉ
+
+=== menu_bar_userdata
+オプション
+
+=== menu_bar_blend
+ブレンドくん
+
+=== menu_bar_trade
+トレード
+
+=== menu_bar_option
+セッテイ
+
+=== menu_bar_rename
+ナマエヘンコウ
+
+=== menu_bar_password
+パスワード
+
+=== menu_bar_receivedeck
+モラッタデッキ
+
+=== menu_bar_nameentry
+ネームエントリー
+
+=== menu_bar_birthday
+バースデー
+
+=== menu_bar_result
+ケッカ
+
+=== menu_bar_mail
+メール
+
+=== menu_bar_mydata
+マイデータ
+
+=== menu_bar_mictest
+マイクテスト

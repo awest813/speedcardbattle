@@ -1,0 +1,14 @@
+=== c_bat_hlp_090
+Raise the unlovable
+Barbas with care, and it
+changes form and grows
+into Fleur. Fleur has
+the power to evolve
+creatures. For a
+creature that reaches
+the peak of evolution...
+a dreadful fate of
+disappearance awaits.
+
+=== c_alias_hlp_090
+Spirit of Evolution

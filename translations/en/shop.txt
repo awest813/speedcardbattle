@@ -1,0 +1,21 @@
+=== shop_msg_no_many
+<f tencho_n>
+Oops... looks
+like you don't
+have enough
+points.
+
+=== shop_msg_look_card
+<f tencho_n>
+Touch a card to
+see the details.<k>
+
+=== shop_msg_maido
+<f tencho_n>
+Thanks for your
+business~!
+
+=== shop_msg_no_card
+<f tencho_n>
+There's no card
+in there?

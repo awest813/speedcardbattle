@@ -1,0 +1,450 @@
+=== sc1_3_msg_01
+<f satoru_n><shake 30>
+Whoa! What is
+this place!?<k><p>
+The scenery
+changed!?<k><p>
+<f haruka_n><shake 10>
+Amazing! What's
+happening!?<k><p>
+<f ichijo_n>
+Hahaha!
+Surprised?<k><p>
+This is the
+<color 1><se 33>Battle Field<color 0>!<k><p>
+<f ichijo_n>
+See <color 1>"Front"
+and "Back"<color 0>?<k><p>
+<excmd spot_set 42 96>
+<excmd spot_set 42 128>
+<excmd spot_set 74 66>
+<excmd spot_set 74 32>
+<excmd spot_on 0 -1 100>
+That's where
+cards go.<k><p>
+<f haruka_n>
+Near side is me,
+far side is my<k><p>
+opponent, right?<k><p>
+<f satoru_n>
+I'm <color 1>red<color 0>, and
+Haruka's blue!<k><p>
+<f ichijo_n>Yeah, that's
+right.<k><p>
+<excmd spot_off>
+<jump sc1_3_msg_02>
+
+=== sc1_3_msg_02
+<f ichijo_n>
+Your cards are
+in the Terminal.<k><p>
+It auto-draws
+<color 1><se 33>3 cards<color 0> first.<k><p>
+<f haruka_n>Draw 3 cards!<k><p>
+<f satoru_n>All 3 are
+<cd 132>, though.<k><p>
+
+=== sc1_3_msg_02_02
+<f ichijo_n>
+Now place them
+on the field.<k><p>
+<f haruka_n>Okay!<k><p>
+<f satoru_n>
+Huh? I got 3,
+but there are<k><p>
+only 2 spots!
+Is that okay?<k><p>
+<f ichijo_n>
+Yes! One stays
+in your hand.<k><p>
+Go ahead and
+place them!<k><p>
+<f satoru_n>Okay!<k><p>
+
+=== sc1_3_msg_02_help
+#C0[How to Place
+Cards]
+
+#C1 1 Touch the
+card you want to
+place! #C2 2
+Slide it to
+where you want
+it! #C3 3 Lift
+the stylus to
+finish!
+
+=== sc1_3_msg_02_03
+<l_l><f satoru_n>I did it!<k><p>
+<f ichijo_n>
+Okay!
+Now, card open!<k><p>
+
+=== sc1_3_msg_03
+<f haruka_n>
+Kyaa!!! A
+monster appears!<k><p>
+<f satoru_n>
+Whoa!!!
+Awesome!!!<k><p>
+<excmd cam_default>
+<f ichijo_n>
+All right! Now
+let's decide who<k><p>
+goes first!<k><p>
+Who starts?<k><p>
+<f haruka_n>
+I've played a
+bit more, so<k><p>
+you go first,
+<pl>!<k><p>
+<f satoru_n>
+That confident?
+Don't cry later!<k><p>
+
+=== sc1_3_msg_04
+<f ichijo_n>
+Then <pl> goes
+first.<k><p>
+<f satoru_n>
+Wait, how do
+you win?<k><p>
+<f ichijo_n>
+Oops, forgot the
+main rule!<k><p>
+<color 1><se 13><s 0>KO the enemy's
+monsters first!<color 0><k><p><s -1>
+How many <color 1>foes<color 0>?
+Right after!<k><p>
+<excmd ui_select 0 0>
+<excmd arrow_on 0 7 1>
+<excmd cam_lookat 0>
+<excmd powanm_on 0 2>
+<cd 132> hits the
+foe ahead for<k><p>
+<color 1><se 33>2P<color 0>. Try it!<k><p>
+<excmd powanm_off>
+<excmd arrow_off>
+
+=== sc1_3_msg_04_help
+#C0[How to
+Attack]
+
+#C1 1 Touch your
+monster! #C2 2
+Slide it to the
+target! #C3 3
+Lift the stylus!
+#C4 4 Touch
+inside the "OK"
+box!
+
+=== sc1_3_msg_04_err
+<f ichijo_n>
+No, no. Use
+<cd 132> to hit<k><p>
+the foe ahead.<k><p>
+
+=== sc1_3_msg_04_02
+<color 0>
+<l_l><f haruka_n>Ah!<k><p>
+<f satoru_n>
+Yes! I attacked!<k><p>
+<f ichijo_n>
+<excmd spot_on 74 67 100>
+<excmd hpanm_on 7 1>
+Their <cd 132> <color 1>HP<color 0>
+fell <color 1>3<color 0> to <color 1>1<color 0>!<k><p>
+That's how you
+KO monsters!<k><p>
+<f satoru_n>
+Hit <color 1>0<color 0> HP for a
+KO? Got it!<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<jump sc1_3_msg_05>
+
+=== sc1_3_msg_05
+<f ichijo_n>
+Front <cd 132> is
+<color 1>done acting<color 0>.<k><p>
+Back <cd 132>
+waits. <pl>,<k><p>
+pick <color 1>End Turn<color 0>!<k><p>
+<f satoru_n>
+Nothing left to
+do. End turn!<k><p>
+
+=== sc1_3_msg_05_help
+#C0[How to End
+Turn]
+
+#C1 Touch "End
+Turn"!
+
+=== sc1_3_msg_05_err
+<f ichijo_n>
+<pl>, you need
+to <color 1>End Turn<color 0>.<k><p>
+
+=== sc1_3_msg_05_02
+<color 0>
+<l_l><f haruka_n>
+My turn! I saw
+<pl> do it!<k><p>
+Front Sparty,
+attack!<k><p>
+
+=== sc1_3_msg_06
+<f satoru_n>
+My turn!<wf 30>
+Hm? This is...<k><p>
+<f ichijo_n>
+Here's your
+chance, <pl>!<k><p>
+<excmd cam_lookat 7>
+<excmd spot_on 75 70 100>
+<excmd hpanm_on 7 1>
+<cd 132> has just
+1 HP left.<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+Which means...<k><p>
+
+=== sc1_3_msg_06_err
+<f ichijo_n>
+<pl>, chance!
+<cd 132>: 1 HP!<k><p>
+One hit KOs it!<k><p>
+
+=== sc1_3_msg_06_02
+<f haruka_n><shake 0>
+Nooo!<k>
+How could you!!!<k><p>
+<f satoru_n>
+Hehehe!!! I
+defeated one!!!<k><p>
+
+=== sc1_3_msg_07
+<f haruka_n>
+Huh?<k><p>
+<excmd spot_on 87 63 100>
+<excmd stoneanm_on 1 2>
+<cd 132> turned
+into a stone...<k><p>
+<excmd stoneanm_off>
+<excmd spot_off>
+<f ichijo_n>
+That's right!
+A KO'd monster<k><p>
+becomes a
+<color 1><se 33>stone<color 0>.<k><p>
+<f ichijo_n>
+If your <color 1>stone
+gauge<color 0> fills up,<k><p>
+you lose --
+<color 1>Game Over<color 0>!<k><p>
+<f haruka_n>
+Ah, I see!
+So that means?<k><p>
+<f ichijo_n>
+One more KO and
+you lose.<bgm_mute 0><k><p>
+<jump sc1_3_msg_08>
+
+=== sc1_3_msg_08
+<f haruka_n><shake 60><se 17>
+Whaaaat?! Nobody
+told meee!<k><p>
+<f satoru_n>
+Don't yell like
+that!<k><p>
+<f haruka_n>
+Wait, only one
+was KO'd! Why<k><p>
+do I have two
+stones!?<k><p>
+<f ichijo_n>
+Hehehe.<k><p>
+<bgm_continue normal>
+<excmd spot_set 97 64>
+<excmd spot_set 20 97>
+<excmd spot_on 0 -1 100>
+<f ichijo_n>
+Everyone starts
+with <se 33>1 stone!<k><p>
+<excmd spot_off>
+<f haruka_n>
+Huh... really?<k><p>
+<f ichijo_n>
+Yep. <color 1>One stone
+each<color 0> to start!<k><p>
+<f haruka_n>
+So that means?<k><p>
+<bgm_mute 30>
+<f ichijo_n>
+One more KO and
+you lose!<k><p>
+<f haruka_n><shake 10>
+Whaaaat?!<bgm_continue 30>
+Nobody told me!<k><p>
+<f satoru_n>
+Ahahahaha!<k><p>
+
+=== sc1_3_msg_09
+<f satoru_n>
+Whoa! What was
+that...?<k><p>
+<excmd spot_on 42 96 100>
+<excmd lvanm_on 0 2>
+<f ichijo_n>
+<pl>'s <cd 132>
+<color 1><se 33>leveled up<color 0>!<k><p>
+<excmd lvanm_off>
+<excmd spot_off>
+Monsters <color 1>level
+up on a <se 33>KO<color 0>!<k><p>
+<excmd spot_on 20 101 100>
+It <color 1>uses one
+stone<color 0>. See?<k><p>
+<f satoru_n>
+Oh! The stone
+changed color!<k><p>
+<excmd spot_off>
+<f haruka_n>
+What happens on
+a level up?<k><p>
+<jump sc1_3_msg_10>
+
+=== sc1_3_msg_10
+<f ichijo_n>
+On level up...<k><p>
+<excmd ui_select 0 0>
+<excmd spot_on 231 65 100>
+<excmd powanm_on 0 3>
+<color 1><se 19>Attack power
+goes up<color 0>!<k><p>
+<excmd powanm_off>
+<excmd spot_off>
+And also...<k><p>
+<f haruka_n>And also...?<k><p>
+<excmd spot_on 56 106 100>
+<excmd hpanm_on 0 3>
+<f ichijo_n><color 1><se 13>HP recovers
+to full<color 0>!<k><p>
+<f haruka_n><shake 10>Say what!?<k><p>
+<f ichijo_n>
+Yep, <color 1>full HP
+recovery<color 0>!<k><p>
+Super important,
+so remember it!<k><p>
+And <color 1>leveling up
+uses a stone<color 0>.<k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<f satoru_n>
+Got it! Time to
+end my turn.<k><p>
+
+=== sc1_3_msg_10_err
+<f satoru_n>
+The only move I
+have left is to<k><p>
+end my turn.<k><p>
+
+=== sc1_3_msg_11
+<f haruka_n>
+Huh?<k><p>
+<f satoru_n>
+Hm? What's
+wrong?<k><p>
+<f haruka_n>
+<excmd spot_on 26 94 100>
+<excmd stoneanm_on 0 1>
+<pl>, your
+stone turned<k><p>
+back to normal!<k><p>
+<f ichijo_n>
+Good catch!
+<color 1>Stones refresh<k><p>
+next turn<color 0>.<k><p>
+<f satoru_n>
+So I can reuse
+it next turn?<k><p>
+<f ichijo_n>Exactly!<k><p>
+<excmd stoneanm_off>
+<excmd spot_off>
+
+=== sc1_3_msg_12
+<f ichijo_n>
+Now it's
+Haruka's turn.<k><p>
+
+=== sc1_3_msg_12_02
+<excmd cam_lookat 7>
+<f haruka_n>
+Huh? My <cd 132>
+moved forward!<k><p>
+<f ichijo_n>
+<color 1>When the front
+falls, the back<k><p>
+moves up <se 33>next
+turn<color 0>!<k><p>
+<f satoru_n>Eager, huh!<k><p>
+<excmd cam_default>
+<jump sc1_3_msg_13>
+
+=== sc1_3_msg_13
+<f ichijo_n>
+Haruka, fill the
+empty spot.<k><p>
+<f haruka_n>
+Do I have to
+place a card?<k><p>
+<f ichijo_n>
+Good question!<k><p>
+<f haruka_n>
+Why?<k><p>
+<f ichijo_n>
+Yep! <color 1><se 33>No empty
+spots<color 0> allowed!<k><p>
+Place every card
+you can first!<k><p>
+<f haruka_n>Even if I don't
+want to?<k><p>
+<f ichijo_n>Yep, that's the
+rule.<k><p>
+<f satoru_n>Whoa~!<k><p>
+<f haruka_n>
+Then Sparty goes
+in the back.<k><p>
+
+=== sc1_3_msg_13_02
+<f haruka_n>
+And front Sparty
+attacks!<k><p>
+
+=== sc1_3_msg_14
+<f ichijo_n>
+Now! It's
+<pl>'s turn!<k><p>
+<f satoru_n>
+Okay!<k><p>
+Ah!
+<excmd spot_on 74 64 100>
+<excmd hpanm_on 7 3><k><p>
+<excmd hpanm_off>
+<excmd spot_off>
+<excmd ui_select 0 0>
+<excmd spot_on 231 65 100>
+<excmd powanm_on 0 3>
+Could this be...<k>
+<excmd powanm_off>
+<excmd spot_off><p>
+
+=== sc1_3_msg_14_err
+<f ichijo_n>
+<cd 132>: 3 HP.
+Your LV2 <cd 132><k><p>
+hits for 3 too!<k><p>
+<f satoru_n>Which means...?<k><p>

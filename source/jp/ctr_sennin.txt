@@ -1,0 +1,222 @@
+# ctr_sennin.txt: 19 entries, 1049 Japanese chars
+
+=== ctr_sennin_greet_01
+<f3d 0 satoru_01><f3d_on 0><f3d_tr 0>
+<f satoru_n><f3d_wa><shake 10>こんにちはー！！！！！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_10><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>元気がいいのう<k><p>
+<f satoru_n><f3d_wa>
+元気良くあいさつしないと
+聞こえないかなと思って<k><p>
+<f sennin_n><f3d_wa>ムッ<k><p>
+<f satoru_n><f3d_wa>
+あ、すみません…<k><p>
+
+=== ctr_sennin_greet_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんにちはー！！！！！<k><p>
+<f3d 0 satoru_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f sennin_n><f3d_wa>
+ひさしぶりじゃの
+元気にしとったか？<k><p>
+<f satoru_n><f3d_wa>
+あ、ちゃんと僕のこと
+覚えてたんですね？<k><p>
+<f sennin_n><f3d_wa>ムカ<k><p>
+<f satoru_n><f3d_wa>あ、すみません…<k><p>
+
+=== ctr_sennin_greet_03
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>こんっにっちはー！！！！！<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_04><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>
+そんなに大きな声を出さんでも
+聞こえとるわ！！！<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+あ、失礼しました…<k><p>
+なんか
+つい不安になっちゃうもんで<k><p>
+<f sennin_n><f3d_wa>ムカ<k><p>
+
+=== ctr_sennin_greet_04
+<f3d 0 satoru_03><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 sennin_n><f3d_i 1><f3d_p 1 2><f3d_tl 1>
+<f satoru_n><f3d_wa><shake 4>こ！<shake 4><wf 8>ん！<shake 4><wf 8>に！<shake 4><wf 8>ち…<k><p>
+<f sennin_n><f3d_wa>だから聞こえとるわ！！！<k><p>
+
+=== ctr_sennin_battle_start1
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+自然の力は偉大じゃよ
+今からその力を見せてやろう<k><p>
+<f satoru_n><f3d_wa>
+自然系デッキですね？<k><p>
+
+=== ctr_sennin_battle_start2_win
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+自然を怒らせると
+恐ろしいことになるぞ！<k><p>
+<f satoru_n><f3d_wa>自然は怖いですね<k><p>
+
+=== ctr_sennin_battle_start2_lose
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>
+やーい
+自然の脅威を思い知ったかー<k><p>
+<f satoru_n><f3d_wa>まだ１敗しただけですし<k><p>
+
+=== ctr_sennin_battle_start3
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>
+山のみんな！
+ワシに少しずつ力をワケてくれ！<k><p>
+<f satoru_n><f3d_wa>………<k><p>
+
+=== ctr_sennin_battle_draw
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_01><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n><f3d_wa>
+引き分けだそうですよ
+おじいちゃん<k><p>
+<f sennin_n><f3d_wa>おじいちゃん言うな！！！<k><p>
+
+=== ctr_sennin_battle_end_win
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>年寄りはいたわって欲しいのう…<k><p>
+<f satoru_n><f3d_wa>
+ただの年寄りじゃ
+ないんでしたよね？<k><p>
+
+=== ctr_sennin_battle_end_lose
+<f3d 0 sennin_02><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_02><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f sennin_n><f3d_wa>ムッヒョー！
+勝っちゃった！<k><p>
+<f satoru_n><f3d_wa>素で喜ばれると悔しいなぁ…<k><p>
+
+=== ctr_sennin_trade_start
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+そうじゃ<k>
+おぬしに山の幸を
+おすそわけしてやってもよいぞ！<k><p>
+ワシの「%s」と
+おぬしの「%s」を<k><p>
+交換してやろう<k><p>
+<f satoru_n><f3d_wa>
+交換ですか
+ちょっと待ってください<k><p>
+
+=== ctr_sennin_trade_please
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>どうじゃ？
+とれたてじゃぞ？<k><p>
+<f satoru_n><f3d_wa>う～ん…<k><p>
+
+=== ctr_sennin_trade_ok
+<f3d 0 sennin_02><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>素直でよろしいのう<k><p>
+<f satoru_n><f3d_wa>ありがたくちょうだいいたします。<k><p>
+
+=== ctr_sennin_trade_ng
+<f3d 0 sennin_01><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>素直じゃないのう…<k><p>
+<f satoru_n><f3d_wa>また今度いただきます。<k><p>
+
+=== ctr_sennin_byebye_01
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+おじいさんは
+おいくつなんですか？<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+推定年齢１２０歳じゃ<k>
+それから
+ワシはただの年寄りではない<k><p>
+仙人なのじゃ<k><p>
+<f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>仙人！？<k><p>
+<f sennin_n><f3d_wa>山から降りて来たのじゃよ<k><p>
+<f satoru_n><f3d_wa>どこの山ですか？<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+え？<k><wf 60>
+えっと…あの…<k>
+あそこの…裏の…山じゃ…<k><p>
+<f satoru_n><f3d_wa>え、え？<k><p>
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 sennin_01><f3d_p 1 2><f3d_tl 1>
+<f3d 2 satoru_n><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f3d 3 satoru_11><f3d_p 3 -2><f3d_tr 3>
+<f sennin_n><f3d_wa>
+なんか…ほら…公民館の裏に…
+あったじゃろ…山<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+え、え、え、
+どこのことですか？<k><p>
+<f3d_o 0><f3d_i 1>
+<f sennin_n><f3d_wa>もう…
+どこだっていいでしょ！<k><p>
+
+=== ctr_sennin_byebye_02
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>さて
+ホテルに戻るとするかの<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+え！
+ホテルに泊まってるんですか！？<k><p>
+<f3d_of 2>
+<f3d 0 sennin_n><f3d_i 0><f3d_tl 0>
+<f sennin_n><f3d_wa>
+なかなか快適なんじゃよ<k><p>
+３９９０円で泊まれる上
+サウナまで付いとるのじゃ<k><p>
+<f satoru_n><f3d_wa><shake 10>カプセルホテルですか！<k><p>
+
+=== ctr_sennin_byebye_03
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 -2><f3d_tr 2>
+<f satoru_n><f3d_wa>今日もホテルに戻るんですか？<k><p>
+<f sennin_n><f3d_wa>
+いや、今日はな<k>
+駅前のコミックカフェーに
+泊まるのじゃ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>コミックカフェに泊まる！？<k><p>
+<f sennin_n><f3d_wa>
+ＤＶＤが観放題な上
+シャワールームまであるのじゃ<k><p>
+替えの下着まで
+売っているのじゃぞ！<k><p>
+<f satoru_n><f3d_wa>へ～…<k><p>
+<f sennin_n><f3d_wa>
+天国とはああいうところのことを
+言うのかも知れんな<k><p>
+<f3d_of 2><f3d 0 satoru_11><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>はあ…<k><p>
+
+=== ctr_sennin_byebye_04
+<f3d 0 sennin_n><f3d_i 0><f3d_p 0 2><f3d_tl 0>
+<f3d 1 sennin_n><f3d_p 1 2><f3d_tr 1>
+<f3d 2 satoru_01><f3d_i 2><f3d_p 2 -2><f3d_tr 2>
+<f sennin_n><f3d_wa>さてと
+今日もホテルに<f3d_o 0><f3d_i 1>戻るかの<k><p>
+<f satoru_n><f3d_wa>おやすみなさ～い<k><p>

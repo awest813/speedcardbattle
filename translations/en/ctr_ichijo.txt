@@ -1,0 +1,346 @@
+=== ctr_ichijo_greet_01
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>Hey there!
+<pl>-kun!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ichijo_01><f3d_tl 2><f3d_p 2 2>
+<f ichijo_n><f3d_wa>
+So? Are you
+enjoying Card<k><p>
+Hero?<k><p>
+<f satoru_n><f3d_wa>
+Yes! I'm
+enjoying it a<k><p>
+whole lot!<k><p>
+<f ichijo_n><f3d_wa>
+Hahaha. That's
+great to hear!<k><p>
+
+=== ctr_ichijo_greet_02
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>
+Hey there!
+Hello!<k><p>
+<f satoru_n><f3d_wa>
+Hello~<k><p>
+Last time, you
+mentioned your<k><p>
+big brothers for
+a second,<k><p>
+how many years
+apart are you?<k><p>
+<f ichijo_n><f3d_wa>8 years.<k><p>
+<f satoru_n><f3d_wa>
+Um... is that
+with your<k><p>
+second-oldest
+brother?<k><p>
+<f ichijo_n><f3d_wa>
+No, I'm 8 years
+apart from both<k><p>
+the oldest and
+the<k><p>
+second-oldest.<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Huh!?<wf 30>That
+means...? Your<k><p>
+brothers are
+twins!<k><p>
+<f ichijo_n><f3d_wa>
+That's right.
+Though people<k><p>
+often mistake us
+for triplets.<k><p>
+
+=== ctr_ichijo_greet_03
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>Hey there!<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 ichijo_01><f3d_tl 4><f3d_p 4 2>
+<f ichijo_n><f3d_wa>
+The other day,<k><p>
+you said you
+sometimes wish<k><p>
+you had
+siblings, right?<k><p>
+Which would you
+want, an older<k><p>
+brother? A
+younger one?<k><p><f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Huh... um... An
+older sister...<k><p>
+maybe.<k><p>
+<f ichijo_n><f3d_wa>
+An older sister,
+huh. And why is<k><p>
+that?<k><p><f3d_o 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Well, once I'm
+grown up and my<k><p>
+big sis gets
+married,<k><p>
+I could go out
+drinking with<k><p>
+her<k><p>
+husband and
+stuff...<k><p><f3d_o 1><f3d_i 3>
+I kind of dream
+about that.<k><p><f3d_o 0><f3d_i 4>
+<f ichijo_n><f3d_wa>
+Hahaha. I think
+I kind of get<k><p>
+that.<k><p>
+
+=== ctr_ichijo_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Hello!<k><p>
+<f ichijo_n><f3d_wa>Hey, we meet
+again!<k><p>
+
+=== ctr_ichijo_battle_start1
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>Well then, shall
+we begin!<k><p>
+<f satoru_n><f3d_wa>Let's have a
+good match!<k><p>
+
+=== ctr_ichijo_battle_start2_win
+<f3d 0 ichijo_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+Yeah... you
+really are<k><p>
+strong,
+<pl>-kun...<k><p>
+<f satoru_n><f3d_wa>
+Heheh. I won't
+lose the next<k><p>
+one<k><p>
+either!<k><p>
+
+=== ctr_ichijo_battle_start2_lose
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Ugh... I'm in
+trouble...<k><p>
+<f ichijo_n><f3d_wa>I won't lose the
+next one either!<k><p>
+
+=== ctr_ichijo_battle_start3
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_03><f3d_tr 2><f3d_p 2 -2>
+<f ichijo_n><f3d_wa>It's the final
+match!<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>I'm going all
+out!<k><p>
+
+=== ctr_ichijo_battle_draw
+<f3d 0 ichijo_03><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ichijo_n><f3d_wa>
+A draw, huh!
+That's rare!<k><p>
+<f satoru_n><f3d_wa>
+Sure is! Shall
+we go again<k><p>
+right<k><p>
+away!<k><p>
+
+=== ctr_ichijo_battle_end_win
+<f3d 0 ichijo_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_03><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I got the win!!!<k><p>
+<f ichijo_n><f3d_wa>
+Hmm...
+Beautifully<k><p>
+done,
+<pl>-kun.<k><p>
+
+=== ctr_ichijo_battle_end_lose
+<f3d 0 ichijo_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I give up...<k><p>
+<f ichijo_n><f3d_wa>
+Hahaha. Well,
+luck is part of<k><p>
+the game.<k><p>
+
+=== ctr_ichijo_trade_start
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Oh, that's
+right. Would you<k><p>
+like to<k><p>
+trade cards, if
+you want?<k><p>
+How about my
+"%s"<k><p>
+for your
+"%s",<k><p>
+<pl>-kun?<k><p>
+<f satoru_n><f3d_wa>Oh!
+A trade!<k><p>
+
+=== ctr_ichijo_trade_please
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+What do you say?
+You don't have<k><p>
+to<k><p>
+if you don't
+want to.<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_ichijo_trade_ok
+<f3d 0 ichijo_01><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Thank you!
+Trading cards is<k><p>
+kind of nice,
+isn't it.<k><p>
+<f satoru_n><f3d_wa>Yes!<k><p>
+
+=== ctr_ichijo_trade_ng
+<f3d 0 ichijo_01><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+It's fine, it's
+fine. Don't<k><p>
+worry<k><p>
+about it.<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_ichijo_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_19><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Oh, that's
+right.<k><p><f3d_o 0><f3d_i 2>
+I still have
+your El Vice<k><p>
+that I<k><p>
+borrowed, don't
+I.<k><p>
+I kept thinking
+I had to give it<k><p>
+back sometime.<k><p>
+<f ichijo_n><f3d_wa>
+Ah, it's fine.<k><p>
+The ones I gave
+to you and<k><p>
+Haruka<k><p>
+were both used
+by my brothers a<k><p>
+long time ago.<k><p>
+<f satoru_n><f3d_wa>
+Oh, is that so?<k>
+But...<k><p>
+Your brothers
+don't use them<k><p>
+anymore?<k><p>
+<f ichijo_n><f3d_wa>
+Both of my
+brothers are<k><p>
+overseas now.<k><p><f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>
+Whoa.<k><p>
+Wait, so you
+have brothers!<k><p>
+I thought you
+were the oldest.<k><p>
+<f ichijo_n><f3d_wa>Yeah, I get that
+a lot.<k><p>
+
+=== ctr_ichijo_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Did you ever get
+into fights with<k><p>
+your brothers?<k><p>
+<f ichijo_n><f3d_wa>
+Ah... now that
+you mention it,<k><p>
+no...<k>
+Not even once.<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>
+I figured.<k><p>
+I can't imagine
+you fighting<k><p>
+with<k><p>
+anyone,
+Ichijo-senpai.<k><p>
+<f ichijo_n><f3d_wa>What about you,
+<pl>-kun?<k><p><f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>I'm an only
+child, so...<k><p>
+<f ichijo_n><f3d_wa>
+Oh, is that so!
+What's it like<k><p>
+being an only
+child?<k><p>
+<f satoru_n><f3d_wa>
+It's nice and
+carefree, I<k><p>
+guess.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+But sometimes, I
+do kind of wish<k><p>
+I<k><p>
+had siblings...<k><p>
+
+=== ctr_ichijo_byebye_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+What about you,
+Ichijo-senpai?<k><p>
+Did you ever
+wish you had a<k><p>
+little<k><p>
+sister or
+something?<k><p>
+<f3d_ca>
+<f3d 0 ichijo_n><f3d_tl 0><f3d_i 0>
+<f ichijo_n><f3d_wa>
+Hmm... I really
+do think<k><p>
+I'm glad I have
+my big brothers.<k><p>
+From the bottom
+of my heart, I<k><p>
+respect them.<k><p>
+<f satoru_n><f3d_wa>
+Oho~... as
+expected!<k><p>
+Ichijo-senpai is
+Ichijo-senpai,<k><p>
+even in the
+things you say!<k><p>
+
+=== ctr_ichijo_byebye_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ichijo_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ichijo_n><f3d_wa>Let's battle
+again!<k><p>
+<f satoru_n><f3d_wa>Thank you very
+much!<k><p>

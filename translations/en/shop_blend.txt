@@ -1,0 +1,31 @@
+=== shop_blend_00_first
+<f blend_n><f3d 0 blend_n><f3d_i 0><f3d_wa>
+PLEASE SELECT A
+RECIPE TO BLEND.
+
+=== shop_blend_00
+<f blend_n>
+PLEASE SELECT A
+RECIPE TO BLEND.
+
+=== shop_blend_01
+<f blend_n><f3d 0 blend_n><f3d_i 0><f3d_wa>
+"%s" IS
+COMPLETE.
+
+=== shop_blend_02
+Not enough
+cards.
+
+=== shop_blend_03
+Use this
+combination?
+
+=== shop_blend_04
+You can't hold
+any more of this
+card.
+
+=== shop_blend_05
+That card is
+used in a deck.

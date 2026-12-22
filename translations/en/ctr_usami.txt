@@ -1,0 +1,76 @@
+=== ctr_usami_greet_01
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+I won't lose to
+you!<k><p>
+Prepare
+yourself!<k>
+
+=== ctr_usami_battle_start1
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+I won't go easy
+on you!<k>
+
+=== ctr_usami_battle_start2_win
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+I won't lose
+next time!<k>
+
+=== ctr_usami_battle_start2_lose
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+I'll be taking
+this match too!<k>
+
+=== ctr_usami_battle_start3
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+I'm the one
+who'll win in<k><p>
+the<k><p>
+end!<k>
+
+=== ctr_usami_battle_draw
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+It was a draw,
+wasn't it. One<k><p>
+more battle!<k>
+
+=== ctr_usami_battle_end_win
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+Kuuu! How
+frustrating!!<k>
+
+=== ctr_usami_battle_end_lose
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+Ohohoho. That
+was a piece of<k><p>
+cake!!<k>
+
+=== ctr_usami_trade_start
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+My "%s"
+and your<k><p>
+"%s"-- how
+about trading<k><p>
+them?<k>
+
+=== ctr_usami_trade_please
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+Will you trade
+with me?<k>
+
+=== ctr_usami_trade_ok
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+Thanks! I'll
+take good care<k><p>
+of it!<k>
+
+=== ctr_usami_trade_ng
+<f usami_n> <f3d 0 usami_n> <f3d_i 0> <f3d_wa>
+I see.
+That's a shame.<k>
+
+=== ctr_usami_byebye_01
+<f3d 0 usami_n><f3d_i 0><f3d_wa>
+<f usami_n>
+Let's battle
+again!<k>

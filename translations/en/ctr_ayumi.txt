@@ -1,0 +1,412 @@
+=== ctr_ayumi_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ayumi_n><f3d_wa>Hello.<k><p>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Um, I'm...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Er, I'm...<k><p>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+Ah, sorry.
+After you.<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>No, no, after
+you, after you.<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Ah, um, I'm...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Er, I'm...<k><p>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>Oh no~<k><p>
+<f satoru_n><f3d_wa>We keep stepping
+on each other's<k><p>
+lines~<k><p>
+
+=== ctr_ayumi_greet_02
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>Hello~<k><p>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f ayumi_n><f3d_wa>It's awfully hot
+today, isn't it~<k><p>
+<f satoru_n><f3d_wa>
+Yeah, it's hot.<k><p><f3d_ca><f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+Hey, hey.<k><p>
+We're in the
+same grade, so<k><p>
+let's<k><p>
+talk casually!<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Oh, right!
+You're right~<k><p>
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2>
+<f3d 2 ayumi_n><f3d_tl 2><f3d_p 2 2><f3d_i 2>
+<f3d 3 ayumi_01><f3d_tl 3><f3d_p 3 2>
+<f3d 4 ayumi_02><f3d_tl 4><f3d_p 4 2>
+<f satoru_n><f3d_wa>Ah, you're being
+formal again!<k><p>
+<f3d_o 0><f3d_i 1>
+<f3d_of 2><f3d_on 3>
+<f ayumi_n><f3d_wa>Ah!<wf 40><f3d_o 3><f3d_i 4>
+Oh no~<k><p>
+
+=== ctr_ayumi_greet_03
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f ayumi_n><f3d_wa>
+<pl>, didn't
+you come here by<k><p>
+bicycle today?<k><p>
+<f satoru_n><f3d_wa>Ah, yes, I came
+on my bike.<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>
+Ah!
+I knew it~<k><p><f3d_o 2><f3d_i 0>
+I saw you~<k><p>
+I saw you
+parking your<k><p>
+bicycle,<k><p>
+<pl>~<k><p>
+<f satoru_n><f3d_wa>
+For real~<wf 60><f3d_o 1><f3d_i 3>
+Ahaha!<k><p>
+<f ayumi_n><f3d_wa><wf 50><f3d_o 0><f3d_i 2>Ahaha!<k><p>
+
+=== ctr_ayumi_greet_04
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>
+Ah, at this
+hour, is it<k><p>
+about time<k><p>
+to say "good
+evening"?<k><p>
+<f satoru_n><f3d_wa>
+No, at this
+hour, isn't it<k><p>
+still<k><p>
+"hello"?<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>
+Wow, which one
+is it, I wonder~<k><p>
+
+=== ctr_ayumi_greet_05
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Hello~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f ayumi_n><f3d_wa>.........<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+<f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>Hello~<k><p>
+<f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Hello~<k><p>
+
+=== ctr_ayumi_battle_start1
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Shall we start?<k><p><f3d_o 1><f3d_i 2>
+<f ayumi_n><f3d_wa>Let's have a
+good match~!<k><p>
+
+=== ctr_ayumi_battle_start2_win
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I went and won~<k><p>
+<f ayumi_n><f3d_wa>Whoa!
+I'm in trouble~<k><p>
+
+=== ctr_ayumi_battle_start2_lose
+<f3d 0 satoru_10><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I went and lost~<k><p>
+<f ayumi_n><f3d_wa>Whoa! I'm so
+happy I won~<k><p>
+
+=== ctr_ayumi_battle_start3
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>It's the
+deciding match~<k><p><f3d_o 1><f3d_i 2>
+<f ayumi_n><f3d_wa>I'll do my
+best~!<k><p>
+
+=== ctr_ayumi_battle_draw
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f ayumi_n><f3d_wa>A draw, huh~<k><p>
+<f satoru_n><f3d_wa>One more round,
+huh~<k><p>
+
+=== ctr_ayumi_battle_end_win
+<f3d 0 satoru_04><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Yay!
+I won!<k><p>
+<f ayumi_n><f3d_wa>Whaa!?
+So frustrating~!<k><p>
+
+=== ctr_ayumi_battle_end_lose
+<f3d 0 satoru_12><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f ayumi_n><f3d_wa>Yay~!<k><p>
+
+=== ctr_ayumi_trade_start
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+Um, would you
+mind hearing a<k><p>
+request of mine?<k><p>
+I'd like you to
+trade my<k><p>
+"%s"<k><p>
+for your
+"%s",<k><p>
+<pl>...<k><p>
+Is that no
+good...?<k><p>
+<f satoru_n><f3d_wa>
+I see. Hold on a
+moment.<k><p>
+
+=== ctr_ayumi_trade_please
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>Please!<k><p>
+<f satoru_n><f3d_wa>
+Uhh, what should
+I do...<k><p>
+
+=== ctr_ayumi_trade_ok
+<f3d 0 ayumi_02><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+Kya! Lucky!
+Thank you!<k><p>
+<f satoru_n><f3d_wa>You're welcome!<k><p>
+
+=== ctr_ayumi_trade_ng
+<f3d 0 ayumi_02><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+Oh, it's fine!
+Don't worry<k><p>
+about<k><p>
+it!<k><p>
+<f satoru_n><f3d_wa>Sorry...<k><p>
+
+=== ctr_ayumi_byebye_01
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>How old are you?<k><p>
+<f satoru_n><f3d_wa>I'm 14.<k><p>
+<f ayumi_n><f3d_wa>
+So you're 14
+this year? Or 15<k><p>
+this<k><p>
+year...?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Um...<wf 40><f3d_o 2><f3d_i 1>
+I'm 14 this<k><p>
+year.<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1>
+<f ayumi_n><f3d_wa>
+Oh, then maybe
+we're in the<k><p>
+same<k><p>
+grade?<k><p>
+<f satoru_n><f3d_wa>Whoa, we're the
+same age?<k><p>
+<f ayumi_n><f3d_wa>
+"This year"
+means up until<k><p>
+December<k><p>
+31st, right?<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Ah...<k><p>
+Are you worried
+about the<k><p>
+early-birthday
+thing?<k><p>
+Then, to be
+safe, let's just<k><p>
+say<k><p>
+I'm 14 for this
+school year.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>Oh, then
+we're the same!<k><p>
+<f satoru_n><f3d_wa>I see, what a
+coincidence.<k><p>
+<f ayumi_n><f3d_wa>.........<wf 50><f3d_o 1><f3d_i 2>Ahaha!<k><p>
+
+=== ctr_ayumi_byebye_02
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f ayumi_n><f3d_wa>
+<pl>, what's
+your blood type?<k><p>
+<f satoru_n><f3d_wa>What type do I
+look like?<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_02><f3d_tl 1>
+<f ayumi_n><f3d_wa>
+Type A...?<wf 30><k><p>
+Ah, no, but I
+wonder~<wf 30><f3d_o 0><f3d_i 1>Maybe<k><p>
+type B,
+actually?<k><p><f3d_o 1><f3d_i 0>
+What's the right
+answer?<k><p>
+<f3d 0 satoru_10><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Actually, I've
+never properly<k><p>
+checked.<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_10><f3d_tr 4><f3d_p 4 -2>
+<f ayumi_n><f3d_wa>
+Huh, really?<k><f3d_o 0><f3d_i 2>
+Oh no~<k><p><f3d_o 1><f3d_i 3>
+<f satoru_n><f3d_wa>Are you type A,
+Ayumi?<k><p>
+<f3d_o 2><f3d_i 0>
+<f ayumi_n><f3d_wa>Yes.<k><p>
+I'm type A, but
+maybe the<k><p>
+type-A that
+seems like O?<k><p>
+<f satoru_n><f3d_wa>
+Whoa~<wf 60><f3d_o 3><f3d_i 4>
+Ahaha!<k><p><f3d_o 0><f3d_i 2>
+<f ayumi_n><f3d_wa>Ahaha!<k><p>
+
+=== ctr_ayumi_byebye_03
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+<pl>, is your
+school okay with<k><p>
+bike commuting?<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Ah, um,
+technically it's<k><p>
+allowed, but<k><p>
+I live pretty
+close, so<f3d_o 0><f3d_i 1> I walk<k><p>
+to school.<k><p>
+<f3d_ca>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 ayumi_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+Huh. Does your
+school have<k><p>
+rules<k><p>
+about bikes?<k><p>
+<f satoru_n><f3d_wa>No, not really.<k><p>
+<f ayumi_n><f3d_wa>My school
+doesn't allow<k><p>
+geared<k><p>
+bikes!<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Huh?
+For real?<k><p>
+<f ayumi_n><f3d_wa>Yes, isn't that
+terrible?<k><p>
+<f3d_o 2><f3d_i 0>
+<f satoru_n><f3d_wa>That's terrible.<k><p>
+<f ayumi_n><f3d_wa>Right?<k><p>
+
+=== ctr_ayumi_byebye_04
+<f3d 0 ayumi_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f ayumi_n><f3d_wa>
+Would it be okay
+to ask about<k><p>
+your<k><p>
+hobbies?<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>
+Hmm... if I had
+to say, maybe<k><p>
+cycling.<k><p><f3d_of 2><f3d_on 1>
+What about you,
+Ayumi?<k><p>
+<f3d_ca>
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f3d 1 ayumi_01><f3d_tl 1>
+<f3d 2 ayumi_02><f3d_tl 2>
+<f ayumi_n><f3d_wa>
+Let's see, Ayumi
+likes~<wf 60><f3d_o 0><f3d_i 1><k><p>
+Oh! Sorry...<k><p>
+At home, I call
+myself Ayumi...<k><p><f3d_o 1><f3d_i 2>
+Oh no~ How
+embarrassing~<k><p>
+<f3d_ca>
+<f3d 0 ayumi_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<pl>, I've
+gotten way too<k><p>
+comfortable with
+you,<k><p>
+so my true self
+came out~ Ahaha!<k><p>
+<f satoru_n><f3d_wa><wf 30><f3d_o 1><f3d_i 2>Hahaha.<k><p>
+
+=== ctr_ayumi_byebye_05
+<f3d 0 ayumi_n><f3d_tl 0><f3d_i 0>
+<f ayumi_n><f3d_wa>
+Well then,
+Ayumi's heading<k><p>
+home~ Goodbye~<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa><pl>'s heading
+home too~<k><p>
+<f3d 0 ayumi_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
+<f ayumi_n><f3d_wa>
+Huh!?<wf 30><k><p>
+Ah...!<f3d_o 0><f3d_i 2>Honestly~
+Oh, <pl>~<k><p>

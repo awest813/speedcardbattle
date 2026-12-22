@@ -1,0 +1,11 @@
+=== sub_speed_3_msg_01
+<f3d 0 racer_n><f3d_i 0><f3d_tr 0>
+<f_nm racer_n>I won...<k><p>
+<f3d 0 racer_n><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 racer_n><f3d_i 1><f3d_p 1 2><f3d_tr 1>
+<f_nm racer_n>Oh my, there I
+am, in front of<k><p>
+me.<k><p>
+What does this
+mean?<k><p>
+<j sub_speed_3_msg_02>

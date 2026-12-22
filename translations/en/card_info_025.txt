@@ -1,0 +1,14 @@
+=== c_bat_hlp_025
+A bomb monster that
+knows no fear. Its
+fighting instinct is so
+strong it will sacrifice
+itself. But it is no
+reckless charger: it
+also has the calm to
+watch the battle from
+one step back before
+attacking.
+
+=== c_alias_hlp_025
+Fearless Berserker

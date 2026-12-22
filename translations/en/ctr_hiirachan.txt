@@ -1,0 +1,325 @@
+=== ctr_hiirachan_greet_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello.<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>Boo...<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 hiirachan_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>Hey.<k><p>
+<f hiirachan_n><f3d_wa>I'm...
+Hiira-chan.<k><p>
+<f satoru_n><f3d_wa>Are you a ghost?<k><p>
+<f3d_o 0><f3d_i 2>
+<f hiirachan_n><f3d_wa>Yeah.<k><p>
+<f satoru_n><f3d_wa>What kind of
+ghost?<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+Um... well...
+I'm not a<k><p>
+ghost...<k><p>
+
+=== ctr_hiirachan_greet_02
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Yo.<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>Boo...<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_01><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 hiirachan_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_19><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_11><f3d_tr 5><f3d_p 5 -2>
+<f satoru_n><f3d_wa>You always look
+so pale, but are<k><p>
+you okay?<k><p>
+<f3d_o 1><f3d_i 2>
+<f hiirachan_n><f3d_wa>You're the one
+who looks<k><p>
+worse... Your
+health...<k><p>
+<f3d_of 0><f3d_on 3>
+<f satoru_n><f3d_wa>
+Huh?<k><p><f3d_o 3><f3d_i 4>
+Oh... but... now
+that you mention<k><p>
+it, lately my
+forehead feels<k><p>
+kind of tight...<k><p>
+<f hiirachan_n><f3d_wa>
+That's... a
+curse...<k><p>
+<f3d_o 4><f3d_i 5>
+<f satoru_n><f3d_wa>Huh!? What kind
+of curse!?<k><p>
+<f hiirachan_n><f3d_wa>Let's...
+start... the<k><p>
+battle...<k><p>
+
+=== ctr_hiirachan_greet_03
+<f3d 0 satoru_19><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f satoru_n><f3d_wa>
+Lately my
+forehead keeps<k><p>
+feeling more and
+more tight...<k><p>
+Can't you do
+something about<k><p>
+this panda
+curse?<k><p>
+<f hiirachan_n><f3d_wa>
+Impossible...<k><p>
+The claws... are
+digging in...<k><p>
+<f satoru_n><f3d_wa>What happens if
+the curse isn't<k><p>
+broken?<k><p>
+<f hiirachan_n><f3d_wa>They start
+turning black...<k><p>
+Around your
+eyes...<k><p>
+<f3d_o 0><f3d_i 2>
+<f satoru_n><f3d_wa>Seriously!?<k><p>
+
+=== ctr_hiirachan_greet_04
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hey there.<k><p>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+Boo...<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2>
+<f3d 2 satoru_01><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 satoru_19><f3d_tr 3><f3d_p 3 -2>
+<f3d 4 satoru_n><f3d_tr 4><f3d_p 4 -2>
+<f3d 5 satoru_02><f3d_tr 5><f3d_p 5 -2>
+<f3d_i 0><f3d_i 2>
+<f hiirachan_n><f3d_wa>
+.........<k><p><f3d_o 0><f3d_i 1>
+Maybe your head
+hurts because of<k><p>
+that hairband...<k><p>
+Why not take it
+off...?<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>This? No way.<k><p>
+<f hiirachan_n><f3d_wa>Why not...?<k><p>
+<f satoru_n><f3d_wa>
+Because this
+is... you<k><p>
+know...<wf 16><f3d_o 3><f3d_i 4>
+It's<k><p>
+my...<wf 16><f3d_of 4><f3d_on 5>trademark,<k><p>
+you know...<k><p>
+<f hiirachan_n><f3d_wa>Fufu...<k><p>
+<f satoru_n><f3d_wa>
+Hiira-chan,
+wouldn't you<k><p>
+hate<k><p>
+it too<k><p>
+if someone told
+you to take off<k><p>
+that rubber-band
+thing tying your<k><p>
+hair?<k><p>
+<f hiirachan_n><f3d_wa>I suppose so...<k><p>
+
+=== ctr_hiirachan_greet_05
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>Boo...<k><p>
+<f satoru_n><f3d_wa>Yo.<k><p>
+
+=== ctr_hiirachan_battle_start1
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>Fufufu... You
+can never go<k><p>
+home<k><p>
+now...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_hiirachan_battle_start2_win
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>Heh heh heh.<k><p>
+<f hiirachan_n><f3d_wa>Disappear...<k><p>
+
+=== ctr_hiirachan_battle_start2_lose
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>Fufufu... I'm
+undefeated...<k><p>
+<f satoru_n><f3d_wa>.........<k><p>
+
+=== ctr_hiirachan_battle_start3
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>Hihihihihihi...<k><p>
+<f satoru_n><f3d_wa>(Scary...)<k><p>
+
+=== ctr_hiirachan_battle_draw
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>I don't really
+get it...<k><p>
+<f satoru_n><f3d_wa>
+Same here. Let's
+go one more<k><p>
+round.<k><p>
+
+=== ctr_hiirachan_battle_end_win
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_04><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I won~<k><p>
+<f hiirachan_n><f3d_wa>Disappear,
+disappear,<k><p>
+disappear...<k><p>
+
+=== ctr_hiirachan_battle_end_lose
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f satoru_n><f3d_wa>I lost...<k><p>
+<f hiirachan_n><f3d_wa>Fuh...<k><p>
+
+=== ctr_hiirachan_trade_start
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>
+My "%s"
+and... your<k><p>
+"%s"...<k><p>
+I'll trade with
+you...<k><p>
+<f satoru_n><f3d_wa>
+Really? Hold on
+a moment.<k><p>
+
+=== ctr_hiirachan_trade_please
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>What will you
+do...?<k><p>
+<f satoru_n><f3d_wa>What should I
+do...<k><p>
+
+=== ctr_hiirachan_trade_ok
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f hiirachan_n><f3d_wa>Good...<k><p>
+<f satoru_n><f3d_wa>Thank you.<k><p>
+
+=== ctr_hiirachan_trade_ng
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_i 0>
+<f satoru_n><f3d_wa>Actually, no
+thanks.<k><p>
+<f hiirachan_n><f3d_wa>Oh, I see...<k><p>
+
+=== ctr_hiirachan_byebye_01
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>Let's battle
+again.<k><p>
+<f hiirachan_n><f3d_wa>Something's
+standing...<k><p>
+Behind you...<k><p>
+<f3d_ca>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_n><f3d_tl 1>
+<f satoru_n><f3d_wa>
+Huh?<wf 20><f3d_o 0><f3d_i 1><wf 90><f3d_o 1><f3d_i 0>
+There's nothing<k><p>
+standing there.<k><p>
+<f3d_ca>
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f hiirachan_n><f3d_wa>But I can see
+it...<k><p>
+<f satoru_n><f3d_wa>What's standing
+there?<k><p>
+<f hiirachan_n><f3d_wa>A panda.<k><p>
+<f3d_of 1><f3d_on 2>
+<f satoru_n><f3d_wa>Why a panda?<k><p>
+
+=== ctr_hiirachan_byebye_02
+<f3d 0 satoru_02><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 hiirachan_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+Hey~ Tell me
+what kind of<k><p>
+curse<k><p>
+this is~<k><p>
+<f hiirachan_n><f3d_wa>A panda...<k><p>
+<f3d_of 0><f3d_on 2>
+<f satoru_n><f3d_wa>That's what I'm
+asking, why a<k><p>
+panda?<k><p>
+<f hiirachan_n><f3d_wa>
+A panda... hits
+your temple...<k><p>
+<f3d_o 1><f3d_i 3>Bam!<wf 60><f3d_o 3><f3d_i 1><k><p>
+<f3d_of 2><f3d_on 0>
+<f satoru_n><f3d_wa>
+Why do I have to
+take that kind<k><p>
+of<k><p>
+abuse~<k><p>
+<f hiirachan_n><f3d_wa>You bullied
+it...<k><p>
+<f satoru_n><f3d_wa>
+I didn't bully
+it~!<k><p>
+
+=== ctr_hiirachan_byebye_03
+<f3d 0 satoru_13><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2>
+<f3d 3 hiirachan_01><f3d_tl 3><f3d_p 3 2>
+<f satoru_n><f3d_wa>
+Ow ow ow...
+Maybe I'll have<k><p>
+Namamai<k><p>
+Shrine purify
+me...<k><p>
+<f hiirachan_n><f3d_wa>
+Pandas... <f3d_o 0><f3d_i 2> were
+eating bamboo as<k><p>
+their staple
+food even two<k><p>
+million<k><p>
+years ago...<k><p>
+<f satoru_n><f3d_wa>Huh.<k><p>
+<f hiirachan_n><f3d_wa>Amazing,
+right...<k><p>
+<f satoru_n><f3d_wa>
+That's some
+seriously<k><p>
+useless trivia~<k><p>
+<f hiirachan_n><f3d_wa>That's why you
+get cursed...<k><p>
+
+=== ctr_hiirachan_byebye_04
+<f3d 0 hiirachan_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 hiirachan_n><f3d_tr 1><f3d_p 1 2>
+<f3d 2 satoru_n><f3d_tr 2><f3d_p 2 -2><f3d_i 2>
+<f3d 3 satoru_01><f3d_tr 3><f3d_p 3 -2>
+<f hiirachan_n><f3d_wa>I'm going
+home...<k><p>
+<f satoru_n><f3d_wa>Where are you
+going home to?<k><p>
+<f hiirachan_n><f3d_wa>Huh? Home.<k><p>
+<f3d_o 2><f3d_i 3>
+<f satoru_n><f3d_wa>Not the
+graveyard?<k><p>
+<f hiirachan_n><f3d_wa>Yeah...<k><p>
+
+=== ctr_hiirachan_byebye_05
+<f3d 0 hiirachan_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f hiirachan_n><f3d_wa>Goodbye...<k><p>
+<f satoru_n><f3d_wa>See ya.<k><p>

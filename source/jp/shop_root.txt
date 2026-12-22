@@ -1,0 +1,42 @@
+# shop_root.txt: 9 entries, 214 Japanese chars
+
+=== shop_msg_welcome
+<f3d 0 tencho_n><f3d_i 0><f tencho_n><f3d_wa><s 0>
+やあ、いらっしゃい。
+マルヒゲ屋へようこそ！
+
+=== shop_help_05
+ブーストパック
+
+=== shop_help_06
+シングルカード
+
+=== shop_help_07
+カードを売る
+
+=== shop_help_09
+ブレンドくん
+
+=== shop_help_info_pack
+３まい１くみの
+おとくなパック！
+カードのなかみは
+シリーズごとにちがいます。
+
+=== shop_help_info_single
+きちょうなカードを
+ねらいうちでかえます！
+しなぞろえがよくかわるので
+こまめにのぞいてね。
+
+=== shop_help_info_sell
+いらないカードは
+ありませんか？
+いいカードは
+いいねだんでかいとります。
+
+=== shop_help_info_blend
+フシギなレシピをつかって
+カードをつくります。
+レシピがないと
+カードはつくれません。

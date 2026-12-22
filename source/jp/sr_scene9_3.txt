@@ -1,0 +1,50 @@
+# sr_scene9_3.txt: 2 entries, 251 Japanese chars
+
+=== sc9_3_msg_01
+<bgm 109 slow>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+どう？
+使ってみた感想は！<k><p><f3d_oa>
+<win_off>
+<excmd bgload_sub vw_23 0>
+<fi_m f><fw>
+<win_on>
+ブラックとホワイト<k>
+今は１枚ずつしかないから
+２人で仲良く分けてよ<k>
+<pl>君は
+どっちがいい？<k><p>
+<f satoru_n><f3d_wa>
+え！？<k><p>
+う、う～ん…
+どっちがいいかなぁ…<k><p>
+<f kiriwo_n><f3d_wa>ハルカちゃんは？<k><p>
+<f haruka_n><f3d_wa>えぇっ？
+難しいなぁ…<k><p>
+<f3d_oa><f3d_wa><win_off>
+<excmd bgoff_sub vw_23 3>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa><win_on>
+もう一方も
+使ってみてから決める？<k>
+
+=== sc9_3_msg_02
+<f3d 0 satoru_01><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+やっぱり両方使ってみてから
+決めてーな！<k><p>
+<f3d 0 kiriwo_01><f3d_i 0><f3d_tl 0>
+<f kiriwo_n><f3d_wa>
+ＯＫ！<k><p>
+それじゃ今度は<k>
+<se 33>ブラックとホワイトを
+いれかえて戦うよ！<k><p>
+さっきと同じく<k>
+また僕がサンプルのデッキを
+作るからね<k><p>
+<se 33><wf 60>
+<f kiriwo_n>
+よし、できた！<k><p>
+デッキの確認と調整が済んだら
+バトルスタートだ！<k><p><bgm_stop normal>

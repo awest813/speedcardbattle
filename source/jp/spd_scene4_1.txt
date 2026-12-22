@@ -1,0 +1,255 @@
+# spd_scene4_1.txt: 8 entries, 1190 Japanese chars
+
+=== sc4_1_msg_01
+<bgm 100 0>
+<f3d 0 haruka_n><f3d_i 0><f3d_p 0 -3><f3d_tl 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 0><f3d_tl 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tl 2>
+<f3d 3 haruka_n><f3d_p 3 -3><f3d_tr 3>
+<f3d 4 satoru_n><f3d_p 4 0><f3d_tr 4>
+<f3d 5 ichijo_n><f3d_p 5 3><f3d_tr 5>
+<f tokita_n><f3d_wa>お～～～い！<k><p>
+<f3d_o 1><f3d_i 4><wf 10>
+<f3d_o 0><f3d_i 3><wf 4>
+<f3d_o 2><f3d_i 5>
+<f satoru_n>あ、マコト君<k>
+トキタも一緒だ<k><p>
+<f haruka_n>どうしたの？
+息きらしちゃって<k><p>
+<f3d_of 3><f3d_of 4><f3d_of 5>
+<f3d 0 makoto_05><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_04><f3d_on 1><f3d_p 1 1><f3d_tl 1>
+<shake 0><f makoto_n><f3d_wa>
+<se 13>大ニュース！
+大ニュースですよ！<k><p>
+<f haruka_n>何？<k><p>
+<f tokita_n><f3d_wa>
+おい<k>
+「トキタも一緒だ」はねーだろ？
+俺が呼んでんのによー！<k><p>
+<f satoru_n>早く言えよ<k><p>
+<f3d_of 1>
+<f3d 0 tokita_04><f3d_on 0><f3d_tl 0>
+<f tokita_n>カードヒーローの<k>
+<se 33><color 1>スーパーカード<color 0>が
+発売されたんだよ！<k><p>
+<f3d 0 ichijo_03><f3d_on 0><f3d_p 0 2><f3d_tr 0>
+<f3d 1 satoru_n><f3d_on 1><f3d_p 1 0><f3d_tr 1>
+<f3d 2 haruka_n><f3d_on 2><f3d_p 2 -3><f3d_tr 2>
+<f ichijo_n><f3d_wa>
+なんだって！？
+スーパーカード！？<k><p>
+<f satoru_n>なんだそれ<k><p>
+<f3d_of 2>
+<f3d 0 makoto_04><f3d_on 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_on 1><f3d_p 1 1><f3d_tl 1><f3d_wa>
+<f makoto_n>とにかくマルヒゲ屋へ
+急ぎましょう！<k><p><f3d_oa><f3d_wa>
+<win_off>
+
+=== sc4_1_msg_02
+<se 15>
+<f3d 0 haruka_16><f3d_i 0><f3d_p 0 -3><f3d_tr 0>
+<f3d 1 satoru_11><f3d_i 1><f3d_p 1 0><f3d_tr 1>
+<f3d 2 ichijo_n><f3d_i 2><f3d_p 2 3><f3d_tr 2>
+<f haruka_n><f3d_wa>
+うわわ！
+人がいっぱいいる…<k><p>
+<f ichijo_n>みんなスーパーカードを
+買いに来たんだろうね。<k><p>
+<f3d_of 2>
+<f3d 0 makoto_05><f3d_i 0><f3d_p 0 -1><f3d_tl 0>
+<f3d 1 tokita_n><f3d_i 1><f3d_p 1 1><f3d_tl 1>
+<f makoto_n><f3d_wa>
+ボク、レジに並んできます！<k><p>
+<f3d_o 0>
+<f tokita_n>キミ達も早くしないと
+売り切れちゃうぜ！じゃあな！<k><p>
+<f_of><f3d_o 1><f3d_wa>
+<f3d 0 satoru_n><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+そんなに人気なのか
+どんなカードなんだ？<k><p><se_stop 15 200> 
+<bgm_stop normal>
+<j sc4_1_msg_03>
+
+=== sc4_1_msg_03
+<bgm 102 0>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+やあ、君達。
+また来たね。<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+あ、店長さん
+こんにちは～<k><p>
+<f3d 0 ichijo_n><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+スーパーカード…<k>
+噂には聞いていましたけど
+ついに発売されたんですね！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+そうなんだよ！おかげで
+人が押し寄せてきて大変でね…<k><p>
+まあ、商売繁盛で
+ありがたいことなんだが。<k><p>
+<j sc4_1_msg_03_02>
+
+=== sc4_1_msg_03_02
+<f3d 0 haruka_n><f3d_tr 0><f3d_p 0 -1><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 1><f3d_i 1>
+<f haruka_n>
+スーパーカードって
+なんなんですか？<k><p>
+<f satoru_n>
+どこがどんなふうに
+スーパーなんですか？<k><p>
+<f3d_ca>
+<f3d 0 tencho_n><f3d_tl 0><f3d_i 0>
+<f tencho_n>
+スーパーカードはね！<k>
+いろいろな意味で
+スーパーなんだよ！<k><p>
+<f satoru_n>
+いろいろな意味でかー
+すげーっ！<k><p>
+<j_c sc4_1_msg_04>
+
+=== sc4_1_msg_04
+<f3d_ca>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><f satoru_n>
+俺も買いたいです！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+カードのパックは
+<se 33>１パック<color 1>１５０<color 0>ポイントだよ！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0><bgm_silent 0 slow>
+<f3d 1 satoru_n><f3d_tr 1>
+<f satoru_n><f3d_wa>
+………<wf 60><f3d_o 0><f3d_i 1><k><p>
+<f3d_of 1>
+<f3d 0 haruka_n><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>どうしたの？<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<bgm_silent 100 slow><f satoru_n><f3d_wa>
+まだポイントが<k>
+１ポイントもなかったことに
+気がついた<k><p>
+<f haruka_n>
+あ…<k><p>
+<f3d_of 1>
+<j sc4_1_msg_04_02>
+
+=== sc4_1_msg_04_02
+<f3d 0 haruka_n><f3d_i 0><f3d_tr>
+<f haruka_n><f3d_wa>
+店長さん
+この店、現金いけますか？<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl>
+<f tencho_n><f3d_wa>
+現金かい？<k>
+現金は扱ってないんだよ…
+ごめんねぇ…<k><p>
+買い物をしたかったら<k>
+センターモールで
+ポイントをためてからきておくれ！<k><p>
+<f3d 0 haruka_01><f3d_on 0><f3d_tr 0>
+<f haruka_n>
+いけますよね？<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>………<k><p>
+<f3d 0 haruka_03><f3d_i 0><f3d_tr 0>
+<f haruka_n>えへへ<wf 30><k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><wf 40>しょうがない…
+ハルカ君の笑顔にめんじて<k>
+特別に、今回だけ
+<se 13>現金でパックをひかせてあげよう！<k><p>
+<f haruka_n>
+さすが店長さん！
+で、おいくらですか？<k><p>
+<f tencho_n>
+う～ん…
+そうだねぇ…<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_p 0 -2><f3d_tr 0>
+<f3d 1 satoru_n><f3d_i 1><f3d_p 1 1><f3d_tr 1>
+<f3d 2 satoru_11><f3d_p 2 1><f3d_tr 2>
+<f haruka_n><f3d_wa>
+<pl>、とりあえず
+あるだけ払っちゃいなよ<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n>
+う、うん…<k><p>
+<j sc4_1_msg_04_03>
+
+=== sc4_1_msg_04_03
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>そ、それじゃあ
+好きなパックをひいておくれ<k><p>
+スーパーカードが出るといいね<k><p>
+<f3d 0 satoru_n><f3d_i 0><f3d_p 0 1><f3d_tr 0>
+<f3d 1 haruka_n><f3d_i 1><f3d_p 1 -2><f3d_tr 1>
+<f satoru_n>「出るといいね」とは…？<k><p>
+<f haruka_n>出ない場合があるってこと？<k><p>
+<f3d_of 1>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_Wa>ま、まあね…
+こればっかりは運だからねぇ<k><p>
+<f haruka_n>
+スーパーだけ別売りとか
+ないんですか？<k><p>
+<f satoru_n>ハルカ、もういいって…<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+俺の異常な運の良さで
+<se 19>確実にひきあててみせるぜっ！<k><p>
+<f haruka_n>
+マジで？
+大丈夫？<k><p><win_off>
+<j sc4_1_msg_05>
+
+=== sc4_1_msg_05
+<f_of>
+<excmd lite_shop 20 38 39>
+<f3d_oa><f3d_wa><win_off><f_of>
+<excmd cardinfo 2>
+<excmd lite_shop_close>
+<win_on>
+<f3d 0 satoru_06><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa><se 12>
+ホラ見ろ！
+出たじゃねーかー！！！<k><p>
+<f haruka_n>すごーい！
+<pl>かっこいー！モテる！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n>
+どうだいスーパーカードは！
+存在感が違うだろう？<k><p>
+<f3d 0 haruka_13><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+全然違う！<k><p>
+<f3d 0 ichijo_03><f3d_i 0><f3d_tr 0>
+<f ichijo_n><f3d_wa>
+初めて見たよ。
+これがスーパーカードかー。<k><p>
+<f3d 0 satoru_04><f3d_i 0><f3d_tr 0><f3d_wa>
+<f satoru_n>うぉーっ！
+さっそくバトルしたいぜーっ！<k><p>
+<f3d 0 tencho_n><f3d_i 0><f3d_tl 0>
+<f tencho_n><f3d_wa>
+よし、じゃあ私が<k>
+使い方のわかる
+ミニバトルをしてあげよう。<k><p>
+<f3d 0 satoru_11><f3d_on 0><f3d_tr 0><f3d_wa>
+<f satoru_n>うおっ！
+マジですか！？<k><p>
+<f3d 0 haruka_01><f3d_i 0><f3d_tr 0>
+<f haruka_n><f3d_wa>
+<pl>、いってらっしゃい！<k><p>
+<f3d 0 satoru_03><f3d_i 0><f3d_tr 0>
+<f satoru_n><f3d_wa>
+よ～し！
+やるぜー！！<k><p><se 20><f3d_oa><f3d_wa>
+<bgm_stop normal>

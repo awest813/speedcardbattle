@@ -1,0 +1,519 @@
+=== ctr_kyoto_greet_01
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>Good day.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>
+Hello!<k><p>
+So you're a
+member here too,<k><p>
+Vice Principal.<k><p>
+Is it all right
+for you to be<k><p>
+away<k><p>
+from work?<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_n><f3d_tr 3><f3d_p 3 -2>
+<f kyoutou_n><f3d_wa>
+The fact that
+you are able to<k><p>
+come<k><p>
+here<k><p>
+at this time of
+day means<k><p>
+that this is a
+time when I have<k><p>
+no work to do,
+does it not?<k><p>
+<f satoru_n><f3d_wa>I see... That
+makes complete<k><p>
+sense to me.<k><p>
+<f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+Ah... and yet,<k><p>
+that man really
+makes me angry!<k><p>
+<f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>That man?<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+No, never mind.
+It is my own<k><p>
+matter.<k><p>
+
+=== ctr_kyoto_greet_02
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_02><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>Good day.<k><p>
+<f satoru_n><f3d_wa>
+Hello.<k><p><f3d_of 1><f3d_on 2>
+Vice Principal~
+Please tell me<k><p>
+what happened
+with the<k><p>
+principal~<k><p>
+I'm too curious
+to sleep~<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa>
+It is his
+Japanese that is<k><p>
+wrong!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>His Japanese...?<k><p>
+<f kyoutou_n><f3d_wa>Despite my
+repeated<k><p>
+warnings!<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f satoru_n><f3d_wa>
+What kind of
+things was he<k><p>
+saying?<k><p><f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>...I will tell
+you later.<k><p>
+
+=== ctr_kyoto_greet_03
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f satoru_n><f3d_wa>Hello~<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+Ah... really...
+I am truly,<k><p>
+deeply<k><p>
+angry.<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_10><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>
+Was the
+principal's<k><p>
+Japanese strange
+again?<k><p>
+<f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>
+"You know, you
+seem to have a<k><p>
+different
+'atomasphere'<k><p>
+today."<wf 30><k><p><f3d_of 2><f3d_on 0>
+That is what he
+said!<k><p>
+<f satoru_n><f3d_wa>
+Ah...
+'atmosphere' as<k><p>
+'atomasphere'...<k><p>
+<f3d_o 1><f3d_i 3>
+Well, it is easy
+to mishear it<k><p>
+that way...<k><p>
+He probably just
+happened to<k><p>
+misremember it.<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+Even before
+that,<k><p>
+saying my
+"atmosphere" is<k><p>
+different<k><p>
+<shake 20>to ME--how
+disrespectful!<k><p>
+
+=== ctr_kyoto_greet_04
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>Good day.<k><p>
+<f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1>
+<f satoru_n><f3d_wa>
+Hello...<k><p>
+Um... what was
+it again...<k><p>
+What were you
+going to teach<k><p>
+me<k><p>
+this time...<k><p><f3d_o 0><f3d_i 1>
+The principle of
+a breaking<k><p>
+window, was
+it...<k><p>
+<f kyoutou_n><f3d_wa>
+The broken
+windows theory.<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+One car is left
+abandoned on the<k><p>
+street.<k><p>
+At this point,<k><p>
+even if it is
+left in its<k><p>
+normal<k><p>
+state, nothing
+changes<k><p>
+whatsoever.<k><p>
+However, merely
+by breaking a<k><p>
+window in just
+one place...<k><p>
+<f satoru_n><f3d_wa>!<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_02><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+Suddenly,
+passersby begin<k><p>
+to<k><p>
+steal things
+from inside,<k><p>
+destroy<k><p>
+the car, and so
+on.<k><p><f3d_o 0><f3d_i 2>
+Now, think about
+why that is.<k><p>
+<f satoru_n><f3d_wa>Hmm...<k><p>
+
+=== ctr_kyoto_greet_05
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f kyoutou_n><f3d_wa>
+Good day...<wf 40><k><p>
+And, <shake 10><f3d_of 0><f3d_on 2>hey!<f3d_of 1><f3d_on 3><k><p>
+<shake 10>You should be
+the one to greet<k><p>
+me!<k><p>
+<f satoru_n><f3d_wa>
+Y-yes, <shake 5>I'm
+sorry!<k><p>
+<shake 5>Good morning!!!<k><p>
+
+=== ctr_kyoto_battle_start1
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>Let us begin!<k><p>
+<f satoru_n><f3d_wa>
+Please go easy
+on me!<k><p><f3d_o 1><f3d_i 2>
+Please don't
+call down<k><p>
+lightning on<k><p>
+me.<k><p>
+
+=== ctr_kyoto_battle_start2_win
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>...Let us move
+on to the next<k><p>
+one,<k><p>
+quickly!<k><p><f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>(I'm too scared
+to win<k><p>
+carelessly...)<k><p>
+
+=== ctr_kyoto_battle_start2_lose
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_13><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kyoutou_n><f3d_wa>Cool your head a
+little.<k><p>
+<f satoru_n><f3d_wa>Y-yes, you're
+right...<k><p>
+
+=== ctr_kyoto_battle_start3
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_n><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+I will give you
+credit for<k><p>
+making<k><p>
+it this far.<k><p><f3d_o 0><f3d_i 2>
+However, you
+will not be able<k><p>
+to<k><p>
+defeat me so
+easily.<k><p>
+<f satoru_n><f3d_wa>(I have beaten
+you before,<k><p>
+though...)<k><p>
+
+=== ctr_kyoto_battle_draw
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_11><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>A draw sure is
+rare, isn't it~<k><p><f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa><shake 10>A rematch!<f3d_of 1><f3d_on 3><shake 10> Get
+ready at once!<k><p>
+
+=== ctr_kyoto_battle_end_win
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_10><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<sof><s 4>
+<f satoru_n><f3d_wa>
+Hahaha...<k><p>
+<f kyoutou_n><f3d_wa>..............<k><p><son><s -1>
+
+=== ctr_kyoto_battle_end_lose
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_12><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f kyoutou_n><f3d_wa>
+You must not be
+depressed. You<k><p>
+did quite well.<k><p>
+<f satoru_n><f3d_wa>So
+frustrating...<k><p>
+
+=== ctr_kyoto_trade_start
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+As a reward for
+your hard work,<k><p>
+my "%s"
+and your<k><p>
+"%s"<k><p>
+I suppose I
+could trade with<k><p>
+you.<k><p>
+<f satoru_n><f3d_wa>
+A trade...?
+Please wait a<k><p>
+moment!<k><p>
+
+=== ctr_kyoto_trade_please
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+I am telling you<k><p>
+that I shall
+graciously trade<k><p>
+with you.<k><p>
+There is no need
+to think about<k><p>
+it.<k><p>
+<f satoru_n><f3d_wa>Um...<k><p>
+
+=== ctr_kyoto_trade_ok
+<f3d 0 kyoutou_02><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+Very well. Take
+good care of it.<k><p>
+<f satoru_n><f3d_wa>Thank you very
+much.<k><p>
+
+=== ctr_kyoto_trade_ng
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0><sof><s 4>
+<f kyoutou_n><f3d_wa>..............<k><p><son><s -1>
+<f satoru_n><f3d_wa>(Scary~...)<k><p>
+
+=== ctr_kyoto_byebye_01
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+Um~...<k><p>
+Who is "that
+man" you were<k><p>
+talking<k><p>
+about earlier?<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f kyoutou_n><f3d_wa>Kadohiro...<k><p>
+<f satoru_n><f3d_wa>Kadohiro...?<k><p><f3d_o 0><f3d_i 1>
+<f kyoutou_n><f3d_wa>The principal.<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_02><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Did something
+happen with the<k><p>
+principal?<k><p>
+<f3d_of 0><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+That man, again
+my...<wf 40><k><p><f3d_o 2><f3d_i 0>
+No, never mind.<k><p>
+It is my own
+matter.<k><p><f3d_of 1><f3d_on 3>
+<f satoru_n><f3d_wa>Hmm~... Now I'm
+curious.<k><p>
+
+=== ctr_kyoto_byebye_02
+<f3d 0 satoru_n><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f satoru_n><f3d_wa>
+In what way was
+the principal's<k><p>
+Japanese
+strange?<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f kyoutou_n><f3d_wa>
+On a document
+for parents, no<k><p>
+less!?<k><p><f3d_of 0><f3d_on 1><sof>
+"Furthermore, in
+the event of<k><p>
+rain, the Autumn
+Sports Day will<k><p>
+be<k><p>
+unavoida<wf 30>bly<wf 30>
+post<wf 30>poned."<k><p><f3d_of 1><f3d_on 0>
+That is what it
+said!<k><p>
+<f3d 0 satoru_n><f3d_tr 0><f3d_i 0>
+<f3d 1 satoru_02><f3d_tr 1>
+<f satoru_n><f3d_wa>"Unavoidably"...
+no, wait,<k><p>
+"unavoida<wf 30>bly"<wf 30>...<wf 30>
+is that it?<k><p><son>
+<f kyoutou_n><f3d_wa>
+He is, after
+all, a person<k><p>
+in the position
+of "principal"<k><p>
+of<k><p>
+a public middle
+school!?<k><p><f3d_o 0><f3d_i 1>
+<f satoru_n><f3d_wa>Umm...<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f kyoutou_n><f3d_wa>
+It does not stop
+there! Just the<k><p>
+other day...<wf 60>
+No...<k><p>
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+It would take
+too long, so let<k><p>
+us<k><p>
+stop here.<k><p>
+<f satoru_n><f3d_wa>I wanted to hear
+it...<k><p>
+
+=== ctr_kyoto_byebye_03
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_01><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>
+Truly, that
+man's Japanese,<k><p>
+if<k><p>
+nothing else,
+must be dealt<k><p>
+with somehow!<k><p>
+<f3d_o 1><f3d_i 2>
+<f satoru_n><f3d_wa>
+Well, but<k><p>
+if the meaning
+gets across,<k><p>
+isn't that
+fine...?<k><p>
+The strict
+details don't<k><p>
+really...<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa><shake 20>It is not
+fine!!!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa><shake 5>Y-yes sir!!!<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_11><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 kyoutou_02><f3d_tl 2><f3d_p 2 2>
+<f kyoutou_n><f3d_wa>
+Such small
+mistakes<k><p>
+pile up and pile
+up, giving birth<k><p>
+to great
+mistakes!!!<k><p>
+Do you not know<k><p>
+the broken
+windows theory!?<k><p>
+<f satoru_n><f3d_wa>What is that...?<k><p>
+<f3d_o 0><f3d_i 2>
+<f kyoutou_n><f3d_wa>
+Very well. Then
+I shall teach<k><p>
+you<k><p>
+next time.<k><p>
+
+=== ctr_kyoto_byebye_04
+<f3d 0 kyoutou_n><f3d_tl 0><f3d_p 0 2><f3d_i 0>
+<f3d 1 satoru_n><f3d_tr 1><f3d_p 1 -2><f3d_i 1>
+<f3d 2 satoru_10><f3d_tr 2><f3d_p 2 -2>
+<f kyoutou_n><f3d_wa>
+In a certain
+foreign city,<k><p>
+simply by
+cleanly washing<k><p>
+away the<k><p>
+graffiti on the
+walls inside the<k><p>
+subway station,<k><p>
+there is even an
+example where<k><p>
+crime dropped
+dramatically.<k><p>
+<f satoru_n><f3d_wa>
+I see~<k><p>
+It does seem
+like it would be<k><p>
+more<k><p>
+effective than
+calling out to<k><p>
+people with
+posters...<k><p><f3d_o 1><f3d_i 2>
+So, in other
+words, what was<k><p>
+it you wanted to
+say from that,<k><p>
+again...?<k><p>
+<f3d_ca>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_on 0>
+<f kyoutou_n><f3d_wa><shake 20>
+Use proper
+Japanese! That<k><p>
+is<k><p>
+what I mean!<k><p>
+<f3d 0 satoru_11><f3d_tr 0><f3d_on 0>
+<f satoru_n><f3d_wa>
+Y-<shake 10>yes!<k>
+I'll be careful!<k><p>
+<f3d 0 kyoutou_01><f3d_tl 0><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1>
+<f3d 2 kyoutou_02><f3d_tl 2>
+<f kyoutou_n><f3d_wa>
+Phew~...<wf 60><f3d_o 0><f3d_i 1>
+Well then, until<k><p>
+next time.<k><p><f3d_o 1><f3d_i 2>
+Good day.<k><p>
+
+=== ctr_kyoto_byebye_05
+<f3d 0 satoru_01><f3d_tr 0><f3d_p 0 -2><f3d_i 0>
+<f3d 1 kyoutou_n><f3d_tl 1><f3d_p 1 2><f3d_i 1>
+<f3d 2 kyoutou_01><f3d_tl 2><f3d_p 2 2>
+<f3d 3 satoru_13><f3d_tr 3><f3d_p 3 -2>
+<f satoru_n><f3d_wa>Goodbye~<k><p>
+<f3d_of 1><f3d_on 2>
+<f kyoutou_n><f3d_wa>
+When greeting
+your elders, you<k><p>
+must bow your
+head!<k><p><f3d_o 0><f3d_i 3>
+<f satoru_n><f3d_wa>S-sorry!<k><p>

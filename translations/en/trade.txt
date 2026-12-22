@@ -1,0 +1,71 @@
+=== trade_00
+The other player
+is
+choosing.
+
+=== trade_01
+Trade on these
+terms?
+
+=== trade_02
+From %s!
+
+=== trade_03
+Negotiations
+broke
+down...
+
+=== trade_04
+The trade did not
+happen.
+
+=== trade_05
+Cards you
+couldn't
+carry
+were bought by
+Maruhige Shop.
+
+=== trade_06
+There was
+nothing...
+
+=== trade_07
+They turned it
+down...
+
+=== trade_face_good_00
+Yay!
+
+=== trade_face_good_01
+Nice!
+
+=== trade_face_good_02
+Perfect
+
+=== trade_face_good_03
+Woohoo
+
+=== trade_face_normal_00
+....
+
+=== trade_face_normal_01
+Hmm~
+
+=== trade_face_normal_02
+I see
+
+=== trade_face_normal_03
+Oh ho
+
+=== trade_face_bad_00
+Huh~
+
+=== trade_face_bad_01
+Aww...
+
+=== trade_face_bad_02
+More!
+
+=== trade_face_bad_03
+I quit
