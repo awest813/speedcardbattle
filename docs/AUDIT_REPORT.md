@@ -271,5 +271,5 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Polished `translations/en/card_info.txt`:** Reflowed and tightened all 30 overly tall/choppy Special Magic, Personality, Active Effect, and Attack Range entries (eliminating single-word orphan lines like `and`, `the`, `by\n1.`, `"Stone\nCurse"`), reducing max height from **10 lines → 7 lines** (`max_len = 23`). Verified accuracy of `cardinfo_ana41` (`Sunrise`) against JP source.
 - **Polished 12 tallest card flavor files** (`card_info_076`, `111`, `127`, `141`, `146`, `170`, `178`, `179`, `181`, `193`, `208`, `232`): Tightened all 11–12 line entries down to **8–9 lines** (`max_lines = 10` across all 164 files, matching JP's 11-line ceiling; `max_len = 24`).
 - **Final deliverables:**
-  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `f13f467c77fd08110d55a151afb33012a583be5ff186593a68a6e9c86708cd71` (`690` message files + `32` graphic patches).
-  - `Card Hero (English).bps`: `60,040,703` bytes, SHA-256 `328a8575e5cd49ace98b1e2915fe3d090620b9fb50fd9d6d8b65e4a5dbd5a1c9` (round-trip verified).
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `491e37c9ef9006919a74b59a4c52f5c9333a89dc250cf56eb0ea2d25c8854c50` (`690` message files + `32` graphic patches; spotless restored title background behind English logo).
+  - `Card Hero (English).bps`: `60,032,407` bytes, SHA-256 `8f18723df34ab246c4216fc188cc1659b2d8f0a3807e7fb94a66b444ee53c772` (round-trip verified).
