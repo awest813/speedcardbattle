@@ -1,101 +1,117 @@
-# Kousoku Card Battle: Card Hero — English Translation Patch
+# Speed Card Battle: Card Hero — English Translation Patch
 
-A fan English translation of the Nintendo DS game
-**Kousoku Card Battle: Card Hero (Japan)** (高速カードバトル カードヒーロー).
+[![Translation](https://img.shields.io/badge/translation-100%25%20(3%2C933%20entries)-brightgreen)](docs/AUDIT_REPORT.md)
+[![Graphics](https://img.shields.io/badge/graphics-32%20archives%20patched-blue)](assets/en/)
+[![Platform](https://img.shields.io/badge/platform-Nintendo%20DS-red)](#hardware--emulator-compatibility)
+[![Release](https://img.shields.io/badge/release-v1.0.0-orange)](https://github.com/awest813/speedcardbattle/releases/latest)
 
-This repository contains the tooling, translated text and built patch artifacts.
-The original Japanese ROM is kept untouched.
+A complete fan English translation patch and open-source build pipeline for the Nintendo DS game **Kousoku Card Battle: Card Hero (Japan)** (高速カードバトル カードヒーロー).
 
-## Current status
+> **Download the latest patch:** Grab `Card_Hero_English_Patch.zip` (603 KB) from the [**Releases page**](https://github.com/awest813/speedcardbattle/releases/latest). No copyrighted ROM files are hosted or distributed in this repository.
 
-- **Text translation:** **100% complete** — `3,933 / 3,933` entries (`Msg/jp` and `Msg/kn`), validator `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tag typos; 0 long-line warnings).
-- **Dialogue layout & spacing:** Full ROM-wide reflow (`≤ 16` cells/line, `≤ 2` lines/page), fullwidth word-spacing fix for `LD937721.DAT`, and `NameTbl_*` ≤ 8-byte nameplate softlock fix (`STORY: 0 LONG, 0 TALL`; `NPC: 0 LONG, 0 TALL`).
-- **Graphics (Phase 1 & 2 — 32 graphic archives patched):**
-  - Spotless English **SPEED CARD BATTLE: CARD HERO** title screen (`TITLE.z`, restored clean background behind logo, verified live in DeSmuME).
-  - 4 English battle banners (`FIRST TURN`, `2ND TURN`, `SUCCESS!`, `FAILED!`).
-  - All **24 English Chapter & Tournament Title Cards** (`BG/Chapter_1.z` .. `Chapter_10.z`, `Chapter_11_1.z` .. `Chapter_11_14.z`).
-  - English Birthday screen labels (`BIRTHDAY.z`: `月`/`日` → `M`/`D`) and Chapter Clear banner (`Clear.z`: `手にいれたカード` → `CARDS OBTAINED`).
-- **Emulator verification:** Cold-boot, New Game onboarding, Save Data creation, cold-boot Save Load, Main Menu, Options, and Chapter 1 Story verified live in DeSmuME.
-- **Hardware & emulator compatibility:** Validated NDS header/logo/banner CRCs, untouched `ARM9`/`ARM7`/overlays, 512-byte FAT sector alignment (`4,403` entries, `0` unaligned), `SWI 0x12` VRAM-safe LZ10 (`0` `disp==1` refs across all 31 `.z` archives, `+0` byte decompressed delta), English DS Home Menu banner (`Speed Card Battle: Card Hero`), and a strict BPS1 spec-compliant patch (~2.1 MB).
-- **BPS patch:** `Card Hero (English).bps` — strict BPS1 round-trip verified against the untouched Japanese ROM (compatible with FLIPS, beat, RomPatcher.js, Delta, TWiLight Menu++).
+---
+
+## Highlights
+
+- **100% English Text (`3,933 / 3,933` entries):**
+  - Complete story dialogue (Speed, Junior, Senior, and Pro arcs plus all sub-scenarios and tournaments)
+  - All 165 card names, 172 ability/effect descriptions, and 327 card flavor/alias entries
+  - Menus, battle prompts, deck editor, Maruhige Shop, Blend-kun, Mail, Options, Save/Suspend dialogs, NPC hub profiles, and Wireless/Wi-Fi strings
+  - Both in-game reading modes (**Kanji** `Msg/jp` and **Hiragana** `Msg/kn`) are patched to display English
+- **English Graphics (32 NITRO 2D Archives + DS Home Banner):**
+  - Restored English **SPEED CARD BATTLE: CARD HERO** title screen (`TITLE.z`)
+  - 4 English pixel-art battle banners (`FIRST TURN`, `2ND TURN`, `SUCCESS!`, `FAILED!`)
+  - All **24** English Chapter & Tournament Title Cards (`BG/Chapter_1.z` – `Chapter_10.z`, `Chapter_11_1.z` – `Chapter_11_14.z`)
+  - English Birthday labels (`BIRTHDAY.z`: `月`/`日` → `M`/`D`) and Chapter Clear banner (`Clear.z`: `CARDS OBTAINED`)
+  - English DS / DSi / 3DS Home Menu banner (`Speed Card Battle: Card Hero`) with valid Banner CRC16
+- **Layout, Font & Softlock Fixes:**
+  - Full ROM-wide dialogue reflow (`≤ 16` cells/line, `≤ 2` lines/page; `STORY: 0 LONG, 0 TALL`; `NPC: 0 LONG, 0 TALL`)
+  - Automatic fullwidth word-spacing transform for the game's 2-byte Shift-JIS bitmap font (`LD937721.DAT`)
+  - Fixed a renderer softlock caused by speaker nameplates (`NameTbl_*`) exceeding 8 Shift-JIS bytes
+  - Live-verified in **DeSmuME** across Title, New Game onboarding, Save/Load, Options, My Data, Settings, Story Select, and Chapter 1
+
+---
+
+## How to Apply the Patch
+
+1. Dump your own clean copy of **`Kousoku Card Battle - Card Hero (Japan).nds`** matching the base ROM SHA-256 checksum below.
+2. Download and extract **`Card_Hero_English_Patch.zip`** from [**Releases**](https://github.com/awest813/speedcardbattle/releases/latest).
+3. Apply **`Card Hero (English).bps`** to your Japanese `.nds` using any standard BPS patcher:
+   - **Web / Mobile:** [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/)
+   - **Windows / Linux / macOS:** [Floating IPS (FLIPS)](https://github.com/Alcaro/Flips) or **beat**
+4. Save the patched output as `Card Hero (English).nds` and play!
 
 ### Checksums (SHA-256)
 
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
-| `Kousoku Card Battle - Card Hero (Japan).nds` (required base ROM) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).bps` | 2,156,213 | `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` |
-| `Card Hero (English).nds` (patched output) | 67,108,864 | `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` |
+| `Kousoku Card Battle - Card Hero (Japan).nds` *(required base ROM)* | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
+| `Card Hero (English).bps` *(strict BPS1 patch)* | 2,156,213 | `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` |
+| `Card Hero (English).nds` *(patched output)* | 67,108,864 | `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` |
+| `Card_Hero_English_Patch.zip` *(release archive)* | 618,019 | `44d181db92efb1980664811696dc5ad263a3cc838a85ed4632ebf91b332b14ab` |
 
-### How to apply the patch
+---
 
-1. Obtain your own clean dump of `Kousoku Card Battle - Card Hero (Japan).nds` matching the SHA-256 above.
-2. Open any BPS patcher (e.g. **Floating IPS / FLIPS**, **beat**, or **RomPatcher.js**).
-3. Select `Card Hero (English).bps` as the patch and your Japanese `.nds` as the base ROM, then save the patched `.nds`.
+## Hardware & Emulator Compatibility
 
-See [`HANDOFF.md`](HANDOFF.md) and [`docs/AUDIT_REPORT.md`](docs/AUDIT_REPORT.md) for full details.
+The patched ROM is audited for real Nintendo DS / DSi / 3DS hardware (flashcarts & **TWiLight Menu++ / `nds-bootstrap`**) as well as **DeSmuME**, **melonDS**, **Delta**, and **DraStic**:
 
-## What is translated
+| Check | Status | Details |
+|---|---|---|
+| **NDS Header, Logo & Banner CRCs** | Pass | `HeaderCRC = 0x7007`, `LogoCRC = 0xCF56`, `BannerCRC = 0xED83` |
+| **ARM9 / ARM7 / Overlays** | Pass | 100% byte-identical to retail (no AP or flashcart breakage) |
+| **Save Chip Auto-Detection** | Pass | Game code `YCHJ` and `0x09` (64 MiB) capacity preserved; `5.92 MiB` clean `0xFF` tail |
+| **FAT Sector Alignment** | Pass | All `4,403` entries are 512-byte (`0x200`) aligned (`0` unaligned) |
+| **VRAM / `SWI 0x12` LZ10 Safety** | Pass | All 31 `.z` archives have `+0` decompressed delta and `0` `disp==1` back-references |
+| **BPS1 Spec Compliance** | Pass | Strict BPS1 (`SourceRead` + relocated `SourceCopy`), round-trip verified |
 
-All of the game's message text, which lives in the ROM's `Msg/jp` (and `Msg/kn`)
-banks as Shift-JIS key/value files:
+---
 
-- Story / scenario dialogue (Speed, Junior, Senior, Pro chapters and sub-scenarios)
-- menus, battle prompts, system / save / options messages
-- card names, card help, card flavor text and tooltips
-- NPC dialogue and profiles, in-game mail, tournament and shop dialogue
-- Wi-Fi / wireless strings
+## Known Limitations
 
-Both the "kanji" and "hiragana" reading modes are patched to show English.
+- **Secondary baked-in graphics:** The on-screen name-entry kana keyboard (which already includes an `A/1` Latin letter tab), the faded story bottom-screen watermark, and some minor UI/pack art remain Japanese. You can also keep the default player name (`Satoru`).
+- **Playtest coverage:** Title, onboarding, save/load, Options/My Data/Settings, and Chapter 1 were verified live in DeSmuME. Later chapters (2–10), tournaments, and Wireless/Wi-Fi flows have passed full static validation (`PROBLEMS: 0`) but have not yet been manually played end-to-end.
 
-## Known limitations
+---
 
-- **Secondary baked-in graphics** (the name-entry kana keyboard, story bottom-screen watermark, and some secondary UI/pack labels) remain Japanese. You can keep the default player name (`Satoru`) during name entry.
-- Wireless / Wi-Fi network flows and a full end-to-end story playthrough have not been manually verified (Chapter 1 and title/menu/save flows were spot-checked in DeSmuME).
+## Building from Source
 
-## Requirements
-
+### Requirements
 - Python 3.10+
-- `ndspy` (`pip install ndspy`)
-- Your own dump of the Japanese ROM, named
-  `Kousoku Card Battle - Card Hero (Japan).nds` in this folder.
+- `ndspy` and `Pillow` (`pip install ndspy pillow`)
+- Your own clean dump of `Kousoku Card Battle - Card Hero (Japan).nds` placed in the repository root
 
-## Build the patched ROM
+### Commands
 
 ```powershell
+# 1. Validate all 3,933 translations against source/jp
+python tools/validate.py
+
+# 2. Build the patched 64 MiB ROM (patches Msg/jp, Msg/kn, 32 graphics archives, and DS banner)
 python tools/build_rom.py --out "Card Hero (English).nds"
-```
 
-This reads `translations/en/*.txt`, falls back to the original text for any
-untranslated key (currently none except the 70 empty `card_info_XXX` source
-files), patches `Msg/jp` and `Msg/kn`, and writes a 64 MiB ROM padded with `0xFF`.
-
-## Make a BPS patch (for distribution)
-
-```powershell
+# 3. Generate and round-trip verify the strict BPS1 patch (~2.1 MB)
 python tools/make_bps.py "Kousoku Card Battle - Card Hero (Japan).nds" "Card Hero (English).nds" "Card Hero (English).bps"
 ```
 
-Apply the `.bps` to your original ROM with any BPS patcher (e.g. Floating IPS /
-beat / RomPatcher.js).
+---
 
-## Validate translations
+## Repository Layout
 
-```powershell
-python tools/validate.py
-```
+| Path | Description |
+|---|---|
+| [`tools/`](tools/) | Build, validation, graphics patching (`patch_gfx.py`), banner/chapter generators, and strict BPS1 patcher (`make_bps.py`) |
+| [`source/jp/`](source/jp/) | Extracted Japanese source text (`=== key` blocks) |
+| [`translations/en/`](translations/en/) | 348 translated English message files (`3,933 / 3,933` entries) |
+| [`assets/en/`](assets/en/) | English title artwork, battle banners, and 24 chapter/tournament title cards |
+| [`translations/STYLE.md`](translations/STYLE.md) | Translation style guide and DS text-box width rules |
+| [`translations/GLOSSARY.md`](translations/GLOSSARY.md) | Character, place, and card terminology glossary |
+| [`docs/AUDIT_REPORT.md`](docs/AUDIT_REPORT.md) | Full audit log covering text, cards, graphics, emulator tests, and DS hardware checks |
+| [`docs/PLAYTEST_CHECKLIST.md`](docs/PLAYTEST_CHECKLIST.md) | Manual playtest checklist for full-game playthroughs |
+| [`HANDOFF.md`](HANDOFF.md) | Technical handoff summary and build gotchas |
 
-Checks that keys, control tags and printf placeholders are preserved and flags
-leftover Japanese or over-long lines. `<k>`, `<p>`, and `<pl>` are treated as
-soft tags; all other `<...>` tags must match the source sequence exactly.
+---
 
-## Repository layout
+## Disclaimer
 
-- `tools/` — extraction, build, validation, card-text generators and BPS patch scripts
-- `source/jp/` — extracted Japanese source text (`=== key` blocks)
-- `translations/en/` — English translations (`=== key` blocks)
-- `translations/STYLE.md`, `translations/GLOSSARY.md` — translation rules and names
-- `docs/` — audit report and playtest checklist
-- `extracted/rom/` — raw files pulled from the ROM (message banks, scripts, etc.)
-- `work/` — scratch / inventory / test artifacts and emulator helpers
-- `HANDOFF.md` — project handoff summary
+This project is an unofficial, non-commercial fan translation. All game rights belong to **Nintendo** and **Intelligent Systems**. This repository contains only original translation text, custom English artwork, and build scripts — no copyrighted ROM data is included.
