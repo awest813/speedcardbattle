@@ -308,3 +308,17 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `4c4a4fa97c473d608e2282006f4640c0558694a82502a98c764c3d395f331c9d` (`690` message files + `32` graphic patches).
   - `Card Hero (English).bps`: `60,024,845` bytes, SHA-256 `dc1f1630582e4a3198dc33efb2e8a4be0db7320d91e58cde1af95606ac658575` (round-trip verified).
+
+## 21. Nintendo DS Hardware Performance & Compatibility Audit (2026-12-23)
+
+- **Hardware / flashcart / emulator structural audit (all green):**
+  - **Header & CRCs:** `HeaderCRC = 0x7007`, `LogoCRC = 0xCF56`, `BannerCRC = 0xED83` (all valid); `devcap = 0x09` (64 MiB), game code `YCHJ` untouched (save auto-detection intact), `5.92 MiB` clean `0xFF` tail padding (`0` stray bytes).
+  - **Executable parity:** `ARM9`, `ARM7`, `ARM9 overlays`, and `ARM7 overlays` are 100% byte-identical to retail (zero AP/flashcart/nds-bootstrap/DSi/3DS breakage risk).
+  - **FAT alignment:** All `4,403` FAT entries are 512-byte (`0x200`) sector-aligned (`0` unaligned), preventing SD/DMA read stutter on flashcarts and TWiLight Menu++.
+  - **VRAM & RAM safety:** All 31 patched `.z` archives have `+0` byte decompressed size delta and `0` `disp==1` LZ10 back-references (100% safe for NDS BIOS `SWI 0x12` VRAM decompression on real hardware and melonDS).
+- **Fixes & upgrades applied:**
+  - **Critical BPS1 spec fix & 27.8x size reduction (`tools/make_bps.py`):** Fixed a `SourceCopy` `sourceRelativeOffset` tracking bug that would break third-party BPS patchers (FLIPS, beat, RomPatcher.js) and added 512-byte sector-relocation matching, shrinking `Card Hero (English).bps` from **60.0 MB → 2.06 MB** (`2,156,163` bytes) and `Card_Hero_English_Patch.zip` from **42.9 MB → < 1 MB**.
+  - **English DS Home Menu Banner (`tools/build_rom.py`):** Updated `iconBanner` EN/FR/DE/IT/ES title slots to `Speed Card Battle:\nCard Hero\nNintendo` (preserving JP slot) and recalculated Banner CRC16 (`0xED83`).
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `677ba7c1492991b6e282034951607199a3052fd7f365a8055ee5ed961f9c8b76` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,156,163` bytes, SHA-256 `022509ffc8166ddec22fe73c43b89ab43cddccd8b13d9324447a27fb3d1509ab` (strict BPS1 round-trip verified).

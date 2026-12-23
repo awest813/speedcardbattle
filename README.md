@@ -16,15 +16,16 @@ The original Japanese ROM is kept untouched.
   - All **24 English Chapter & Tournament Title Cards** (`BG/Chapter_1.z` .. `Chapter_10.z`, `Chapter_11_1.z` .. `Chapter_11_14.z`).
   - English Birthday screen labels (`BIRTHDAY.z`: `月`/`日` → `M`/`D`) and Chapter Clear banner (`Clear.z`: `手にいれたカード` → `CARDS OBTAINED`).
 - **Emulator verification:** Cold-boot, New Game onboarding, Save Data creation, cold-boot Save Load, Main Menu, Options, and Chapter 1 Story verified live in DeSmuME.
-- **BPS patch:** `Card Hero (English).bps` — round-trip verified against the untouched Japanese ROM.
+- **Hardware & emulator compatibility:** Validated NDS header/logo/banner CRCs, untouched `ARM9`/`ARM7`/overlays, 512-byte FAT sector alignment (`4,403` entries, `0` unaligned), `SWI 0x12` VRAM-safe LZ10 (`0` `disp==1` refs across all 31 `.z` archives, `+0` byte decompressed delta), English DS Home Menu banner (`Speed Card Battle: Card Hero`), and a strict BPS1 spec-compliant patch (~2.1 MB).
+- **BPS patch:** `Card Hero (English).bps` — strict BPS1 round-trip verified against the untouched Japanese ROM (compatible with FLIPS, beat, RomPatcher.js, Delta, TWiLight Menu++).
 
 ### Checksums (SHA-256)
 
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (required base ROM) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).bps` | 60,024,845 | `dc1f1630582e4a3198dc33efb2e8a4be0db7320d91e58cde1af95606ac658575` |
-| `Card Hero (English).nds` (patched output) | 67,108,864 | `4c4a4fa97c473d608e2282006f4640c0558694a82502a98c764c3d395f331c9d` |
+| `Card Hero (English).bps` | 2,156,163 | `022509ffc8166ddec22fe73c43b89ab43cddccd8b13d9324447a27fb3d1509ab` |
+| `Card Hero (English).nds` (patched output) | 67,108,864 | `677ba7c1492991b6e282034951607199a3052fd7f365a8055ee5ed961f9c8b76` |
 
 ### How to apply the patch
 

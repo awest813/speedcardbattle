@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import os
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -118,6 +119,32 @@ def load_translations(lang_dir: Path) -> dict[str, dict[str, str]]:
     return result
 
 
+def crc16_modbus(data: bytes) -> int:
+    crc = 0xFFFF
+    for b in data:
+        crc ^= b
+        for _ in range(8):
+            crc = ((crc >> 1) ^ 0xA001) if (crc & 1) else (crc >> 1)
+    return crc
+
+
+def patch_icon_banner(rom: ndspy.rom.NintendoDSRom) -> None:
+    """Set English DS Home Menu banner title (EN/FR/DE/IT/ES slots) and update CRC16."""
+    banner = bytearray(rom.iconBanner)
+    if len(banner) < 0x840:
+        return
+    en_title = "Speed Card Battle:\nCard Hero\nNintendo".encode("utf-16-le")
+    en_slot = en_title.ljust(0x100, b"\x00")[:0x100]
+    # Slot 0 (0x240) is JP; slots 1..5 (0x340..0x840) are EN, FR, DE, IT, ES.
+    for slot in range(1, 6):
+        off = 0x240 + slot * 0x100
+        banner[off : off + 0x100] = en_slot
+    # Recalculate NDS banner CRC16 over 0x020..0x840.
+    crc = crc16_modbus(bytes(banner[0x20:0x840]))
+    struct.pack_into("<H", banner, 0x02, crc)
+    rom.iconBanner = bytes(banner)
+
+
 def build(lang_dir: Path, out_rom: Path, verbose: bool = True) -> None:
     if not ORIGINAL_ROM.exists():
         raise SystemExit(f"Original ROM not found: {ORIGINAL_ROM}")
@@ -163,6 +190,7 @@ def build(lang_dir: Path, out_rom: Path, verbose: bool = True) -> None:
                 changed_files += 1
 
     patched_gfx = patch_rom_graphics(rom, ASSETS_DIR, verbose=verbose)
+    patch_icon_banner(rom)
 
     data = rom.save()
     if len(data) > TARGET_SIZE:
