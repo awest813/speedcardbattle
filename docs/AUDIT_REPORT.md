@@ -319,6 +319,7 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Fixes & upgrades applied:**
   - **Critical BPS1 spec fix & 27.8x size reduction (`tools/make_bps.py`):** Fixed a `SourceCopy` `sourceRelativeOffset` tracking bug that would break third-party BPS patchers (FLIPS, beat, RomPatcher.js) and added 512-byte sector-relocation matching, shrinking `Card Hero (English).bps` from **60.0 MB → 2.06 MB** (`2,156,163` bytes) and `Card_Hero_English_Patch.zip` from **42.9 MB → < 1 MB**.
   - **English DS Home Menu Banner (`tools/build_rom.py`):** Updated `iconBanner` EN/FR/DE/IT/ES title slots to `Speed Card Battle:\nCard Hero\nNintendo` (preserving JP slot) and recalculated Banner CRC16 (`0xED83`).
+- **Final polish pass:** Fixed 8 inline-tag missing spaces after punctuation (`ctr_ayumi`, `ctr_ichijo`, `ctr_mariko`, `ctr_mizutori`, `ctr_panda`, `ctr_tameko`, `jr_scene6_2`, `spd_scene3_7`) and 1 missing closing quote (`tournament_2.txt:tnm_2_msg_63`); verified `0` stray JP punctuation and `0` stale/inconsistent terminology across all 348 files.
 - **Final deliverables:**
-  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `677ba7c1492991b6e282034951607199a3052fd7f365a8055ee5ed961f9c8b76` (`690` message files + `32` graphic patches + English banner).
-  - `Card Hero (English).bps`: `2,156,163` bytes, SHA-256 `022509ffc8166ddec22fe73c43b89ab43cddccd8b13d9324447a27fb3d1509ab` (strict BPS1 round-trip verified).
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,156,213` bytes, SHA-256 `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` (strict BPS1 round-trip verified).

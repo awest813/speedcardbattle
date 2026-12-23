@@ -144,7 +144,7 @@ pessimistic!<k><p>
 <f3d 3 satoru_05><f3d_p 3 -2><f3d_tr 3>
 <f mizutori_n><f3d_wa>
 I... won...<f3d_of 0><f3d_on 1> It
-hurts!!!<f3d_of 2><f3d_on 3>It<k><p>
+hurts!!! <f3d_of 2><f3d_on 3>It<k><p>
 hurts, it hurts,
 it hurts!!!<k><p>
 <f satoru_n><f3d_wa>Th-that looks

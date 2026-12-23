@@ -2,7 +2,7 @@
 <f3d 0 tameko_n><f3d_tl 0><f3d_i 0>
 <f3d 1 tameko_01><f3d_tl 1>
 <f tameko_n><f3d_wa>
-Hm?<wf 50><f3d_o 0><f3d_i 1>What the~ You
+Hm? <wf 50><f3d_o 0><f3d_i 1>What? You
 ain't Kisaragi,<k><p>
 are ya...<k><p>
 <f3d_ca>

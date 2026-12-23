@@ -433,7 +433,7 @@ And I attack the
 Master right<k><p>
 away!<k><p>
 <f satoru_n>
-Ah...!<shake 5>Oops!
+Ah...! <shake 5>Oops!
 <shake 10>So that was an<k><p>
 option!!!<k><p>
 

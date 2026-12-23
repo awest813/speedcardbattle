@@ -24,8 +24,8 @@ The original Japanese ROM is kept untouched.
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (required base ROM) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).bps` | 2,156,163 | `022509ffc8166ddec22fe73c43b89ab43cddccd8b13d9324447a27fb3d1509ab` |
-| `Card Hero (English).nds` (patched output) | 67,108,864 | `677ba7c1492991b6e282034951607199a3052fd7f365a8055ee5ed961f9c8b76` |
+| `Card Hero (English).bps` | 2,156,213 | `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` |
+| `Card Hero (English).nds` (patched output) | 67,108,864 | `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` |
 
 ### How to apply the patch
 

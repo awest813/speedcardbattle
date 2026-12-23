@@ -840,7 +840,7 @@ this...<k><p>
 "Even when I'm a
 grown-up, I want<k><p>
 to keep battling
-Komai!<color 0><k><p>
+Komai!"<color 0><k><p>
 <f3d 0 satoru_01><f3d_tr 0><f3d_i 0>
 <f satoru_n><f3d_wa>
 Nice...

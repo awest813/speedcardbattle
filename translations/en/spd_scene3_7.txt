@@ -102,7 +102,7 @@ Excuse us.<k><p>
 O-oh, it's you
 kids.<k><p>
 <f3d 0 satoru_03><f3d_i 0><f3d_tl 0><f satoru_n><f3d_wa>
-Sensei!<se 33>We
+Sensei! <se 33>We
 gathered 5<k><p>
 people! Please
 approve the<k><p>

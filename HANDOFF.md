@@ -16,8 +16,8 @@ The English text translation is **complete** and the patch builds cleanly:
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (original, untouched) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).nds` | 67,108,864 | `677ba7c1492991b6e282034951607199a3052fd7f365a8055ee5ed961f9c8b76` |
-| `Card Hero (English).bps` | 2,156,163 | `022509ffc8166ddec22fe73c43b89ab43cddccd8b13d9324447a27fb3d1509ab` |
+| `Card Hero (English).nds` | 67,108,864 | `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` |
+| `Card Hero (English).bps` | 2,156,213 | `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` |
 
 The `.bps` was round-trip verified by `tools/make_bps.py`.
 
@@ -84,9 +84,8 @@ Both reading modes are patched so the game shows English regardless of the kanji
 
 ## What remains / next priorities
 
-1. **Full playtest of key flows** using `docs/PLAYTEST_CHECKLIST.md`: new-game name entry, save/suspend dialogs, main-menu internal monologue, story scenes, NPC hub dialogue, battle prompts, shop text, mail viewer, tournaments, and both reading modes. Spot-fix any remaining visual/pacing tweaks found during playtesting.
-2. **Optional graphics pass.** Baked tile graphics (title logo, some button/label sprites, name-entry kana keyboard, Japanese date labels `月` / `日`) remain Japanese. This is documented in `README.md`.
-3. **Network / wireless testing** is still unverified (local Wireless, Wi-Fi, friend/trade flows).
+1. **Full playtest of later chapters & network flows** using `docs/PLAYTEST_CHECKLIST.md` (Title, Onboarding, Options, My Data, Settings, Story Select, Save/Load, and Chapter 1 have been verified live in DeSmuME; Chapters 2–10, Wireless/Wi-Fi, and tournaments remain for full playthrough).
+2. **Optional Phase 3 graphics.** Phase 1 & 2 graphics (32 archives: English title screen, 4 battle banners, all 24 chapter/tournament title cards, Birthday `M`/`D`, `CARDS OBTAINED`, and English DS Home Menu banner) are complete; secondary baked graphics (kana keyboard, story bottom-screen watermark) remain Japanese by design.
 
 ## Important source quirks (do not “fix” accidentally)
 

@@ -268,7 +268,7 @@ story.<k><p>
 <f mariko_n><f3d_wa>A squirrel's
 tail...<wf 60><k><p>
 when you stretch
-it out,<f3d_o 0><f3d_i 1>it's<k><p>
+it out, <f3d_o 0><f3d_i 1>it's<k><p>
 actually pretty
 long.<k><p>
 <f3d_o 2><f3d_i 3>

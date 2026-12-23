@@ -408,5 +408,5 @@ home too~<k><p>
 <f3d 2 ayumi_02><f3d_tl 2><f3d_p 2 2>
 <f ayumi_n><f3d_wa>
 Huh!?<wf 30><k><p>
-Ah...!<f3d_o 0><f3d_i 2>Honestly~
+Ah...! <f3d_o 0><f3d_i 2>Honestly~
 Oh, <pl>~<k><p>
