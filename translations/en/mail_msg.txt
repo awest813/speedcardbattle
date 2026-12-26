@@ -1903,7 +1903,7 @@ Nantendo!
 　
 
 === mail_nin0_title
-Gift: Papatott!
+Gift: Papatot!
 
 === mail_nin1_title
 Gift: Octoross!
@@ -1933,10 +1933,10 @@ Gift: Messiah!
 Gift: Cordra!
 
 === mail_nin10_title
-Gift: Ragapopple!
+Gift: Raga Popple!
 
 === mail_nin11_title
-Gift: Arapopple!
+Gift: Ara Popple!
 
 === mail_nin12_title
 Gift: Elspinner!
@@ -1948,7 +1948,7 @@ Gift: Hollowdain!
 Gift: Walther!
 
 === mail_nin15_title
-Gift: Shamula!
+Gift: Shamura!
 
 === mail_nin16_title
 Gift: Morgan!
@@ -2019,7 +2019,7 @@ Sheep!
 Limited gift: Jarres!
 
 === mail_nin35_title
-Limited gift: Jaret!
+Limited gift: Jarrett!
 
 === mail_nin36_title
 Limited: Ash & Lolo!
@@ -2036,7 +2036,7 @@ Dain!
 Limited gift: Zeck!
 
 === mail_nin40_title
-Limited gift: Pigmy!
+Limited gift: Pygmy!
 
 === mail_nin41_title
 Limited gift:

@@ -16,8 +16,8 @@ The English text translation is **complete** and the patch builds cleanly:
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (original, untouched) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).nds` | 67,108,864 | `edbedf90aa6cc92b49dc65680ad07d34b0a37ceb5d5c65f049c641877dc9b665` |
-| `Card Hero (English).bps` | 2,156,210 | `a30cc0cf5f95d58af31fabe27c70306e16146e16a2f8da8c18d47c255c358b74` |
+| `Card Hero (English).nds` | 67,108,864 | `7e86e0bc7fdac5d0ac95698a80dccdb71a7e0d811958dbf2b4442bb0918b1b9f` |
+| `Card Hero (English).bps` | 2,156,209 | `8951bd0cff57fd4699685e08b815a88805165ecc969b3381537080e11bf4a16a` |
 
 The `.bps` was round-trip verified by `tools/make_bps.py`.
 

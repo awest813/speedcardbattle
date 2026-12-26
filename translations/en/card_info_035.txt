@@ -1,11 +1,11 @@
 === c_bat_hlp_035
-Jaret's bow is the
+Jarrett's bow is the
 divine bow Exelion. Its
 "Shine Arrow" is a shaft
 of light that pierces
 all things. If you see a
 shooting star from earth
-to sky... Jaret may be
+to sky... Jarrett may be
 there.
 
 === c_alias_hlp_035

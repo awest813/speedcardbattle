@@ -342,3 +342,16 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `edbedf90aa6cc92b49dc65680ad07d34b0a37ceb5d5c65f049c641877dc9b665` (`690` message files + `32` graphic patches + English banner).
   - `Card Hero (English).bps`: `2,156,210` bytes, SHA-256 `a30cc0cf5f95d58af31fabe27c70306e16146e16a2f8da8c18d47c255c358b74` (strict BPS1 round-trip verified).
+
+## 23. Full Card-Flavor Cross-Reference, Ch. 2 & 3 Audit & Extended Playtest (2026-12-26)
+
+- **Cross-referenced all 165 card names (`c_nm_*`) against all 164 `card_info_XXX.txt` flavor files & `mail_msg.txt`:**
+  - Fixed 10 flavor-text spelling mismatches (`Lagapopple`→`Raga Popple`, `Jaret`→`Jarrett`, `Zeke`→`Zeck`, `Shamula`→`Shamura`, `Gount`→`Gaunt`, `Lobun`→`Loboon`, `Pigmy`→`Pygmy`, `Fuyo`→`Fuyou`, `Farena`→`Fareina`, `Arappopple`→`Ara Popple`; all stayed ≤ 24 chars/line).
+  - Fixed 6 gift card name mismatches in `mail_msg.txt` (`Papatott`→`Papatot`, `Ragapopple`→`Raga Popple`, `Arapopple`→`Ara Popple`, `Jaret`→`Jarrett`, `Shamula`→`Shamura`, `Pigmy`→`Pygmy`).
+  - Verified `0` `a`/`an` grammar errors and `0` `NameTbl > 8B` entries across all 348 files.
+- **Chapter 2 (8 files) & Chapter 3 (11 files) deep audit:** `0` long lines (`> 16` chars), `0` tall pages (`> 2` lines/page).
+- **Graphics archive parity:** Verified all 31 patched `.z` archives (including all 24 `BG/Chapter_*.z`) match retail internal filenames and entry sizes (`mismatches = 0`).
+- **Extended DeSmuME playtest:** Played live from Title → Main Menu → Story Select → Chapter 1 opening → classroom → Haruka CG → cafeteria → Kiriwo's entrance with zero clipping, overlap, or softlocks.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `7e86e0bc7fdac5d0ac95698a80dccdb71a7e0d811958dbf2b4442bb0918b1b9f` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,156,209` bytes, SHA-256 `8951bd0cff57fd4699685e08b815a88805165ecc969b3381537080e11bf4a16a` (strict BPS1 round-trip verified).
