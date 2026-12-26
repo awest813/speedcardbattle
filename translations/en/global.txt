@@ -53,10 +53,10 @@ Raga Popple
 El Sol
 
 === c_nm_023
-Takokke
+Octokay
 
 === c_nm_025
-Bomzo
+Bombo
 
 === c_nm_027
 Bomb King
@@ -71,7 +71,7 @@ Fang King Basara
 Assassin
 
 === c_nm_033
-Jareth
+Jarres
 
 === c_nm_035
 Jarrett
@@ -83,7 +83,7 @@ Polis Spinner
 El Spinner
 
 === c_nm_039
-Beyond
+Beyoing
 
 === c_nm_041
 Rouge
@@ -128,10 +128,10 @@ Re-Shuffle
 Draw 5
 
 === c_nm_061
-Level Change
+Level Swap
 
 === c_nm_062
-Berserk Power
+Berserk
 
 === c_nm_063
 Thunder
@@ -266,7 +266,7 @@ Nutsrockle
 True Hero Dyne
 
 === c_nm_127
-Oyakodake
+Mamashroom
 
 === c_nm_129
 Val Cannon
@@ -275,7 +275,7 @@ Val Cannon
 Mad Dummy
 
 === c_nm_132
-Low Stone
+Lost Stone
 
 === c_nm_133
 Card Search
@@ -470,7 +470,7 @@ Byogle
 Phantom
 
 === c_nm_216
-Valter
+Walther
 
 === c_nm_217
 Hollow Dyne
@@ -878,7 +878,7 @@ Power 2
 Power Down
 
 === c_act_nm_44
-Berserk Power
+Berserk
 
 === c_act_nm_45
 Level Up
@@ -887,7 +887,7 @@ Level Up
 Level Down
 
 === c_act_nm_47
-Level Change
+Level Swap
 
 === c_act_nm_48
 Bye-Bye
@@ -1016,7 +1016,7 @@ Draw 5
 Exchange
 
 === c_act_nm_90
-Low Stone
+Lost Stone
 
 === c_act_nm_91
 Plus Stone
@@ -1119,7 +1119,7 @@ the Master.
 Level Up from LV2.
 
 === c_hlp_027
-"Bomzo"
+"Bombo"
 Level Up from LV2.
 
 === c_hlp_030
@@ -1127,7 +1127,7 @@ Level Up from LV2.
 Level Up from LV2.
 
 === c_hlp_035
-"Jareth"
+"Jarres"
 Level Up from LV2.
 
 === c_hlp_038
@@ -1689,7 +1689,7 @@ Heals your whole
 field, or hits the
 foe's whole field
 with damage.
-"Oyakodake"
+"Mamashroom"
 Level Up from LV2.
 
 === c_hlp_209
@@ -1811,7 +1811,7 @@ Yuki
 Billy
 
 === NameTbl_023
-Bobokofu
+Bobokov
 
 === NameTbl_024
 Kasukabe
@@ -1967,7 +1967,7 @@ Erika
 Kenshiki
 
 === NameTbl_075
-Bobokofu
+Bobokov
 
 === NameTbl_076
 Auntie

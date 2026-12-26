@@ -397,7 +397,7 @@ Mad Dummy cute,<k><p>
 I can't really
 agree, though.<k><p><f3d_o 0><f3d_i 2>
 If you say
-Roughy is cute,<k><p>
+Raffy is cute,<k><p>
 you get<k><p>
 it, right?<k><p><f3d_o 1><f3d_i 3>
 <f kiriwo_n><f3d_wa>

@@ -29,7 +29,7 @@ attack!<k><p>
 Ah, an empty
 space opened up!<k><p>
 I have to place
-Beyond...<k><p>
+Beyoing...<k><p>
 But... if I
 place it, it'll<k><p>
 be<k><p>
@@ -41,7 +41,7 @@ that...<k><p>
 <pl>-kun,
 actually, you<k><p>
 know, <se 19>you can't
-place Beyond<k><p>
+place Beyoing<k><p>
 there.<k><p>
 <f satoru_n>
 Eh!?
@@ -50,7 +50,7 @@ Why is that?<k><p>
 The empty space
 opened up just<k><p>
 now because
-Bomzo<k><p>
+Bombo<k><p>
 self-destructed,<k><p>
 right?<k><p>
 Like that,<k><p>
@@ -113,7 +113,7 @@ lucky!<k><p>
 <f ichijo_n>
 Self-destruct
 attack with<k><p>
-Bomzo!<k><p>
+Bombo!<k><p>
 
 === sc3_6_err_02
 <f ichijo_n>

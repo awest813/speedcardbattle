@@ -323,3 +323,22 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `197517d3af5b14124c017145dca4bac53dd4c7e61f8afc75935e722dbd678861` (`690` message files + `32` graphic patches + English banner).
   - `Card Hero (English).bps`: `2,156,213` bytes, SHA-256 `86adca0ffead6a72a78546fa10a7b2847cd92aa87182a5924d8743b0c91760da` (strict BPS1 round-trip verified).
+
+## 22. GBC Card Name Alignment & Consistency Pass (2026-12-26)
+
+- **Aligned 7 card/skill names with the GBC *Trade & Battle: Card Hero* English translation:**
+  - `タコッケー`: `Takokke` → `Octokay`
+  - `ボムゾウ`: `Bomzo` → `Bombo` (pairs with Lv3 `Bombert`)
+  - `ジャレス`: `Jareth`/`Jares` → `Jarres` (links to Lv3 `Jarrett`)
+  - `ヴァルテル`: `Valter`/`Walter` → `Walther`
+  - `ビヨンド`: `Beyond` → `Beyoing` (card name only; preserved English preposition `"beyond"`)
+  - `レベルチェンジ`: `Level Change` → `Level Swap`
+  - `バーサクパワー`: `Berserk Power` → `Berserk`
+- **Fixed 4 cross-file naming inconsistencies & puns:**
+  - `ロストーン`: unified `Low Stone` / `Lostone` → `Lost Stone`
+  - `ラッフィー`: unified `Roughy` / `Raffy` → `Raffy`
+  - `ボボコフ`: unified `Bobokofu` / `Bobokov` → `Bobokov` (7 bytes, strictly ≤ 8B nameplate limit)
+  - `オヤコダケ`: localized `Oyakodake` → `Mamashroom` (parallels GBC `Mamaball`)
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `edbedf90aa6cc92b49dc65680ad07d34b0a37ceb5d5c65f049c641877dc9b665` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,156,210` bytes, SHA-256 `a30cc0cf5f95d58af31fabe27c70306e16146e16a2f8da8c18d47c255c358b74` (strict BPS1 round-trip verified).

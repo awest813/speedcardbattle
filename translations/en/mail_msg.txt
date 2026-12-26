@@ -157,7 +157,7 @@ huh?
 As a bonus, take
 this card!
 
-It's Beyond!
+It's Beyoing!
 From the Shop
 Owner!
 
@@ -465,7 +465,7 @@ A card for you
 Yo!
 
 Take good care of
-the Bomzo I gave
+the Bombo I gave
 you!
 
 I'm a generous guy,
@@ -1525,7 +1525,7 @@ it...
 　<color 0>
 
 === mail_bozo_title
-Bomzo
+Bombo
 
 === mail_bozo_text
 　
@@ -1533,7 +1533,7 @@ Yo!
 
 Heard you've been
 training
-that Bomzo I gave
+that Bombo I gave
 you!
 Word's going around
 Center Mall!
@@ -1541,7 +1541,7 @@ Center Mall!
 If you love it that
 much,
 maybe I'll give you
-my rare Bomzo too!
+my rare Bombo too!
 
 I'm just too
 generous, huh.
@@ -1945,7 +1945,7 @@ Gift: Elspinner!
 Gift: Hollowdain!
 
 === mail_nin14_title
-Gift: Valter!
+Gift: Walther!
 
 === mail_nin15_title
 Gift: Shamula!
@@ -1969,7 +1969,7 @@ Limited gift:
 Manatott!
 
 === mail_nin21_title
-Limited gift: Bomzo!
+Limited gift: Bombo!
 
 === mail_nin22_title
 Limited gift: Geira!
@@ -1995,7 +1995,7 @@ cleared!
 
 === mail_nin28_title
 Limited gift:
-Beyond!
+Beyoing!
 
 === mail_nin29_title
 Limited gift: Rouge!
@@ -2016,7 +2016,7 @@ Limited: Ghost
 Sheep!
 
 === mail_nin34_title
-Limited gift: Jares!
+Limited gift: Jarres!
 
 === mail_nin35_title
 Limited gift: Jaret!
@@ -2071,7 +2071,7 @@ Limited gift: Zeth!
 
 === mail_nin50_title
 Limited gift:
-Oyakodake!
+Mamashroom!
 
 === mail_nin51_title
 Limited gift: Manx!

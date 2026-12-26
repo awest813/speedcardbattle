@@ -8,7 +8,7 @@ Kiriwo LV1 Deck
 Smart Beam! Deck
 
 === dn_sc3_5_tokita
-Blast Bomzo Deck
+Blast Bombo Deck
 
 === dn_sc4_3_omakase
 Auto-Build Deck

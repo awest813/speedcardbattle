@@ -1092,9 +1092,9 @@ huh...<k><p>
 <f master_n><f3d_wa>
 It's a battle<k><p>
 with <color 1>Old
-Bobokofu<color 0>'s deck!<k><p>
+Bobokov<color 0>'s deck!<k><p>
 The comment <color 1>Old
-Bobokofu<color 0> left<k><p>
+Bobokov<color 0> left<k><p>
 behind is
 this...<k><p>
 <f3d_ca>

@@ -2,7 +2,7 @@
 Stands on the field as
 the player's avatar and
 can use these actions:
-Attack, Berserk Power,
+Attack, Berserk,
 Kamaitachi, Earth's
 Wrath.
 

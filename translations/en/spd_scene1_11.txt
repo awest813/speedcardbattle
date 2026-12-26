@@ -312,7 +312,7 @@ edit screen.
 Spartas from the
 deck...
 
-2  Add Roughy!
+2  Add Raffy!
 
 === sc1_11_msg_10_02
 Your deck is
@@ -352,5 +352,5 @@ Then let's go!
 Battle Start!<k><p><f3d_oa><f3d_wa>
 
 === dedit_unable_exit
-Add Roughy to
+Add Raffy to
 the deck!

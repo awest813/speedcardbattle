@@ -6,8 +6,8 @@ Any complaints?<k><p>
 Yeah, none.<k><p>
 
 === sc1_9_msg_01_help
-Put Manatot in
-front and Beyond
+Put Manatot up
+front, Beyoing
 in back!
 
 === sc1_9_msg_02_help
@@ -16,14 +16,14 @@ Manatot that's
 lost HP!
 
 === sc1_9_msg_03_help
-Level up Beyond,
-who hasn't
+Level up Beyoing
+next! It hasn't
 leveled up yet!
 
 === sc1_9_msg_04_help
 Stay calm
 here... pull
-Beyond back and
+Beyoing back and
 put Popple in
 front.
 
@@ -80,7 +80,7 @@ End your turn
 here!
 
 === sc1_9_msg_09_help
-Attack Beyond!
+Attack Beyoing!
 
 === sc1_9_msg_10_help
 End your turn

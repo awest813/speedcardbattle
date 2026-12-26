@@ -25,7 +25,7 @@ if it appears in dialogue text.
 Ichijo, Ika, Kiyomi, Komai, Kyoto, Makoto, Mariko, Mario, Mizutori, Mustafa
 (Timothy), Mutsugorou, Narimiya, Pan-ta, Piero, Racer (Shun Hayami), Ranko,
 Reggae, Robo, Sugiyama, Takumi, Tameko, Tameo, Tawarada, Tokita, Tomoya,
-Uzumasa, Wariorosu, Yuki, Ayumi, Billy, Bobokofu, Erika, Hiira-chan, Jockey,
+Uzumasa, Wariorosu, Yuki, Ayumi, Billy, Bobokov, Erika, Hiira-chan, Jockey,
 Kazuma, Kisaragi.
 
 - `wariorosu` is a Wario-like character; render as "Wariorosu" (keep the joke).
@@ -60,7 +60,7 @@ Kazuma, Kisaragi.
 - ワンダーマスター -> Wonder Master
 - プロフェッショナルルール / プロルール -> Professional Rules / Pro Rules
 - マッド・ダミー -> "Mad Dummy" (`global.txt` `c_nm_131`)
-- ラッフィー -> "Roughy" (`card_info_068`)
+- ラッフィー -> "Raffy" (`card_info_068`)
 - ポリスピナー -> "Polis Spinner" (one word split: `Polis Spinner`, never `Polispinner`)
 - ドンガドンガ -> Donga Donga (keep repeated card name)
 
