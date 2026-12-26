@@ -112,6 +112,12 @@ python tools/make_bps.py "Kousoku Card Battle - Card Hero (Japan).nds" "Card Her
 
 ---
 
+## Credits & Influences
+
+- [**Trade & Battle: Card Hero (GBC) English Translation**](https://github.com/GrouchoGlasses42/card-hero-gbc) by **GrouchoGlasses42** — credited as a key influence on recurring card names, puns, and series terminology alignment (`Octokay`, `Bombo`/`Bombert`, `Jarres`/`Jarrett`, `Walther`, `Beyoing`, `Level Swap`, `Berserk`, `Bobokov`, `Mamashroom`, `Lost Stone`, and more).
+
+---
+
 ## Disclaimer
 
 This project is an unofficial, non-commercial fan translation. All game rights belong to **Nintendo** and **Intelligent Systems**. This repository contains only original translation text, custom English artwork, and build scripts — no copyrighted ROM data is included.
