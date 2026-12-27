@@ -8,16 +8,16 @@ Turn Bonus
 HP Bonus
 
 === result_list_04
-Super Card Bonus
+Super Bonus
 
 === result_list_05
 Card Bonus
 
 === result_list_06
-Solo Battle Bonus
+Solo Bonus
 
 === result_list_07
-Technical Bonus
+Tech Bonus
 
 === result_list_08
 Dummy 1

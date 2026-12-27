@@ -35,17 +35,12 @@ Any way to stop
 it!?<k>
 
 === sc1_9_msg_05_help
-#C0~How to Use
-Magic Cards~
+#C0~Magic Cards~
 
-#C1 1 Touch the
-Magic Card! #C2
-2 Slide it to a
-monster... #C3 3
-Lift the
-stylus...! #C4 4
-Touch "OK" and
-you're done!
+#C1 1. Touch Magic!
+#C2 2. Slide to unit!
+#C3 3. Lift stylus!
+#C4 4. Touch "OK"!
 
 === sc1_9_msg_05_02
 <f ichijo_n>

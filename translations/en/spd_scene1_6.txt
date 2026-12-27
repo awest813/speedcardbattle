@@ -34,12 +34,10 @@ now!<k><p>
 Okay!<k><p>
 
 === sc1_6_msg_02_help
-#C0~Quick
-Advice~
+#C0~Quick Advice~
 
-#C1Put Back
-monsters in the
-back!!
+#C1Put Back units
+in the back!!
 
 === sc1_6_msg_02_err
 <f tencho_n>
@@ -69,13 +67,11 @@ the attack range<k><p>
 of <cd 17>.<k><p>
 
 === sc1_6_msg_04_help
-#C0~How to Read
-Attack Range~
+#C0~Attack Range~
 
-#C1Hold the L or
-R button #C2and
-touch the attack
-range icon
+#C1Hold L or R
+#C2and touch the
+range icon!
 
 === sc1_6_msg_04_err
 <f tencho_n>Not that one!
@@ -212,14 +208,10 @@ back!<k><p>
 === sc1_6_msg_11_help
 #C0~How to Move~
 
-#C1 1 Touch the
-monster! #C2 2
-Slide it to the
-destination...
-#C3 3 Lift the
-stylus... #C4 4
-Touch "OK" to
-finish!
+#C1 1. Touch unit!
+#C2 2. Slide to slot!
+#C3 3. Lift stylus!
+#C4 4. Touch "OK"!
 
 === sc1_6_msg_11_err
 <f tencho_n><cd 17> back,

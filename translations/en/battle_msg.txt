@@ -8,7 +8,7 @@ End your turn?
 Level up?
 
 === dlg_lvupsuper
-Use a Super Card?
+Use Super Card?
 
 === dlg_lvassign
 Assist the Level
@@ -47,7 +47,7 @@ Choose a card
 to discard.
 
 === dlg_narabekae
-Arrange the cards
+Arrange cards
 in any order.
 
 === dlg_drawchance
@@ -64,18 +64,15 @@ Higher HP wins.
 
 === dlg_turnover_sp
 Turn Over!
-The side that
-defeated more
-monsters wins.
+Most KOs wins!
 
 === dlg_conditionflag
 Condition met!
-Defeat the enemy.
+Defeat the foe.
 
 === dlg_discardtefuda
-Too many cards in
-hand.
-Choose 1 card to
+Hand is full.
+Pick 1 card to
 discard.
 
 === dlg_tomblooter
@@ -106,20 +103,19 @@ Which monster
 do you heal?
 
 === dlg_hsd
-Which monster
-do you use it on?
+Use on which
+monster?
 
 === dlg_pwd
 Whose attack
 do you lower?
 
 === dlg_den
-Which Master
-do you use it on?
+Use on which
+Master?
 
 === dlg_thn
-Who do you use it
-on?
+Use on whom?
 
 === dlg_ymy
 Which Master's
@@ -134,7 +130,7 @@ Raise which
 monster's level?
 
 === dlg_chm
-Who do you taunt?
+Taunt whom?
 
 === dlg_tlp
 Swap positions
@@ -144,15 +140,15 @@ with whom?
 Who do you heal?
 
 === dlg_kmi
-Which field
-do you use it on?
+Use on which
+field?
 
 === dlg_akb1
 Who will be
 the decoy?
 
 === dlg_akb2
-Who do you taunt?
+Taunt whom?
 
 === dlg_kst
 Which Master's
@@ -175,25 +171,25 @@ Pick a monster
 to take the hit.
 
 === dlg_hen1
-Which monster
-do you transform?
+Transform which
+monster?
 
 === dlg_hen2
-Choose the
-monster's
-transformed form.
+Pick the form
+to transform
+into.
 
 === dlg_dth1
-Choose the first
+Pick the first
 monster.
 
 === dlg_dth2
-Choose the second
+Pick the second
 monster.
 
 === dlg_mmt
-Which Spartas
-do you use it on?
+Use on which
+Spartas?
 
 === dlg_shc1
 Remove which
@@ -289,7 +285,7 @@ the battle.
 === bmenu_partnerchg_talk
 <f satoru_n>
 This is rough...
-I'll let CPU try!<w 180>
+Go for it, CPU!<w 180>
 
 === btl_fuseji
 ?????

@@ -46,8 +46,8 @@ A complete fan English translation patch and open-source build pipeline for the 
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` *(required base ROM)* | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).bps` *(strict BPS1 patch)* | 2,144,022 | `644e396c3c80796a8d7047c98a7cc659c88e15da3da71c1e6cbfd0258e7afb53` |
-| `Card Hero (English).nds` *(patched output)* | 67,108,864 | `683188d9824d2efe76bc00c93250d002c50883a01d39847c16c2058eba7580dd` |
+| `Card Hero (English).bps` *(strict BPS1 patch)* | 2,143,767 | `99fbdba78163c177e0e8dcd8a1e7c0e83292d44871b4dd3de0df9d03f654a532` |
+| `Card Hero (English).nds` *(patched output)* | 67,108,864 | `0efb7465020c5826e5de3275baa9493b0c3787f6e0058ef9b762e0c061e54694` |
 | `Card_Hero_English_Patch.zip` *(release archive)* | 618,019 | `44d181db92efb1980664811696dc5ad263a3cc838a85ed4632ebf91b332b14ab` |
 
 ---

@@ -62,17 +62,11 @@ place them!<k><p>
 <f satoru_n>Okay!<k><p>
 
 === sc1_3_msg_02_help
-#C0[How to Place
-Cards]
+#C0[How to Place]
 
-#C1 1 Touch the
-card you want to
-place! #C2 2
-Slide it to
-where you want
-it! #C3 3 Lift
-the stylus to
-finish!
+#C1 1. Touch a card!
+#C2 2. Slide to slot!
+#C3 3. Lift stylus!
 
 === sc1_3_msg_02_03
 <l_l><f satoru_n>I did it!<k><p>
@@ -127,17 +121,12 @@ foe ahead for<k><p>
 <excmd arrow_off>
 
 === sc1_3_msg_04_help
-#C0[How to
-Attack]
+#C0[How to Attack]
 
-#C1 1 Touch your
-monster! #C2 2
-Slide it to the
-target! #C3 3
-Lift the stylus!
-#C4 4 Touch
-inside the "OK"
-box!
+#C1 1. Touch unit!
+#C2 2. Slide to foe!
+#C3 3. Lift stylus!
+#C4 4. Touch "OK"!
 
 === sc1_3_msg_04_err
 <f ichijo_n>
@@ -176,11 +165,9 @@ Nothing left to
 do. End turn!<k><p>
 
 === sc1_3_msg_05_help
-#C0[How to End
-Turn]
+#C0[How to End Turn]
 
-#C1 Touch "End
-Turn"!
+#C1 Touch "End Turn"!
 
 === sc1_3_msg_05_err
 <f ichijo_n>

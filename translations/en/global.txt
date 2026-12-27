@@ -782,16 +782,16 @@ Move
 Normal Atk/Master
 
 === c_act_nm_12
-Normal Attack
+Attack
 
 === c_act_nm_13
-Normal Attack
+Attack
 
 === c_act_nm_14
-Normal Attack
+Attack
 
 === c_act_nm_15
-Normal Attack
+Attack
 
 === c_act_nm_16
 Skill Attack
@@ -812,13 +812,13 @@ Skill Atk/Area
 Skill Atk/Move
 
 === c_act_nm_22
-Column Attack
+Column Atk
 
 === c_act_nm_23
-Pierce Attack
+Pierce Atk
 
 === c_act_nm_24
-Fading Line Atk
+Fading Atk
 
 === c_act_nm_25
 Power Up

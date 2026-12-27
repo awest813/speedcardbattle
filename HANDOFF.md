@@ -1,6 +1,6 @@
 # Handoff — Card Hero English Translation Patch
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 ## TL;DR
 
@@ -16,8 +16,8 @@ The English text translation is **complete** and the patch builds cleanly:
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `Kousoku Card Battle - Card Hero (Japan).nds` (original, untouched) | 67,108,864 | `72de7c4914418f940ba7e99b2c9b181e383671b95e1a1e1667b12e34b8f849f7` |
-| `Card Hero (English).nds` | 67,108,864 | `683188d9824d2efe76bc00c93250d002c50883a01d39847c16c2058eba7580dd` |
-| `Card Hero (English).bps` | 2,144,022 | `644e396c3c80796a8d7047c98a7cc659c88e15da3da71c1e6cbfd0258e7afb53` |
+| `Card Hero (English).nds` | 67,108,864 | `0efb7465020c5826e5de3275baa9493b0c3787f6e0058ef9b762e0c061e54694` |
+| `Card Hero (English).bps` | 2,143,767 | `99fbdba78163c177e0e8dcd8a1e7c0e83292d44871b4dd3de0df9d03f654a532` |
 
 The `.bps` was round-trip verified by `tools/make_bps.py`.
 

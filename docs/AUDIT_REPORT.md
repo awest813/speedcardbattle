@@ -367,3 +367,13 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `683188d9824d2efe76bc00c93250d002c50883a01d39847c16c2058eba7580dd` (`690` message files + `32` graphic patches + English banner).
   - `Card Hero (English).bps`: `2,144,022` bytes, SHA-256 `644e396c3c80796a8d7047c98a7cc659c88e15da3da71c1e6cbfd0258e7afb53` (strict BPS1 round-trip verified).
+
+## 25. In-Battle Translation, Skill Names, Results & Tutorial Overlay Audit (2026-12-27)
+
+- **`translations/en/battle_msg.txt`:** Tightened all 16 remaining 17-char or tall battle dialog prompts (`dlg_lvupsuper`, `dlg_narabekae`, `dlg_turnover_sp`, `dlg_conditionflag`, `dlg_discardtefuda`, `dlg_hsd`, `dlg_den`, `dlg_thn`, `dlg_chm`, `dlg_kmi`, `dlg_akb2`, `dlg_hen1`, `dlg_hen2`, `dlg_dth2`, `dlg_mmt`, `bmenu_partnerchg_talk`) to ≤ 16 chars/line and ≤ JP line counts.
+- **`translations/en/global.txt` (Monster Battle Skills):** Shortened `c_act_nm_12..15` (`Normal Attack` → `Attack`) and `c_act_nm_22..24` (`Column Atk`, `Pierce Atk`, `Fading Atk`) so skill names never collide with power values (`2P`/`3P`) on the `Skills` tab or in-battle action lists.
+- **`translations/en/result.txt`:** Shortened post-battle bonus labels (`Super Bonus`, `Solo Bonus`, `Tech Bonus`) so they never collide with point totals.
+- **All 7 `#C`-coded in-battle tutorial overlays (`spd_scene1_3.txt`, `spd_scene1_6.txt`, `spd_scene1_9.txt`):** Reformatted `[How to Place]`, `[How to Attack]`, `[How to End Turn]`, `~Quick Advice~`, `~Attack Range~`, `~How to Move~`, and `~Magic Cards~` so each numbered step (`1.`, `2.`, `3.`, `4.`) sits cleanly on its own line.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `0efb7465020c5826e5de3275baa9493b0c3787f6e0058ef9b762e0c061e54694` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,143,767` bytes, SHA-256 `99fbdba78163c177e0e8dcd8a1e7c0e83292d44871b4dd3de0df9d03f654a532` (strict BPS1 round-trip verified).
