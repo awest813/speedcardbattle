@@ -1,13 +1,11 @@
 === c_bat_hlp_055
-A strange
-holy stone
-said to
-have been
-worn by an
-angel's
-corpse that
-gave its
-life to.
+A holy
+stone worn
+by an angel
+who gave
+its life to
+shield a
+warrior.
 
 === c_alias_hlp_055
-Angel's
+Angel Gem

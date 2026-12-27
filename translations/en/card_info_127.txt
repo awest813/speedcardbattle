@@ -1,13 +1,10 @@
 === c_bat_hlp_127
 A bipedal
-fungal
-lifeform of
-rapid
-growth;
-once its
-mycelium
-spreads, it
-is hard to.
+fungus that
+grows fast.
+Once set,
+it is hard
+to remove.
 
 === c_alias_hlp_127
-Stroll
+Shroom

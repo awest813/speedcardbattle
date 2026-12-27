@@ -1,13 +1,10 @@
 === c_bat_hlp_086
-Look at the
-flower bed
-in the
-garden. Has
-a thing
-raised
-beyond what
-you
+Check your
+garden bed.
+Has a plant
+grown past
+what you
 planted?
 
 === c_alias_hlp_086
-Waiting
+Sprout

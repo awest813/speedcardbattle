@@ -1,13 +1,11 @@
 === c_bat_hlp_168
 A cruel
 card that
-gives up an
-ally, but
-cold ruthle
-ssness in
-choosing
-any means
-to win is.
+sacrifices
+an ally,
+yet cold
+choices win
+battles.
 
 === c_alias_hlp_168
 Sacrifice

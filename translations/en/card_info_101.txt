@@ -1,10 +1,9 @@
 === c_bat_hlp_101
 This magic
-materialize
-s a mage's
-"will" as
-threads and
-seals a
+forms a
+mage's will
+as threads
+to seal a
 unit's
 skill.
 

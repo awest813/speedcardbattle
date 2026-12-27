@@ -312,7 +312,7 @@ edit screen.
 Spartas from the
 deck...
 
-2  Add Raffy!
+2. Add Raffy!
 
 === sc1_11_msg_10_02
 Your deck is

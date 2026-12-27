@@ -1,13 +1,11 @@
 === c_bat_hlp_062
-Magic with
-the
-"double-
-edged
-sword"
-effect of
-raising
+Double-edge
+magic that
+trades your
+own life to
+boost your
 attack
-power in.
+power.
 
 === c_alias_hlp_062
-Sword
+Risk Edge

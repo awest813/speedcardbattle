@@ -1,13 +1,11 @@
 === c_bat_hlp_122
-The queen,
-mother of
-all
-Donomantis,
-becomes a
-pupa once
-every few
-thousand
-years and.
+The queen
+of all
+Donomantis
+pupates
+once every
+few ages
+to awaken.
 
 === c_alias_hlp_122
 Queen

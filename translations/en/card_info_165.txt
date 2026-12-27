@@ -1,13 +1,11 @@
 === c_bat_hlp_165
-A shield
-bearing a
-dragon
-face, it
-has a will
-of its own
-and
-counters
-anyone who.
+A dragon-
+faced
+shield with
+its own
+will that
+hits back
+at foes.
 
 === c_alias_hlp_165
-Shield
+Dragon

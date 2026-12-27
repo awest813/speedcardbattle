@@ -377,3 +377,14 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `0efb7465020c5826e5de3275baa9493b0c3787f6e0058ef9b762e0c061e54694` (`690` message files + `32` graphic patches + English banner).
   - `Card Hero (English).bps`: `2,143,767` bytes, SHA-256 `99fbdba78163c177e0e8dcd8a1e7c0e83292d44871b4dd3de0df9d03f654a532` (strict BPS1 round-trip verified).
+
+## 26. Full-ROM Card Flavor Quality & Final Polish Audit (2026-12-27)
+
+- **Audited all 164 `card_info_XXX.txt` files and `card_info.txt` after the 11-char reflow:**
+  - Confirmed `card_info.txt`: **`0` issues** (no lines > 11 chars, no mid-word splits).
+  - Caught and hand-rewrote **11 card flavor files** (`027`, `055`, `062`, `064`, `086`, `101`, `122`, `127`, `165`, `168`, `203`) that had automated truncation or substitution artifacts (`poweren`, `dramaticall/y`, `materialize/s`, `ruthle/ssness`, incomplete endings) into complete, natural, ≤ 11-char/line, ≤ 9-line prose with ≤ 9-char aliases.
+  - Fixed double space (`2  Add Raffy!` → `2. Add Raffy!`) in `spd_scene1_11.txt`.
+- **Full-ROM final health:** `3,933 / 3,933` entries (`100%`), `PROBLEMS: 0`, `WARNINGS: 4` (only the 4 preserved `<f3d_tｌ>` engine tags), `STORY+NPC LONG = 0`, `NameTbl > 8B = 0`.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `d6998fd6b4edc773e3ab1fe136c3c17571e045aae95908e2c50ea0bdbd25fb02` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,143,701` bytes, SHA-256 `b82139e256cdfc59f7be6c428ff803051cb0e1ea5ddf26fe3a18c19c2531d846` (strict BPS1 round-trip verified).
