@@ -1,12 +1,13 @@
 === c_bat_hlp_055
-A mysterious holy stone
-said to have been worn
-by an angel's corpse
-that gave its life to
-shield a soldier from
-enemy fire long ago. It
-has the power to heal
-the wounded.
+A strange
+holy stone
+said to
+have been
+worn by an
+angel's
+corpse that
+gave its
+life to.
 
 === c_alias_hlp_055
-Angel's Holy Stone
+Angel's

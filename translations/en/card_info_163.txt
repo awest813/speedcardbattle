@@ -1,12 +1,13 @@
 === c_bat_hlp_163
-Forced-return magic that
-sends one monster in
-preparation back to the
-bottom of the deck. If
-the returned card was
-the opponent's trump,
-the mental damage to
-them will be immense.
+Forced-
+return
+magic that
+sends one
+unit in
+preparation
+back to the
+bottom of
+the deck.
 
 === c_alias_hlp_163
-None Shall Sleep
+None

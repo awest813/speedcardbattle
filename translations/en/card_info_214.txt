@@ -1,12 +1,10 @@
 === c_bat_hlp_214
-Floating around with
-lanterns lit, they are
-wraiths. They can travel
-between this world and
-the spirit world and
-have the terrifying
-ability to materialize
-monsters in their place.
+Floating
+around with
+lanterns
+lit, they
+are
+wraiths.
 
 === c_alias_hlp_214
-Wraith of the Labyrinth
+Wraith

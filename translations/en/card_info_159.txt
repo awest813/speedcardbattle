@@ -1,12 +1,10 @@
 === c_bat_hlp_159
-Being able to refresh
-your hand can be a great
-salvation. But at first
-you don't know what you
-need and what you don't.
-Use this card when you
-can discern that.
+Being able
+to refresh
+your hand
+can be a
+great
+salvation.
 
 === c_alias_hlp_159
-Deck Compression and
-Hand Refresh
+Deck

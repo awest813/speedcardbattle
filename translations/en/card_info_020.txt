@@ -1,12 +1,11 @@
 === c_bat_hlp_020
-Rarely, a Popple is born
-with mysterious power.
-That is Raga Popple.
-Eternal prosperity comes
-to the land where he
-appears, and those who
-live with him gain vast
-wealth.
+Rarely, a
+Popple is
+born with
+strange
+power. That
+is Raga
+Popple.
 
 === c_alias_hlp_020
-Sweets Fairy
+Sweets

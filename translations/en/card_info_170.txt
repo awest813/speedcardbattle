@@ -1,12 +1,13 @@
 === c_bat_hlp_170
-A divine beast warrior
-clad in a halo, its two
-pairs of wings spread
-wide. Diving from high
-above, it strikes from
-every angle with no
-blind spots. Before its
-power... all is ash.
+A divine
+beast
+warrior
+clad in a
+halo, its
+two pairs
+of wings
+spread
+wide.
 
 === c_alias_hlp_170
-Ruler of the Sky
+Ruler Sky

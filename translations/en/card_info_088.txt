@@ -1,13 +1,9 @@
 === c_bat_hlp_088
-Barbas, who seemed to
-fall once, revives as
-Puff. Despite being
-oppressed in Barbas
-form, Puff is filled
-with love and even has
-the skill to evolve
-other creatures.
+Barbas, who
+seemed to
+fall once,
+revives as
+Puff.
 
 === c_alias_hlp_088
-A Moment of Life's
-Brilliance
+Moment

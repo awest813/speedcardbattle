@@ -1,12 +1,13 @@
 === c_bat_hlp_165
-A shield bearing a
-dragon face, it has a
-will of its own and
-counterattacks anyone
-who attacks it. An
-excellent shield with
-both defensive and
-offensive ability.
+A shield
+bearing a
+dragon
+face, it
+has a will
+of its own
+and
+counters
+anyone who.
 
 === c_alias_hlp_165
-Shield That Strikes Back
+Shield

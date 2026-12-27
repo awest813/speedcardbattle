@@ -355,3 +355,15 @@ Both `Card Hero (English).nds` (`8ab5a8af85b21f493ccb7eb2c28682d6a792bd99860b32c
 - **Final deliverables:**
   - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `7e86e0bc7fdac5d0ac95698a80dccdb71a7e0d811958dbf2b4442bb0918b1b9f` (`690` message files + `32` graphic patches + English banner).
   - `Card Hero (English).bps`: `2,156,209` bytes, SHA-256 `8951bd0cff57fd4699685e08b815a88805165ecc969b3381537080e11bf4a16a` (strict BPS1 round-trip verified).
+
+## 24. Live Battle 1 Playtest & Card Inspector 11-Char Reflow Fix (2026-12-26)
+
+- **Critical live UI fix caught during Battle 1 playtest (`work/playtest_battle1/`):**
+  - Live DeSmuME capture of the Spartas Card Inspector revealed the right-hand purple Info/Analysis panel is only **11 characters wide** (matching JP's 10-fullwidth-char column), causing 20–24 char card flavor text and Analysis notes to auto-wrap and double-stack vertically, and tab titles (`Analysis`, `Card Function`, `Attack Range`, `Magic & Effects`) to overlap `No. 001`.
+  - Reflowed `translations/en/card_info.txt` (tab titles → `Info`, `Skills`, `Range`, `Effects`, `Notes`; all Analysis/ability lines ≤ 11 chars) and all **164 `card_info_XXX.txt`** files (`c_alias_hlp_*` ≤ 9 chars next to the mini-icon; `c_bat_hlp_*` ≤ 11 chars/line and ≤ 9 lines total).
+- **Live DeSmuME Battle 1 verification:**
+  - Confirmed fixed Card Inspector (`Skills` tab, `Lv1 Attack 2P / HP3`, `Lv2 Attack 3P / HP3`, zero overlap).
+  - Advanced past `OK` straight into **live Speed Battle 1**: verified Ichijo & Satoru in-battle dialogue, 3 Spartas hand cards (`HP3`), Front/Back board slots, Stones, and the `[How to Place Cards]` tutorial overlay — zero clipping, zero softlocks.
+- **Final deliverables:**
+  - `Card Hero (English).nds`: `67,108,864` bytes, SHA-256 `683188d9824d2efe76bc00c93250d002c50883a01d39847c16c2058eba7580dd` (`690` message files + `32` graphic patches + English banner).
+  - `Card Hero (English).bps`: `2,144,022` bytes, SHA-256 `644e396c3c80796a8d7047c98a7cc659c88e15da3da71c1e6cbfd0258e7afb53` (strict BPS1 round-trip verified).

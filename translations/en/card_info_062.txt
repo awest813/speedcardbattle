@@ -1,13 +1,13 @@
 === c_bat_hlp_062
-Magic with the "double-
-edged sword" effect of
-raising attack power in
-exchange for life. The
-more you know the value
-of life, the more you
-understand the worth of
-the boost and the weight
-of that one strike.
+Magic with
+the
+"double-
+edged
+sword"
+effect of
+raising
+attack
+power in.
 
 === c_alias_hlp_062
-Double-Edged Sword
+Sword

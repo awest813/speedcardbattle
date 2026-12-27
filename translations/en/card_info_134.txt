@@ -1,14 +1,13 @@
 === c_bat_hlp_134
-Attack magic that
-releases the energy in a
-stone to cause a small
-explosion in the air.
-Usable in every battle
-situation, but only
-those who use it only
-when truly needed
-deserve to be called top
-battlers.
+Attack
+magic that
+releases
+the energy
+in a stone
+to cause a
+small
+explosion
+in the air.
 
 === c_alias_hlp_134
-Reliable 1-Power Shock
+Reliable

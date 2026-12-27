@@ -1,12 +1,13 @@
 === c_bat_hlp_033
-Jarres dwells in the
-northern forests and is
-revered as a guardian by
-forest creatures. No one
-who harms the forest has
-ever seen him, because
-they are shot before
-they can.
+Jarres
+dwells in
+the
+northern
+forests and
+is revered
+as a
+guardian by
+forest.
 
 === c_alias_hlp_033
-Guardian of Greenery
+Guardian

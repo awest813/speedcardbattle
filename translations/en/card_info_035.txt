@@ -1,12 +1,8 @@
 === c_bat_hlp_035
-Jarrett's bow is the
-divine bow Exelion. Its
-"Shine Arrow" is a shaft
-of light that pierces
-all things. If you see a
-shooting star from earth
-to sky... Jarrett may be
-there.
+Jarrett's
+bow is the
+divine bow
+Exelion.
 
 === c_alias_hlp_035
-Peerless Archer
+Peerless

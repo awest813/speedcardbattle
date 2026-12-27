@@ -1,14 +1,11 @@
 === c_bat_hlp_112
-Zess, the legendary
-warrior called the
-strongest of the
-beastfolk. He is well
-over 200 years old, but
-his fighting instinct
-never fades. Yet his
-body has long rotted and
-cannot withstand even a
-slight impact.
+Zess, the
+fabled
+warrior
+called the
+strongest
+of the
+beastfolk.
 
 === c_alias_hlp_112
-Legend Revived
+Legend

@@ -1,12 +1,13 @@
 === c_bat_hlp_133
-If only you had the
-power to get the card
-you want... This card
-grants that wish. It
-discerns Front, Back,
-Magic, and Super by
-insight, and adds the
-chosen one to your hand.
+If only you
+had the
+power to
+get the
+card you
+want...
+This card
+grants that
+wish.
 
 === c_alias_hlp_133
-Now, That Card
+Now Card

@@ -1,12 +1,10 @@
 === c_bat_hlp_228
-Flying dragon Rolo can
-attack distant foes only
-once. After Rolo is
-gone, Ash appears to be
-just a small boy. But
-look in his eyes and
-you'll see he is already
-a first-class warrior.
+Flying
+dragon Rolo
+can attack
+distant
+foes only
+once.
 
 === c_alias_hlp_228
-Young Dragon Tamer
+Young

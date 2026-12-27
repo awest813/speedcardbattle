@@ -1,14 +1,8 @@
 === c_bat_hlp_201
-A fighting weapon made
-by the ancients. Its
-superhuman combat
-ability can kick an
-opponent down instantly.
-Don't let your guard
-down just because it
-carries no weapon. Be
-very careful when
-fighting them.
+A fighting
+weapon made
+by the
+ancients.
 
 === c_alias_hlp_201
-Ancient Warrior
+Ancient

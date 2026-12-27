@@ -2,16 +2,16 @@
 Info
 
 === cardinfo_title_01
-Card Function
+Skills
 
 === cardinfo_title_02
-Attack Range
+Range
 
 === cardinfo_title_03
-Magic & Effects
+Effects
 
 === cardinfo_title_04
-Analysis
+Notes
 
 === cardinfo_title_05
 Skill 1
@@ -23,14 +23,16 @@ Skill 2
 Skill 3
 
 === cardinfo_cyc
-Effect lasts 1
+Effect
+lasts 1
 turn.
 
 === cardinfo_trg
-Effect lasts 1
+Effect
+lasts 1
 turn.
-Effect works
-once.
+Effect
+works once.
 
 === cardinfo_area0
 1-Skip
@@ -45,19 +47,21 @@ once.
 Knight Jump
 
 === cardinfo_area4
-2-Skip & Knight
+2-Skip &
+Knight
 
 === cardinfo_area5
 Anywhere
 
 === cardinfo_area6
-Any Monster
+Any Unit
 
 === cardinfo_area7
 Straight
 
 === cardinfo_area8
-Fading Straight
+Fading
+Straight
 
 === cardinfo_area9
 Pierce
@@ -69,75 +73,98 @@ Raon Sword
 Leon Sword
 
 === cardinfo_area12
-Straight Line
+Straight
+Line
 
 === cardinfo_area13
-Front Attack
+Front
+Attack
 
 === cardinfo_area14
 Back Attack
 
 === cardinfo_cap0
-★No Speed use
+★No Speed
+use
 
 === cardinfo_cap1
-★Ultra rare (hard
-to get)
+★Ultra rare
+(hard to
+get)
 
 === cardinfo_cap2
-★Limited (not for
+★Limited
+(not for
 sale)
 
 === cardinfo_cap3
-★Alt art (rare)
+★Alt art
+(rare)
 
 === cardinfo_cap4
-★Out of print
+★Out of
+print
 (rare)
 
 === cardinfo_cap5
-★Leaked! (rare
-find)
+★Leaked!
+(rare find)
 
 === cardinfo_AKB
-[Special Magic]
-A taunted monster that
-can hit its taunter
-cannot do anything
+[Special] A
+taunted
+unit that
+can hit its
+taunter
+cannot do
+anything
 else.
 
 === cardinfo_YUW
-[Special Magic]
-Removes 1 ally and 1
-foe monster. The
-tempted one may not
+[Special]
+Removes 1
+ally and 1
+foe unit.
+The tempted
+one may not
 vanish.
 
 === cardinfo_OHA
-[Special Magic]
-Erases magic effects
-on one side's field,
-but shields and power
-effects stay.
+[Special]
+Erases
+magic
+effects on
+one side's
+field, but
+shields and
+power
+effects
+stay.
 
 === cardinfo_HAK
-[Special Magic]
-Returns a fallen foe
-to deck top. In Speed
-battles, restores the
-stone gauge.
+[Special]
+Returns a
+fallen foe
+to deck
+top. In
+Speed
+battles,
+restores
+the stone
+gauge.
 
 === cardinfo_stone
 Stones used
 
 === cardinfo_ana1
-LV doesn't rise.
+LV doesn't
+rise.
 
 === cardinfo_ana2
-Rises to LV2.
+Hits LV2.
 
 === cardinfo_ana3
-Rises to LV3.
+Hits LV3.
 
 === cardinfo_ana4
 LV rises.
@@ -155,225 +182,266 @@ HP rises.
 HP drops.
 
 === cardinfo_ana9
-High attack.
+High
+attack.
 
 === cardinfo_ana10
 Low attack.
 
 === cardinfo_ana11
-Strong skill
+Strong
+skill
 attack.
 
 === cardinfo_ana12
-Damage attack.
+Damage
+attack.
 
 === cardinfo_ana13
-Ranged attack.
+Ranged
+attack.
 
 === cardinfo_ana14
-Pierce attack.
+Pierce
+attack.
 
 === cardinfo_ana34
-Personality
-"Self-Destruct"
-
-Also takes damage
-when it makes a
-normal attack.
+Trait
+"Self-KO"
+Also takes
+damage when
+it makes a
+normal
+attack.
 
 === cardinfo_ana35
-Personality
+Trait
 "Leave"
-
-Leaves the field
-after using a
+Leaves the
+field after
+using a
 skill.
 
 === cardinfo_ana36
-Personality:
-"2 Actions"
-
-Can act twice in one
-turn.
+Trait: "2
+Actions"
+Can act
+twice in
+one turn.
 
 === cardinfo_ana37
-Personality:
+Trait:
 "Devotion"
-
-When damaged, heals
-the ally in front of
-it by 1 HP.
+When
+damaged,
+heals the
+ally in
+front of it
+by 1 HP.
 
 === cardinfo_ana38
-Personality:
-"Damage Curse"
-
-Curses the foe that
-defeats it. When it
-acts, its HP becomes
+Trait:
+"Damage
+Curse"
+Curses the
+foe that
+defeats it.
+When it
+acts, its
+HP becomes
 1.
 
 === cardinfo_ana39
-Personality:
+Trait:
 "Full Moon"
-
-If its HP is full, it
-leaves the field after
-using a skill.
+If its HP
+is full, it
+leaves the
+field after
+using a
+skill.
 
 === cardinfo_ana40
-Personality:
+Trait:
 "Rebirth"
-
-After falling, it
-revives as "Puff".
+After
+falling, it
+revives as
+"Puff".
 
 === cardinfo_ana41
-Personality:
+Trait:
 "Sunrise"
-
-When it enters, all
-monsters on the field
+When it
+enters, all
+units on
+the field
 enter too.
 
 === cardinfo_ana42
-Personality:
+Trait:
 "Nullify"
-
-Erases all effects on
-the foe it attacks.
+Erases all
+effects on
+the foe it
+attacks.
 
 === cardinfo_ana43
-Personality:
+Trait:
 "Play Dead"
-
-On a turn it takes
-damage, it takes no
-attacks or effects.
+On a turn
+it takes
+damage, it
+takes no
+attacks or
+effects.
 
 === cardinfo_ana44
-Personality:
-"Whiff"
-
-Its skill sometimes
+Trait:
+"Whiff" Its
+skill
+sometimes
 misses.
 
 === cardinfo_ana45
-Personality:
+Trait:
 "Lash Out"
-
-When damaged, attacks
-the monster in front
-of it.
+When
+damaged,
+attacks the
+unit in
+front of
+it.
 
 === cardinfo_ana46
-Personality:
+Trait:
 "Retreat"
-
-When damaged, it moves
+When
+damaged, it
+moves
 backward.
 
 === cardinfo_ana47
-Personality:
-"Counter LV2"
-
-At LV2, strikes back
-at whoever attacks it.
+Trait:
+"Counter
+LV2" At
+LV2,
+strikes
+back at
+whoever
+attacks it.
 
 === cardinfo_ana48
-Personality:
-"Counter LV3"
-
-At LV3, strikes back
-at whoever attacks it.
+Trait:
+"Counter
+LV3" At
+LV3,
+strikes
+back at
+whoever
+attacks it.
 
 === cardinfo_ana49
-Personality:
-"Stone Curse"
-
-Curses the foe it
-defeats. The cursed
-foe needs 2 stones to
+Trait:
+"Stone
+Curse"
+Curses the
+foe it
+defeats.
+The cursed
+foe needs 2
+stones to
 act.
 
 === cardinfo_ana50
-Personality:
-"Mimic"
-
-Can become any Super
-Card.
+Trait:
+"Mimic" Can
+become any
+Super Card.
 
 === cardinfo_ana51
-Personality:
-"Greed"
-
-At LV3, it leaves the
-field after using a
+Trait:
+"Greed" At
+LV3, it
+leaves the
+field after
+using a
 skill.
 
 === cardinfo_ana52
-Personality:
+Trait:
 "Assist"
-
-Can pass its Level Up
-right to another
-monster.
+Can pass
+its Level
+Up right to
+a new unit.
 
 === cardinfo_ana53
-Personality:
+Trait:
 "Backstep"
-
-After using a skill,
-moves back if the spot
-behind is open.
+After using
+a skill,
+moves back
+if the spot
+behind is
+open.
 
 === cardinfo_ana54
-Personality:
-"3 Actions"
-
-Can act 3 times in one
-turn.
+Trait: "3
+Actions"
+Can act 3
+times in
+one turn.
 
 === cardinfo_ana55
-Personality:
+Trait:
 "Heal Up"
-
-When healed by magic,
-its power rises by 1.
+When healed
+by magic,
+its power
+rises by 1.
 
 === cardinfo_ana56
-Personality:
+Trait:
 "Revive"
-
-Revives once, but with
-lowered power.
+Revives
+once, but
+with
+lowered
+power.
 
 === cardinfo_ana57
-Personality:
-"Self-Sacrifice"
-
-When it takes damage,
-adds 2 stones.
+Trait:
+"Self-
+Sacrifice"
+When it
+takes
+damage,
+adds 2
+stones.
 
 === cardinfo_ana58
-Personality:
-"Seal"
-
-The monster in front
-can't use skills.
+Trait:
+"Seal" The
+unit in
+front can't
+use skills.
 
 === cardinfo_ana59
-Skill from LV2.
+Skill from
+LV2.
 
 === cardinfo_ana60
-Skill changes.
+Skill
+changes.
 
 === cardinfo_ana61
-Skill is magic.
+Skill is
+magic.
 
 === cardinfo_ana62
-Attack won't
-rise.
+Attack
+won't rise.
 
 === cardinfo_ana63
 Skill range
@@ -384,63 +452,77 @@ Skill after
 "Rebirth".
 
 === cardinfo_ana65
-Random attack
+Random
+attack
 range.
 
 === cardinfo_ana66
-Wide-area attack.
+Wide-area
+attack.
 
 === cardinfo_ana67
-Personality:
+Trait:
 "Hollow"
-
-Enters the field with
-Stone Curse already on
+Enters the
+field with
+Stone Curse
+already on
 it.
 
 === cardinfo_ana68
-Personality:
-"Moody"
-
-At turn start, powers
-up or down at random.
+Trait:
+"Moody" At
+turn start,
+powers up
+or down at
+random.
 
 === cardinfo_ana69
-Random damage.
+Random
+damage.
 
 === cardinfo_ana70
-Personality:
-"Damage Curse"
-
-Curses the foe it hits.
-When it acts, its HP
+Trait:
+"Damage
+Curse"
+Curses the
+foe it
+hits. When
+it acts,
+its HP
 drops to 1.
 
 === cardinfo_ana71
-Personality:
+Trait:
 "Absorb"
-
-Drains HP equal to the
-damage it deals.
+Drains HP
+equal to
+the damage
+it deals.
 
 === cardinfo_ana72
-True power as a pair.
+True power
+as a pair.
 
 === cardinfo_ana73
-Personality:
+Trait:
 "Spread"
-
-After a skill hit on 1
-foe spot, hits all 8
-spots around it at -1
+After a
+skill hit
+on 1 foe
+spot, hits
+all 8 spots
+around it
+at -1
 power.
 
 === cardinfo_ana74
-Personality:
+Trait:
 "Leave"
-
-Leaves the field after
-using a skill.
+Leaves the
+field after
+using a
+skill.
 
 === c_psnl_nm_00
 2 Actions
@@ -473,16 +555,18 @@ Devotion
 Greed
 
 === c_psnl_nm_10
-Self-Destruct
+Self-KO
 
 === c_psnl_nm_11
-Self-Sacrifice
+Self-
+Sacrifice
 
 === c_psnl_nm_12
 Stone Curse
 
 === c_psnl_nm_13
-Damage Curse
+Damage
+Curse
 
 === c_psnl_nm_14
 Counter LV2
@@ -512,7 +596,8 @@ Full Moon
 Sunrise
 
 === c_psnl_nm_23
-Blessing Rain
+Blessing
+Rain
 
 === c_psnl_nm_24
 Lash Out
@@ -539,97 +624,117 @@ Backstep
 Nullify
 
 === c_act_hlp_25
-Raises power by
-1.
+Raises
+power by 1.
 
 === c_act_hlp_37
-Cuts power taken
-by 1.
+Cuts power
+taken by 1.
 
 === c_act_hlp_38
-Cuts power taken
-by 1.
+Cuts power
+taken by 1.
 
 === c_act_hlp_39
-Halves power
+Halves
+power
 taken.
 
 === c_act_hlp_40
-Cuts power taken
-by 1 and strikes
-back at 1 power.
+Cuts power
+taken by 1
+and strikes
+back at 1
+power.
 
 === c_act_hlp_41
-Raises power by
-1.
+Raises
+power by 1.
 
 === c_act_hlp_42
-Power becomes 2.
+Power
+becomes 2.
 
 === c_act_hlp_43
-Lowers power by
-1.
+Lowers
+power by 1.
 
 === c_act_hlp_44
-Raises power by 1, but
-takes 1 damage when
+Raises
+power by 1,
+but takes 1
+damage when
 attacking.
 
 === c_act_hlp_50
-Sometimes dodges
-attacks cleanly.
+Sometimes
+dodges
+attacks
+cleanly.
 
 === c_act_hlp_52
-Takes another
-monster's form
-and abilities.
+Takes a new
+unit's form
+and skills.
 
 === c_act_hlp_53
-Takes Manatot's
+Takes
+Manatot's
 form and
-abilities.
+skills.
 Effect is
-permanent.
+forever.
 
 === c_act_hlp_54
-Spartas unleashes
-its true power.
+Spartas
+unleashes
+its true
+power.
 Effect is
-permanent.
+forever.
 
 === c_act_hlp_56
-Can't act, but
-being attacked
-ends the effect.
+Can't act,
+but being
+attacked
+ends the
+effect.
 
 === c_act_hlp_58
-Taunting the foe.
+Taunting
+the foe.
 
 === c_act_hlp_59
-Can't use skills.
+Can't use
+skills.
 
 === c_act_hlp_60
-Skills cost double the
+Skills cost
+double the
 stones.
 
 === c_act_hlp_61
-Vanishes if it
-hasn't moved by
+Vanishes if
+it hasn't
+moved by
 next turn.
 
 === c_act_hlp_62
-Can't move or
-escape.
+Can't move
+or escape.
 
 === c_act_hlp_63
-Can attack any
-monster, wherever
-it is.
+Can attack
+any unit,
+wherever it
+is.
 
 === c_act_hlp_64
-The 2 linked
-monsters take
-damage together.
+The 2
+linked
+units take
+damage
+together.
 
 === c_act_hlp_65
 Blocks all
@@ -640,116 +745,168 @@ Level can't
 change.
 
 === c_act_hlp_72
-When it acts,
-its HP drops to
+When it
+acts, its
+HP drops to
 1.
 
 === c_act_hlp_73
-When it acts,
-2 stones are
+When it
+acts, 2
+stones are
 lost.
 
 === c_act_hlp_74
-When it acts,
-its HP drops to
+When it
+acts, its
+HP drops to
 1.
 
 === c_act_hlp_75
-When it acts,
-2 stones are
+When it
+acts, 2
+stones are
 lost.
 
 === c_act_hlp_78
-Spartas unleashes
-its true power.
+Spartas
+unleashes
+its true
+power.
 Effect is
-permanent.
+forever.
 
 === c_act_hlp_79
-Halves power
+Halves
+power
 taken.
-Works only once.
+Works only
+once.
 
 === c_act_hlp_89
-The Master's skill has
-been swapped.
+The
+Master's
+skill has
+been
+swapped.
 
 === c_act_hlp_95
-A monster takes attacks
-aimed at the Master.
+A unit
+takes
+attacks
+aimed at
+the Master.
 
 === c_act_hlp_100
-Raises power by 2.
+Raises
+power by 2.
 
 === c_act_hlp_101
-When it leaves the
-field, the Master takes
-1 damage.
+When it
+leaves the
+field, the
+Master
+takes 1
+damage.
 
 === c_ac2_hlp_58
-Attacking the foe
-taunting it comes
+Attacking
+the foe
+taunting it
+comes
 first.
 
 === c_rng_hlp_00
-Can attack 1 space
-farther away.
+Can attack
+1 space
+farther
+away.
 
 === c_rng_hlp_01
-Can attack 2 spaces
-farther away.
+Can attack
+2 spaces
+farther
+away.
 
 === c_rng_hlp_02
-Can attack 1 or 2
-spaces farther away.
+Can attack
+1 or 2
+spaces
+farther
+away.
 
 === c_rng_hlp_03
-Can hit spots beside 2
-spaces ahead.
+Can hit
+spots
+beside 2
+spaces
+ahead.
 
 === c_rng_hlp_04
-Can hit spots beside 2
-spaces ahead, or 2
-spaces farther away.
+Can hit
+spots
+beside 2
+spaces
+ahead, or 2
+spaces
+farther
+away.
 
 === c_rng_hlp_05
-Reaches anywhere.
+Reaches any
+spot.
 
 === c_rng_hlp_06
-Reaches anywhere if
-target is a monster.
+Reaches any
+spot if
+target is a
+unit.
 
 === c_rng_hlp_07
-Can attack 1 space
-farther if nothing
-blocks the way.
+Can attack
+1 space
+farther if
+nothing
+blocks the
+way.
 
 === c_rng_hlp_08
-Can attack 1 space
-farther if unblocked,
-but power drops.
+Can attack
+1 space
+farther if
+unblocked,
+but power
+drops.
 
 === c_rng_hlp_09
-Attacks straight
-through. Power drops
-for farther targets.
+Attacks
+line thru.
+Power drops
+for farther
+targets.
 
 === c_rng_hlp_10
-Can only attack to the
-left.
+Can only
+attack to
+the left.
 
 === c_rng_hlp_11
-Can only attack to the
-right.
+Can only
+attack to
+the right.
 
 === c_rng_hlp_12
-Pierces in a straight
-vertical line.
+Pierces in
+a line
+vertical
+line.
 
 === c_rng_hlp_13
-Can attack the front
+Can attack
+the front
 row.
 
 === c_rng_hlp_14
-Can attack the back
+Can attack
+the back
 row.

@@ -1,13 +1,13 @@
 === c_bat_hlp_111
-A crimson warrior who
-lost a war with the
-gods and became a
-beast, marked by a
-seal. Touching his
-horns burns body and
-heart in hellfire,
-causing brief madness.
+A crimson
+warrior who
+lost a war
+with the
+gods and
+became a
+beast,
+marked by a
+seal.
 
 === c_alias_hlp_111
-Beast That Never
-Retreats
+Beast

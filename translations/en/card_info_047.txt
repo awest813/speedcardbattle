@@ -1,12 +1,13 @@
 === c_bat_hlp_047
-Gantas is a machine
-lifeform covered in
-titanium alloy, equipped
-with a bazooka launcher.
-Underestimate it as too
-heavy to move, and
-you'll suddenly be
-raided from long range.
+Gantas is a
+machine
+lifeform
+covered in
+titanium
+alloy,
+equipped
+with a
+bazooka.
 
 === c_alias_hlp_047
-Living Heavy Tank
+Living

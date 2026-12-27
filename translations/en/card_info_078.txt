@@ -1,13 +1,13 @@
 === c_bat_hlp_078
-A young ice dragon. At
-the tip of its
-beautifully shining
-tail, wrapped in crystal
-scales, is a lump as
-hard as diamond, and it
-attacks with that lump.
-Its White Breath freezes
-enemies instantly.
+A young ice
+dragon. At
+the tip of
+its
+lovelyly
+shining
+tail,
+wrapped in
+crystal.
 
 === c_alias_hlp_078
-Ice Dragon, Young
+Ice

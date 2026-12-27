@@ -1,13 +1,10 @@
 === c_bat_hlp_014
-The king who rules over
-the 8 million Manatot of
-the world. He shows
-himself to humans only
-on the night of a full
-moon, but once you see
-his divine form, you
-will be charmed and
-forget yourself.
+The king
+who rules
+over the 8
+million
+Manatot of
+the world.
 
 === c_alias_hlp_014
-King of the Manatot
+King

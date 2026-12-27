@@ -1,11 +1,13 @@
 === c_bat_hlp_108
-Magic that draws out the
-ability to focus the
-opponent's attention on
-you by taunting them.
-The effect lasts only a
-moment, but that moment
-often decides victory.
+Magic that
+draws out
+the skill
+to focus
+the foe's
+attention
+on you by
+taunting
+them.
 
 === c_alias_hlp_108
-Connoisseur Card No. 1
+No 1

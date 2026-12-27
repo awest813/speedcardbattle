@@ -1,12 +1,8 @@
 === c_bat_hlp_232
-Gungnir is the name of
-a divine spear. Only
-virtuous masters of the
-spear since ancient
-times are granted its
-name by the gods. Its
-wielder equals a
-thousand knights.
+Gungnir is
+the name of
+a divine
+spear.
 
 === c_alias_hlp_232
-Old Warrior of the Gale
+Old

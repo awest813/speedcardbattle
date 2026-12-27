@@ -1,12 +1,13 @@
 === c_bat_hlp_127
-A bipedal fungal
-lifeform of rapid
-growth; once its
-mycelium spreads, it is
-hard to remove. It
-looks toxic, yet in the
-right conditions grows
-into a helpful shroom.
+A bipedal
+fungal
+lifeform of
+rapid
+growth;
+once its
+mycelium
+spreads, it
+is hard to.
 
 === c_alias_hlp_127
-A Stroll in the Woods
+Stroll

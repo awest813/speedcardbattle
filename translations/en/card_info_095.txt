@@ -1,12 +1,9 @@
 === c_bat_hlp_095
-Opus manipulates space
-and toys with opponents.
-One theory says it is a
-combat weapon from the
-future, but the truth is
-unclear. Deal with it
-early when it appears as
-an enemy.
+Opus
+manipulates
+space and
+toys with
+foes.
 
 === c_alias_hlp_095
-Space Weapon
+Space

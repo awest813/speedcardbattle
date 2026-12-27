@@ -1,12 +1,12 @@
 === c_bat_hlp_058
-It takes time for a
-monster's soul to dwell
-in a card and for life
-to be breathed into it.
-If that time could be
-changed to an instant...
-Awaken! The time has
-come...
+It takes
+time for a
+unit's soul
+to dwell in
+a card and
+for life to
+be breathed
+into it.
 
 === c_alias_hlp_058
-Speed and Surprise
+Speed

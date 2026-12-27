@@ -1,11 +1,12 @@
 === c_bat_hlp_101
-This magic materializes
-a mage's "will" as
-threads and seals a
-monster's skill. Sealing
-a skill means making
-that monster powerless.
-A terrifying card.
+This magic
+materialize
+s a mage's
+"will" as
+threads and
+seals a
+unit's
+skill.
 
 === c_alias_hlp_101
-Sealing Thread
+Sealing

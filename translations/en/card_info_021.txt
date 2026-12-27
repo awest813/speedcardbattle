@@ -1,14 +1,10 @@
 === c_bat_hlp_021
-A humanoid combat weapon
-developed for local
-warfare. The Smart Beam
-mounted in its chest
-boasts terrifying
-piercing power.
-Codename: El Sol. Please
-experience its combat
-ability for yourself.
+A humanoid
+combat
+weapon
+developed
+for local
+warfare.
 
 === c_alias_hlp_021
-Terrifying Piercing
-Power
+Piercing

@@ -1,12 +1,12 @@
 === c_bat_hlp_036
-A high-mobility gyro
-machine equipped with
-twin-blade Exbrede. Its
-agile movement lets it
-act twice per turn. Its
-hit-and-run attacks
-should achieve amazing
-results.
+A high-
+mobility
+gyro
+machine
+equipped
+with twin-
+blade
+Exbrede.
 
 === c_alias_hlp_036
-Hit & Away
+Hit &

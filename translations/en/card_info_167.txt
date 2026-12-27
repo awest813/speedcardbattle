@@ -1,10 +1,13 @@
 === c_bat_hlp_167
-Qi, the ancient Chinese
-concept. A sorcery that
-raises that qi to its
-maximum. Using it
-temporarily raises both
-attack and defense.
+Qi, the
+ancient
+Chinese
+concept. A
+sorcery
+that raises
+that qi to
+its
+maximum.
 
 === c_alias_hlp_167
-Small Trump Card
+Small

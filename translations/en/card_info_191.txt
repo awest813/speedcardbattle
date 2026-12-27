@@ -1,14 +1,13 @@
 === c_bat_hlp_191
-Bridora is the form born
-when Adora seals all its
-special abilities inside
-and evolves purely for
-combat ability. Before
-its ferocious attack
-power, you may feel
-special abilities are no
-longer needed.
+Bridora is
+the form
+born when
+Adora seals
+all its
+special
+skills
+inside and
+evolves.
 
 === c_alias_hlp_191
-Pure, Ferocious Combat
-Power
+Pure

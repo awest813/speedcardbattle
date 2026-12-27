@@ -1,13 +1,12 @@
 === c_bat_hlp_146
-Gaunt drifts through
-graveyards at night,
-long thought to be a
-regretful soul. In
-truth it is a ghost
-that devours dead
-souls--anyone trying to
-destroy it is cursed.
+Gaunt
+drifts thru
+graves at
+night, long
+thought to
+be a
+regretful
+soul.
 
 === c_alias_hlp_146
-Wandering Spirit of the
-Graveyard
+Wandering

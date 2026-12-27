@@ -1,12 +1,9 @@
 === c_bat_hlp_100
-The stone is the source
-of all our power. This
-is the dreamlike magic
-that can increase those
-stones. One more is
-happiness. Two more is
-even more happiness.
-...And if none...
+The stone
+is the
+source of
+all our
+power.
 
 === c_alias_hlp_100
-Stone Replenishment
+Stone

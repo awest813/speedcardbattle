@@ -1,14 +1,11 @@
 === c_bat_hlp_085
-The emperor of night who
-lives through eternity,
-Count Blood. He
-basically fights to
-satisfy his hunger. That
-is why he leaves the
-battlefield when full.
-If his blood donor is
-not a woman, he looks a
-little displeased.
+The emperor
+of night
+who lives
+thru
+eternity,
+Count
+Blood.
 
 === c_alias_hlp_085
-Emperor of Night
+Emperor

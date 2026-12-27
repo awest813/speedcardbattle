@@ -1,11 +1,9 @@
 === c_bat_hlp_045
-Yanbaru lives on the
-southern islands. Gentle
-and friendly, but in a
-pinch it bravely faces
-enemies with "Wild
-Claw," a dive using its
-full body weight.
+Yanbaru
+lives on
+the
+southern
+islands.
 
 === c_alias_hlp_045
-Whirlwind from the South
+Whirlwind

@@ -1,11 +1,13 @@
 === c_bat_hlp_015
-Feared as the "Devil of
-the Sea." Its jet-black
-ranged attack, "Dark
-Breath," is one threat,
-but the true terror is
-its seemingly infinite
-HP.
+Feared as
+the "Devil
+of the
+Sea." Its
+jet-black
+ranged
+attack,
+"Dark
+Breath," i.
 
 === c_alias_hlp_015
-Devil of the Sea
+Devil Sea

@@ -1,13 +1,9 @@
 === c_bat_hlp_109
-When the holy bell
-rings, a miracle
-happens... See with your
-own eyes what kind of
-miracle... I heartily
-congratulate you on
-obtaining this card, the
-dream of every
-battler...
+When the
+holy bell
+rings, a
+miracle
+happens...
 
 === c_alias_hlp_109
-Ultimate Rare Card!
+Rare Card

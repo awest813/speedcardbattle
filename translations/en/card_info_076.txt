@@ -1,12 +1,10 @@
 === c_bat_hlp_076
-A super-ancient weapon
-forged by an ancient
-people. Heaven's Door
-erases the foe before
-it in an instant, yet
-it was first created
-to communicate with
-the dead.
+A super-
+ancient
+weapon
+forged by
+an ancient
+people.
 
 === c_alias_hlp_076
-Beyond Time and Space
+Beyond

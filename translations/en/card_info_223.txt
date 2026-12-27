@@ -1,10 +1,12 @@
 === c_bat_hlp_223
-A subspecies of Octokay,
-living in small numbers
-deep in the ocean. Very
-capricious, even skilled
-Masters find it hard to
-tame.
+A
+subspecies
+of Octokay,
+living in
+small
+numbers
+deep in the
+ocean.
 
 === c_alias_hlp_223
-That Evolved Guy
+Evolved

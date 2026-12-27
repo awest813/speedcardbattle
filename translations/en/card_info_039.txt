@@ -1,12 +1,10 @@
 === c_bat_hlp_039
-Beyoing looks as cute as
-a pet, but never warms
-to people. It is a
-highly wary wild animal.
-Any prey entering its
-range is mercilessly
-struck by its special
-"Aero Shoot."
+Beyoing
+looks as
+cute as a
+pet, but
+never warms
+to people.
 
 === c_alias_hlp_039
-Pink Hunter
+Pink

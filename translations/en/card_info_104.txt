@@ -1,14 +1,8 @@
 === c_bat_hlp_104
-Our mother earth is wide
-and gentle. But once her
-anger is touched,
-mountains crumble, seas
-rage, winds howl, and
-thunder roars. Before
-nature's threat there is
-no friend or foe. We can
-only know our own
-helplessness.
+Our mother
+earth is
+wide and
+gentle.
 
 === c_alias_hlp_104
-Nature's Threat
+Nature's

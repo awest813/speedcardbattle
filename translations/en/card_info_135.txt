@@ -1,13 +1,12 @@
 === c_bat_hlp_135
-The power dwelling in
-this card gives you
-insight to see through
-upcoming cards.
-Moreover, you can freely
-control and reorder
-those cards. Don't
-forget it works on the
-opponent too.
+The power
+dwelling in
+this card
+gives you
+insight to
+see thru
+upcoming
+cards.
 
 === c_alias_hlp_135
-Check the Future
+Check

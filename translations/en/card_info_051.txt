@@ -1,14 +1,13 @@
 === c_bat_hlp_051
-Though you wouldn't
-guess from its small
-body, it has amazing
-stamina and can travel
-hundreds of kilometers a
-day. Its long-range
-attack uses that ability
-to appear before the
-enemy and pierce them in
-one blow.
+Though you
+wouldn't
+guess from
+its small
+body, it
+has amazing
+stamina and
+can travel
+hundreds o.
 
 === c_alias_hlp_051
-Thrust from the Depths
+Thrust

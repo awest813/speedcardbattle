@@ -1,9 +1,13 @@
 === c_bat_hlp_006
-Stands on the field as
-the player's avatar and
-can use these actions:
-Attack, Rotation, Dragon
-Shield, Wake Up.
+Stands on
+the field
+as the
+player's
+avatar and
+can use
+these
+actions:
+Attack.
 
 === c_alias_hlp_006
-Wonder Master
+Wonder

@@ -1,11 +1,11 @@
 === c_bat_hlp_099
-When you're about to
-fall, don't forget there
-is a way to escape. Flee
-far before the enemy
-defeats you and gains
-power. Run... toward the
-light.
+When you're
+about to
+fall, don't
+forget
+there is a
+way to
+escape.
 
 === c_alias_hlp_099
-Retreat Is the Shortcut
+Retreat

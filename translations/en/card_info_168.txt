@@ -1,14 +1,13 @@
 === c_bat_hlp_168
-A cruel card that
-sacrifices an ally, but
-cold ruthlessness in
-choosing any means to
-win is sometimes
-necessary. Never forget
-gratitude to the monster
-that risks its life to
-protect the Master.
+A cruel
+card that
+gives up an
+ally, but
+cold ruthle
+ssness in
+choosing
+any means
+to win is.
 
 === c_alias_hlp_168
-If the Sacrifice Is the
-Enemy
+Sacrifice

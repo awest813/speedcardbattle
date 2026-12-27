@@ -1,14 +1,9 @@
 === c_bat_hlp_118
-The key to the left wing
-that guards the Master.
-It prefers fighting in
-combination with Raon on
-the right wing over
-fighting alone. The
-destructive power of
-their two-man "Drill
-Break" is beyond
-description.
+The key to
+the left
+wing that
+guards the
+Master.
 
 === c_alias_hlp_118
-Left Wing Guardian
+Left Wing

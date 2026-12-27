@@ -1,11 +1,10 @@
 === c_bat_hlp_211
-A magic weapon excavated
-from ancient ruins. It
-was once a guard in a
-king's castle, but over
-long years its soul fell
-away, and now it can
-barely stand and walk.
+A magic
+weapon
+excavated
+from
+ancient
+ruins.
 
 === c_alias_hlp_211
-White Magic Weapon
+White

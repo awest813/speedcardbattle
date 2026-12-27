@@ -1,14 +1,10 @@
 === c_bat_hlp_155
-Called a demon in the
-West and a yokai in
-Japan, Loboon. It not
-only steals the
-opponent's stones, but
-at max LV, using its
-skill makes it vanish
-from the field: a
-troublesome monster.
+Called a
+demon in
+the West
+and a yokai
+in Japan,
+Loboon.
 
 === c_alias_hlp_155
-Stones Are Its Staple
-Food
+Stones

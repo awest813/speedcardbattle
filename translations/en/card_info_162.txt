@@ -1,11 +1,11 @@
 === c_bat_hlp_162
-Curse magic that casts a
-curse on a monster's
-shadow and binds it to
-the ground. A being
-trapped by this curse
-cannot flee, nor even be
-allowed to vanish.
+Curse magic
+that casts
+a curse on
+a unit's
+shadow and
+binds it to
+the ground.
 
 === c_alias_hlp_162
-Inescapable Fear
+Fear

@@ -1,10 +1,13 @@
 === c_bat_hlp_002
-Stands on the field as
-the player's avatar and
-can use these actions:
-Attack, Berserk,
-Kamaitachi, Earth's
-Wrath.
+Stands on
+the field
+as the
+player's
+avatar and
+can use
+these
+actions:
+Attack.
 
 === c_alias_hlp_002
-Black Master
+Black

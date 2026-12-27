@@ -1,13 +1,11 @@
 === c_bat_hlp_204
-When your Master and
-your opponent's differ,
-this card's effect is
-maximized. After using a
-skill, swap with this
-card and you can use the
-opponent's skills too.
-That means temporarily 6
-skills...?
+When your
+Master and
+your foe's
+differ,
+this card's
+effect is
+maximized.
 
 === c_alias_hlp_204
-Take the Enemy's Skill
+Take

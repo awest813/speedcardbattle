@@ -1,12 +1,8 @@
 === c_bat_hlp_138
-A steel shield bearing a
-lion crest. Halves
-damage taken, so you
-feel its effect most
-when hit by a big
-attack. It has the
-highest defense of all
-shields.
+A steel
+shield
+bearing a
+lion crest.
 
 === c_alias_hlp_138
-Highest Defense Shield
+Highest

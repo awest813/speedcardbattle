@@ -1,12 +1,13 @@
 === c_bat_hlp_205
-An abominable curse from
-the vengeful spirits of
-countless monsters
-defeated in battle. When
-the cursed one vanishes,
-the curse possesses the
-Master and inflicts a
-fatal wound.
+An
+abominable
+curse from
+the
+vengeful
+spirits of
+countless
+units
+defeated i.
 
 === c_alias_hlp_205
-Pursues the Master Too
+Pursues

@@ -1,12 +1,13 @@
 === c_bat_hlp_226
-Death Sheep's fearsome
-ability, 'Seal.' It can
-seal the skill of the
-monster in front of it.
-For a bird, it's like
-having both wings
-plucked. Be very careful
-when facing it.
+Death
+Sheep's
+fearsome
+skill,
+'Seal.' It
+can seal
+the skill
+of the unit
+in front o.
 
 === c_alias_hlp_226
-Black Magic Weapon
+Black

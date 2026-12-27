@@ -1,11 +1,11 @@
 === c_bat_hlp_192
-A terrifying lifeform
-that drains others' life
-to make it its own. The
-fear of meeting Fareina
-is easy to imagine, but
-don't forget humans also
-feed on other life...
+A scary
+lifeform
+that drains
+others'
+life to
+make it its
+own.
 
 === c_alias_hlp_192
-Life as Food, and Sword
+Life as

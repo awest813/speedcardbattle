@@ -1,14 +1,12 @@
 === c_bat_hlp_210
-A group of mysterious
-cubes made of a metal
-that doesn't exist in
-this world. Theories
-fly: from space, a
-chemical weapon of an
-ancient civilization...
-The truth is unsolved,
-and researchers never
-tire.
+A group of
+strange
+cubes made
+of a metal
+that
+doesn't
+exist in
+this world.
 
 === c_alias_hlp_210
-Floating Tesseract
+Floating

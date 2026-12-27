@@ -1,12 +1,9 @@
 === c_bat_hlp_141
-The great shaman
-Shamura, shrouded in
-mystery. Smoke from her
-soul-censer distorts
-spatial sense, leaving
-foes elsewhere before
-they notice--later
-called teleportation...
+The great
+shaman
+Shamura,
+shrouded in
+mystery.
 
 === c_alias_hlp_141
-Human or Demon?
+Human or

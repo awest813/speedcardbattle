@@ -1,13 +1,11 @@
 === c_bat_hlp_185
-A beast with an eagle's
-upper body and a lion's
-lower body. It excels at
-ranged attacks with its
-wings. But perhaps due
-to its heavy lower body,
-it can't return to its
-original spot and must
-land farther back.
+A beast
+with an
+eagle's
+upper body
+and a
+lion's
+lower body.
 
 === c_alias_hlp_185
-Bird or Beast?
+Bird or

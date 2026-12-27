@@ -1,15 +1,12 @@
 === c_bat_hlp_132
-Those who have much can
-only be gazed at with
-envy by those who
-don't... that's the way
-of the world. The magic
-that grants the wishes
-of the have-nots is
-Lost Stone. I pray this
-card never becomes a
-seed of conflict.
+Those who
+have much
+can only be
+gazed at
+with envy
+by those
+who
+don't...
 
 === c_alias_hlp_132
-The Stone That Never
-Returns
+Stone

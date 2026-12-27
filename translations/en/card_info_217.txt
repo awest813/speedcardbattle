@@ -1,13 +1,10 @@
 === c_bat_hlp_217
-Dain strives to be a
-knight with stubborn
-honesty. The negative
-feelings he suppressed
-during training eroded
-him unnoticed. That
-turned him into a demon
-who kills swordmasters
-just to test his skill.
+Dain
+strives to
+be a knight
+with
+stubborn
+honesty.
 
 === c_alias_hlp_217
-Cursed Heavy Knight
+Cursed

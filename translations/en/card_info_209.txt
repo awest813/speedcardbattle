@@ -1,14 +1,10 @@
 === c_bat_hlp_209
-A card that instantly
-swaps monsters in your
-hand and on the field.
-Returning a monster to
-your hand unharmed is
-nice, but note it also
-lets you summon a
-monster without
-preparation time.
+A card that
+at once
+swaps units
+in your
+hand and on
+the field.
 
 === c_alias_hlp_209
-Before You're Gone for
-Good
+Gone Good

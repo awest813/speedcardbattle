@@ -1,11 +1,10 @@
 === c_bat_hlp_216
-Clad in a jet-black coat
-is the infamous gunman
-Walther. His shots have
-no wind-up and can't be
-seen. When you hear the
-gunshot, what you see is
-only sky or earth.
+Clad in a
+jet-black
+coat is the
+infamous
+gunman
+Walther.
 
 === c_alias_hlp_216
-Mad Claw Barrage
+Mad Claw

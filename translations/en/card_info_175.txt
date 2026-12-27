@@ -1,12 +1,13 @@
 === c_bat_hlp_175
-A card that lets you
-literally attack any
-spot you like. Note,
-however, that targets
-are only monsters. It
-cannot attack the
-Master. So if you turn
-that against them...?
+A card that
+lets you
+literally
+attack any
+spot you
+like. Note,
+but that
+targets are
+only units.
 
 === c_alias_hlp_175
-Never Misses Its Mark
+Its Mark

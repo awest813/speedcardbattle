@@ -1,12 +1,13 @@
 === c_bat_hlp_156
-Pygmy is a mischief-
-loving fairy who hides
-toys and steals sweets,
-and only children with
-pure hearts can see her.
-When irritated, she
-throws hidden burst
-balls from both hands.
+Pygmy is a
+mischief-
+loving
+fairy who
+hides toys
+and steals
+sweets, and
+only kids
+with pure.
 
 === c_alias_hlp_156
-Loves Mischief
+Loves

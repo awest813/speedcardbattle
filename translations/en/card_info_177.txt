@@ -1,15 +1,9 @@
 === c_bat_hlp_177
-Two shields bearing
-beautiful snake designs.
-One holds divine power
-in the right eye, the
-other in the left, and
-together they provide an
-iron wall of defense.
-Their worth shows when
-you have many monsters
-to protect.
+Two shields
+bearing
+lovely
+snake
+designs.
 
 === c_alias_hlp_177
-Iron Shield Protecting
-Two
+Iron

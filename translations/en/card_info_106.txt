@@ -1,12 +1,9 @@
 === c_bat_hlp_106
-Give yourself to the
-wind that blows at dusk.
-You should feel all
-shackles leaving your
-body. Troublesome
-shields and curses...
-friend and foe alike,
-all blown away...
+Give
+yourself to
+the wind
+that blows
+at dusk.
 
 === c_alias_hlp_106
-Removes All Magic
+All Magic
